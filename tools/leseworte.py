@@ -164,6 +164,9 @@ if '--sprache' in sys.argv and sys.argv[sys.argv.index('--sprache') + 1] == 'en'
     # Das Feld heißt weiter „de“ (die App liest es so); es enthält die englische Bedeutung.
     en = json.load(open(os.path.join(BASE, 'tools', 'uebersetzung-en', 'leseworte-en.json'), encoding='utf-8'))
     out = [{'pt': k, 'de': en[k]} for k in W if k in en]
+    extra_p = os.path.join(BASE, 'tools', 'uebersetzung-en', 'leseworte-extra-en.json')   # Wörter, die im Deutschen aus Lektionsvokabeln späterer Wochen kommen
+    if os.path.exists(extra_p):
+        out += [{'pt': k, 'de': v} for k, v in json.load(open(extra_p, encoding='utf-8')).items() if k not in en]
     p = os.path.join(BASE, 'lektionen', 'en', 'leseworte.json')
     os.makedirs(os.path.dirname(p), exist_ok=True)
 else:

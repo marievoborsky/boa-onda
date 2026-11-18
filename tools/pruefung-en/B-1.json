@@ -1,0 +1,92 @@
+[
+ {
+  "lektion": "tag08",
+  "pfad": "sections.2.html",
+  "vorher": "<i><b>A</b> minha família</i>, never just “minha família” (literally “the my family”).",
+  "nachher": "<i><b>A</b> minha família</i> (literally “the my family”), never just “minha família”.",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Die Wörtlich-Glosse steht hinter der falschen Form und liest sich, als hieße „minha família“ wörtlich „the my family“; sie gehört zu „A minha família“. DE: „A minha família, nie nur ‚minha família‘.“"
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.3.html",
+  "vorher": "makes you sound Portuguese right away",
+  "nachher": "makes you sound more Portuguese right away",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "DE: „das dich sofort portugiesischer klingen lässt“ (Komparativ); „sound Portuguese“ klingt nach einem Versprechen, das ein Wort nicht hält."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.11.gloss",
+  "vorher": "compreendes = you understand",
+  "nachher": "compreendes = you understand (informal)",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "DE: „compreendes = du verstehst“. Stil-Blatt 4: bei „you“ mit Anrede immer Zusatz; tag11 schreibt bei vens/Traz ebenfalls „(informal)“."
+ },
+ {
+  "lektion": "tag09",
+  "pfad": "sections.11.gloss",
+  "vorher": "gostas = you like (gostar, a sneak preview of tomorrow)",
+  "nachher": "gostas = you like (informal; gostar, a sneak preview of tomorrow)",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "DE: „gostas = magst du“. tu-Form ohne „(informal)“; tag11 hat den Zusatz bei vens/Traz („you come (informal; …)“)."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.2.html",
+  "vorher": "(several things, like as laranjas!)",
+  "nachher": "(several things: as laranjas, “the oranges”!)",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "DE: „(mehrere – as laranjas!)“. „like as laranjas“ liest sich im Englischen als „like as“; das portugiesische „as“ (= die) wird nicht als Wort erkannt. Das Wort laranja steht erst im Hinweis weiter unten."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.2.html",
+  "vorher": "",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "Fehler im deutschen Original, EN folgt ihm: „Vor dem Possessiv steht IMMER der Artikel!“ ist eine Vereinfachung. Im EP fehlt der Artikel in der Anrede („Meu Deus!“, „Minha senhora“, „Meu amigo“) und in festen Wendungen („em minha casa“, „por minha causa“). Für Anfänger vertretbar; evtl. „almost always“ / „fast immer“ (müsste DE und EN gleichzeitig geändert werden)."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.3.html",
+  "vorher": "",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "EN weicht bewusst oder unbewusst vom Deutschen ab: DE „In Brasilien versteht es keiner“, EN „Hardly anyone in Brazil says it“ (versteht → sagt, keiner → kaum jemand). Sachlich ist EN genauer (DE übertreibt), also lassen oder DE angleichen. Marie entscheidet."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.3.html",
+  "vorher": "",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "Neue Aussprachenäherung, nicht im Stil-Blatt: geschlossenes ô [o] = „like the o in go but short, with no glide“ (Teil des Mini-Tests). Für UK: „go“ beginnt mit Schwa [əʊ]; „lips rounded“ und „no glide“ fangen das ab, aber von einer Person mit englischem Gehör prüfen lassen."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.4.hint",
+  "vorher": "",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "Fehler im deutschen Original, EN folgt ihm: Der Hinweis zum Lesetext nennt „Eu sei!“, „compreender“ und „à noite“; diese drei kommen im Dialog gar nicht vor (nur in der Geschichte, Abschnitt 7). Dafür fehlt z. B. „cansado“. Entweder die drei Einträge streichen oder durch Wörter aus dem Dialog ersetzen (DE und EN gleichzeitig)."
+ },
+ {
+  "lektion": "tag11",
+  "pfad": "sections.4.hint",
+  "vorher": "",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "Uneinheitlich über alle Lektionen: der Hinweisanfang „Selbst erschlossen:“ ist in tag03–05, 08–10, 15–19, 26, 27 „Work it out:“, in tag01, 02, 11, 12, 13, 20, 22–25 „Work it out yourself:“. Stil-Blatt 7 nennt „Work it out:“. Beim Vereinheitlichen eine Form wählen (betrifft auch tag12 sections.4.hint)."
+ }
+]

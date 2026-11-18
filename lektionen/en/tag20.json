@@ -33,19 +33,19 @@
    "items": [
     {
      "pt": "o tempo",
-     "de": "the weather (also: time)",
+     "de": "weather (also: time)",
      "ipa": "[ˈtẽpu]",
      "audio": "v2001"
     },
     {
      "pt": "o sol",
-     "de": "the sun",
+     "de": "sun",
      "ipa": "[sɔɫ]",
      "audio": "v2002"
     },
     {
      "pt": "a chuva",
-     "de": "the rain",
+     "de": "rain",
      "ipa": "[ˈʃuvɐ]",
      "audio": "v2003"
     },
@@ -57,25 +57,25 @@
     },
     {
      "pt": "o calor",
-     "de": "the heat, the warmth",
+     "de": "heat, warmth",
      "ipa": "[kɐˈloɾ]",
      "audio": "v2005"
     },
     {
      "pt": "o frio",
-     "de": "the cold",
+     "de": "cold",
      "ipa": "[ˈfɾiu]",
      "audio": "v2006"
     },
     {
      "pt": "a nuvem",
-     "de": "the cloud",
+     "de": "cloud",
      "ipa": "[ˈnuvɐ̃j̃]",
      "audio": "v2007"
     },
     {
      "pt": "o céu",
-     "de": "the sky",
+     "de": "sky",
      "ipa": "[sɛw]",
      "audio": "v2008"
     },
@@ -113,12 +113,12 @@
   {
    "type": "note",
    "title": "Dica da Ana",
-   "html": "Now the quickest way to tell Portugal from Brazil by ear: the <b>continuous form</b>, the “-ing” form. Brazil says <i>está chovendo</i>, Portugal says <b>está a chover</b>: <b>estar a + infinitive</b>. Same with <i>estou a estudar</i> (I’m studying right now), <i>estás a brincar?</i> (are you kidding me?), <i>ele está a dormir</i>. You’ve already seen the form twice in the stories. From today you’re allowed to use it yourself. One tiny <b>a</b>, and you sound like you’re from Portugal."
+   "html": "Now the quickest way to hear whether someone is from Portugal or Brazil: the <b>continuous form</b>, the “-ing” form. Brazil says <i>está chovendo</i>, Portugal says <b>está a chover</b>: <b>estar a + infinitive</b>. Same with <i>estou a estudar</i> (I’m studying right now), <i>estás a brincar?</i> (are you kidding me?), <i>ele está a dormir</i>. You’ve already seen the form twice in the stories. From today you’re allowed to use it yourself. One tiny <b>a</b>, and you sound like you’re from Portugal."
   },
   {
    "type": "reading",
    "title": "4 · Reading: A previsão",
-   "hint": "Work it out yourself: a previsão = the forecast · o grau = the degree (Celsius! 22° is about 72°F) · limpo = clear, clean · o nevoeiro = the fog · dentro de água = in the water · acreditar = to believe · Diz-me…! = Tell me…! and Acredita. = Believe it. (both command forms, coming in Week 4, here just to work out).",
+   "hint": "Work it out: a previsão = the forecast · o grau = the degree (Celsius! 22° is about 72°F) · limpo = clear, clean · o nevoeiro = the fog · dentro de água = in the water · acreditar = to believe · Diz-me…! = Tell me…! and Acredita. = Believe it. (both command forms; they come in Week 4, so just work them out for now).",
    "lines": [
     {
      "who": "Marie",
@@ -270,7 +270,7 @@
       "True",
       "False"
      ],
-     "a": "False – one meter. Perfect for beginners!"
+     "a": "False – one meter (about 3 feet). Perfect for beginners!"
     },
     {
      "q": "Em Lisboa também faz sol.",
@@ -311,7 +311,7 @@
   {
    "type": "speak",
    "title": "6 · Speaking: O tempo hoje",
-   "html": "Look out the window and describe the weather out loud, three sentences: <i>Hoje faz… O céu está… Está a chover? Não, não está.</i><br><br>Then a round of seasons: what does the weather do where you live <i>no verão</i>, <i>no inverno</i>, <i>na primavera</i>, <i>no outono</i>? One sentence per season.<br><br>And to finish, the exercise Portuguese people do every single day: tell someone in three sentences what the weather will be like tomorrow. <i>Amanhã vai fazer sol…</i>"
+   "html": "Look out the window and describe the weather out loud in three sentences: <i>Hoje faz… O céu está… Está a chover? Não, não está.</i><br><br>Then a round of seasons: what does the weather do where you live <i>no verão</i>, <i>no inverno</i>, <i>na primavera</i>, <i>no outono</i>? One sentence per season.<br><br>And to finish, the exercise Portuguese people do every single day: tell someone in three sentences what the weather will be like tomorrow. <i>Amanhã vai fazer sol…</i>"
   },
   {
    "type": "story",

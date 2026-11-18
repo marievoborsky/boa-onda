@@ -13,6 +13,7 @@ Ausnahmen (Wörter, die absichtlich so dastehen) stehen in tools/sprachen-erlaub
 
 Aufruf (von überall, Server für den Branch muss laufen):
   BASE=http://localhost:8130/ python3 tools/leftover-scan.py            alles
+  BASE=… python3 tools/leftover-scan.py --vergleich                     dazu: dieselben Ansichten auf Deutsch öffnen, Gleiches melden
   python3 tools/leftover-scan.py --nur-daten                            ohne Browser
 Rückgabewert 1, wenn deutsche Reste gefunden wurden."""
 import glob, json, os, re, subprocess, sys
@@ -108,6 +109,30 @@ def oberflaeche(ok):
     return erg, d
 
 
+def unuebersetzt(ok):
+    """Zweiter Test: dieselben Ansichten auf Deutsch und auf Englisch öffnen. Ein Textstück, das in beiden Sprachen
+    gleich lautet und nicht reines Portugiesisch ist, wurde wahrscheinlich nicht übersetzt (auch wenn die Wortliste
+    das Wort nicht als Deutsch kennt, zum Beispiel „Gesamt“)."""
+    from sprachen_lib import nicht_pt_woerter
+    out = {}
+    for sp in ('de', 'en'):
+        r = subprocess.run([NODE, os.path.join(APP, 'tools', 'leftover-dom.js')], capture_output=True, text=True, env=dict(os.environ, BASE=URL, SPRACHE=sp))
+        if r.returncode != 0:
+            print('Vergleich fehlgeschlagen:', sp, r.stderr[-300:]); return []
+        out[sp] = json.loads(r.stdout)
+    erg = []
+    for ansicht, texte in out['en']['ansichten'].items():
+        if ansicht in ('sprache-sheet',):
+            continue
+        de_texte = set(out['de']['ansichten'].get(ansicht, []))
+        for t in texte:
+            if t in de_texte and len(t) >= 3:
+                w = [x for x in nicht_pt_woerter(t) if len(x) >= 3 and x.lower() not in ok]
+                if w and not re.fullmatch(r'[\W\d_]*', t):
+                    erg.append((f'gleich in de und en ({ansicht})', sorted(set(w))[:6], t[:110]))
+    return erg
+
+
 def main():
     ok = erlaubt()
     erg = daten(ok)
@@ -116,6 +141,8 @@ def main():
     if '--nur-daten' not in sys.argv:
         e2, d = oberflaeche(ok)
         erg += e2
+        if '--vergleich' in sys.argv:
+            erg += unuebersetzt(ok)
     for wo, woerter, text in erg[:150]:
         print(f'  {wo}\n     {woerter} | {text!r}')
     if len(erg) > 150:

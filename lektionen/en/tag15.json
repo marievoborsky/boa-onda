@@ -107,12 +107,12 @@
   {
    "type": "note",
    "title": "3 · Dica do Vasco: the full -ar pattern",
-   "html": "<i>(Voice message from Sagres:)</i> Olá! You know <i>falo, falas, fala</i> from Day 6. Today you get the last two forms, and then you can handle <b>every</b> -ar verb. That’s hundreds of verbs.<br><br><b>falar (to speak):</b><br>eu fal<b>o</b> · tu fal<b>as</b> · ele/ela fal<b>a</b><br>nós fal<b>amos</b> · eles/elas/vocês fal<b>am</b><br><br>Drop the <i>-ar</i>, add the ending, done: <i>acordo, acordas, acorda, acordamos, acordam</i>. Same for: trabalhar, estudar, morar, gostar, começar, almoçar, jantar, descansar, custar, comprar…<br><br>And you simply tack the times of day onto the end: <i>Estudo <b>de manhã</b>. Trabalho <b>à tarde</b>. Descanso <b>à noite</b>.</i> Boa onda!"
+   "html": "<i>(Voice message from Sagres:)</i> Olá! You know <i>falo, falas, fala</i> from Day 6. Today you get the last two forms (nós = we, eles/elas/vocês = they or you all), and then you can handle <b>every</b> -ar verb. That’s hundreds of verbs.<br><br><b>falar (to speak):</b><br>eu fal<b>o</b> · tu fal<b>as</b> · ele/ela fal<b>a</b><br>nós fal<b>amos</b> · eles/elas/vocês fal<b>am</b><br><br>Drop the <i>-ar</i>, add the ending, done: <i>acordo, acordas, acorda, acordamos, acordam</i>. Same for: trabalhar, estudar, morar, gostar, começar, almoçar, jantar, descansar, custar, comprar…<br><br>And you simply tack the times of day onto the end: <i>Estudo <b>de manhã</b>. Trabalho <b>à tarde</b>. Descanso <b>à noite</b>.</i> Boa onda!"
   },
   {
    "type": "note",
    "title": "Dica da Ana",
-   "html": "Here’s a trick that makes you sound more natural right away: <b>drop the pronoun</b>. English needs “I” every single time, Portuguese doesn’t: the verb ending already tells everyone who you mean. So not <i>Eu acordo às sete</i>, but simply <b>Acordo às sete.</b> Portuguese people use <i>eu</i> and <i>tu</i> mostly for emphasis (“I get up early, you don’t”). Start every sentence with <i>eu</i> and you sound like a textbook. Leave it out and you sound like you live here."
+   "html": "Here’s a trick that makes you sound more natural right away: <b>drop the pronoun</b>. English needs “I” every single time, Portuguese doesn’t: the verb ending already tells everyone who you mean. So not <i>Eu acordo às sete</i>, but simply <b>Acordo às sete.</b> Portuguese people use <i>eu</i> and <i>tu</i> mostly for emphasis (“I wake up early, YOU don’t”). Start every sentence with <i>eu</i> and you sound like a textbook. Leave it out and you sound like you live here."
   },
   {
    "type": "reading",
@@ -233,7 +233,7 @@
    "title": "5c · Your turn to ask (with é que!)",
    "items": [
     {
-     "q": "You want to know when Ana wakes up:",
+     "q": "You want to know when Ana wakes up (ask her directly, informal):",
      "opts": [
       "A que horas é que acordas?",
       "Que horas é que acordas?",
@@ -247,7 +247,7 @@
      "a": "Onde é que almoças?"
     },
     {
-     "q": "…when classes start: ___",
+     "q": "…what time classes start: ___",
      "a": "A que horas é que começam as aulas?"
     },
     {
@@ -296,7 +296,7 @@
    "title": "5e · Translate",
    "items": [
     {
-     "q": "I get up at seven.",
+     "q": "I wake up at seven.",
      "satz": "Acordo às sete.",
      "a": "Acordo às sete."
     },
@@ -305,7 +305,7 @@
      "a": "Almoçamos juntos. / Almoçamos juntas."
     },
     {
-     "q": "The classes start at nine.",
+     "q": "Classes start at nine.",
      "satz": "As aulas começam às nove.",
      "a": "As aulas começam às nove."
     },
@@ -319,7 +319,7 @@
   {
    "type": "speak",
    "title": "6 · Speaking: O teu dia",
-   "html": "Tell your own day out loud: five sentences, each with an -ar verb and a time:<br><br><i>Acordo às… Tomo o pequeno-almoço… Começo a trabalhar às… Almoço… À noite janto e descanso.</i><br><br>Then once more in the <b>nós</b> form, as if there were two of you: <i>Acordamos, tomamos, começamos…</i> Remember Ana’s tip: drop the <i>eu</i>!"
+   "html": "Talk through your own day out loud: five sentences, each with an -ar verb and a time:<br><br><i>Acordo às… Tomo o pequeno-almoço… Começo a trabalhar às… Almoço… À noite janto e descanso.</i><br><br>Then once more in the <b>nós</b> form, as if there were two of you: <i>Acordamos, tomamos, começamos…</i> Remember Ana’s tip: drop the <i>eu</i>!"
   },
   {
    "type": "story",
@@ -345,7 +345,7 @@
   {
    "type": "note",
    "title": "Self-check",
-   "html": "Can you do any -ar verb in all five forms? Try <i>descansar</i> from memory. If yes: you’ve just mastered the biggest verb group in Portuguese. Tomorrow you get the other two, <b>-er and -ir</b>, plus the reflexive verbs, the ones that point back at yourself: <i>levantar-<b>se</b></i>."
+   "html": "Can you say all five forms of any -ar verb? Try <i>descansar</i> from memory. If so, you’ve just mastered the biggest verb group in Portuguese. Tomorrow you get the other two, <b>-er and -ir</b>, plus the reflexive verbs, the ones that point back at yourself: <i>levantar-<b>se</b></i>."
   }
  ]
 }

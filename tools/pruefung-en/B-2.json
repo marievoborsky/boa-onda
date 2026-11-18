@@ -1,0 +1,65 @@
+[
+ {
+  "lektion": "tag15",
+  "pfad": "sections.7.items.2.q",
+  "vorher": "when classes start",
+  "nachher": "what time classes start",
+  "art": "aufgabe",
+  "schwere": 2,
+  "grund": "Tippaufgabe, Lösung „A que horas é que começam as aulas?“; das englische „when“ (deutsch „wann“) lädt zu „Quando é que começam as aulas?“ ein, das als falsch gewertet würde. „what time“ passt zu „a que horas“ (im Deutschen dieselbe Zweideutigkeit; alternativ „ / Quando é que começam as aulas?“ als zweite Lösung im Portugiesischen ergänzen)."
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.7.items.0.q",
+  "vorher": "You want to know when Ana wakes up:",
+  "nachher": "You want to know when Ana wakes up (ask her directly, informal):",
+  "art": "aufgabe",
+  "schwere": 2,
+  "grund": "Alle drei Optionen sind tu-Formen (acordas), und Aufgabe 2 derselben Übung sagt „ask her directly, informal“; ohne Hinweis legt „when Ana wakes up“ die 3. Person (acorda) nahe. Deutsch „Du willst wissen, wann Ana aufwacht“ hat dieselbe Lücke."
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.2.html",
+  "vorher": "Today you get the last two forms, and then you can handle",
+  "nachher": "Today you get the last two forms (nós = we, eles/elas/vocês = they or you all), and then you can handle",
+  "art": "treue",
+  "schwere": 2,
+  "grund": "„vocês“ (you all) wird im englischen Kurs vor Tag 14 nirgends erklärt (auch das Deutsche erklärt es nie, Deutsche kennen aber „ihr“), steht hier aber in der Formenreihe und in 5a „Vocês ___ tarde“; Englischsprachige haben kein Plural-„you“."
+ },
+ {
+  "lektion": "tag17",
+  "pfad": "sections.4.hint",
+  "vorher": "vens? = are you coming? (vir)",
+  "nachher": "vens? = are you coming? (informal; vir)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "Stil-Blatt 4: „you“ in Glossen bekommt immer (informal)/(formal); „vens“ ist die tu-Form (deutsch „kommst du?“), so wie „dormes = you sleep (informal; …)“ in Tag 15."
+ },
+ {
+  "lektion": "tag14",
+  "pfad": "sections.8.html",
+  "vorher": "1 pt for local flavor like",
+  "nachher": "1 pt for European Portuguese flavor like",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "Deutsch „1 P. für EP-Würze wie se faz favor oder bica“: gemeint ist europäisches Portugiesisch; „local flavor“ verliert den EP/Brasilien-Gegensatz, den dieser Test sonst durchgehend betont."
+ },
+ {
+  "lektion": "tag13",
+  "pfad": "sections.2.html",
+  "vorher": "“sayz-ee-may-uh”",
+  "nachher": "“SAYZ-ee-MAY-uh”",
+  "art": "aussprache",
+  "schwere": 1,
+  "grund": "Stil-Blatt 11: Betonung in Großbuchstaben bei mehr als einer Silbe. Tag 4 (Dica da Ana) hat dieselbe Näherung klein geschrieben, also dort entweder mitändern oder beides lassen; Näherung vorläufig, Muttersprachler prüfen."
+ },
+ {
+  "lektion": "tag16",
+  "pfad": "sections.2.html",
+  "vorher": "In Brasilien steht es immer vorne",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "Fehler im Deutschen Original (Feld: Dica do Vasco, Satz „In Brazil it always goes in front“): „In Brasilien steht es immer vorne“ ist übertrieben; im brasilianischen Portugiesisch steht das Pronomen in der Rede meist vor dem Verb, in formaler Schriftsprache aber auch dahinter. Genauer wäre „meist“ (englisch „usually“), im Deutschen und Englischen gemeinsam zu ändern."
+ }
+]

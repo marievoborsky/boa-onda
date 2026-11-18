@@ -107,7 +107,7 @@
   {
    "type": "note",
    "title": "3 · Dica do Vasco: fazer, ir, and how often",
-   "html": "<i>(Voice message from Sagres:)</i> Olá! Two verbs you’ll need every day. Both are irregular, and both are quick to learn:<br><br><b>fazer (to do, to make):</b> fa<b>ço</b> · fa<b>zes</b> · fa<b>z</b> · fa<b>zemos</b> · fa<b>zem</b><br><b>ir (to go):</b> <b>vou</b> · <b>vais</b> · <b>vai</b> · <b>vamos</b> · <b>vão</b><br><br><b>Where to? ir + a</b> (“to”). That little word a melts into the article, just like de and em did:<br>a + o = <b>ao</b> (vou <b>ao</b> cinema) · a + a = <b>à</b> (vou <b>à</b> praia) · a + as = <b>às</b> (you know that one from telling the time!)<br>For “home” there’s no article: <i>vou <b>para</b> casa</i>.<br><br><b>How often?</b> The frequency word usually sits right after the verb: <i>Corro <b>sempre</b> de manhã. Vou <b>muitas vezes</b> à praia.</i><br>Only <b>nunca</b> likes to jump in front of the verb: <i><b>Nunca</b> corro à noite.</i> Boa onda!"
+   "html": "<i>(Voice message from Sagres:)</i> Olá! Two verbs you’ll need every day. Both are irregular, and both are quick to learn:<br><br><b>fazer (to do, to make):</b> fa<b>ço</b> · fa<b>zes</b> · fa<b>z</b> · fa<b>zemos</b> · fa<b>zem</b><br><b>ir (to go):</b> <b>vou</b> · <b>vais</b> · <b>vai</b> · <b>vamos</b> · <b>vão</b><br><br><b>Where to? ir + a</b> (“to”). That little word melts into the article, just like de and em did:<br>a + o = <b>ao</b> (vou <b>ao</b> cinema) · a + a = <b>à</b> (vou <b>à</b> praia) · a + as = <b>às</b> (you know that one from telling the time!)<br>For “home” there’s no article: <i>vou <b>para</b> casa</i>.<br><br><b>How often?</b> The frequency word usually sits right after the verb: <i>Corro <b>sempre</b> de manhã. Vou <b>muitas vezes</b> à praia.</i><br>Only <b>nunca</b> likes to jump in front of the verb: <i><b>Nunca</b> corro à noite.</i> Boa onda!"
   },
   {
    "type": "note",
@@ -117,7 +117,7 @@
   {
    "type": "reading",
    "title": "4 · Reading: Planos de sábado",
-   "hint": "Work it out: a prima = the cousin (female) · os tempos livres = free time · o cinema = the movie theater (UK: cinema) · o ginásio = the gym · a piscina = the swimming pool · connosco = with us (Portugal! Brazil: conosco) · leio = I read (ler) · ouço = I hear, I listen to (ouvir) · vens? = are you coming? (vir) · fico em casa = I stay at home (ficar, Day 19) · há = there is, there are (Day 19) · andar de um lado para o outro = to walk back and forth · a fome = hunger.",
+   "hint": "Work it out: a prima = the cousin (female) · os tempos livres = free time · o cinema = the movie theater (UK: cinema) · o ginásio = the gym · a piscina = the swimming pool · connosco = with us (Portugal! Brazil: conosco) · leio = I read (ler) · ouço = I hear, I listen to (ouvir) · vens? = are you coming? (informal; vir) · fico em casa = I stay at home (ficar, Day 19) · há = there is, there are (Day 19) · andar de um lado para o outro = to walk back and forth · a fome = hunger.",
    "lines": [
     {
      "who": "Ana",
@@ -316,7 +316,7 @@
   {
    "type": "speak",
    "title": "6 · Speaking: Os teus tempos livres",
-   "html": "Answer out loud, each time with a frequency word:<br><br><i>O que é que fazes de manhã? · O que é que fazes ao fim de semana? · Fazes desporto? · Vais muitas vezes ao cinema? · Quando é que fazes anos?</i><br><br>Then three honest sentences with <b>nunca</b>: <i>Nunca corro. Nunca acordo às cinco. Nunca…</i> Mind the word order: <i>nunca</i> goes before the verb, the rest comes after it."
+   "html": "Answer out loud, each time with a frequency word:<br><br><i>O que é que fazes de manhã? · O que é que fazes ao fim de semana? · Fazes desporto? · Vais muitas vezes ao cinema? · Quando é que fazes anos?</i><br><br>Then three honest sentences with <b>nunca</b>: <i>Nunca corro. Nunca acordo às cinco. Nunca…</i> Watch the word order: <i>nunca</i> goes before the verb, the rest comes after it."
   },
   {
    "type": "story",
@@ -331,7 +331,7 @@
     },
     {
      "q": "A Marie não pensa nas ondas.",
-     "a": "False – she’s lying to herself, she always thinks about the waves."
+     "a": "False – she’s lying to herself. She always thinks about the waves."
     },
     {
      "q": "A Marie olha duas vezes para a previsão.",

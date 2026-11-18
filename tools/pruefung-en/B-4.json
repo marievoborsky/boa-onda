@@ -1,0 +1,65 @@
+[
+ {
+  "lektion": "tag28",
+  "pfad": "sections.10.html",
+  "vorher": "Until then, three things that make it all stick:",
+  "nachher": "Here are three things that make it all stick:",
+  "art": "versprechen",
+  "schwere": 2,
+  "grund": "„Until then“ ist der Rest von „Bis dahin“ aus dem deutschen Staffel-2-Satz und deutet an, dass die nächsten Teile kommen; die App sagt selbst nur „not available in English yet“ und fragt per Warteliste, ob übersetzt wird."
+ },
+ {
+  "lektion": "tag27",
+  "pfad": "sections.2.html",
+  "vorher": "which goes at the front:",
+  "nachher": "which goes before the time, not after it:",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Zusatz des Übersetzers (deutsch nur „Ganz einfach mit há“): „há goes at the front“ klingt wie eine Regel, aber „Cheguei há quatro semanas“ ist genauso üblich; gemeint ist: há steht vor der Zeitangabe, englisch „ago“ danach."
+ },
+ {
+  "lektion": "tag27",
+  "pfad": "sections.7.items.3.a",
+  "vorher": "",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "Fehler schon im Deutschen: „„faz“ ist brasilianisch“ ist vereinfacht, denn „faz“ für „vor“ gibt es auch in Portugal („Faz quatro semanas que cheguei“). Falsch ist hier nur, dass „Faz quatro semanas cheguei“ ohne „que“ nicht geht. Vorschlag für beide Sprachen: „Há – há + Zeitspanne = vor; „faz“ bräuchte hier ein „que““."
+ },
+ {
+  "lektion": "tag26",
+  "pfad": "sections.2.html",
+  "vorher": "and you won’t need it in Part 1.",
+  "nachher": "and you won’t need it at this level.",
+  "art": "versprechen",
+  "schwere": 1,
+  "grund": "Zusatz des Übersetzers (Falle mit ter + Partizip); „in Part 1“ legt nahe, dass das Tempus in einem späteren Teil drankommt, was die App nicht zusagt."
+ },
+ {
+  "lektion": "tag28",
+  "pfad": "sections.10.html",
+  "vorher": "with room to spare",
+  "nachher": "with room to grow",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "Deutsch: „das ist A1, und zwar mit Luft nach oben“ (es geht noch mehr); „room to spare“ heißt „mehr als genug“ und ist etwas anderes."
+ },
+ {
+  "lektion": "tag24",
+  "pfad": "sections.12.questions.2.a",
+  "vorher": "like it’s the World Cup final",
+  "nachher": "like it’s a big soccer final (UK: football)",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "Portugiesisch „como se fosse uma final de futebol“, deutsch „wie beim Fußballfinale“: „World Cup“ ist dazugekommen (harmlos, nur ungetreu)."
+ },
+ {
+  "lektion": "sagres",
+  "pfad": "sections.4.html",
+  "vorher": "“kree-uh”",
+  "nachher": "“kREE-uh”",
+  "art": "aussprache",
+  "schwere": 1,
+  "grund": "Stilblatt 5.2: bei mehr als einer Silbe steht die Betonung in Großbuchstaben (Queria = [kɨˈɾiɐ], betont auf -ri-); alle anderen Näherungen in Tag 23 bis 27 sind so geschrieben."
+ }
+]
