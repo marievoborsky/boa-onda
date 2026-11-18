@@ -413,7 +413,7 @@ window.I18N_EN = {
 "Porto – die Stadt im Norden, Anas Heimat": "Porto – the city in the north, Ana’s hometown",
 "Portugal kennenlernen – Land & Kultur": "Get to know Portugal – land & culture",
 "Portugal kennenlernen – Land, Kultur, Alltag": "Get to know Portugal – land, culture, daily life",
-"Portugiesisch lernen, wie es in Portugal gesprochen wird: ein Kurs von A1 bis B1 als Reise von Porto bis Lissabon, mit Audio zu jedem Satz, Lesetexten und Vokabelheft. Woche 1 und 2 kostenlos.": "Learn Portuguese the way it’s spoken in Portugal: a course from A1 to B1 as a journey from Porto to Lisbon, with audio for every sentence, reading texts and a word notebook. Part 1 is free.",
+"Portugiesisch lernen, wie es in Portugal gesprochen wird: ein Kurs von A1 bis B1 als Reise von Porto bis Lissabon, mit Audio zu jedem Satz, Lesetexten und Vokabelheft. Woche 1 und 2 kostenlos.": "Learn Portuguese the way it’s spoken in Portugal: an A1 course told as a trip through Portugal, with audio for every sentence, reading texts and a word notebook. Free.",
 "Postal": "Postal",
 "Postkarte kopieren": "Copy postcard",
 "Postkarte kopiert. Füge sie in WhatsApp oder Nachrichten ein.": "Postcard copied. Paste it into WhatsApp or Messages.",

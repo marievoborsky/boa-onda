@@ -114,6 +114,10 @@ def unuebersetzt(ok):
     gleich lautet und nicht reines Portugiesisch ist, wurde wahrscheinlich nicht übersetzt (auch wenn die Wortliste
     das Wort nicht als Deutsch kennt, zum Beispiel „Gesamt“)."""
     from sprachen_lib import nicht_pt_woerter
+    # Wörter, die in beiden Sprachen gleich geschrieben werden, und portugiesische Wörter der Oberfläche (Spielnamen, Beispielzeilen),
+    # die nicht in den Lektionen vorkommen und deshalb nicht in der Wortliste stehen. Alle 89 Funde des ersten Laufs waren solche.
+    ok = set(ok) | {'name', 'text', 'bonus', 'streak', 'newsletter', 'premium', 'dica', 'example', 'you',
+                    'textos', 'rotina', 'clube', 'haver', 'jogos', 'memória', 'escuta', 'lindo', 'esplanada', 'alemãs', 'surfes'}
     out = {}
     for sp in ('de', 'en'):
         r = subprocess.run([NODE, os.path.join(APP, 'tools', 'leftover-dom.js')], capture_output=True, text=True, env=dict(os.environ, BASE=URL, SPRACHE=sp))
