@@ -1,0 +1,398 @@
+[
+ {
+  "lektion": "tag18",
+  "pfad": "sections.11.questions.1.a",
+  "vorher": "the wind will be weak",
+  "nachher": "the wind will be light",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Weak wind“ klingt unidiomatisch; in Surf- und Wettervorhersagen heißt es „light wind“."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.11.gloss",
+  "vorher": "(command form, like Reservem!, Week 4)",
+  "nachher": "(command form, like Reservem!; it comes in Week 4)",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Reservem!, Week 4“ (Ausrufezeichen, Komma, Wochenangabe) liest sich wie ein Tippfehler; der Satzbau muss klar werden."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.5.items.1.a",
+  "vorher": "with no a; vas is Spanish",
+  "nachher": "with no “a”; “vas” is Spanish",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "Ohne Anführungszeichen liest sich „no a“ wie ein englischer Artikel; die Wörter gehören markiert."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.4.hint",
+  "vorher": "(both command forms, coming in Week 4, here just to work out)",
+  "nachher": "(both command forms; they come in Week 4, so just work them out for now)",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„here just to work out“ ist steif und halb übersetzt; so sagt es eine Lehrerin."
+ },
+ {
+  "lektion": "tag21",
+  "pfad": "sections.9.html",
+  "vorher": "your first weeks in the country",
+  "nachher": "your first weeks in Portugal",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "„in the country“ heißt auf Englisch „auf dem Land“; gemeint ist Portugal."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.2.html",
+  "vorher": "(Buy water! This is a command form, you’ll learn it tomorrow.)",
+  "nachher": "(Buy water! That’s a command form, which you’ll learn tomorrow.)",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "Komma statt Satzende (comma splice); der Relativsatz macht es rund."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "subtitle",
+  "vorher": "demonstratives",
+  "nachher": "this, that & that over there",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "Fachwort für Hobbylernende; Stil-Blatt 2: Fachwörter sparsam, Alltagssprache. Gilt auch für die Titelzeile der Lektion."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.2.title",
+  "vorher": "The future in two words",
+  "nachher": "the future in two words",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Nach dem Doppelpunkt in Dica-Titeln klein (Stil-Blatt 2: „Dica do Vasco: ser, your first verb“; so auch alle anderen Tage)."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.2.html",
+  "vorher": "Today you learn the future, and it’s a gift, because you already know",
+  "nachher": "Today you’ll learn the future. It comes for free, because you already know",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Zwei Kommas und „it’s a gift“ (für „geschenkt“) klingen schwerfällig; kürzere Sätze, „you’ll“ wie in den anderen Dicas."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.10.html",
+  "vorher": "use the very Portuguese <i>se calhar</i> instead",
+  "nachher": "use the very Portuguese <i>se calhar</i> (it also means “maybe”) instead",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "Die Bedeutung von „se calhar“ steht nirgends; Anglophone sollen nicht raten müssen."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.10.html",
+  "vorher": "Say out loud what you’re planning, five sentences with",
+  "nachher": "Say out loud what you’re planning, in five sentences with",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Telegrammstil mit Komma; „in five sentences“ ist der natürliche Satz (Muster auch in Tag 19 und 20)."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.11.gloss",
+  "vorher": "fraco = weak",
+  "nachher": "fraco = weak, light (for wind)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "Stützt die Antwort „light wind“; „Vento fraco“ ist leichter Wind."
+ },
+ {
+  "lektion": "tag19",
+  "pfad": "sections.3.html",
+  "vorher": "if you ask for the <i>restroom</i> (or the loo), you’ll mostly get blank stares",
+  "nachher": "if you ask for the <i>restroom</i> (or the loo) in English, you’ll often get blank stares",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Unklar, in welcher Sprache gefragt wird, und „mostly get“ ist keine übliche Verbindung. Treue prüfen: Das deutsche Original meint das Wort „toilette“. Muttersprachler prüfen, ob der Witz so trägt."
+ },
+ {
+  "lektion": "tag19",
+  "pfad": "sections.2.html",
+  "vorher": "Three tools for everything to do with places.",
+  "nachher": "Three tools for talking about places.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„Everything to do with“ ist steif und eher britisch; so ist es direkter."
+ },
+ {
+  "lektion": "tag19",
+  "pfad": "sections.2.html",
+  "vorher": "<b>3. The location words almost all end in <i>de</i></b>",
+  "nachher": "<b>3. Almost all location words end in <i>de</i></b>",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Wortstellung aus dem Deutschen („Die Ortswörter enden fast alle“); „Almost all … end in“ ist natürlicher."
+ },
+ {
+  "lektion": "tag19",
+  "pfad": "sections.10.html",
+  "vorher": "Describe your home out loud, six sentences:",
+  "nachher": "Describe your home out loud in six sentences:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Telegrammstil mit Komma; wie in Tag 8 und 9 („in four sentences, out loud“)."
+ },
+ {
+  "lektion": "tag19",
+  "pfad": "sections.12.html",
+  "vorher": "Three sentences from memory:",
+  "nachher": "Three sentences, in Portuguese, from memory:",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "Die Sätze stehen auf Englisch; ohne „in Portuguese“ ist die Aufgabe nicht ganz klar."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out yourself:",
+  "nachher": "Work it out:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Stil-Blatt 5/7 und die meisten Tage: „Work it out:“."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.3.html",
+  "vorher": "Now the quickest way to tell Portugal from Brazil by ear:",
+  "nachher": "Now the quickest way to hear whether someone is from Portugal or Brazil:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„Tell Portugal from Brazil“ klingt, als unterscheide man Länder; gemeint sind die Sprecher."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.10.html",
+  "vorher": "describe the weather out loud, three sentences:",
+  "nachher": "describe the weather out loud in three sentences:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Telegrammstil mit Komma; „in three sentences“ ist natürlicher."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.8.items.1.a",
+  "vorher": "one meter. Perfect for beginners!",
+  "nachher": "one meter (about 3 feet). Perfect for beginners!",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "US-Lernende denken bei Wellenhöhe in Fuß; ein Hinweis macht die Pointe sofort sichtbar."
+ },
+ {
+  "lektion": "tag21",
+  "pfad": "sections.0.html",
+  "vorher": "(out loud or in your notebook!)",
+  "nachher": "(out loud or on paper!)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "„Notebook“ ist der Name des App-Tabs (Heft); hier ist Papier gemeint. Gilt ähnlich in Tag 1."
+ },
+ {
+  "lektion": "tag21",
+  "pfad": "sections.1.html",
+  "vorher": "Walk around your apartment for five minutes",
+  "nachher": "Walk around your place for five minutes",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Viele Anglophone wohnen im Haus; „your place“ passt für alle (Tag 19 sagt „home“)."
+ },
+ {
+  "lektion": "tag21",
+  "pfad": "sections.9.html",
+  "vorher": "(verbs, the full set)",
+  "nachher": "(all three verb groups)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Tag 15 und 16 sprechen von „all three verb groups“; „the full set“ ist halb übersetzt."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out yourself:",
+  "nachher": "Work it out:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Stil-Blatt 5/7 und die meisten Tage: „Work it out:“."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.4.hint",
+  "vorher": "o vendedor = the salesman",
+  "nachher": "o vendedor = the shopkeeper",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„Salesman“ klingt nach Vertreter oder Autohaus; im kleinen Laden sagt man „shopkeeper“."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.4.hint",
+  "vorher": "o quilo = the kilo",
+  "nachher": "o quilo = the kilo (about 2.2 lb)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "US-Lernende denken in pounds; der Preis „1,20 pro Kilo“ wird so greifbar."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.3.html",
+  "vorher": "Listen for the <b>vowel</b>:",
+  "nachher": "Listen for the first <b>vowel</b>:",
+  "art": "aussprache",
+  "schwere": 1,
+  "grund": "Gemeint ist der betonte erste Vokal (IPA [e] gegen [ɛ]); ohne „first“ könnte man auf die Endung (-tɨ / -tɐ) hören."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.2.html",
+  "vorher": "Até já!",
+  "nachher": "Até já! (see you in a bit)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "„Até já“ wird nirgends erklärt; „Até logo“ ist in Tag 18 mit Klammer übersetzt."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.10.html",
+  "vorher": "one far away: <i>Queria este…",
+  "nachher": "one far away. Say: <i>Queria este…",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Zwei Doppelpunkte im selben Satz stolpern; so bleibt jede Anweisung klar."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.3.html",
+  "vorher": "half a local in that store",
+  "nachher": "half a local in any store",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„That store“ meint ein bestimmtes Geschäft; gemeint ist jedes."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.1.items.0.de",
+  "vorher": "the weather (also: time)",
+  "nachher": "weather (also: time)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.1.items.1.de",
+  "vorher": "the sun",
+  "nachher": "sun",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.1.items.2.de",
+  "vorher": "the rain",
+  "nachher": "rain",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.1.items.4.de",
+  "vorher": "the heat, the warmth",
+  "nachher": "heat, warmth",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.1.items.5.de",
+  "vorher": "the cold",
+  "nachher": "cold",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.1.items.6.de",
+  "vorher": "the cloud",
+  "nachher": "cloud",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.1.items.7.de",
+  "vorher": "the sky",
+  "nachher": "sky",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.1.items.4.de",
+  "vorher": "the supermarket",
+  "nachher": "supermarket",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.1.items.5.de",
+  "vorher": "the store (UK: shop)",
+  "nachher": "store (UK: shop)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.1.items.7.de",
+  "vorher": "the bottle",
+  "nachher": "bottle",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.1.items.8.de",
+  "vorher": "the bag",
+  "nachher": "bag",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.1.items.10.de",
+  "vorher": "the orange",
+  "nachher": "orange",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.1.items.11.de",
+  "vorher": "the change (money back)",
+  "nachher": "change (money back)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ }
+]

@@ -1,0 +1,272 @@
+[
+ {
+  "lektion": "tag15",
+  "pfad": "sections.9.items.0.q",
+  "vorher": "I get up at seven.",
+  "nachher": "I wake up at seven.",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "„acordar“ heißt „to wake up“ (Vokabelliste); „get up“ wäre levantar-se (Tag 16) und führt in der Übersetzungsaufgabe in die Irre."
+ },
+ {
+  "lektion": "tag17",
+  "pfad": "sections.2.html",
+  "vorher": "That little word a melts into the article",
+  "nachher": "That little word melts into the article",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Das portugiesische „a“ steht im Fließtext wie der englische Artikel und liest sich falsch („That little word a melts“); der Bezug ist durch „ir + a“ davor klar."
+ },
+ {
+  "lektion": "tag16",
+  "pfad": "sections.3.html",
+  "vorher": "That’s the polite form.",
+  "nachher": "The polite form is pode.",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Unklar, was „the polite form“ meint (den englischen Satz?); das Wort pode (Höflichkeitsform, formal „you“) nennen."
+ },
+ {
+  "lektion": "tag16",
+  "pfad": "sections.3.html",
+  "vorher": "One word gives you away in Portugal",
+  "nachher": "One word gives you away as an insider in Portugal",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„gives you away“ ohne Ergänzung ist unklar (was verrät das Wort?); mit „as an insider“ bleibt der Witz und wird verständlich."
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.10.html",
+  "vorher": "Tell your own day out loud:",
+  "nachher": "Talk through your own day out loud:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Tell your day“ ist wörtlich aus „Erzähl deinen Tag“; „talk through“ ist die Wendung einer Lehrerin."
+ },
+ {
+  "lektion": "tag16",
+  "pfad": "sections.10.html",
+  "vorher": "Tell your day once more",
+  "nachher": "Talk through your day once more",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "Wie in Tag 15: „Tell your day“ klingt übersetzt, „talk through your day“ ist natürlich."
+ },
+ {
+  "lektion": "tag13",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out yourself:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ ist ein Imperativ, danach stehen aber sofort die Lösungen; das Etikett lieber neutral (gilt für alle Lektionen, die Stilblatt-Formel sollte global angepasst werden). Hier zusätzlich „yourself“ angeglichen (Tag 15 bis 17 haben „Work it out:“)."
+ },
+ {
+  "lektion": "tag13",
+  "pfad": "sections.11.gloss",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ ist ein Imperativ, danach stehen aber sofort die Lösungen; das Etikett lieber neutral (gilt für alle Lektionen, die Stilblatt-Formel sollte global angepasst werden)."
+ },
+ {
+  "lektion": "tag14",
+  "pfad": "sections.7.gloss",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ ist ein Imperativ, danach stehen aber sofort die Lösungen; das Etikett lieber neutral (gilt für alle Lektionen, die Stilblatt-Formel sollte global angepasst werden)."
+ },
+ {
+  "lektion": "tag14",
+  "pfad": "sections.10.gloss",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ ist ein Imperativ, danach stehen aber sofort die Lösungen; das Etikett lieber neutral (gilt für alle Lektionen, die Stilblatt-Formel sollte global angepasst werden)."
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ ist ein Imperativ, danach stehen aber sofort die Lösungen; das Etikett lieber neutral (gilt für alle Lektionen, die Stilblatt-Formel sollte global angepasst werden)."
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.11.gloss",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ ist ein Imperativ, danach stehen aber sofort die Lösungen; das Etikett lieber neutral (gilt für alle Lektionen, die Stilblatt-Formel sollte global angepasst werden)."
+ },
+ {
+  "lektion": "tag16",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ ist ein Imperativ, danach stehen aber sofort die Lösungen; das Etikett lieber neutral (gilt für alle Lektionen, die Stilblatt-Formel sollte global angepasst werden)."
+ },
+ {
+  "lektion": "tag16",
+  "pfad": "sections.11.gloss",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ ist ein Imperativ, danach stehen aber sofort die Lösungen; das Etikett lieber neutral (gilt für alle Lektionen, die Stilblatt-Formel sollte global angepasst werden)."
+ },
+ {
+  "lektion": "tag17",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ ist ein Imperativ, danach stehen aber sofort die Lösungen; das Etikett lieber neutral (gilt für alle Lektionen, die Stilblatt-Formel sollte global angepasst werden)."
+ },
+ {
+  "lektion": "tag17",
+  "pfad": "sections.11.gloss",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ ist ein Imperativ, danach stehen aber sofort die Lösungen; das Etikett lieber neutral (gilt für alle Lektionen, die Stilblatt-Formel sollte global angepasst werden)."
+ },
+ {
+  "lektion": "tag13",
+  "pfad": "sections.2.html",
+  "vorher": "“sayz-ee-may-uh”",
+  "nachher": "“SAYZ-ee-MAY-uh”",
+  "art": "aussprache",
+  "schwere": 1,
+  "grund": "Betonung fehlt (Stil-Blatt Abschnitt 11); gleiche Schreibung in tag04 nachziehen. Muttersprachler prüfen: Ist „say“ für [ɐj] in US und UK plausibel?"
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.3.html",
+  "vorher": "(“I get up early, you don’t”)",
+  "nachher": "(“I wake up early, YOU don’t”)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "acordar = wake up (get up wäre levantar-se); im Deutschen trägt ICH die Betonung, im Englischen zeigen Großbuchstaben den Kontrast."
+ },
+ {
+  "lektion": "tag13",
+  "pfad": "sections.2.html",
+  "vorher": "(more on that on Day 4)",
+  "nachher": "(Day 4 has more on that)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„more on that on Day 4“ klingt nach einer kommenden Lektion; Tag 4 liegt aber zurück."
+ },
+ {
+  "lektion": "tag14",
+  "pfad": "sections.0.html",
+  "vorher": "(out loud or in your notebook!)",
+  "nachher": "(out loud or on paper)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "„notebook“ kann mit dem Notebook-Tab der App verwechselt werden (gemeint ist ein Papierheft); das Ausrufezeichen entfällt, der Absatz hat sonst zwei (derselbe Satz steht in tag07)."
+ },
+ {
+  "lektion": "tag14",
+  "pfad": "sections.1.html",
+  "vorher": "speak BOTH parts, waiter and customer,",
+  "nachher": "play BOTH roles, waiter and customer,",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Einheitlich mit Tag 11 („Play both roles“) und mit dem Namen „two-role trick“."
+ },
+ {
+  "lektion": "tag14",
+  "pfad": "sections.9.html",
+  "vorher": "will come back by themselves in your review",
+  "nachher": "will come back on their own in your review",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„by themselves“ klingt bei Sachen wörtlich; „on their own“ ist üblich (derselbe Satz steht in tag07 und tag21)."
+ },
+ {
+  "lektion": "tag14",
+  "pfad": "sections.10.questions.1.a",
+  "vorher": "I wonder why?",
+  "nachher": "wonder why?",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„I wonder why?“ mit Fragezeichen ist holprig; die gesprochene Form ist „wonder why?“."
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.9.items.2.q",
+  "vorher": "The classes start at nine.",
+  "nachher": "Classes start at nine.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Mit Artikel klingt es übersetzt; Englisch sagt „Classes start at nine.“"
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.12.html",
+  "vorher": "Can you do any -ar verb in all five forms? Try <i>descansar</i> from memory. If yes: you’ve",
+  "nachher": "Can you say all five forms of any -ar verb? Try <i>descansar</i> from memory. If so, you’ve",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„do a verb“ und „If yes:“ sind deutsche Muster (Wenn ja:); „say all five forms“ und „If so,“ sind üblich."
+ },
+ {
+  "lektion": "tag16",
+  "pfad": "sections.1.items.3.de",
+  "vorher": "(typical in Portugal!)",
+  "nachher": "(typical of Portugal!)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Präposition: „typical of Portugal“."
+ },
+ {
+  "lektion": "tag16",
+  "pfad": "sections.2.html",
+  "vorher": "In Brazil it always goes in front, so in Portugal you hear the difference right away.",
+  "nachher": "In Brazil it always goes in front. In Portugal, you hear the difference right away.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Das „so“ stiftet einen falschen Ursache-Folge-Bezug; zwei kurze Sätze sind klarer (Stil-Blatt: kurze Sätze)."
+ },
+ {
+  "lektion": "tag17",
+  "pfad": "sections.10.html",
+  "vorher": "Mind the word order:",
+  "nachher": "Watch the word order:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„Mind the …“ ist britisch; für die US-Fassung „Watch the word order“."
+ },
+ {
+  "lektion": "tag17",
+  "pfad": "sections.11.questions.1.a",
+  "vorher": "lying to herself, she always",
+  "nachher": "lying to herself. She always",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Zwei Hauptsätze nur mit Komma verbunden; ein Punkt ist sauberer."
+ },
+ {
+  "lektion": "tag17",
+  "pfad": "sections.4.hint",
+  "vorher": "vens? = are you coming? (vir)",
+  "nachher": "vens? = are you coming? (informal; vir)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Anrede-Zusatz fehlt; sonst steht bei tu-Formen in Glossen „(informal)“ (tag11 vens, tag15 dormes)."
+ }
+]

@@ -1,0 +1,263 @@
+[
+ {
+  "lektion": "tag12",
+  "pfad": "sections.12.html",
+  "vorher": "And Vasco… has a condition.",
+  "nachher": "And Vasco… has one condition.",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„has a condition“ liest sich zuerst medizinisch; „has one condition“ ist eindeutig eine Bedingung."
+ },
+ {
+  "lektion": "tag10",
+  "pfad": "sections.11.gloss",
+  "vorher": "Não acredito! = I don’t believe it!",
+  "nachher": "Não acredito! = I can’t believe it!",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„I don’t believe it!“ klingt nach Zweifel; gemeint ist der Ausruf „I can’t believe it!“ (passt auch zur Antwort „João can’t believe his eyes“)."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.2.html",
+  "vorher": "<b>-ão</b> words have more than one plural. <i>o irmão → os irmãos</i> is an exception: most -ão words form <b>-ões</b> (<i>o coração → os corações</i>, that comes later).",
+  "nachher": "<b>-ão</b> words have more than one plural pattern. Most form <b>-ões</b> (<i>o coração → os corações</i>, more on that later), so <i>o irmão → os irmãos</i> is an exception.",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "Die Logik ist verdreht („hat mehrere Plurale. X ist eine Ausnahme: die meisten…“) und „that comes later“ ist ein Kommafehler; erst die Regel, dann die Ausnahme."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.2.html",
+  "vorher": "(several things, like as laranjas!)",
+  "nachher": "(several things, for example <i>as laranjas</i>, the oranges!)",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„like as laranjas“ liest sich wie englisches „like as“; mit Kursivschrift und Übersetzung ist es klar."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.3.html",
+  "vorher": "<b>dois/duas</b> also applies to prices and quantities:",
+  "nachher": "the <b>dois/duas</b> rule (masculine and feminine “two”) also applies to prices and quantities:",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Das Verb passt nicht zum Subjekt, und Englischsprachige wissen nicht, was gemeint ist, ohne den Hinweis auf maskulin/feminin (Tag 4)."
+ },
+ {
+  "lektion": "tag09",
+  "pfad": "sections.8.items.2.a",
+  "vorher": "Ana’s answer: what he mostly has is sleepiness.",
+  "nachher": "Ana’s comeback: he’s mostly just sleepy.",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„what he mostly has is sleepiness“ ist wörtlich aus dem Deutschen; „comeback“ trifft Anas trockenen Ton."
+ },
+ {
+  "lektion": "tag09",
+  "pfad": "sections.10.html",
+  "vorher": "And one honest round in front of the mirror:",
+  "nachher": "And now, in front of the mirror, be honest:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„one honest round“ ist nicht idiomatisch (deutsch „einmal ehrlich“)."
+ },
+ {
+  "lektion": "tag10",
+  "pfad": "sections.10.html",
+  "vorher": "And once, very concretely, with a contraction: <i>Gosto do/da…</i> about your favorite food.",
+  "nachher": "And one concrete sentence with a contraction, about your favorite food: <i>Gosto do/da…</i>",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„And once, very concretely“ ist wörtlich aus dem Deutschen („Und einmal ganz konkret“)."
+ },
+ {
+  "lektion": "tag10",
+  "pfad": "sections.11.gloss",
+  "vorher": "(the days of the week come on Day 13)",
+  "nachher": "(you’ll meet the days of the week on Day 13)",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„come on Day 13“ klingt steif und lässt an „come on!“ denken."
+ },
+ {
+  "lektion": "tag09",
+  "pfad": "sections.1.items.6.de",
+  "vorher": "nice, likeable",
+  "nachher": "nice, likable (not “sympathetic”!)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "Falscher Freund für Englischsprachige (simpático ist nicht „sympathetic“); US-Schreibung „likable“ wie in sagres.json."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.3.html",
+  "vorher": "(like the aw in “saw”)",
+  "nachher": "(like the aw in “saw”, with rounded lips)",
+  "art": "aussprache",
+  "schwere": 1,
+  "grund": "Muttersprachler prüfen: Viele Amerikaner sprechen „saw“ wie „sah“; die gerundeten Lippen halten das offene ó vom „ah“ fern."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.2.html",
+  "vorher": "Today you’ll show what’s YOURS:",
+  "nachher": "Today you’ll learn to say what’s YOURS:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„show what’s yours“ klingt, als solle man etwas vorzeigen; gemeint ist: sagen, was einem gehört."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.2.html",
+  "vorher": "Marie says <i>o meu pai</i> too, because pai is masculine.",
+  "nachher": "even Marie says <i>o meu pai</i>, because pai is masculine.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„too“ ist mehrdeutig; „even Marie“ macht den Punkt klar (auch eine Frau sagt o meu pai)."
+ },
+ {
+  "lektion": "tag09",
+  "pfad": "sections.2.html",
+  "vorher": "And to describe looks you use <b>ser</b>",
+  "nachher": "And to describe how someone looks, you use <b>ser</b>",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„describe looks“ ist holprig (deutsch „fürs Aussehen“)."
+ },
+ {
+  "lektion": "tag09",
+  "pfad": "sections.4.hint",
+  "vorher": "(plural “your”: you all, a sneak preview!)",
+  "nachher": "(the “your” for several people, a sneak preview!)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Der Doppelpunkt in der Klammer wirkt wie eine Übersetzung Wort für Wort."
+ },
+ {
+  "lektion": "tag11",
+  "pfad": "sections.3.html",
+  "vorher": "The coffee moment is THE everyday test.",
+  "nachher": "Ordering coffee is THE everyday test.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„The coffee moment“ ist wörtlich aus dem Deutschen."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.12.html",
+  "vorher": "Can you do 44, 67 and 99 without hesitating?",
+  "nachher": "Can you say 44, 67 and 99 without hesitating?",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Das deutsche „Kannst du 44… ohne Zögern?“ lässt das Verb weg; im Englischen braucht es „say“."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.12.html",
+  "vorher": "days of the week & telling the time</b>, because Sagres needs a date in the calendar.",
+  "nachher": "days of the week & telling time</b>, because Sagres needs a date on the calendar.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "US: „telling time“ und „on the calendar“ (tag13 benutzt in der Dica schon „Telling time“; dort steht im Untertitel noch „the time“)."
+ },
+ {
+  "lektion": "tag11",
+  "pfad": "sections.12.html",
+  "vorher": "E depois… Sagres?",
+  "nachher": "E depois… Sagres? (“And then… Sagres?”)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "„E depois“ kam bisher nicht vor; wie in Tag 10 bekommt der portugiesische Satz eine kurze englische Glosse."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.7.title",
+  "vorher": "Who is that?",
+  "nachher": "Who’s who?",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Bei Verwandtschaftsrätseln sagt man „Who’s who?“; „Who is that?“ passt eher zu einem Foto."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.10.html",
+  "vorher": "Then take a grandma, an uncle or your pet:",
+  "nachher": "Then pick a grandma, an uncle or your pet:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„take“ ist Deutsch-Englisch („nimm“); „pick“ ist natürlich."
+ },
+ {
+  "lektion": "tag09",
+  "pfad": "sections.11.gloss",
+  "vorher": "The Avó line without spaces is on purpose:",
+  "nachher": "Grandma’s line without spaces is on purpose:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Großschreibung „Avó“ ist ein Rest der deutschen Substantivschreibung (in der Antwort steht „the avó“); „Grandma’s line“ ist klarer."
+ },
+ {
+  "lektion": "tag10",
+  "pfad": "sections.3.html",
+  "vorher": "(milky coffee in a glass)",
+  "nachher": "(coffee with milk, in a glass)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gleiches Wort für gleiche Sache: Tag 11 sagt in Vokabel und Aufgaben „coffee with milk, in a glass“ (alternativ dort „milky coffee“ nehmen)."
+ },
+ {
+  "lektion": "tag11",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out yourself:",
+  "nachher": "Work it out:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Die Lesetext-Hinweise in Tag 8 bis 10 und die Geschichten-Glossen in Tag 11 und 12 sagen „Work it out:“ (so auch im Stil-Blatt); nur dieser Hinweis weicht ab."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out yourself:",
+  "nachher": "Work it out:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Wie Tag 11: Tag 8 bis 10 und das Stil-Blatt benutzen „Work it out:“."
+ },
+ {
+  "lektion": "tag11",
+  "pfad": "sections.10.title",
+  "vorher": "your café role-play",
+  "nachher": "Your café role-play",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Die Titel der Sprechabschnitte beginnen nach dem Doppelpunkt mit Großbuchstaben (Your family, Your menu)."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.10.title",
+  "vorher": "mental math in Portuguese",
+  "nachher": "Mental math in Portuguese",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Wie Tag 11: Sprechtitel nach dem Doppelpunkt groß (Your family, Your menu)."
+ },
+ {
+  "lektion": "tag11",
+  "pfad": "sections.4.hint",
+  "vorher": "The Café Majestic really exists.",
+  "nachher": "The Café Majestic is a real place.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„really exists“ ist wörtlich („gibt es wirklich“); „is a real place“ klingt natürlicher."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.4.hint",
+  "vorher": "The Mercado da Ribeira in Lisbon really exists, and it’s wonderful.",
+  "nachher": "The Mercado da Ribeira in Lisbon is a real place, and it’s wonderful.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Wie Tag 11: „really exists“ ist wörtlich aus dem Deutschen."
+ }
+]

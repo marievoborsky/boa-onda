@@ -1,0 +1,267 @@
+{
+ "id": "tag14",
+ "title": "Revisão II – weekly test",
+ "subtitle": "Week 2 · Day 14 · Mini test · 42 points · about 30 min",
+ "sections": [
+  {
+   "type": "note",
+   "title": "How it works",
+   "html": "Solve each task yourself first (out loud or in your notebook!), then reveal the answer and count your points. No peeking: the test shows you what’s still shaky before Week 3. Write down your score for each part!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "Best warm-up for this test: the <b>two-role trick</b>. Run through the café dialogue from Day 11 out loud, but speak BOTH parts, waiter and customer, with a different voice for each. If you can order AND answer, the phrases are really in your ear, not just in your head."
+  },
+  {
+   "type": "exercise",
+   "title": "A · Vocabulary: how do you say it in Portuguese? (8 pts)",
+   "items": [
+    {
+     "q": "the weekend → ___",
+     "a": "o fim de semana"
+    },
+    {
+     "q": "breakfast (in Portugal!)",
+     "opts": [
+      "o pequeno-almoço",
+      "o café da manhã"
+     ],
+     "a": "o pequeno-almoço – European Portuguese; café da manhã is Brazilian"
+    },
+    {
+     "q": "juice (in Portugal!)",
+     "opts": [
+      "o sumo",
+      "o suco"
+     ],
+     "a": "o sumo – European Portuguese; suco is Brazilian"
+    },
+    {
+     "q": "the bill → ___",
+     "a": "a conta"
+    },
+    {
+     "q": "cool (the word used in Portugal)",
+     "opts": [
+      "fixe",
+      "legal"
+     ],
+     "a": "fixe – European Portuguese; legal is Brazilian"
+    },
+    {
+     "q": "grandmother (open o!)",
+     "opts": [
+      "a avó",
+      "o avô"
+     ],
+     "a": "a avó – avó (open o) = grandma, avô = grandpa"
+    },
+    {
+     "q": "eighty → ___",
+     "a": "oitenta"
+    },
+    {
+     "q": "espresso in Lisbon → ___",
+     "a": "a bica"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "B · Possessives: with the article! (6 pts)",
+   "items": [
+    {
+     "q": "___ ___ pai é simpático. (my)",
+     "a": "O meu"
+    },
+    {
+     "q": "A ___ mãe fala rápido. (your, informal)",
+     "a": "tua"
+    },
+    {
+     "q": "A ___ irmã é médica. (his: João’s)",
+     "a": "sua"
+    },
+    {
+     "q": "Os ___ pais moram no Porto. (her: Ana’s)",
+     "a": "seus"
+    },
+    {
+     "q": "As ___ primas são giras. (my)",
+     "a": "minhas"
+    },
+    {
+     "q": "And the golden rule of European Portuguese: ___ meu irmão (what goes in front?)",
+     "opts": [
+      "o",
+      "a",
+      "(nothing)"
+     ],
+     "a": "o – European Portuguese puts the article before the possessive; without it, it’s Brazilian"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "C · Making adjectives agree (6 pts)",
+   "items": [
+    {
+     "q": "O João é alto. A Ana é ___.",
+     "a": "alta"
+    },
+    {
+     "q": "O avô é velho. A avó é ___.",
+     "a": "velha"
+    },
+    {
+     "q": "O primo é giro. As primas são ___.",
+     "a": "giras"
+    },
+    {
+     "q": "Ele é jovem. Ela é ___.",
+     "opts": [
+      "jovem",
+      "jova",
+      "jovema"
+     ],
+     "a": "jovem – adjectives ending in -em stay the same"
+    },
+    {
+     "q": "O bolo é delicioso. A sopa é ___.",
+     "a": "deliciosa"
+    },
+    {
+     "q": "O cabelo é castanho. Os olhos são ___.",
+     "a": "castanhos"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "D · gostar + de, do, da, dos, das (6 pts)",
+   "items": [
+    {
+     "q": "Gosto ___ pão. (o pão)",
+     "a": "do"
+    },
+    {
+     "q": "Gostas ___ sopa? (a sopa)",
+     "a": "da"
+    },
+    {
+     "q": "Ela gosta ___ pastéis de nata. (os pastéis)",
+     "a": "dos"
+    },
+    {
+     "q": "Não gosto ___ ondas grandes. (as ondas)",
+     "a": "das"
+    },
+    {
+     "q": "Gostamos ___ surf. (no article!)",
+     "opts": [
+      "de",
+      "do",
+      "da"
+     ],
+     "a": "de – no article, so just de"
+    },
+    {
+     "q": "O Tomás gosta ___ vídeos do Vasco. (os vídeos)",
+     "a": "dos"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "E · Numbers & prices (6 pts)",
+   "items": [
+    {
+     "q": "35 → ___",
+     "a": "trinta e cinco"
+    },
+    {
+     "q": "76 → ___",
+     "a": "setenta e seis"
+    },
+    {
+     "q": "100 →",
+     "opts": [
+      "cem",
+      "cento"
+     ],
+     "a": "cem – 100 on its own is cem"
+    },
+    {
+     "q": "Quanto ___ o galão?",
+     "a": "custa"
+    },
+    {
+     "q": "Quanto ___ as laranjas?",
+     "a": "custam"
+    },
+    {
+     "q": "That comes to four euros fifty.",
+     "satz": "São quatro euros e cinquenta.",
+     "a": "São quatro euros e cinquenta."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "F · Reading: O caderno da Marie (5 pts)",
+   "audio": "r14",
+   "text": "A Marie escreve no caderno:<br>«O Porto é fantástico! A família da Ana é grande e muito simpática. O pai é alto, a mãe é gira e a avó fala muito, muito rápido. O irmão da Ana, o Tomás, tem doze anos e é o fã número um do Vasco.<br>O almoço da avó é delicioso: sopa, peixe e um bolo. E no Café Majestic, digo pela primeira vez: «Queria um galão e um pastel de nata, se faz favor.» O galão custa um euro e vinte.<br>E agora? Agora esperamos. Sagres não tem pressa… mas eu tenho!»",
+   "gloss": "Read first, then listen. Work it out: o caderno = the notebook · escrever = to write · pela primeira vez = for the first time. True or false:",
+   "questions": [
+    {
+     "q": "A família da Ana é pequena.",
+     "a": "False – grande e muito simpática."
+    },
+    {
+     "q": "A avó fala muito rápido.",
+     "a": "True – ear training!"
+    },
+    {
+     "q": "O Tomás é o fã número um do João.",
+     "a": "False – do Vasco."
+    },
+    {
+     "q": "O galão custa um euro e vinte.",
+     "a": "True."
+    },
+    {
+     "q": "A Marie não tem pressa.",
+     "a": "False – Sagres is in no hurry, but Marie is!"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "G · Writing: the café dialogue (5 pts)",
+   "html": "Write your own mini dialogue in a café, no cheat sheet. All four moves (1 pt per move + 1 pt for local flavor like <i>se faz favor</i> or <i>bica</i>):<br><br>1. Ordering (<i>Queria…</i>) · 2. The waiter asks if you want anything else (<i>Mais alguma coisa?</i>) · 3. Your answer · 4. Paying (<i>A conta…</i>)<br><br>Bonus: read both parts out loud, as in Ana’s tip."
+  },
+  {
+   "type": "note",
+   "title": "Scoring (42 points)",
+   "html": "<b>36–42:</b> Fantástico! Bring on Week 3 (everyday life, daily routine, plans), and Vasco’s weather report with it.<br><b>27–35:</b> Good! Look at the parts where you lost points. B and D are the classic stumbling blocks (article before possessives, gostar + de).<br><b>below 27:</b> No drama, Week 2 was packed! Repeat Day 8 (possessives) and Day 10 (gostar), then take the test again.<br><br>Your points now show up in the Course tab next to the test, and the exercises you missed will come back by themselves in your review."
+  },
+  {
+   "type": "story",
+   "title": "Bonus · Short story: A pergunta do Vasco",
+   "audio": "s14",
+   "text": "Domingo à noite. O fim de semana no Porto é história – o grupo está em Lisboa, em casa da Ana.<br>O telemóvel toca: uma mensagem de voz. É o Vasco:<br>— Olá, olá! Boas notícias: as ondas estão quase perfeitas. Quase! Mas primeiro tenho uma pergunta: o que é que vocês fazem todos os dias? Têm aulas? Trabalham? A que horas?<br>— Porquê? — pergunta a Marie.<br>— Com o Vasco é sempre um segredo — diz o João.<br>A Ana responde à mensagem: «Temos aulas de manhã…»<br>— Perfeito — diz o Vasco. — Então na próxima semana falamos do dia a dia. E depois… Sagres.",
+   "gloss": "A reward, no points. Work it out: a mensagem de voz = the voice message · boas notícias = good news · quase = almost · fazem = (you all / they) do (fazer, coming in Week 3!) · de manhã = in the morning · próxima = next · o dia a dia = daily life",
+   "questions": [
+    {
+     "q": "As ondas estão perfeitas.",
+     "a": "False – quase (almost) perfeitas!"
+    },
+    {
+     "q": "O Vasco pergunta o que o grupo faz todos os dias.",
+     "a": "True – I wonder why? Week 3 will tell you."
+    }
+   ]
+  }
+ ]
+}

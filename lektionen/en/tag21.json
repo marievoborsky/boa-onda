@@ -1,0 +1,270 @@
+{
+ "id": "tag21",
+ "title": "Revisão III – weekly test",
+ "subtitle": "Week 3 · Day 21 · Mini test · 43 points · about 30 min",
+ "sections": [
+  {
+   "type": "note",
+   "title": "How it works",
+   "html": "Solve each task yourself first (out loud or in your notebook!), then reveal the answer and count your points. No peeking: the test shows you what’s still shaky before Sagres. Write down your score for each part!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "Right before a test, cramming won’t help. <b>Talking to yourself</b> will. Walk around your apartment for five minutes and tell yourself about yesterday in Portuguese: <i>Levantei… no, wait: Levanto-me às sete, tomo o pequeno-almoço…</i> Wherever you get stuck, that’s your gap. That’s exactly what you look up next. It beats any vocabulary list, because your brain found the gap itself."
+  },
+  {
+   "type": "exercise",
+   "title": "A · Vocabulary: how do you say it in Portuguese? (8 pts)",
+   "items": [
+    {
+     "q": "to wake up → ___",
+     "a": "acordar"
+    },
+    {
+     "q": "to go to bed → ___",
+     "a": "deitar-se"
+    },
+    {
+     "q": "to understand (the word used in Portugal) → ___",
+     "a": "perceber"
+    },
+    {
+     "q": "sports (in Portugal!)",
+     "opts": [
+      "o desporto",
+      "o esporte"
+     ],
+     "a": "o desporto – European Portuguese; esporte is Brazilian"
+    },
+    {
+     "q": "sometimes → ___",
+     "a": "às vezes"
+    },
+    {
+     "q": "the bathroom (in Portugal!)",
+     "opts": [
+      "a casa de banho",
+      "o banheiro"
+     ],
+     "a": "a casa de banho – European Portuguese; banheiro is Brazilian"
+    },
+    {
+     "q": "the train (in Portugal!)",
+     "opts": [
+      "o comboio",
+      "o trem"
+     ],
+     "a": "o comboio – European Portuguese; trem is Brazilian"
+    },
+    {
+     "q": "it’s raining right now",
+     "opts": [
+      "está a chover",
+      "está chovendo"
+     ],
+     "a": "está a chover – European Portuguese: estar a + infinitive"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "B · Verbs: -ar, -er, -ir (8 pts)",
+   "items": [
+    {
+     "q": "Eu ___ às sete. (acordar)",
+     "a": "acordo"
+    },
+    {
+     "q": "Nós ___ às nove. (começar)",
+     "a": "começamos"
+    },
+    {
+     "q": "Eles ___ tarde. (jantar)",
+     "a": "jantam"
+    },
+    {
+     "q": "Tu ___ chá? (beber)",
+     "a": "bebes"
+    },
+    {
+     "q": "Nós ___ português. (aprender)",
+     "a": "aprendemos"
+    },
+    {
+     "q": "Nós ___ às oito. (partir)",
+     "a": "partimos"
+    },
+    {
+     "q": "Eu ___ desporto. (fazer)",
+     "a": "faço"
+    },
+    {
+     "q": "Eles ___ à praia. (ir)",
+     "opts": [
+      "vão",
+      "vam",
+      "vamos"
+     ],
+     "a": "vão – eles → vão"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "C · Reflexive verbs, and where the pronoun jumps (6 pts)",
+   "items": [
+    {
+     "q": "Eu ___ às sete e meia. (levantar-se)",
+     "a": "levanto-me"
+    },
+    {
+     "q": "Ele ___ João. (chamar-se)",
+     "a": "chama-se"
+    },
+    {
+     "q": "Nós ___ cedo. (levantar-se)",
+     "a": "levantamo-nos"
+    },
+    {
+     "q": "Make it negative: Levanto-me cedo.",
+     "satz": "Não me levanto cedo.",
+     "a": "Não me levanto cedo."
+    },
+    {
+     "q": "Ask: What time do you get up? (informal) ___",
+     "a": "A que horas te levantas?"
+    },
+    {
+     "q": "Ask: What’s your name? (informal)",
+     "satz": "Como te chamas?",
+     "a": "Como te chamas?"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "D · ao, à, para, no, na, há (6 pts)",
+   "items": [
+    {
+     "q": "Vou ___ cinema. (o cinema)",
+     "a": "ao"
+    },
+    {
+     "q": "Vou ___ praia. (a praia)",
+     "a": "à"
+    },
+    {
+     "q": "Vou ___ casa. (going home)",
+     "opts": [
+      "para",
+      "à",
+      "ao"
+     ],
+     "a": "para – para casa, no article"
+    },
+    {
+     "q": "___ verão faz calor.",
+     "a": "No"
+    },
+    {
+     "q": "___ dois quartos no apartamento.",
+     "a": "Há"
+    },
+    {
+     "q": "em cima ___ mesa (a mesa)",
+     "a": "da"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "E · The “going to” future: ir + infinitive (5 pts)",
+   "items": [
+    {
+     "q": "Hoje estudo. → Amanhã ___",
+     "a": "vou estudar"
+    },
+    {
+     "q": "We’re going to book the tickets.",
+     "satz": "Vamos reservar os bilhetes.",
+     "a": "Vamos reservar os bilhetes."
+    },
+    {
+     "q": "They’re going to arrive late.",
+     "satz": "Vão chegar tarde.",
+     "a": "Vão chegar tarde."
+    },
+    {
+     "q": "I’m going to the beach later. → ___",
+     "a": "Vou logo à praia."
+    },
+    {
+     "q": "On Saturday I’m going to surf.",
+     "satz": "No sábado vou surfar.",
+     "a": "No sábado vou surfar."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "F · Reading: Um dia normal (5 pts)",
+   "audio": "r21",
+   "text": "Olá! Chamo-me Rita e vivo em Faro, no Algarve. De segunda a sexta levanto-me às sete e meia, tomo um duche e bebo um galão. As aulas começam às nove e acabam às quatro. Ao almoço como uma sandes no jardim da escola, com as minhas amigas.<br>À tarde estudo, mas às vezes vou correr — nunca de manhã, é muito cedo para mim! No inverno fico em casa e leio.<br>Ao fim de semana é diferente: se faz bom tempo, vou à praia com o meu irmão. Ele tem quinze anos e surfa muito bem. Eu não. Eu fico na areia com um livro e digo que estou a treinar a paciência.<br>Na semana que vem vou a Lisboa com a minha mãe. Vamos ficar três dias em casa da minha tia. Finalmente!",
+   "gloss": "Read first, then listen. Work it out: acabar = to end, to finish · o jardim = the garden · a areia = the sand · treinar = to train, to practice · a paciência = patience · se = if. True or false:",
+   "questions": [
+    {
+     "q": "A Rita levanta-se às sete e meia.",
+     "a": "True."
+    },
+    {
+     "q": "A Rita corre de manhã.",
+     "a": "False – never in the morning. That’s too early for her."
+    },
+    {
+     "q": "O irmão da Rita surfa bem.",
+     "a": "True – she herself doesn’t surf."
+    },
+    {
+     "q": "No inverno a Rita vai muito à praia.",
+     "a": "False – in the winter she stays home and reads."
+    },
+    {
+     "q": "Na semana que vem a Rita vai a Lisboa.",
+     "a": "True – three days at her aunt’s."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "G · Writing: O teu dia e os teus planos (5 pts)",
+   "html": "Write five sentences about yourself, no cheat sheet, 1 point per correct sentence:<br><br>1. When you get up (reflexive!) · 2. What you do in the morning · 3. How often you do sports (<i>sempre / nunca / às vezes</i>) · 4. Where your apartment is (<i>fica…</i>) · 5. What you’re planning for next week (<i>vou…</i>)<br><br>Model: <i>Levanto-me às… De manhã… Faço desporto… O meu apartamento fica… Na semana que vem vou…</i>"
+  },
+  {
+   "type": "note",
+   "title": "Scoring (43 points)",
+   "html": "<b>37–43:</b> Fantástico! You can talk about your daily life, your plans and the weather, and that’s all you need for your first weeks in the country.<br><b>28–36:</b> Good! Look at the parts where you lost points. C (pronoun position) and E (ir + infinitive) are the usual trouble spots.<br><b>below 28:</b> Week 3 was the most grammar-heavy week so far. Repeat Day 16 (verbs, the full set) and Day 18 (future), then take the test again.<br><br>Your points now show up in the Course tab next to the test, and the exercises you missed will come back by themselves in your review. Week 4 is all about <b>Sagres.</b>"
+  },
+  {
+   "type": "story",
+   "title": "Bonus · Short story: O comboio das seis",
+   "audio": "s21",
+   "text": "Sexta-feira, cinco e quarenta da tarde. Estação do Oriente.<br>A Marie chega a correr, com a mala pequena e o cabelo molhado — em Lisboa ainda chove.<br>A Ana está à porta do comboio, com o telemóvel na mão e a paciência no fim.<br>— Falta o João.<br>— Claro que falta o João.<br>Às cinco e cinquenta e cinco, o João aparece. Não tem mala. Tem um saco de plástico.<br>— Onde está a tua mala?<br>— Isto é a minha mala.<br>— O que é que levas aí?<br>— Uma toalha, uma t-shirt e catorze pastéis de nata.<br>A Ana abre a boca. Fecha a boca.<br>O comboio parte às seis em ponto. Lisboa fica para trás, cinzenta e molhada. Meia hora depois, o céu abre.<br>A Marie olha pela janela: campos, sol baixo, e ao longe qualquer coisa azul que ainda não é o mar, mas quase.<br>Escreve uma mensagem: «Vasco, estamos no comboio.»<br>A resposta chega em três segundos:<br>«Finalmente. Amanhã às dez, na praia. Levem calma e boa disposição. Boa onda!»",
+   "gloss": "A reward, no points. Work it out: qualquer coisa = something · molhado = wet · faltar = to be missing · aparecer = to show up · o saco de plástico = the plastic bag · a boca = the mouth · em ponto = on the dot (six o’clock sharp) · ficar para trás = to be left behind · cinzento = gray · o campo = the field · ao longe = in the distance · Levem! = Bring! (command form, Week 4)",
+   "questions": [
+    {
+     "q": "O João leva uma mala grande.",
+     "a": "False – a plastic bag with a towel, a T-shirt and fourteen pastéis de nata."
+    },
+    {
+     "q": "Em Lisboa faz sol.",
+     "a": "False – it’s raining. The sky only clears up after half an hour."
+    },
+    {
+     "q": "O Vasco espera o grupo na praia às dez.",
+     "a": "True – tomorrow morning at ten."
+    }
+   ]
+  }
+ ]
+}

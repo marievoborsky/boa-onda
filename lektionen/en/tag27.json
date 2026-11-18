@@ -1,0 +1,361 @@
+{
+ "id": "tag27",
+ "title": "Foi um dia perfeito",
+ "subtitle": "Week 4 · Day 27 · Simple past: ser, ir, ter, estar, fazer · Cabo de São Vicente · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 26)",
+   "items": [
+    {
+     "q": "I have surfed: ___ (surfar)",
+     "a": "surfei"
+    },
+    {
+     "q": "We had dinner (yesterday): ___ (jantar)",
+     "a": "jantámos"
+    },
+    {
+     "q": "Did you sleep well? (informal) → ___ bem?",
+     "a": "Dormiste"
+    },
+    {
+     "q": "She fell: Ela ___ (cair).",
+     "opts": [
+      "caiu",
+      "caí",
+      "caiu-se"
+     ],
+     "a": "caiu – ela → -iu; caí = I fell"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: O fim do mundo (12)",
+   "items": [
+    {
+     "pt": "o pôr do sol",
+     "de": "the sunset",
+     "ipa": "[u poɾ du ˈsɔɫ]",
+     "audio": "v2701"
+    },
+    {
+     "pt": "o cabo",
+     "de": "the cape (headland)",
+     "ipa": "[ˈkabu]",
+     "audio": "v2702"
+    },
+    {
+     "pt": "o farol",
+     "de": "the lighthouse",
+     "ipa": "[fɐˈɾɔɫ]",
+     "audio": "v2703"
+    },
+    {
+     "pt": "o fim",
+     "de": "the end",
+     "ipa": "[fĩ]",
+     "audio": "v2704"
+    },
+    {
+     "pt": "o começo",
+     "de": "the beginning",
+     "ipa": "[kuˈmesu]",
+     "audio": "v2705"
+    },
+    {
+     "pt": "a lembrança",
+     "de": "the memory",
+     "ipa": "[lẽˈbɾɐ̃sɐ]",
+     "audio": "v2706"
+    },
+    {
+     "pt": "a vida",
+     "de": "life",
+     "ipa": "[ˈvidɐ]",
+     "audio": "v2707"
+    },
+    {
+     "pt": "o mundo",
+     "de": "the world",
+     "ipa": "[ˈmũdu]",
+     "audio": "v2708"
+    },
+    {
+     "pt": "incrível",
+     "de": "incredible",
+     "ipa": "[ĩˈkɾivɛɫ]",
+     "audio": "v2709"
+    },
+    {
+     "pt": "último / última",
+     "de": "last (m / f)",
+     "ipa": "[ˈuɫtimu / ˈuɫtimɐ]",
+     "audio": "v2710"
+    },
+    {
+     "pt": "voltar",
+     "de": "to come back",
+     "ipa": "[vɔɫˈtaɾ]",
+     "audio": "v2711"
+    },
+    {
+     "pt": "prometer",
+     "de": "to promise",
+     "ipa": "[pɾumɨˈteɾ]",
+     "audio": "v2712"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: the five irregular verbs",
+   "html": "<i>(Cabo de São Vicente, the last evening. Vasco sits on the rock:)</i> Five verbs you’ll need in the simple past every single day, and all five do their own thing. But there are only five:<br><br><b>ser</b> AND <b>ir</b> have the same form! <i><b>fui</b> · <b>foste</b> · <b>foi</b> · <b>fomos</b> · <b>foram</b></i><br>The sentence tells you which one it is: <i><b>Fui</b> a Sagres.</i> (I went) · <i><b>Foi</b> um dia perfeito.</i> (it was)<br><br><b>ter</b>: <i><b>tive</b> · <b>tiveste</b> · <b>teve</b> · <b>tivemos</b> · <b>tiveram</b></i> – <i>Tive medo.</i><br><b>estar</b>: <i><b>estive</b> · <b>estiveste</b> · <b>esteve</b> · <b>estivemos</b> · <b>estiveram</b></i> – <i>Estive dentro de água.</i><br><b>fazer</b>: <i><b>fiz</b> · <b>fizeste</b> · <b>fez</b> · <b>fizemos</b> · <b>fizeram</b></i> – <i>O que é que fizeste?</i> Now you know the question I asked you yesterday.<br><br><b>Three sentences to take with you:</b> <i>Como foi? – Foi incrível. – Foi o começo.</i><br><br><b>And “four weeks ago”?</b> Easy with <b>há</b>, which goes at the front: <i><b>Há</b> quatro semanas cheguei a Lisboa.</i> – “I arrived in Lisbon four weeks ago.”<br><br>That was the last new material in Part 1. This is the edge of Europe, but for you it’s no edge at all. Boa onda."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<b>Foi</b> is the most useful little word in Portuguese: <i>Foi bom. Foi fixe. Foi ótimo. Como foi?</i> Learn it as a building block, not as grammar. It sounds like <b>“foy”</b> (as in “boy”), and <i>fui</i> like <b>“fooy”</b> (the “oo” of “moon” plus a quick “y”). That <i>ser</i> and <i>ir</i> share the same forms confuses you at first, but never in practice: <i>Fui ao Porto</i> can only mean “I went”, <i>Foi giro</i> only “it was”. Trust the sentence."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Como foi o fim de semana?",
+   "hint": "Work it out: cem vezes = a hundred times · todos os dias = every day · mais do que = more than · uma coisa nova = something new · O quê? = What? (on its own) · antes das dez = before ten · o milagre = the miracle · para ti = for you (informal) · só = only.",
+   "lines": [
+    {
+     "who": "Vasco",
+     "pt": "Então, malta. Como foi o fim de semana?",
+     "audio": "d2701"
+    },
+    {
+     "who": "Marie",
+     "pt": "Foi incrível. Tive medo, caí cem vezes, mas consegui.",
+     "audio": "d2702"
+    },
+    {
+     "who": "Ana",
+     "pt": "Fomos ao mar os dois dias. Eu estive mais tempo dentro de água do que na areia.",
+     "audio": "d2703"
+    },
+    {
+     "who": "João",
+     "pt": "Eu fiz uma coisa nova.",
+     "audio": "d2704"
+    },
+    {
+     "who": "Vasco",
+     "pt": "O quê?",
+     "audio": "d2705"
+    },
+    {
+     "who": "João",
+     "pt": "Acordei antes das dez. Duas vezes.",
+     "audio": "d2706"
+    },
+    {
+     "who": "Ana",
+     "pt": "Foi um milagre.",
+     "audio": "d2707"
+    },
+    {
+     "who": "Vasco",
+     "pt": "E agora? Voltam para Lisboa amanhã?",
+     "audio": "d2708"
+    },
+    {
+     "who": "Marie",
+     "pt": "Voltamos. Mas prometo uma coisa: eu volto. No verão. Com mais português.",
+     "audio": "d2709"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Aqui é o fim do mundo, Marie. Mas para ti foi só o começo. Boa onda!",
+     "audio": "d2710"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · ser and ir: the same form",
+   "items": [
+    {
+     "q": "Eu ___ a Sagres. (ir)",
+     "a": "fui"
+    },
+    {
+     "q": "Tu ___ ao mar? (ir)",
+     "opts": [
+      "foste",
+      "fuiste",
+      "foi"
+     ],
+     "a": "foste – tu → foste; fuiste is Spanish"
+    },
+    {
+     "q": "___ um dia perfeito. (ser)",
+     "a": "Foi"
+    },
+    {
+     "q": "Nós ___ à praia todos os dias. (ir)",
+     "a": "fomos"
+    },
+    {
+     "q": "Eles ___ muito simpáticos. (ser)",
+     "a": "foram"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · ter, estar, fazer",
+   "items": [
+    {
+     "q": "Eu ___ medo. (ter)",
+     "a": "tive"
+    },
+    {
+     "q": "Tu ___ frio? (ter)",
+     "a": "tiveste"
+    },
+    {
+     "q": "A Marie ___ dentro de água. (estar)",
+     "opts": [
+      "esteve",
+      "está",
+      "estou"
+     ],
+     "a": "esteve – simple past of estar, he/she form"
+    },
+    {
+     "q": "Nós ___ uma coisa nova. (fazer)",
+     "a": "fizemos"
+    },
+    {
+     "q": "O que é que tu ___ ontem? (fazer)",
+     "a": "fizeste"
+    },
+    {
+     "q": "Eles ___ em Sagres. (estar)",
+     "a": "estiveram"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · How was it?",
+   "items": [
+    {
+     "q": "How was the weekend? → Como ___ o fim de semana?",
+     "a": "foi"
+    },
+    {
+     "q": "It was great (European Portuguese). → ___ fixe.",
+     "a": "Foi"
+    },
+    {
+     "q": "I was scared. → ___ medo.",
+     "a": "Tive"
+    },
+    {
+     "q": "I arrived four weeks ago. → ___ quatro semanas cheguei.",
+     "opts": [
+      "Há",
+      "Faz",
+      "Antes"
+     ],
+     "a": "Há – há + a period of time = ago; “faz” is Brazilian"
+    },
+    {
+     "q": "What did you do? (informal) → O que é que ___?",
+     "a": "fizeste"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue · tap)",
+   "items": [
+    {
+     "q": "A Marie não teve medo.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – “Tive medo, caí cem vezes, mas consegui.”"
+    },
+    {
+     "q": "O João acordou antes das dez duas vezes.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – Ana calls it a miracle."
+    },
+    {
+     "q": "A Marie promete voltar no verão.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – “eu volto. No verão. Com mais português.”"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "It was incredible. → ___",
+     "a": "Foi incrível."
+    },
+    {
+     "q": "We went to Sagres.",
+     "satz": "Fomos a Sagres.",
+     "a": "Fomos a Sagres."
+    },
+    {
+     "q": "I was scared, but I managed it.",
+     "satz": "Tive medo, mas consegui.",
+     "a": "Tive medo, mas consegui."
+    },
+    {
+     "q": "What did you do yesterday? (informal) → ___",
+     "a": "O que é que fizeste ontem?"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: A tua semana",
+   "html": "The weekly recap people in Portugal do every Sunday evening: <i>Como foi a semana?</i> Answer in five sentences with the five irregular verbs: <i>Foi… Fui a… Tive… Estive… Fiz…</i><br><br>Then look back on your four weeks of Portuguese, out loud: <i>Há quatro semanas… Foi difícil? Foi o começo.</i><br><br>And the promise, in Marie’s voice: <i>Eu volto.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A última página",
+   "audio": "s27",
+   "text": "Cabo de São Vicente, domingo, sete e meia da tarde. O sol está a cair no mar, devagar, como se tivesse tempo. Toda a gente está aqui: o Vasco, a Ana, o João, o Tomás, a mãe da Ana, que veio de Lagos de carro. E a Marie, sentada na pedra mais alta, com o caderno.<br>Escreve a última página:<br>«Há quatro semanas cheguei a Lisboa sem uma palavra de português. No primeiro dia disse «olá» e «obrigada» e tive medo do resto.<br>Conheci a Ana num café. Conheci o João no dia seguinte — chegou atrasado e cansado, claro. Fomos ao Porto. A avó da Ana falou muito rápido e eu percebi três palavras. Bebi a minha primeira bica. Esperei pelas ondas durante três semanas. Choveu em Lisboa. Apanhámos o comboio das seis.<br>E ontem estive de pé em cima do mar.<br>Foi o começo. Não sei de quê. Mas foi o começo.»<br>O Vasco senta-se ao lado dela.<br>— Escreveste tudo?<br>— Quase. Falta uma coisa.<br>— O quê?<br>— Como se diz «eu volto»?<br>— Diz-se «eu volto». Já sabes dizer.<br>A Marie escreve as duas palavras, fecha o caderno e olha para o mar, que agora é cor de laranja, depois vermelho, depois só escuro.<br>O farol acende-se. A Ana diz «No Porto é melhor», todos riem, ninguém acredita, e é perfeito.",
+   "gloss": "Work it out: como se tivesse tempo = as if it had time · toda a gente = everybody · veio = came (vir) · sentado, sentada = sitting (m / f) · a pedra = the rock · a página = the page · a palavra = the word · disse = said (dizer) · conhecer = to meet, to get to know · no dia seguinte = the next day · atrasado = late · esperar por = to wait for · Choveu = it rained · apanhar o comboio = to catch the train · em cima de = on top of · Não sei de quê = I don’t know of what · ao lado de = next to · Falta uma coisa = one thing is missing · Diz-se = you say · vermelho = red · escuro = dark · acender-se = to light up, to come on · rir = to laugh · ninguém = nobody",
+   "questions": [
+    {
+     "q": "A mãe da Ana também está no Cabo de São Vicente.",
+     "a": "True – she came from Lagos by car."
+    },
+    {
+     "q": "A Marie percebeu tudo o que a avó da Ana disse.",
+     "a": "False – three words. Ana’s grandma talks too fast (and has since Week 2)."
+    },
+    {
+     "q": "As últimas duas palavras no caderno são «eu volto».",
+     "a": "True – and Vasco says: “Já sabes dizer.”"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You now have <b>everything</b> that Part 1 set out to teach you: the present, the “going to” future with <i>ir</i>, the past with the five irregular verbs, and the words for a whole everyday life. Tomorrow is the <b>final test</b>: 50 points from four weeks. After that: Parabéns, A1."
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "id": "tag03",
+ "title": "Tudo bem?",
+ "subtitle": "Week 1 · Day 3 · How you’re doing · estar · ser vs. estar · about 25 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up",
+   "items": [
+    {
+     "q": "Nós ___ de Hamburgo. (ser)",
+     "a": "somos"
+    },
+    {
+     "q": "Sou ___ Alemanha, ele é ___ Porto. (de/do/da)",
+     "a": "da / do"
+    },
+    {
+     "q": "A Marie é ___, o João é ___. (German / Portuguese)",
+     "a": "alemã / português"
+    },
+    {
+     "q": "From Day 1: “Nice to meet you” is…",
+     "opts": [
+      "Muito prazer",
+      "Muito bem",
+      "Muito obrigada"
+     ],
+     "a": "Muito prazer – nice to meet you; muito bem = very good"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words (12)",
+   "items": [
+    {
+     "pt": "Tudo bem?",
+     "de": "All good? (THE standard greeting)",
+     "ipa": "[ˈtudu bɐ̃j̃]"
+    },
+    {
+     "pt": "Como estás?",
+     "de": "How are you? (informal)",
+     "ipa": "[ˈkomu ɨʃˈtaʃ]",
+     "audio": "v0301"
+    },
+    {
+     "pt": "bem / mal",
+     "de": "well / badly",
+     "ipa": "[bɐ̃j̃] / [maɫ]",
+     "audio": "v0302"
+    },
+    {
+     "pt": "mais ou menos",
+     "de": "so-so (literally “more or less”)",
+     "ipa": "[majz o ˈmenuʃ]",
+     "audio": "v0303"
+    },
+    {
+     "pt": "cansado / cansada",
+     "de": "tired (m / f)",
+     "ipa": "[kɐ̃ˈsadu] / [kɐ̃ˈsadɐ]",
+     "audio": "v0304"
+    },
+    {
+     "pt": "doente",
+     "de": "sick",
+     "ipa": "[duˈẽtɨ]",
+     "audio": "v0305"
+    },
+    {
+     "pt": "feliz",
+     "de": "happy",
+     "ipa": "[fɨˈliʃ]",
+     "audio": "v0306"
+    },
+    {
+     "pt": "triste",
+     "de": "sad",
+     "ipa": "[ˈtɾiʃtɨ]",
+     "audio": "v0307"
+    },
+    {
+     "pt": "um pouco",
+     "de": "a little",
+     "ipa": "[ũ ˈpoku]",
+     "audio": "v0308"
+    },
+    {
+     "pt": "hoje",
+     "de": "today",
+     "ipa": "[ˈoʒɨ]"
+    },
+    {
+     "pt": "agora",
+     "de": "now",
+     "ipa": "[ɐˈɡɔɾɐ]"
+    },
+    {
+     "pt": "em casa",
+     "de": "at home",
+     "ipa": "[ɐ̃j̃ ˈkazɐ]",
+     "audio": "v0309"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: estar, the second “to be”",
+   "html": "<b>eu estou [ɨʃˈto] · tu estás [ɨʃˈtaʃ] · ele/ela/você está [ɨʃˈta]</b><br>(When spoken, the e- often drops: “stou, stás, stá”. The plural comes later.)<br><br><b>ser</b> = who/what someone IS (permanent): identity, origin, nationality → <i>Sou a Marie. Sou da Alemanha. Ela é alemã.</i><br><b>estar</b> = how/where someone is RIGHT NOW: state, place, feeling → <i>Estou cansada. Estou em Lisboa. Como estás? – Estou bem.</i><br><br><b>Memory trick:</b> ser = ID card (it’s in your passport), estar = mood report (it can be different tomorrow). The best example sentence: <i>Ela <b>é</b> alemã, mas agora <b>está</b> em Lisboa.</i>"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<b>“Tudo bem?”</b> is more of a greeting than a real question, like “What’s up?” or “How’s it going?”. Standard answer: <i>“Tudo bem, e tu?”</i> Nobody expects a health report. Pronunciation: <i>bem</i> = “bayn” without the n (nasal, through the nose!)."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: O João está doente",
+   "hint": "Informal or formal “you”? Como estás? = informal (tu) · Como está? = formal (você / o senhor). Among friends always tu.",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "Olá, Ana! Tudo bem?",
+     "audio": "d0301"
+    },
+    {
+     "who": "Ana",
+     "pt": "Mais ou menos… Estou um pouco cansada. E tu, como estás?",
+     "audio": "d0302"
+    },
+    {
+     "who": "Marie",
+     "pt": "Eu estou muito bem! Mas o João não está bem — está doente.",
+     "audio": "d0303"
+    },
+    {
+     "who": "Ana",
+     "pt": "Oh, não! Ele está em casa?",
+     "audio": "d0304"
+    },
+    {
+     "who": "Marie",
+     "pt": "Sim, hoje está em casa.",
+     "audio": "d0305"
+    },
+    {
+     "who": "Ana",
+     "pt": "E tu, estás feliz em Lisboa?",
+     "audio": "d0306"
+    },
+    {
+     "who": "Marie",
+     "pt": "Estou muito feliz! Eu sou de Hamburgo, mas agora estou em Lisboa.",
+     "audio": "d0307"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Fill in estou / estás / está",
+   "items": [
+    {
+     "q": "Eu ___ bem, obrigada.",
+     "a": "estou"
+    },
+    {
+     "q": "Tu ___ cansado?",
+     "a": "estás"
+    },
+    {
+     "q": "A Ana ___ um pouco triste.",
+     "a": "está"
+    },
+    {
+     "q": "O João ___ em casa.",
+     "a": "está"
+    },
+    {
+     "q": "Como ___ tu hoje?",
+     "opts": [
+      "estás",
+      "és",
+      "está"
+     ],
+     "a": "estás – tu → estás; how you feel = estar"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · ser or estar? (The key exercise! · tap)",
+   "items": [
+    {
+     "q": "Eu ___ alemã.",
+     "opts": [
+      "sou",
+      "estou"
+     ],
+     "a": "sou – nationality = ID card"
+    },
+    {
+     "q": "Eu ___ doente.",
+     "opts": [
+      "estou",
+      "sou"
+     ],
+     "a": "estou – state"
+    },
+    {
+     "q": "Ela ___ do Porto.",
+     "opts": [
+      "é",
+      "está"
+     ],
+     "a": "é – origin"
+    },
+    {
+     "q": "Ela ___ em casa.",
+     "opts": [
+      "está",
+      "é"
+     ],
+     "a": "está – place right now"
+    },
+    {
+     "q": "Tu ___ feliz hoje?",
+     "opts": [
+      "estás",
+      "és"
+     ],
+     "a": "estás – feeling"
+    },
+    {
+     "q": "Tu ___ a Marie?",
+     "opts": [
+      "és",
+      "estás"
+     ],
+     "a": "és – identity"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Translate (build the sentence)",
+   "items": [
+    {
+     "q": "Hi, all good?",
+     "satz": "Olá, tudo bem?",
+     "a": "Olá, tudo bem?"
+    },
+    {
+     "q": "I’m a little tired. (as a woman)",
+     "satz": "Estou um pouco cansada.",
+     "a": "Estou um pouco cansada."
+    },
+    {
+     "q": "He’s at home today.",
+     "satz": "Ele está em casa hoje.",
+     "a": "Ele está em casa hoje."
+    },
+    {
+     "q": "She’s Portuguese, but she’s in Berlin now.",
+     "satz": "Ela é portuguesa, mas agora está em Berlim.",
+     "a": "Ela é portuguesa, mas agora está em Berlim."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking & writing",
+   "html": "How are you really doing right now? Three honest sentences with estar (and one with ser), out loud:<br><br><i>Hoje estou … · Estou um pouco … · Eu sou …, mas agora estou …</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: Uma amiga em Lisboa",
+   "audio": "s03",
+   "text": "A Marie é alemã, de Hamburgo, mas agora está em Lisboa. Hoje está um pouco cansada — mas está feliz, porque Lisboa é fantástica. A Ana e o João são amigos da Marie. A Ana é do Porto e o João é de Lisboa. E hoje? Hoje o João está em casa. Está doente e está triste.<br>— Olá, João! Como estás?<br>— Estou mal…<br>— Oh, não!",
+   "gloss": "Work it out: porque = because. Read first, then listen, then read along out loud.",
+   "questions": [
+    {
+     "q": "A Marie está em Hamburgo agora.",
+     "a": "False – she’s in Lisbon now."
+    },
+    {
+     "q": "O João está doente e triste.",
+     "a": "True."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "5b is the key exercise. All correct → you’ve understood ser/estar, the biggest stumbling block of Week 1. Mistakes → read the table in part 3 again; it comes back tomorrow. Tomorrow: numbers 0–20 and your age."
+  }
+ ]
+}

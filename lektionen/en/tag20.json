@@ -1,0 +1,343 @@
+{
+ "id": "tag20",
+ "title": "Que tempo faz?",
+ "subtitle": "Week 3 · Day 20 · Weather & seasons · about 25 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 19)",
+   "items": [
+    {
+     "q": "There’s no bathroom.",
+     "satz": "Não há casa de banho.",
+     "a": "Não há casa de banho."
+    },
+    {
+     "q": "Where’s the train station? ___",
+     "a": "Onde é que fica a estação?"
+    },
+    {
+     "q": "on the table = em cima ___ mesa",
+     "a": "da"
+    },
+    {
+     "q": "I’m staying at home today.",
+     "satz": "Hoje fico em casa.",
+     "a": "Hoje fico em casa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: O tempo (12)",
+   "items": [
+    {
+     "pt": "o tempo",
+     "de": "the weather (also: time)",
+     "ipa": "[ˈtẽpu]",
+     "audio": "v2001"
+    },
+    {
+     "pt": "o sol",
+     "de": "the sun",
+     "ipa": "[sɔɫ]",
+     "audio": "v2002"
+    },
+    {
+     "pt": "a chuva",
+     "de": "the rain",
+     "ipa": "[ˈʃuvɐ]",
+     "audio": "v2003"
+    },
+    {
+     "pt": "chover",
+     "de": "to rain",
+     "ipa": "[ʃuˈveɾ]",
+     "audio": "v2004"
+    },
+    {
+     "pt": "o calor",
+     "de": "the heat, the warmth",
+     "ipa": "[kɐˈloɾ]",
+     "audio": "v2005"
+    },
+    {
+     "pt": "o frio",
+     "de": "the cold",
+     "ipa": "[ˈfɾiu]",
+     "audio": "v2006"
+    },
+    {
+     "pt": "a nuvem",
+     "de": "the cloud",
+     "ipa": "[ˈnuvɐ̃j̃]",
+     "audio": "v2007"
+    },
+    {
+     "pt": "o céu",
+     "de": "the sky",
+     "ipa": "[sɛw]",
+     "audio": "v2008"
+    },
+    {
+     "pt": "a primavera",
+     "de": "spring",
+     "ipa": "[pɾimɐˈvɛɾɐ]",
+     "audio": "v2009"
+    },
+    {
+     "pt": "o verão",
+     "de": "summer",
+     "ipa": "[vɨˈɾɐ̃w̃]",
+     "audio": "v2010"
+    },
+    {
+     "pt": "o outono",
+     "de": "fall (UK: autumn)",
+     "ipa": "[o(w)ˈtonu]",
+     "audio": "v2011"
+    },
+    {
+     "pt": "o inverno",
+     "de": "winter",
+     "ipa": "[ĩˈvɛɾnu]",
+     "audio": "v2012"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: weather “makes” sun",
+   "html": "<i>(Voice message from Sagres:)</i> Olá! In English it <b>is</b> sunny or hot. In Portuguese the weather usually <b>makes</b> sun or heat:<br><br><b>The question:</b> <i>Que tempo faz?</i> – What’s the weather like?<br><b>With fazer</b> (always this one form): <i><b>Faz</b> sol. · <b>Faz</b> calor. · <b>Faz</b> frio. · <b>Faz</b> bom tempo. · <b>Faz</b> mau tempo.</i><br><b>With estar</b> (more for right now): <i><b>Está</b> sol. · <b>Está</b> calor. · O céu <b>está</b> limpo.</i><br><b>Rain has its own verb:</b> <i><b>Chove.</b></i> – It rains. And right this moment: <i><b>Está a chover.</b></i><br><br><b>Seasons with no/na</b> (“in the”): <i><b>no</b> verão · <b>no</b> inverno · <b>no</b> outono · <b>na</b> primavera.</i><br><br>For us by the sea, only one thing matters: <i>Como está o mar?</i> And this week’s answer… you’ll hear in a second. Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "Now the quickest way to tell Portugal from Brazil by ear: the <b>continuous form</b>, the “-ing” form. Brazil says <i>está chovendo</i>, Portugal says <b>está a chover</b>: <b>estar a + infinitive</b>. Same with <i>estou a estudar</i> (I’m studying right now), <i>estás a brincar?</i> (are you kidding me?), <i>ele está a dormir</i>. You’ve already seen the form twice in the stories. From today you’re allowed to use it yourself. One tiny <b>a</b>, and you sound like you’re from Portugal."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: A previsão",
+   "hint": "Work it out yourself: a previsão = the forecast · o grau = the degree (Celsius! 22° is about 72°F) · limpo = clear, clean · o nevoeiro = the fog · dentro de água = in the water · acreditar = to believe · Diz-me…! = Tell me…! and Acredita. = Believe it. (both command forms, coming in Week 4, here just to work out).",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "Que tempo faz em Sagres na sexta?",
+     "audio": "d2001"
+    },
+    {
+     "who": "João",
+     "pt": "Faz sol. Vinte e dois graus. Céu limpo.",
+     "audio": "d2002"
+    },
+    {
+     "who": "Ana",
+     "pt": "E o vento?",
+     "audio": "d2003"
+    },
+    {
+     "who": "João",
+     "pt": "Fraco. De manhã há um pouco de nevoeiro, mas depois vai estar sol.",
+     "audio": "d2004"
+    },
+    {
+     "who": "Marie",
+     "pt": "E as ondas? Diz-me as ondas!",
+     "audio": "d2005"
+    },
+    {
+     "who": "João",
+     "pt": "Um metro. Um metro, Marie.",
+     "audio": "d2006"
+    },
+    {
+     "who": "Ana",
+     "pt": "Aqui em Lisboa está a chover. É quase engraçado.",
+     "audio": "d2007"
+    },
+    {
+     "who": "Marie",
+     "pt": "Não acredito. Não acredito!",
+     "audio": "d2008"
+    },
+    {
+     "who": "João",
+     "pt": "Acredita. No sábado vais estar dentro de água.",
+     "audio": "d2009"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Que tempo faz?",
+   "items": [
+    {
+     "q": "The sun is shining: ___ sol.",
+     "a": "Faz / Está"
+    },
+    {
+     "q": "It’s hot: ___ calor.",
+     "a": "Faz / Está"
+    },
+    {
+     "q": "It rains (in general): ___",
+     "a": "Chove."
+    },
+    {
+     "q": "It’s raining right now:",
+     "opts": [
+      "Está a chover.",
+      "Está chovendo."
+     ],
+     "a": "Está a chover. – European Portuguese: estar a + infinitive; chovendo is Brazilian"
+    },
+    {
+     "q": "The weather is bad: ___ mau tempo.",
+     "a": "Faz / Está"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · The “-ing” form: estar a + infinitive",
+   "items": [
+    {
+     "q": "I’m studying right now. → ___",
+     "a": "Estou a estudar."
+    },
+    {
+     "q": "He’s sleeping right now. →",
+     "opts": [
+      "Ele está a dormir.",
+      "Ele está dormindo."
+     ],
+     "a": "Ele está a dormir. – European Portuguese: estar a + infinitive"
+    },
+    {
+     "q": "We’re eating right now.",
+     "satz": "Estamos a comer.",
+     "a": "Estamos a comer."
+    },
+    {
+     "q": "They’re waiting right now.",
+     "satz": "Eles estão a esperar.",
+     "a": "Eles estão a esperar."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · no or na? (seasons)",
+   "items": [
+    {
+     "q": "___ verão faz calor.",
+     "a": "No"
+    },
+    {
+     "q": "___ primavera chove muito.",
+     "opts": [
+      "Na",
+      "No",
+      "Em"
+     ],
+     "a": "Na – a primavera is feminine, so em + a = na"
+    },
+    {
+     "q": "___ inverno faz frio.",
+     "a": "No"
+    },
+    {
+     "q": "___ outono há vento.",
+     "a": "No"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue · tap)",
+   "items": [
+    {
+     "q": "Na sexta-feira faz sol em Sagres.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – 22 degrees Celsius, clear sky."
+    },
+    {
+     "q": "As ondas vão ter três metros.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – one meter. Perfect for beginners!"
+    },
+    {
+     "q": "Em Lisboa também faz sol.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – it’s raining there right now (“está a chover”)."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate (build the sentence)",
+   "items": [
+    {
+     "q": "What’s the weather like?",
+     "satz": "Que tempo faz?",
+     "a": "Que tempo faz?"
+    },
+    {
+     "q": "In the summer it’s hot.",
+     "satz": "No verão faz calor.",
+     "a": "No verão faz calor."
+    },
+    {
+     "q": "It’s raining right now.",
+     "satz": "Está a chover.",
+     "a": "Está a chover."
+    },
+    {
+     "q": "The sky is clear.",
+     "satz": "O céu está limpo.",
+     "a": "O céu está limpo."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: O tempo hoje",
+   "html": "Look out the window and describe the weather out loud, three sentences: <i>Hoje faz… O céu está… Está a chover? Não, não está.</i><br><br>Then a round of seasons: what does the weather do where you live <i>no verão</i>, <i>no inverno</i>, <i>na primavera</i>, <i>no outono</i>? One sentence per season.<br><br>And to finish, the exercise Portuguese people do every single day: tell someone in three sentences what the weather will be like tomorrow. <i>Amanhã vai fazer sol…</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A mensagem de quinta-feira",
+   "audio": "s20",
+   "text": "Quinta-feira, dez da noite. Está a chover em Lisboa. A Marie está na cama com o telemóvel na mão.<br>Vinte e três dias. Vinte e três dias a olhar para a previsão do tempo.<br>O telemóvel apita. É o grupo. É o Vasco.<br>«Boa noite, malta. Vento fraco, ondas de um metro, maré boa às dez da manhã. Não vou dizer que é perfeito…»<br>A Marie fecha os olhos.<br>«…porque no mar nunca se diz isso. Mas é o melhor fim de semana do mês. Tragam boa disposição e uma toalha. O resto tenho eu.»<br>Três segundos depois, a Ana escreve: «VAMOS.»<br>Um segundo depois, o Tomás, que não devia estar acordado: «VAMOS!!!»<br>E depois o João, às dez e um minuto da noite, com a lógica de sempre:<br>«Alguém sabe a que horas parte o comboio?»<br>Lá fora chove sobre Lisboa. A Marie sorri para o teto escuro e diz, baixinho, em português:<br>— No sábado vou surfar.",
+   "gloss": "Work it out: alguém = someone · a cama = the bed · a maré = the tide · Tragam! = Bring! (command form, Week 4) · a toalha = the towel · o resto = the rest · não devia estar acordado = he shouldn’t even be awake · o teto = the ceiling · lá fora = outside · sobre = over",
+   "questions": [
+    {
+     "q": "O Vasco diz que o mar vai estar perfeito.",
+     "a": "False – he deliberately does NOT say “perfect” (“no mar nunca se diz isso”). But it’s the best weekend of the month."
+    },
+    {
+     "q": "Em Lisboa está a chover.",
+     "a": "True – and in Sagres the sun will be shining."
+    },
+    {
+     "q": "A Marie está triste.",
+     "a": "False – she smiles into the dark: “No sábado vou surfar.”"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now talk about the weather (every Portuguese person’s favorite topic) and say what’s happening right now with <b>estar a + infinitive</b>. That completes the new material of Week 3. Tomorrow: <b>Revisão III</b>, the weekly test. And after that, Week 4 begins: <b>Sagres.</b>"
+  }
+ ]
+}

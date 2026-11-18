@@ -1,0 +1,364 @@
+{
+ "id": "tag22",
+ "title": "Isto ou aquilo?",
+ "subtitle": "Week 4 · Day 22 · Shopping · demonstratives · about 25 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Days 20 & 21)",
+   "items": [
+    {
+     "q": "What’s the weather like? → ___",
+     "a": "Que tempo faz?"
+    },
+    {
+     "q": "It’s raining right now.",
+     "satz": "Está a chover.",
+     "a": "Está a chover."
+    },
+    {
+     "q": "The train leaves at six: O comboio ___ às seis.",
+     "a": "parte"
+    },
+    {
+     "q": "We’re going to surf: ___ surfar.",
+     "a": "Vamos"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: As compras (12)",
+   "items": [
+    {
+     "pt": "este / esta",
+     "de": "this (m / f), near me",
+     "ipa": "[ˈeʃtɨ / ˈɛʃtɐ]",
+     "audio": "v2201"
+    },
+    {
+     "pt": "esse / essa",
+     "de": "that (m / f), near you",
+     "ipa": "[ˈesɨ / ˈɛsɐ]",
+     "audio": "v2202"
+    },
+    {
+     "pt": "aquele / aquela",
+     "de": "that over there (m / f)",
+     "ipa": "[ɐˈkelɨ / ɐˈkɛlɐ]",
+     "audio": "v2203"
+    },
+    {
+     "pt": "isto / isso / aquilo",
+     "de": "this / that / that over there (without a noun)",
+     "ipa": "[ˈiʃtu / ˈisu / ɐˈkilu]",
+     "audio": "v2204"
+    },
+    {
+     "pt": "o supermercado",
+     "de": "the supermarket",
+     "ipa": "[supɛɾmɨɾˈkadu]",
+     "audio": "v2205"
+    },
+    {
+     "pt": "a loja",
+     "de": "the store (UK: shop)",
+     "ipa": "[ˈlɔʒɐ]",
+     "audio": "v2206"
+    },
+    {
+     "pt": "comprar",
+     "de": "to buy",
+     "ipa": "[kõˈpɾaɾ]",
+     "audio": "v2207"
+    },
+    {
+     "pt": "a garrafa",
+     "de": "the bottle",
+     "ipa": "[gɐˈʁafɐ]",
+     "audio": "v2208"
+    },
+    {
+     "pt": "o saco",
+     "de": "the bag",
+     "ipa": "[ˈsaku]",
+     "audio": "v2209"
+    },
+    {
+     "pt": "precisar de",
+     "de": "to need",
+     "ipa": "[pɾɨsiˈzaɾ dɨ]",
+     "audio": "v2210"
+    },
+    {
+     "pt": "a laranja",
+     "de": "the orange",
+     "ipa": "[lɐˈɾɐ̃ʒɐ]",
+     "audio": "v2211"
+    },
+    {
+     "pt": "o troco",
+     "de": "the change (money back)",
+     "ipa": "[ˈtɾoku]",
+     "audio": "v2212"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: here, there, over there",
+   "html": "<i>(Voice message, Saturday, 7:58 a.m.:)</i> Bom dia, malta! Before you all get on the bus: <i>Comprem água!</i> (Buy water! This is a command form, you’ll learn it tomorrow.) To point at what you want in a store, you need three distances. English gets by with two, “this” and “that”. Portuguese has three:<br><br><b>este / esta</b> – this, near me: <i>Queria <b>esta</b> garrafa.</i><br><b>esse / essa</b> – that, near you (the person you’re talking to): <i><b>Esse</b> pão é fresco?</i><br><b>aquele / aquela</b> – that over there, far from both of us: <i>Quanto custa <b>aquela</b> prancha?</i><br><br>They match the noun, masculine or feminine, singular or plural: <i>este saco · esta loja · estes sacos · estas lojas</i>.<br><br><b>Without a noun</b> (just “this” or “that” on its own) there are short forms: <i>O que é <b>isto</b>? · <b>Isso</b> é protetor solar. · <b>Aquilo</b> é o mar.</i> And <i>Isso!</i> on its own means: <b>Exactly!</b><br><br><b>Melting together</b>, as with do/da: <i>de + este = <b>deste</b> · em + esta = <b>nesta</b> · de + aquele = <b>daquele</b></i>. Example: <i>Gosto <b>desta</b> loja.</i><br><br><b>precisar de</b> = to need, always with <b>de</b>: <i>Preciso <b>de</b> água. · Precisamos <b>do</b> saco.</i> Até já!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "Listen for the <b>vowel</b>: <i>este</i> [ˈeʃtɨ] has a closed vowel (like the “ay” in “say”, but short and without the glide), <i>esta</i> [ˈɛʃtɐ] an open one (like the “e” in “bed”). Same with <i>esse</i> [ˈesɨ] and <i>essa</i> [ˈɛsɐ]. That’s the difference between masculine “this” and feminine “this”, and people in Portugal hear it instantly.<br><br>And <i>isto</i>? When people actually say it, it sounds like <b>“EESH-t(oo)”</b>, with the final -o almost swallowed. If you say <i>Quanto custa isto?</i> with a clean “EESH-t(oo)”, you’re already half a local in that store."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Na loja",
+   "hint": "Work it out yourself: o vendedor = the salesman · Quer…? = Would you like…? (formal; querer comes on Day 24) · fresco = fresh · pequeno, pequena = small · o quilo = the kilo · o protetor solar = the sunscreen · com cara de Lisboa = with a Lisbon face (= pale!) · tudo = everything · Levamos = we’ll take (levar).",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "Bom dia! Queria uma garrafa de água, se faz favor. Esta.",
+     "audio": "d2201"
+    },
+    {
+     "who": "Vendedor",
+     "pt": "Esta pequena ou aquela grande?",
+     "audio": "d2202"
+    },
+    {
+     "who": "Marie",
+     "pt": "Aquela. E este pão também.",
+     "audio": "d2203"
+    },
+    {
+     "who": "Ana",
+     "pt": "Marie, precisamos de fruta. Olha, essas laranjas são giras.",
+     "audio": "d2204"
+    },
+    {
+     "who": "Marie",
+     "pt": "Quanto custam estas laranjas?",
+     "audio": "d2205"
+    },
+    {
+     "who": "Vendedor",
+     "pt": "Um euro e vinte o quilo.",
+     "audio": "d2206"
+    },
+    {
+     "who": "João",
+     "pt": "E isto? O que é isto?",
+     "audio": "d2207"
+    },
+    {
+     "who": "Vendedor",
+     "pt": "Isso é protetor solar. Para surfistas com cara de Lisboa.",
+     "audio": "d2208"
+    },
+    {
+     "who": "João",
+     "pt": "Levamos dois.",
+     "audio": "d2209"
+    },
+    {
+     "who": "Marie",
+     "pt": "Quanto é tudo?",
+     "audio": "d2210"
+    },
+    {
+     "who": "Vendedor",
+     "pt": "Sete euros e cinquenta. Quer um saco?",
+     "audio": "d2211"
+    },
+    {
+     "who": "Marie",
+     "pt": "Não, obrigada. Tenho este.",
+     "audio": "d2212"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · este, esta, estes, estas … aquele",
+   "items": [
+    {
+     "q": "___ pão (here, near me) é fresco.",
+     "a": "Este"
+    },
+    {
+     "q": "Quanto custam ___ laranjas (here)?",
+     "a": "estas"
+    },
+    {
+     "q": "Queria ___ garrafa (over there).",
+     "opts": [
+      "aquela",
+      "aquele",
+      "esta"
+     ],
+     "a": "aquela – over there + feminine (a garrafa), so -a"
+    },
+    {
+     "q": "___ saco (there, near you) é teu?",
+     "a": "Esse"
+    },
+    {
+     "q": "___ lojas (over there) são caras.",
+     "a": "Aquelas"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · isto, isso, aquilo",
+   "items": [
+    {
+     "q": "What is this? → O que é ___?",
+     "a": "isto"
+    },
+    {
+     "q": "That (near you) is sunscreen. → ___ é protetor solar.",
+     "a": "Isso"
+    },
+    {
+     "q": "That over there is the sea. → ___ é o mar.",
+     "a": "Aquilo"
+    },
+    {
+     "q": "Exactly! → ___!",
+     "opts": [
+      "Isso",
+      "Isto",
+      "Aquilo"
+     ],
+     "a": "Isso – “Isso!” = Exactly!"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · precisar de + do/da",
+   "items": [
+    {
+     "q": "We need water: Precisamos ___ água.",
+     "opts": [
+      "de",
+      "da",
+      "do"
+     ],
+     "a": "de – in general, with no article"
+    },
+    {
+     "q": "I need the bread: Preciso ___ pão.",
+     "a": "do"
+    },
+    {
+     "q": "She needs the bag: Ela precisa ___ saco.",
+     "a": "do"
+    },
+    {
+     "q": "Do you need the oranges? (informal) Precisas ___ laranjas?",
+     "a": "das"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue · tap)",
+   "items": [
+    {
+     "q": "A Marie compra a garrafa pequena.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – she takes the big one (“Aquela.”)."
+    },
+    {
+     "q": "As laranjas custam um euro e vinte o quilo.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – that’s what the dialogue says."
+    },
+    {
+     "q": "O João leva um protetor solar.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – two (“Levamos dois.”)."
+    },
+    {
+     "q": "A Marie quer um saco.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – she already has one (“Tenho este.”)."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "How much is this?",
+     "satz": "Quanto custa isto?",
+     "a": "Quanto custa isto?"
+    },
+    {
+     "q": "I’ll take this one here. → ___",
+     "a": "Levo este. / Levo esta."
+    },
+    {
+     "q": "We need bread.",
+     "satz": "Precisamos de pão.",
+     "a": "Precisamos de pão."
+    },
+    {
+     "q": "Those oranges over there are expensive.",
+     "satz": "Aquelas laranjas são caras.",
+     "a": "Aquelas laranjas são caras."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Na loja",
+   "html": "Stand in your kitchen and point at three things: one near you, one near the person you’re talking to, one far away: <i>Queria este… Esse… é fresco? Quanto custa aquela…?</i><br><br>Then your shopping list for Sagres, out loud: <i>Preciso de água, de pão, de protetor solar…</i> At least five things.<br><br>And the ultimate question, three times with a clean “EESH-t(oo)”: <i>Quanto custa isto?</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: As compras",
+   "audio": "s22",
+   "text": "Sábado, oito da manhã. Lagos acorda devagar; o grupo não.<br>A Ana tem uma lista. A Marie tem o dinheiro. O João tem o saco de plástico de ontem — agora vazio, porque os catorze pastéis de nata já não existem.<br>— Precisamos de água, fruta e pão — diz a Ana. — E de protetor solar para o João.<br>— Eu tenho protetor solar.<br>— Tens? Mostra.<br>O João abre o saco. Lá dentro há uma toalha e uma t-shirt.<br>— Está em Lisboa.<br>Na loja, a Marie escolhe: esta garrafa, este pão, aquelas laranjas. Diz «Quanto custa isto?» duas vezes e percebe a resposta duas vezes. Sente-se uma campeã.<br>Só uma coisa corre mal: quando o vendedor pergunta «Quer um saco?», a Ana responde «Sim, obrigada» e o João responde «Não, obrigado» ao mesmo tempo.<br>O vendedor olha para os dois e dá o saco à Ana.<br>— Ela é que manda — diz o João. — Boa escolha.<br>Às oito e meia estão na rua com três sacos e um problema novo: onde é a estação de autocarros?",
+   "gloss": "Work it out: devagar = slowly · o dinheiro = the money · ontem = yesterday · vazio = empty · já não existem = they don’t exist anymore · Mostra! = Show me! (command form, tomorrow) · lá dentro = inside · escolher = to choose · sentir-se = to feel · a campeã = the champion (f) · correr mal = to go wrong · ao mesmo tempo = at the same time · dar = to give · Ela é que manda = she’s the boss · a escolha = the choice",
+   "questions": [
+    {
+     "q": "O João tem protetor solar no saco.",
+     "a": "False – only a towel and a T-shirt. The sunscreen is in Lisbon."
+    },
+    {
+     "q": "A Marie percebe as respostas do vendedor.",
+     "a": "True – asked twice, understood twice. “Sente-se uma campeã.”"
+    },
+    {
+     "q": "O vendedor dá o saco ao João.",
+     "a": "False – Ana gets it (“Ela é que manda”)."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now point at things in a store (<b>este / esse / aquele</b>), ask for the price and say what you need (<b>precisar de</b>). Week 4 has begun, and the three of them are standing in Lagos with three bags and no plan. Tomorrow: <b>Desculpe, onde é a estação de autocarros?</b> Asking for directions, and the first command form."
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "id": "tag05",
+ "title": "Perguntas",
+ "subtitle": "Week 1 · Day 5 · Question words · the typical “é que” · about 25 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up",
+   "items": [
+    {
+     "q": "16 = ___, 19 = ___",
+     "a": "dezasseis / dezanove"
+    },
+    {
+     "q": "Eu ___ dezoito anos. (ter)",
+     "opts": [
+      "tenho",
+      "sou",
+      "estou"
+     ],
+     "a": "tenho – age with ter, not with ser"
+    },
+    {
+     "q": "Sou ___ Alemanha, mas agora estou ___ Portugal. (da/de/em)",
+     "a": "da / em"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · The question words (10)",
+   "items": [
+    {
+     "pt": "quem",
+     "de": "who",
+     "ipa": "[kɐ̃j̃]"
+    },
+    {
+     "pt": "o que",
+     "de": "what",
+     "ipa": "[u kɨ]"
+    },
+    {
+     "pt": "onde",
+     "de": "where (de onde = where from)",
+     "ipa": "[ˈõdɨ]"
+    },
+    {
+     "pt": "quando",
+     "de": "when",
+     "ipa": "[ˈkwɐ̃du]"
+    },
+    {
+     "pt": "como",
+     "de": "how",
+     "ipa": "[ˈkomu]"
+    },
+    {
+     "pt": "porquê",
+     "de": "why (on its own / at the end)",
+     "ipa": "[puɾˈke]"
+    },
+    {
+     "pt": "porque",
+     "de": "because / why (inside a sentence)",
+     "ipa": "[ˈpuɾkɨ]",
+     "audio": "v0501"
+    },
+    {
+     "pt": "quanto",
+     "de": "how much (quantos = how many)",
+     "ipa": "[ˈkwɐ̃tu]"
+    },
+    {
+     "pt": "a pergunta",
+     "de": "question",
+     "ipa": "[pɨɾˈɡũtɐ]",
+     "audio": "v0502"
+    },
+    {
+     "pt": "a resposta",
+     "de": "answer",
+     "ipa": "[ʀɨʃˈpɔʃtɐ]",
+     "audio": "v0503"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: three ways to ask",
+   "html": "<b>1. Just raise your voice:</b> És de Lisboa? – for yes/no questions, no change in word order!<br><b>2. Question word + verb:</b> Onde estás? – correct, but a bit short and stiff.<br><b>3. Question word + é que:</b> Onde <b>é que</b> estás? – THIS is how Portuguese people really talk.<br><br>The “é que” (literally “is it that”) means nothing, it just makes the question sound natural: <i>De onde <b>é que</b> és? · Como <b>é que</b> estás? · Quantos anos <b>é que</b> tens?</i> Get used to it from the start!<br><br><b>porquê or porque?</b> On its own or at the end: <b>porquê</b> (Porquê?). As “because”: <b>porque</b> (Porque estou cansada). In a question: <i>Porque é que estás triste?</i>"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "In everyday life Portuguese people mostly ask <b>with their voice alone</b>: <i>“És de Lisboa?”</i> with a rising melody. And the little <b>é que</b> makes you sound natural right away: <i>“Onde é que moras?”</i> sounds more Portuguese than <i>“Onde moras?”</i>."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: A entrevista",
+   "hint": "Work it out: para = for · o meu projeto = my project · a tua amiga = your friend (f) · quantas = how many (feminine, because of as perguntas).",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "João, uma pergunta: de onde é que és?",
+     "audio": "d0501"
+    },
+    {
+     "who": "João",
+     "pt": "Sou de Lisboa.",
+     "audio": "d0502"
+    },
+    {
+     "who": "Marie",
+     "pt": "E quantos anos é que tens?",
+     "audio": "d0503"
+    },
+    {
+     "who": "João",
+     "pt": "Tenho dezanove anos. Porquê?",
+     "audio": "d0504"
+    },
+    {
+     "who": "Marie",
+     "pt": "É para o meu projeto de português! Quem é a tua amiga?",
+     "audio": "d0505"
+    },
+    {
+     "who": "João",
+     "pt": "A Ana. Ela é do Porto.",
+     "audio": "d0506"
+    },
+    {
+     "who": "Marie",
+     "pt": "E como é que ela está hoje?",
+     "audio": "d0507"
+    },
+    {
+     "who": "João",
+     "pt": "Está bem, mas está um pouco cansada. Marie, quantas perguntas tens?!",
+     "audio": "d0508"
+    },
+    {
+     "who": "Marie",
+     "pt": "Vinte! Porquê?",
+     "audio": "d0509"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Which question word fits?",
+   "items": [
+    {
+     "q": "___ é que tu estás? – Estou bem!",
+     "a": "Como"
+    },
+    {
+     "q": "___ é a Ana? – É a amiga do João.",
+     "a": "Quem"
+    },
+    {
+     "q": "___ anos é que tens? – Dezoito.",
+     "a": "Quantos"
+    },
+    {
+     "q": "___ é que estás? – Estou em casa.",
+     "a": "Onde"
+    },
+    {
+     "q": "Estás triste. ___? – Porque o João está doente.",
+     "opts": [
+      "Porquê",
+      "Porque",
+      "Por quê"
+     ],
+     "a": "Porquê – on its own, with a circumflex; “Por quê” is Brazilian"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Build the question with “é que” (build the sentence)",
+   "items": [
+    {
+     "q": "Where are you from? (informal, with “é que”)",
+     "satz": "De onde é que és?",
+     "a": "De onde é que és?"
+    },
+    {
+     "q": "How is she? (with “é que”)",
+     "satz": "Como é que ela está?",
+     "a": "Como é que ela está?"
+    },
+    {
+     "q": "How old is João? (with “é que”)",
+     "satz": "Quantos anos é que o João tem?",
+     "a": "Quantos anos é que o João tem?"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Yes/no question, just with your voice! Which question fits the answer?",
+   "items": [
+    {
+     "q": "Question for the answer: “Sim, sou de Hamburgo.”",
+     "satz": "És de Hamburgo?",
+     "a": "És de Hamburgo?"
+    },
+    {
+     "q": "…? – Não, não estou cansada.",
+     "opts": [
+      "Estás cansada?",
+      "És cansada?",
+      "Tens cansada?"
+     ],
+     "a": "Estás cansada? – how you feel = estar"
+    },
+    {
+     "q": "Question for the answer: “Sim, ela é portuguesa.”",
+     "satz": "Ela é portuguesa?",
+     "a": "Ela é portuguesa?"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · porquê or porque?",
+   "items": [
+    {
+     "q": "Estás em casa. ___?",
+     "a": "Porquê"
+    },
+    {
+     "q": "Estou em casa ___ estou doente.",
+     "opts": [
+      "porque",
+      "porquê"
+     ],
+     "a": "porque – “because” as a conjunction, no circumflex"
+    },
+    {
+     "q": "___ é que a Marie tem vinte perguntas?",
+     "a": "Porque (before “é que”, no circumflex)"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking & writing",
+   "html": "Your turn: imagine you’re interviewing Vasco, the surf teacher. Write three questions (with “é que”!) and answer them out loud yourself, as if you were him."
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: Vinte perguntas",
+   "audio": "s05",
+   "text": "A Marie tem um projeto de português: vinte perguntas! Hoje as perguntas são para a Ana.<br>— Ana, de onde é que és?<br>— Do Porto.<br>— E onde é que estás feliz?<br>— Em casa e na praia.<br>— Quem é o teu amigo?<br>— O João… e a Marie também!<br>— Porque é que estás em Lisboa, Ana?<br>— Porque Lisboa é fantástica! E porque a Marie está cá…<br>— Ana! Isso não é uma resposta!<br>— É, sim!",
+   "gloss": "Work it out: a praia = the beach · isso = that. Typical Ana: never a completely serious answer.",
+   "questions": [
+    {
+     "q": "As perguntas de hoje são para o João.",
+     "a": "False – they’re for Ana."
+    },
+    {
+     "q": "A Ana está feliz em casa e na praia.",
+     "a": "True."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "If 5b went smoothly, you’re on track: “é que” is your standard from now on. Tomorrow: your first verb pattern (-ar), and with it you can conjugate hundreds of verbs."
+  }
+ ]
+}

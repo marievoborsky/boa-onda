@@ -15,6 +15,7 @@
      ~/.local/node/bin/node tools/handytest.js tag07 tag14  # nur diese Lektionen (ohne Texte/Tabs)
      NUR_TEXTE=1 …                                          # nur Lesetexte, Tabs, Wiederholung
      AB=tag21 / BIS=tag25 …                                 # Teilstrecke der Lektionen
+     SPRACHE=en …                                           # englische Fassung: Lektionen tag01–tag28 und sagres, Knopftexte auf Englisch
      GEGENPROBE=1 … tag07                                   # baut den alten Meldungs-Fehler wieder ein:
                                                             # der Test muss dann „verdeckt“ melden
    Ergebnis in OUT (Standard: Temp-Ordner): befunde.json, Bildschirmfotos zu Befunden. */
@@ -24,7 +25,8 @@ const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const BASE = process.env.BASE || 'http://localhost:8124/';
 const OUT = process.env.OUT || path.join(os.tmpdir(), 'boa-onda-handytest');
 const NUR = process.argv.slice(2);
-const AB = process.env.AB || '';   // erst ab dieser Lektion (z. B. AB=tag21), sonst wie der volle Lauf
+const AB = process.env.AB || '';
+const SPRACHE = process.env.SPRACHE === 'en' ? 'en' : 'de';   // SPRACHE=en spielt die englische Fassung (Part 1) durch; ohne Angabe Deutsch   // erst ab dieser Lektion (z. B. AB=tag21), sonst wie der volle Lauf
 let bereit = false;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 fs.mkdirSync(OUT, { recursive: true });
@@ -88,9 +90,9 @@ async function uebung(row, k) {
   if (d.art === 'typed') {
     const inp = await row.$('.exin');
     let text = d.sol.replace(/\(.*?\)/g, ' ').replace(/\s+/g, ' ').trim();
-    if (d.luecken <= 1) text = text.split(/ \/ |·| oder /)[0].trim();
+    if (d.luecken <= 1) text = text.split(/ \/ |·| oder | or /)[0].trim();
     const ohne = ohneAkzent(text);
-    const einfach = !/ \/ |·| oder /.test(d.sol);
+    const einfach = !/ \/ |·| oder | or /.test(d.sol);
     const kandidat = einfach && ohne !== text;
     if (kandidat) z.akzentKandidaten = (z.akzentKandidaten || 0) + 1;
     const akzentlos = kandidat && z.akzentKandidaten % 3 === 1;   // wie am Handy oft: ohne Akzent → Meldung unten
@@ -136,7 +138,7 @@ async function uebung(row, k) {
 
 async function lektionDurchspielen() {
   for (const b of await page.$$('#l-body button.reveal'))
-    if ((await b.evaluate(x => x.textContent.trim())) === 'Text anzeigen') await tippe(b, 'Text anzeigen');
+    if (/^(Text anzeigen|Show text)$/.test(await b.evaluate(x => x.textContent.trim()))) await tippe(b, 'Text anzeigen');
   for (const [sel, name] of [['#l-body .vrow .playbtn', 'Vokabel-Audio'], ['#l-body .dline .dpt', 'Dialogzeile'], ['#l-body .lsec > .playbtn', 'Geschichten-Audio']]) {
     const h = await page.$(sel);
     if (h) { z.audio++; await tippe(h, name); await sleep(120); }
@@ -163,13 +165,13 @@ async function abschliessen(L, naechste) {
   const s = await page.evaluate(id => ({ gespeichert: store.lessons[id] || null, titel: (document.querySelector('#abschluss h2') || {}).textContent || '',
     test: store.tests[id] || null }), L.id);
   if (!s.gespeichert) await befund('Stunde nicht gespeichert', 'Abschluss', JSON.stringify(s));
-  if (!/geschafft/.test(s.titel)) await befund('Abschluss-Titel falsch', 'Abschluss', s.titel);
+  if (!(SPRACHE === 'en' ? /done/i : /geschafft/).test(s.titel)) await befund('Abschluss-Titel falsch', 'Abschluss', s.titel);
   z.abgeschlossen++;
   return true;
 }
 
 async function zurKursliste(id) {
-  await tippeText('#abschluss button', 'Zum Kurs', 'Abschluss: Zum Kurs');
+  await tippeText('#abschluss button', SPRACHE === 'en' ? 'To the course' : 'Zum Kurs', 'Abschluss: Zum Kurs');
   if (!(await warte(() => document.getElementById('kurs').style.display === 'block', 2500))) { await befund('Zum Kurs geht nicht', 'Abschluss'); return false; }
   if (!id) return true;
   const zu = await page.evaluate(id => { const t = document.getElementById('lek-' + id); return !t || !t.offsetParent; }, id);
@@ -190,6 +192,7 @@ async function zurKursliste(id) {
     userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1' });
   if (process.env.GEGENPROBE) await page.evaluateOnNewDocument(() => document.addEventListener('DOMContentLoaded', () => {
     const s = document.createElement('style'); s.textContent = '#toast { pointer-events: auto !important; }'; document.head.appendChild(s); }));
+  await page.evaluateOnNewDocument(sp => { try { localStorage.setItem('ep-sprache', sp); } catch (e) {} }, SPRACHE);
   const cdp = await page.createCDPSession();
   let safeArea;
   try { await cdp.send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 47, bottom: 34, left: 0, right: 0 } }); safeArea = 'iPhone-Ränder nachgestellt (oben 47, unten 34 px)'; }
@@ -250,7 +253,7 @@ async function zurKursliste(id) {
     if (ok && naechste && !NUR.length) {
       if ((i + 1) % 10 === 0) { if (await zurKursliste(naechste.id)) offenUeber = 'kurs'; }
       else {
-        const t = await page.evaluate(() => [...document.querySelectorAll('#abschluss button')].map(b => b.textContent.trim()).find(t => /jetzt starten/.test(t)));
+        const t = await page.evaluate(sp => [...document.querySelectorAll('#abschluss button')].map(b => b.textContent.trim()).find(t => (sp === 'en' ? /^Start .* now$/i : /jetzt starten/).test(t)), SPRACHE);
         if (t && await tippeText('#abschluss button', t, 'Abschluss: ' + t)) offenUeber = 'sheet';
         else await befund('Weiter-Knopf fehlt', 'Abschluss', t || '');
       }
@@ -286,7 +289,7 @@ async function zurKursliste(id) {
     // Tab-Leiste
     aktuell = 'Tabs';
     await page.evaluate(() => goTab('home')); await sleep(300);
-    for (const name of ['Kurs', 'Texte', 'Heft', 'Mehr', 'Heute']) {
+    for (const name of (SPRACHE === 'en' ? ['Course', 'Texts', 'Notebook', 'More', 'Today'] : ['Kurs', 'Texte', 'Heft', 'Mehr', 'Heute'])) {
       await tippeText('#tabbar button', name, 'Tab ' + name);
       await sleep(250);
     }
@@ -310,7 +313,7 @@ async function zurKursliste(id) {
         for (let n = 0; n < 10; n++) {
           if (await page.evaluate(() => document.getElementById('learn').style.display !== 'block')) break;
           const ex = await page.evaluate(() => document.getElementById('excard').style.display !== 'none');
-          if (ex) { const w = await page.$('#excard .reveal'); if (w) await tippe(w, 'Übungskarte'); const weiter = await page.evaluateHandle(() => [...document.querySelectorAll('#excard button')].find(b => /Weiter/.test(b.textContent)) || null); if (weiter.asElement()) await tippe(weiter.asElement(), 'Weiter'); continue; }
+          if (ex) { const w = await page.$('#excard .reveal'); if (w) await tippe(w, 'Übungskarte'); const weiter = await page.evaluateHandle(() => [...document.querySelectorAll('#excard button')].find(b => /Weiter|Next/.test(b.textContent)) || null); if (weiter.asElement()) await tippe(weiter.asElement(), 'Weiter'); continue; }
           await tippe(await page.$('#card'), 'Karte umdrehen');
           // Die Kartenmitte kann der Ton-Knopf sein: dann über die Hinweiszeile umdrehen
           if (!(await page.evaluate(() => flipped))) await tippe(await page.$('#c-hint'), 'Karte umdrehen (Hinweiszeile)');

@@ -1,0 +1,338 @@
+{
+ "id": "tag10",
+ "title": "Gosto disto!",
+ "subtitle": "Week 2 · Day 10 · Food & drink · gostar de · about 25 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 9)",
+   "items": [
+    {
+     "q": "A minha irmã é ___ (alto)",
+     "a": "alta"
+    },
+    {
+     "q": "Os meus avós são ___ (simpático)",
+     "a": "simpáticos"
+    },
+    {
+     "q": "“How cute!” in European Portuguese:",
+     "opts": [
+      "Que giro!",
+      "Que legal!"
+     ],
+     "a": "Que giro! – legal is Brazilian"
+    },
+    {
+     "q": "___ ___ avó fala rápido. (my)",
+     "a": "A minha"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: À mesa (12)",
+   "items": [
+    {
+     "pt": "o pão",
+     "de": "bread",
+     "ipa": "[pɐ̃w̃]",
+     "audio": "v1001"
+    },
+    {
+     "pt": "o queijo",
+     "de": "cheese",
+     "ipa": "[ˈkɐjʒu]",
+     "audio": "v1002"
+    },
+    {
+     "pt": "o peixe",
+     "de": "fish",
+     "ipa": "[ˈpɐjʃ(ɨ)]",
+     "audio": "v1003"
+    },
+    {
+     "pt": "a carne",
+     "de": "meat",
+     "ipa": "[ˈkaɾnɨ]",
+     "audio": "v1004"
+    },
+    {
+     "pt": "a fruta",
+     "de": "fruit",
+     "ipa": "[ˈfɾutɐ]",
+     "audio": "v1005"
+    },
+    {
+     "pt": "o bolo",
+     "de": "cake",
+     "ipa": "[ˈbolu]",
+     "audio": "v1006"
+    },
+    {
+     "pt": "o sumo",
+     "de": "juice (Portugal! Brazil: suco)",
+     "ipa": "[ˈsumu]",
+     "audio": "v1007"
+    },
+    {
+     "pt": "o leite",
+     "de": "milk",
+     "ipa": "[ˈlɐjtɨ]",
+     "audio": "v1008"
+    },
+    {
+     "pt": "a sopa",
+     "de": "soup",
+     "ipa": "[ˈsopɐ]",
+     "audio": "v1009"
+    },
+    {
+     "pt": "o pequeno-almoço",
+     "de": "breakfast (Portugal!)",
+     "ipa": "[pɨˈkenu aɫˈmosu]",
+     "audio": "v1010"
+    },
+    {
+     "pt": "o jantar",
+     "de": "dinner",
+     "ipa": "[ʒɐ̃ˈtaɾ]",
+     "audio": "v1011"
+    },
+    {
+     "pt": "delicioso / deliciosa",
+     "de": "delicious",
+     "ipa": "[dɨliˈsjozu] / [dɨliˈsjɔzɐ]",
+     "audio": "v1012"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: gostar DE",
+   "html": "<i>(Voice message from Sagres:)</i> Olá! Today: the most important verb for everything you like, and it NEVER comes alone:<br><br><b>gostar + de:</b> <i>Gosto <b>de</b> café. · Gostas <b>de</b> surf? · Ela gosta <b>de</b> música.</i><br><br>And when an article joins in, <b>de</b> melts into it (that’s called a contraction). You know it already from <i>do Porto</i>:<br><b>de + o = do</b> → <i>Gosto <b>do</b> pão.</i><br><b>de + a = da</b> → <i>Gosto <b>da</b> sopa.</i><br><b>de + os = dos / de + as = das</b> → <i>Gosto <b>dos</b> bolos. · Gosto <b>das</b> praias.</i><br><br>No article = general (<i>Gosto de café</i>: I like coffee in general), with an article = something specific (<i>Gosto do café da avó</i>: I like THAT coffee, grandma’s).<br><br>PS, about the lesson title: <b>disto</b> = de + isto (“of this”). <i>Gosto disto!</i> means “I like this.” Your first bonus contraction. Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "Three food words make you sound like a European Portuguese pro right away. <b>o pequeno-almoço</b> is breakfast (literally “small lunch”; in Brazil people say <i>café da manhã</i>). <b>o sumo</b> is juice (Brazil: <i>suco</i>). And tomorrow in the café you’ll meet the <b>galão</b> (milky coffee in a glass). The best answer when you like something is short: <b>“Gosto!”</b> or, with feeling, <b>“Adoro!”</b> (I love it). Add a smile. That’s all it takes."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: O pequeno-almoço",
+   "hint": "Work it out: faz = makes (fazer, a sneak preview!) · o melhor = the best · a cama = the bed · comer = to eat · Espera! = Wait! · conhecer = to know (a person or place). Tomás joins in today: he’s 12, Ana’s brother.",
+   "lines": [
+    {
+     "who": "Ana",
+     "pt": "Bom dia! O pequeno-almoço está na mesa. Gostas de queijo, Marie?",
+     "audio": "d1001"
+    },
+    {
+     "who": "Marie",
+     "pt": "Gosto muito! E gosto do pão da tua avó. É delicioso.",
+     "audio": "d1002"
+    },
+    {
+     "who": "Ana",
+     "pt": "A avó faz o melhor pão do Porto. João, gostas de sumo?",
+     "audio": "d1003"
+    },
+    {
+     "who": "João",
+     "pt": "Gosto… mas agora queria um café. Ou dois.",
+     "audio": "d1004"
+    },
+    {
+     "who": "Marie",
+     "pt": "Tu e o café! Gostas mais do café ou da tua cama?",
+     "audio": "d1005"
+    },
+    {
+     "who": "João",
+     "pt": "Boa pergunta… Gosto dos dois.",
+     "audio": "d1006"
+    },
+    {
+     "who": "Ana",
+     "pt": "E o Tomás? Não come. Está no telemóvel.",
+     "audio": "d1007"
+    },
+    {
+     "who": "Marie",
+     "pt": "Tomás, não gostas do pequeno-almoço?",
+     "audio": "d1008"
+    },
+    {
+     "who": "Tomás",
+     "pt": "Gosto! Mas… olha, João. Vídeos de surf. O professor é fixe!",
+     "audio": "d1009"
+    },
+    {
+     "who": "João",
+     "pt": "Espera… eu conheço este professor…",
+     "audio": "d1010"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · de, do, da, dos or das?",
+   "items": [
+    {
+     "q": "Gosto ___ café. (in general)",
+     "opts": [
+      "de",
+      "do",
+      "da"
+     ],
+     "a": "de – general, so no article"
+    },
+    {
+     "q": "Gosto ___ pão da avó. (specific: o pão)",
+     "a": "do"
+    },
+    {
+     "q": "Gostas ___ sopa? (a sopa)",
+     "a": "da"
+    },
+    {
+     "q": "Ele gosta ___ bolos. (os bolos)",
+     "a": "dos"
+    },
+    {
+     "q": "Gostamos ___ praias do Porto. (as praias)",
+     "a": "das"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Answer about yourself (pattern: Gosto de… / Não gosto de…)",
+   "items": [
+    {
+     "q": "Gostas de peixe? → ___",
+     "a": "Gosto (muito) de peixe. / Não gosto de peixe."
+    },
+    {
+     "q": "Gostas de café? → ___",
+     "a": "Gosto de café. / Não gosto de café."
+    },
+    {
+     "q": "Gostas do Porto? → Answer: Yes, very much!",
+     "satz": "Gosto muito do Porto!",
+     "a": "Gosto muito do Porto!"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · What fits? (meals)",
+   "items": [
+    {
+     "q": "In the morning: o ___",
+     "opts": [
+      "pequeno-almoço",
+      "café da manhã",
+      "almoço"
+     ],
+     "a": "pequeno-almoço – European Portuguese; café da manhã is Brazilian"
+    },
+    {
+     "q": "At noon: o ___",
+     "a": "almoço"
+    },
+    {
+     "q": "In the evening: o ___",
+     "a": "jantar"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue · tap)",
+   "items": [
+    {
+     "q": "A Marie gosta do pão da avó.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – é delicioso!"
+    },
+    {
+     "q": "O João queria um sumo.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – a coffee. Or two."
+    },
+    {
+     "q": "O Tomás mostra vídeos de futebol.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – vídeos de surf!"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate (build the sentence)",
+   "items": [
+    {
+     "q": "I like cheese.",
+     "satz": "Gosto de queijo.",
+     "a": "Gosto de queijo."
+    },
+    {
+     "q": "Do you like the cake? (informal)",
+     "satz": "Gostas do bolo?",
+     "a": "Gostas do bolo?"
+    },
+    {
+     "q": "The breakfast is delicious.",
+     "satz": "O pequeno-almoço é delicioso.",
+     "a": "O pequeno-almoço é delicioso."
+    },
+    {
+     "q": "I like the beaches of Porto.",
+     "satz": "Gosto das praias do Porto.",
+     "a": "Gosto das praias do Porto."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Your menu",
+   "html": "Say out loud what you like and what you don’t: five sentences with <i>Gosto de… / Gosto muito de… / Não gosto de… / Adoro…</i> And once, very concretely, with a contraction: <i>Gosto do/da…</i> about your favorite food.<br><br>Then record yourself, listen back and compare."
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: Os vídeos do Vasco",
+   "audio": "s10",
+   "text": "Segunda-feira de manhã. O último dia no Porto. A avó faz um pequeno-almoço grande: pão, queijo, fruta e bolo. — Comam, comam! — diz a avó.<br>O Tomás mostra o telemóvel: vídeos de surf, ondas grandes, um professor com uma prancha branca.<br>— Este professor é famoso! — diz o Tomás. — Os vídeos dele são muito fixes!<br>O João olha… e abre os olhos: — Não acredito. É o Vasco! O meu amigo Vasco, de Sagres!<br>— O TEU amigo?! — O Tomás está muito feliz. — O teu amigo é o professor dos vídeos?!<br>A Marie pergunta: — O Vasco da mensagem de voz? O professor de surf?<br>— Sim! — diz o João. — E ele diz que as ondas estão perfeitas…<br>A Ana faz um sorriso: — Então… quando é que vamos a Sagres?",
+   "gloss": "Work it out: segunda-feira de manhã = Monday morning (the days of the week come on Day 13) · branca = white · o último dia = the last day · Comam! = Eat! (a command to several people) · mostrar = to show · famoso = famous · dele = his (literally “of him”) · Não acredito! = I don’t believe it! · o sorriso = the smile · vamos = we go, we’re going (a sneak preview of ir). The riddle is solved: Tomás knows Vasco from the internet. Vasco’s surf videos are famous!",
+   "questions": [
+    {
+     "q": "O professor dos vídeos é o Vasco.",
+     "a": "True – João can’t believe his eyes!"
+    },
+    {
+     "q": "O Tomás conhece o Vasco pessoalmente (in person).",
+     "a": "False – only from the videos."
+    },
+    {
+     "q": "A Ana pergunta: Quando é que vamos a Sagres?",
+     "a": "True – the trip is getting closer…"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "Does <b>gostar de</b> with do/da/dos/das feel solid? You’ll need it every day from now on. Tomorrow it gets practical: <b>ordering in a café</b>. Queria um galão e um pastel de nata, por favor! (“I’d like a galão and a custard tart, please.”) And Sagres… Sagres is calling louder and louder."
+  }
+ ]
+}

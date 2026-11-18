@@ -1,0 +1,35 @@
+[
+ {
+  "key": "Aufnehmen – nochmal tippen zum Stoppen",
+  "art": "attr"
+ },
+ {
+  "key": "Aufnehmen",
+  "art": "attr"
+ },
+ {
+  "key": "Meine Aufnahme anhören",
+  "art": "attr"
+ },
+ {
+  "key": "Anhören",
+  "art": "attr"
+ },
+ {
+  "key": "Deutsch",
+  "art": "text",
+  "zeile": 2623
+ },
+ {
+  "key": "Foto {0}",
+  "art": "attr"
+ },
+ {
+  "key": "Beispiel anhören",
+  "art": "attr"
+ },
+ {
+  "key": "Beispielsatz anhören",
+  "art": "attr"
+ }
+]

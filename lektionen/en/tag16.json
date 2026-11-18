@@ -1,0 +1,351 @@
+{
+ "id": "tag16",
+ "title": "Levanto-me cedo",
+ "subtitle": "Week 3 · Day 16 · -er/-ir verbs & reflexive verbs · about 25 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 15)",
+   "items": [
+    {
+     "q": "Nós ___ às nove. (começar)",
+     "a": "começamos"
+    },
+    {
+     "q": "Eles ___ tarde. (jantar)",
+     "a": "jantam"
+    },
+    {
+     "q": "in the morning = ___",
+     "a": "de manhã"
+    },
+    {
+     "q": "I wake up early:",
+     "opts": [
+      "Acordo cedo.",
+      "Acordo tarde.",
+      "Acordo-me cedo."
+     ],
+     "a": "Acordo cedo. – acordar is not reflexive; tarde = late"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Mais verbos (12)",
+   "items": [
+    {
+     "pt": "comer",
+     "de": "to eat",
+     "ipa": "[kuˈmeɾ]",
+     "audio": "v1601"
+    },
+    {
+     "pt": "beber",
+     "de": "to drink",
+     "ipa": "[bɨˈbeɾ]",
+     "audio": "v1602"
+    },
+    {
+     "pt": "aprender",
+     "de": "to learn",
+     "ipa": "[ɐpɾẽˈdeɾ]",
+     "audio": "v1603"
+    },
+    {
+     "pt": "perceber",
+     "de": "to understand (typical in Portugal!)",
+     "ipa": "[pɨɾsɨˈbeɾ]",
+     "audio": "v1604"
+    },
+    {
+     "pt": "escrever",
+     "de": "to write",
+     "ipa": "[ʃkɾɨˈveɾ]",
+     "audio": "v1605"
+    },
+    {
+     "pt": "viver",
+     "de": "to live",
+     "ipa": "[viˈveɾ]",
+     "audio": "v1606"
+    },
+    {
+     "pt": "abrir",
+     "de": "to open",
+     "ipa": "[ɐˈbɾiɾ]",
+     "audio": "v1607"
+    },
+    {
+     "pt": "partir",
+     "de": "to leave, to set off",
+     "ipa": "[pɐɾˈtiɾ]",
+     "audio": "v1608"
+    },
+    {
+     "pt": "dormir",
+     "de": "to sleep",
+     "ipa": "[duɾˈmiɾ]",
+     "audio": "v1609"
+    },
+    {
+     "pt": "levantar-se",
+     "de": "to get up",
+     "ipa": "[lɨvɐ̃ˈtaɾsɨ]",
+     "audio": "v1610"
+    },
+    {
+     "pt": "deitar-se",
+     "de": "to go to bed",
+     "ipa": "[dɐjˈtaɾsɨ]",
+     "audio": "v1611"
+    },
+    {
+     "pt": "chamar-se",
+     "de": "to be called",
+     "ipa": "[ʃɐˈmaɾsɨ]",
+     "audio": "v1612"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: -er, -ir and the verbs with a mirror",
+   "html": "<i>(Voice message from Sagres:)</i> Olá! Yesterday -ar, today the rest. Good news: -er and -ir are almost identical.<br><br><b>comer:</b> com<b>o</b> · com<b>es</b> · com<b>e</b> · com<b>emos</b> · com<b>em</b><br><b>partir:</b> part<b>o</b> · part<b>es</b> · part<b>e</b> · part<b>imos</b> · part<b>em</b><br>The only difference is the nós form (-<b>e</b>mos / -<b>i</b>mos). Everything else is the same!<br><br><b>And now the verbs with a mirror</b> (reflexive verbs: the action points back at you, so levantar-se is literally “to raise yourself”). The little pronoun hangs on at the end, with a hyphen:<br>levanto-<b>me</b> · levantas-<b>te</b> · levanta-<b>se</b> · levantamo-<b>nos</b> · levantam-<b>se</b><br><i>(Yes, the nós form loses its -s. Portuguese elegance.)</i><br><br><b>The most important European Portuguese rule here:</b> after <b>não</b> and after question words, the pronoun jumps to the FRONT:<br><i>Levanto-me cedo.</i> → <i><b>Não me</b> levanto cedo.</i> · <i><b>A que horas te</b> levantas?</i><br>In Brazil it always goes in front, so in Portugal you hear the difference right away. Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "One word gives you away in Portugal, in the best way: <b>perceber</b>. Where textbooks say <i>entender</i>, Portugal says <b>Não percebo</b> (“I don’t get it”) and asks <b>Percebes?</b> at the end of a sentence. You’ll hear that a hundred times a day. And when someone talks too fast for you, here’s the lifesaver: <b>Não percebi, pode repetir se faz favor?</b> (“I didn’t understand, could you repeat that, please?” That’s the polite form.) Knowing that one sentence by heart is worth more than twenty vocabulary words."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Duas rotinas",
+   "hint": "Work it out: a rotina = the routine · o pão com manteiga = bread with butter · o chá = the tea · durmo = I sleep (dormir: the eu form has a u, the only exception today) · nunca = never · impossível = impossible.",
+   "lines": [
+    {
+     "who": "Ana",
+     "pt": "A que horas te levantas, Marie?",
+     "audio": "d1601"
+    },
+    {
+     "who": "Marie",
+     "pt": "Levanto-me às sete e meia. Como pão com manteiga e bebo um chá.",
+     "audio": "d1602"
+    },
+    {
+     "who": "Ana",
+     "pt": "E deitas-te cedo?",
+     "audio": "d1603"
+    },
+    {
+     "who": "Marie",
+     "pt": "Deito-me às onze. Escrevo as palavras novas e depois durmo.",
+     "audio": "d1604"
+    },
+    {
+     "who": "Ana",
+     "pt": "O João não se deita às onze. Ele vive à noite!",
+     "audio": "d1605"
+    },
+    {
+     "who": "João",
+     "pt": "Eu aprendo melhor à noite. A cidade está calma, percebes?",
+     "audio": "d1606"
+    },
+    {
+     "who": "Marie",
+     "pt": "E a que horas te levantas?",
+     "audio": "d1607"
+    },
+    {
+     "who": "João",
+     "pt": "Não me levanto cedo. Nunca. É impossível.",
+     "audio": "d1608"
+    },
+    {
+     "who": "Ana",
+     "pt": "Ele abre os olhos ao meio-dia e diz que ainda é de manhã.",
+     "audio": "d1609"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · -er or -ir? Fill in the verbs",
+   "items": [
+    {
+     "q": "Eu ___ pão. (comer)",
+     "a": "como"
+    },
+    {
+     "q": "Tu ___ chá? (beber)",
+     "a": "bebes"
+    },
+    {
+     "q": "Nós ___ português. (aprender)",
+     "a": "aprendemos"
+    },
+    {
+     "q": "Nós ___ às oito. (partir)",
+     "opts": [
+      "partimos",
+      "partemos",
+      "partamos"
+     ],
+     "a": "partimos – -ir: nós → -imos"
+    },
+    {
+     "q": "Eles ___ oito horas. (dormir)",
+     "a": "dormem"
+    },
+    {
+     "q": "A Ana ___ em Lisboa. (viver)",
+     "a": "vive"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Reflexive: the right form",
+   "items": [
+    {
+     "q": "Eu ___ às sete. (levantar-se)",
+     "a": "levanto-me"
+    },
+    {
+     "q": "Tu ___ tarde. (deitar-se)",
+     "a": "deitas-te"
+    },
+    {
+     "q": "Ele ___ João. (chamar-se)",
+     "a": "chama-se"
+    },
+    {
+     "q": "Nós ___ cedo. (levantar-se)",
+     "opts": [
+      "levantamo-nos",
+      "levantamos-nos",
+      "nos levantamos"
+     ],
+     "a": "levantamo-nos – the -s drops before nos; “nos levantamos” only works in European Portuguese after não or a question word"
+    },
+    {
+     "q": "Eles ___ à meia-noite. (deitar-se)",
+     "a": "deitam-se"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · The pronoun jumps to the front! (build the sentence)",
+   "items": [
+    {
+     "q": "Levanto-me cedo. → Negative:",
+     "satz": "Não me levanto cedo.",
+     "a": "Não me levanto cedo."
+    },
+    {
+     "q": "Deitas-te tarde. → Negative:",
+     "satz": "Não te deitas tarde.",
+     "a": "Não te deitas tarde."
+    },
+    {
+     "q": "Ask: What time do you get up? (informal)",
+     "satz": "A que horas te levantas?",
+     "a": "A que horas te levantas?"
+    },
+    {
+     "q": "Ask: What’s your name? (informal)",
+     "satz": "Como te chamas?",
+     "a": "Como te chamas?"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue · tap)",
+   "items": [
+    {
+     "q": "A Marie levanta-se às sete e meia.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – that’s what the dialogue says."
+    },
+    {
+     "q": "O João deita-se às onze.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – he lives at night, “ele vive à noite”."
+    },
+    {
+     "q": "A Marie bebe café ao pequeno-almoço.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – chá (tea)."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "I get up at half past seven.",
+     "satz": "Levanto-me às sete e meia.",
+     "a": "Levanto-me às sete e meia."
+    },
+    {
+     "q": "I don’t understand. → ___",
+     "a": "Não percebo."
+    },
+    {
+     "q": "We’re learning Portuguese. → ___",
+     "a": "Aprendemos português."
+    },
+    {
+     "q": "He goes to bed late.",
+     "satz": "Ele deita-se tarde.",
+     "a": "Ele deita-se tarde."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: From morning to night",
+   "html": "Tell your day once more, but now with the new verbs and at least two reflexive forms:<br><br><i>Levanto-me às… Como… Bebo… Aprendo… À noite escrevo… Deito-me às…</i><br><br>Then flip it around, everything negative: <i>Não me levanto cedo. Não como pão. Não me deito tarde.</i> Pay attention to how the pronoun jumps. That’s exactly where you can hear European Portuguese."
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: O clube das seis da manhã",
+   "audio": "s16",
+   "text": "Quinta-feira. A Marie levanta-se às seis. Ainda está escuro.<br>Não é por causa das aulas. É por causa do mar.<br>Abre o telemóvel: ondas de dois metros. Fecha o telemóvel. Bebe um chá.<br>Às seis e meia recebe uma mensagem. É o Tomás, do Porto:<br>«Bom dia! Também não durmo. Como estão as ondas?»<br>A Marie sorri e escreve: «Grandes. Ainda não.»<br>«E amanhã?»<br>«Amanhã vemos.»<br>Às sete, outra mensagem — desta vez do João, que nunca se levanta cedo:<br>«Vocês são doidos. São SETE da manhã.»<br>A Marie responde: «Tu também não dormes!»<br>«Eu não me levanto cedo. Eu ainda não me deitei.»",
+   "gloss": "Work it out: escuro = dark · fechar = to close · receber = to receive, to get · sorrir = to smile · desta vez = this time · doidos = crazy · vemos = we see (ver) · ainda não me deitei = I haven’t gone to bed yet (a tiny sneak preview of the simple past, the tense for “it happened”. It covers both “I went” and “I have gone”. Coming in Week 4!)",
+   "questions": [
+    {
+     "q": "A Marie levanta-se às seis por causa das aulas.",
+     "a": "False – because of the sea (the wave forecast)."
+    },
+    {
+     "q": "O Tomás também está acordado.",
+     "a": "True – he texts at half past six."
+    },
+    {
+     "q": "O João levanta-se cedo nesse dia.",
+     "a": "False – he hasn’t even gone to bed yet!"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "Three questions: What’s the <i>nós</i> form of <b>comer</b> and of <b>partir</b>? Where does the pronoun go in <i>Não ___ levanto cedo</i>? And how do you ask someone their name? If that’s solid, you now have <b>all three</b> verb groups. Tomorrow: what you do in your free time, with <b>fazer</b> and <b>ir</b>, the two most important irregular verbs."
+  }
+ ]
+}

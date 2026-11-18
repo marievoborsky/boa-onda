@@ -1,0 +1,350 @@
+{
+ "id": "tag09",
+ "title": "Como é ele?",
+ "subtitle": "Week 2 · Day 9 · Describing people · about 25 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 8)",
+   "items": [
+    {
+     "q": "___ ___ família é grande. (my)",
+     "a": "A minha"
+    },
+    {
+     "q": "o irmão → os ___",
+     "a": "irmãos"
+    },
+    {
+     "q": "My father’s father is my ___ (in Portuguese!)",
+     "a": "avô"
+    },
+    {
+     "q": "“Cool” in European Portuguese:",
+     "opts": [
+      "fixe",
+      "legal",
+      "cool"
+     ],
+     "a": "fixe – European Portuguese; legal is Brazilian"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Describing (12)",
+   "items": [
+    {
+     "pt": "alto / alta",
+     "de": "tall (person)",
+     "ipa": "[ˈaɫtu] / [ˈaɫtɐ]",
+     "audio": "v0901"
+    },
+    {
+     "pt": "baixo / baixa",
+     "de": "short (person)",
+     "ipa": "[ˈbajʃu] / [ˈbajʃɐ]",
+     "audio": "v0902"
+    },
+    {
+     "pt": "jovem",
+     "de": "young (same for m + f!)",
+     "ipa": "[ˈʒɔvɐ̃j̃]",
+     "audio": "v0903"
+    },
+    {
+     "pt": "velho / velha",
+     "de": "old",
+     "ipa": "[ˈvɛʎu] / [ˈvɛʎɐ]",
+     "audio": "v0904"
+    },
+    {
+     "pt": "bonito / bonita",
+     "de": "beautiful, pretty",
+     "ipa": "[buˈnitu] / [buˈnitɐ]",
+     "audio": "v0905"
+    },
+    {
+     "pt": "giro / gira",
+     "de": "cute, cool (typical of Portugal!)",
+     "ipa": "[ˈʒiɾu] / [ˈʒiɾɐ]",
+     "audio": "v0906"
+    },
+    {
+     "pt": "simpático / simpática",
+     "de": "nice, likeable",
+     "ipa": "[sĩˈpatiku] / [sĩˈpatikɐ]",
+     "audio": "v0907"
+    },
+    {
+     "pt": "engraçado / engraçada",
+     "de": "funny",
+     "ipa": "[ẽɡɾɐˈsadu] / [ẽɡɾɐˈsadɐ]",
+     "audio": "v0908"
+    },
+    {
+     "pt": "o cabelo",
+     "de": "hair",
+     "ipa": "[kɐˈbelu]",
+     "audio": "v0909"
+    },
+    {
+     "pt": "os olhos",
+     "de": "eyes",
+     "ipa": "[ˈɔʎuʃ]",
+     "audio": "v0910"
+    },
+    {
+     "pt": "castanho / castanha",
+     "de": "brown (hair/eyes)",
+     "ipa": "[kɐʃˈtɐɲu] / [kɐʃˈtɐɲɐ]",
+     "audio": "v0911"
+    },
+    {
+     "pt": "os óculos",
+     "de": "glasses",
+     "ipa": "[ˈɔkuluʃ]",
+     "audio": "v0912"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: adjectives adapt",
+   "html": "<i>(Voice message from Sagres:)</i> Olá! Adjectives are like wetsuits: they adapt to whoever is wearing them (grammar books say “agree”):<br><br><b>-o / -a:</b> o pai é alt<b>o</b> · a mãe é alt<b>a</b><br><b>-e and consonant endings stay the same:</b> ele é jov<b>em</b> · ela é jov<b>em</b> · o mar é grand<b>e</b><br><b>Plural: +s:</b> os primos são alt<b>os</b> · as primas são alt<b>as</b><br><br><b>Position:</b> the adjective usually comes AFTER the noun, the opposite of English: <i>o cabelo castanho, os olhos bonitos</i> (literally “the hair brown”).<br><br>And to describe looks you use <b>ser</b> (the ID card verb): <i>Ela é alta.</i> That’s how she is, and that’s how she stays. Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<b>giro / gira</b> is one of the most Portuguese words there is: cute, pretty, cool. <i>Que giro!</i> (“How cool / cute is that!”) You’ll hear it in Lisbon twenty times a day. In Brazil <i>giro</i> only means “turn” or “spin”. So say giro and you instantly give yourself away (in a good way) as a speaker of European Portuguese. Pronunciation: <b>“ZHEE-roo”</b>, with the g like the s in “measure”. One classic trap is no trap for you: <i>os óculos</i> (glasses) is <b>plural</b> in Portuguese, just like in English, even if there’s only one pair."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Ao almoço",
+   "hint": "Work it out: como o pai = like the father · o vosso pai = your father (plural “your”: you all, a sneak preview!) · tão = so · a voz = the voice · azuis = blue (plural of azul) · ter sono = to be sleepy (literally “to have sleep”).",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "Ana, o teu irmão é muito engraçado!",
+     "audio": "d0901"
+    },
+    {
+     "who": "Ana",
+     "pt": "O Tomás? Sim! E ele é alto — tem doze anos e é alto!",
+     "audio": "d0902"
+    },
+    {
+     "who": "João",
+     "pt": "Como o pai. O vosso pai é muito alto.",
+     "audio": "d0903"
+    },
+    {
+     "who": "Marie",
+     "pt": "E a tua avó é tão querida. Mas fala muito rápido…",
+     "audio": "d0904"
+    },
+    {
+     "who": "Ana",
+     "pt": "Eu sei! A minha avó é baixa, mas a voz é grande!",
+     "audio": "d0905"
+    },
+    {
+     "who": "Marie",
+     "pt": "Tens os olhos da tua mãe. Castanhos e bonitos.",
+     "audio": "d0906"
+    },
+    {
+     "who": "Ana",
+     "pt": "Obrigada! E tu tens os olhos azuis — muito giros.",
+     "audio": "d0907"
+    },
+    {
+     "who": "João",
+     "pt": "E eu? Eu tenho o cabelo bonito, não é?",
+     "audio": "d0908"
+    },
+    {
+     "who": "Ana",
+     "pt": "Tu tens sono, João. Sempre!",
+     "audio": "d0909"
+    },
+    {
+     "who": "Marie",
+     "pt": "A tua família é muito simpática, Ana.",
+     "audio": "d0910"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Make the adjective agree",
+   "items": [
+    {
+     "q": "A Ana é ___ (engraçado)",
+     "a": "engraçada"
+    },
+    {
+     "q": "O Tomás é ___ (alto)",
+     "a": "alto"
+    },
+    {
+     "q": "A avó é ___ (baixo)",
+     "a": "baixa"
+    },
+    {
+     "q": "Os pais são ___ (simpático)",
+     "a": "simpáticos"
+    },
+    {
+     "q": "As primas são ___ (giro)",
+     "opts": [
+      "giras",
+      "giros",
+      "gira"
+     ],
+     "a": "giras – feminine plural"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Describe with ser + adjective",
+   "items": [
+    {
+     "q": "My grandfather is old. → O meu avô ___ ___.",
+     "a": "é velho"
+    },
+    {
+     "q": "Your mother is young. → A tua mãe ___ ___.",
+     "a": "é jovem"
+    },
+    {
+     "q": "My eyes are brown. → Os meus olhos ___ ___.",
+     "opts": [
+      "são castanhos",
+      "são marrons",
+      "estão castanhos"
+     ],
+     "a": "são castanhos – a characteristic = ser; marrom is Brazilian"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Who is it? (from the dialogue)",
+   "items": [
+    {
+     "q": "É jovem, alto e muito engraçado: o ___",
+     "a": "Tomás"
+    },
+    {
+     "q": "É baixa, fala rápido e é muito querida: a ___",
+     "a": "avó"
+    },
+    {
+     "q": "Tem sono. Sempre: o ___",
+     "opts": [
+      "João",
+      "Tomás",
+      "Vasco"
+     ],
+     "a": "João – he’s always sleepy"
+    },
+    {
+     "q": "Tem os olhos azuis: a ___",
+     "a": "Marie"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (tap)",
+   "items": [
+    {
+     "q": "O pai da Ana é baixo.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – he’s tall (alto)."
+    },
+    {
+     "q": "A Ana tem os olhos castanhos, como a mãe.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – that’s what the dialogue says."
+    },
+    {
+     "q": "O João diz que tem o cabelo bonito.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – Ana’s answer: what he mostly has is sleepiness."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "My sister is tall and funny.",
+     "satz": "A minha irmã é alta e engraçada.",
+     "a": "A minha irmã é alta e engraçada."
+    },
+    {
+     "q": "Your eyes are very beautiful. (informal)",
+     "satz": "Os teus olhos são muito bonitos.",
+     "a": "Os teus olhos são muito bonitos."
+    },
+    {
+     "q": "How cute! (European Portuguese) →",
+     "opts": [
+      "Que giro!",
+      "Que legal!"
+     ],
+     "a": "Que giro! – European Portuguese; legal is Brazilian"
+    },
+    {
+     "q": "My grandpa has glasses.",
+     "satz": "O meu avô tem óculos.",
+     "a": "O meu avô tem óculos."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Describe your people",
+   "html": "Describe two people from your life, two sentences each, out loud: <i>A minha mãe é… Tem os olhos… O meu amigo é… Tem o cabelo…</i><br><br>And one honest round in front of the mirror: <i>Eu sou… e muito giro/gira!</i> Then record yourself and compare."
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: O almoço",
+   "audio": "s09",
+   "text": "Domingo. Almoço em casa da família da Ana — a mesa é grande e a comida é fantástica. O pai da Ana é alto e simpático. A mãe tem os olhos castanhos, como a Ana. O Tomás é jovem e muito engraçado.<br>A avó fala e fala — muito rápido: „EntãoMarieegostasdoPortoéumacidadelindanãoé?“<br>A Marie compreende… uma palavra: Porto.<br>— Avó, mais devagar! — diz a Ana. — A Marie está a aprender!<br>A avó fala devagar: — Gostas… do… Porto?<br>— Sim! O Porto é muito bonito! — diz a Marie.<br>A avó está feliz: — Ela compreende! A alemã é gira!<br>O Tomás pergunta: — João, tu surfas? O Vasco de Sagres é o melhor professor de surf!<br>O João abre os olhos: — Como é que tu sabes do Vasco…?",
+   "gloss": "Work it out: o almoço = lunch · a comida = the food · mais devagar = slower · está a aprender = she is learning (the European Portuguese way to say “is …ing”, a sneak preview) · perguntar = to ask · saber = to know (a fact) · gostas = you like (gostar, a sneak preview of tomorrow) · linda = gorgeous · abrir os olhos = to open your eyes · a mesa = the table · o melhor = the best. The Avó line without spaces is on purpose: that’s what fast Portuguese sounds like at first! Listen to the story twice.",
+   "questions": [
+    {
+     "q": "A comida é fantástica.",
+     "a": "True."
+    },
+    {
+     "q": "A Marie compreende a avó imediatamente.",
+     "a": "False – only when the avó speaks more slowly."
+    },
+    {
+     "q": "O Tomás sabe do Vasco.",
+     "a": "True – but how?! João is confused…"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "If 5a feels solid (alto/alta/altos/altas), you’ve got the adjective pattern, and it works for almost every adjective, forever. Tomorrow: <b>food & drink</b> with gostar de! And the question remains: how does Tomás know Vasco…?"
+  }
+ ]
+}

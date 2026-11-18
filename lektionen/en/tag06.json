@@ -1,0 +1,246 @@
+{
+ "id": "tag06",
+ "title": "Trabalho e línguas",
+ "subtitle": "Week 1 · Day 6 · Jobs & languages · the -ar pattern · about 25 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up",
+   "items": [
+    {
+     "q": "Where are you from? (informal, with “é que”)",
+     "satz": "De onde é que és?",
+     "a": "De onde é que és?"
+    },
+    {
+     "q": "Ela ___ portuguesa, mas hoje ___ triste.",
+     "opts": [
+      "é / está",
+      "está / é"
+     ],
+     "a": "é / está – nationality = ser, sad today = estar"
+    },
+    {
+     "q": "17 = ___",
+     "a": "dezassete"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words (12)",
+   "items": [
+    {
+     "pt": "falar",
+     "de": "to speak",
+     "ipa": "[fɐˈlaɾ]"
+    },
+    {
+     "pt": "morar",
+     "de": "to live (somewhere)",
+     "ipa": "[muˈɾaɾ]",
+     "audio": "v0601"
+    },
+    {
+     "pt": "trabalhar",
+     "de": "to work",
+     "ipa": "[tɾɐbɐˈʎaɾ]",
+     "audio": "v0602"
+    },
+    {
+     "pt": "estudar",
+     "de": "to study, to learn",
+     "ipa": "[ɨʃtuˈdaɾ]",
+     "audio": "v0603"
+    },
+    {
+     "pt": "o professor / a professora",
+     "de": "teacher",
+     "ipa": "[pɾufɨˈsoɾ] / [pɾufɨˈsoɾɐ]",
+     "audio": "v0604"
+    },
+    {
+     "pt": "o médico / a médica",
+     "de": "doctor",
+     "ipa": "[ˈmɛdiku] / [ˈmɛdikɐ]",
+     "audio": "v0605"
+    },
+    {
+     "pt": "o / a estudante",
+     "de": "student",
+     "ipa": "[ɨʃtuˈdɐ̃tɨ]",
+     "audio": "v0606"
+    },
+    {
+     "pt": "o trabalho",
+     "de": "work, job",
+     "ipa": "[tɾɐˈbaʎu]",
+     "audio": "v0607"
+    },
+    {
+     "pt": "a língua",
+     "de": "language",
+     "ipa": "[ˈlĩɡwɐ]",
+     "audio": "v0608"
+    },
+    {
+     "pt": "o alemão / o português / o inglês",
+     "de": "German / Portuguese / English (the languages)",
+     "ipa": "[ɐlɨˈmɐ̃w̃] / [puɾtuˈgeʃ] / [ĩˈgleʃ]",
+     "audio": "v0609"
+    },
+    {
+     "pt": "o irmão / a irmã",
+     "de": "brother / sister",
+     "ipa": "[iɾˈmɐ̃w̃] / [iɾˈmɐ̃]"
+    },
+    {
+     "pt": "muito",
+     "de": "a lot, very",
+     "ipa": "[ˈmũj̃tu]"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: the -ar pattern",
+   "html": "Most Portuguese verbs end in <b>-ar</b>, and they ALL work the same way. Take the ending off, put a new one on:<br><br><b>eu fal-o · tu fal-as · ele/ela fal-a</b><br>same for: mor-o/mor-as/mor-a · trabalh-o/-as/-a · estud-o/-as/-a<br><br><b>Three building blocks with it:</b><br>① <b>Languages</b> (no article!): <i>Falo alemão e um pouco de português.</i><br>② <b>Where you live</b> with em/no/na: <i>Moro em Lisboa. · Moras no Porto? · Ela mora na Alemanha.</i><br>③ <b>Jobs</b> (no article! English says “a teacher”, Portuguese just says “teacher”): <i>Sou professora. · Ele é médico.</i>"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "The ending <b>-am</b> sounds exactly like <b>-ão</b>: <i>falam</i> = “FAH-low” through the nose. And because unstressed vowels get swallowed, <i>falamos</i> sounds almost like “flah-moosh”. Listen closely and repeat right away. <i>(By the way, the plural forms falam/falamos are a small sneak preview. Officially they come in Week 3!)</i>"
+  },
+  {
+   "type": "story",
+   "title": "4 · Reading: your first text (not a dialogue!)",
+   "audio": "r06",
+   "text": "A Sofia é portuguesa e tem vinte e nove anos. É professora e mora no Porto. Fala português, inglês e um pouco de alemão. O irmão da Sofia, o Tiago, é estudante e estuda em Coimbra. Ele tem vinte anos e fala inglês muito bem. A Sofia trabalha muito, mas está feliz — o trabalho é fantástico e o Porto é a cidade da Sofia.",
+   "gloss": "Work it out: vinte e nove = 29 (numbers above 20 are built with “e”: twenty and nine!) · da Sofia = Sofia’s (o irmão da Sofia = Sofia’s brother).",
+   "questions": [
+    {
+     "q": "Onde é que a Sofia mora?",
+     "a": "(A Sofia) mora no Porto."
+    },
+    {
+     "q": "O que é que ela fala?",
+     "a": "Fala português, inglês e um pouco de alemão."
+    },
+    {
+     "q": "Quantos anos é que o Tiago tem?",
+     "a": "(O Tiago) tem vinte anos."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Conjugate",
+   "items": [
+    {
+     "q": "eu (morar) → ___",
+     "a": "moro"
+    },
+    {
+     "q": "tu (falar) → ___",
+     "a": "falas"
+    },
+    {
+     "q": "ela (trabalhar) →",
+     "opts": [
+      "trabalha",
+      "trabalhas",
+      "trabalho"
+     ],
+     "a": "trabalha – ela → -a"
+    },
+    {
+     "q": "eu (estudar) → ___",
+     "a": "estudo"
+    },
+    {
+     "q": "tu (morar) → ___",
+     "a": "moras"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Fill in the right verb (falar · morar · trabalhar · estudar · ser · ter)",
+   "items": [
+    {
+     "q": "Eu ___ em Hamburgo, mas a minha irmã ___ em Lisboa.",
+     "a": "moro / mora"
+    },
+    {
+     "q": "Tu ___ inglês?",
+     "opts": [
+      "falas",
+      "fala",
+      "falo"
+     ],
+     "a": "falas – tu → -as"
+    },
+    {
+     "q": "O Tiago ___ estudante e ___ em Coimbra.",
+     "a": "é / estuda"
+    },
+    {
+     "q": "A Sofia ___ vinte e nove anos e ___ muito.",
+     "a": "tem / trabalha"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Translate (build the sentence)",
+   "items": [
+    {
+     "q": "I live in Germany and speak German.",
+     "satz": "Moro na Alemanha e falo alemão.",
+     "a": "Moro na Alemanha e falo alemão."
+    },
+    {
+     "q": "Do you speak Portuguese? (informal) A little!",
+     "satz": "Falas português? Um pouco!",
+     "a": "Falas português? Um pouco!"
+    },
+    {
+     "q": "She’s a doctor and works a lot.",
+     "satz": "Ela é médica e trabalha muito.",
+     "a": "Ela é médica e trabalha muito."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking & writing",
+   "html": "The big moment: your complete profile, <b>six sentences</b>, all from this week (name, age, where you’re from, where you live, languages, job/studies). This is exactly what you’ll need tomorrow in the weekly test, no cheat sheet!"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A irmã do João",
+   "audio": "s06",
+   "text": "O João é de Lisboa e estuda. A irmã do João, a Inês, tem vinte e dois anos e mora no Porto. É médica e trabalha num hospital. Trabalha muito — mas o trabalho é fantástico. O pai do João é professor. A mãe trabalha num café em Lisboa.<br>A Inês fala inglês e espanhol. O João fala inglês — e agora estuda alemão. Porquê? Porque a Marie fala alemão!<br>— Olá, Inês! Falas alemão?<br>— Não, mas falo espanhol e inglês. E tu, Marie, falas português?<br>— Um pouco… mas estudo muito!",
+   "gloss": "Work it out: num = em + um (in a) · o hospital: well, what could that be? And: João is learning German. Because of Marie. Interesting…",
+   "questions": [
+    {
+     "q": "A Inês é professora.",
+     "a": "False – she’s a doctor."
+    },
+    {
+     "q": "O João estuda alemão porque a Marie fala alemão.",
+     "a": "True."
+    },
+    {
+     "q": "O pai do João é professor.",
+     "a": "True."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "With the -ar pattern you can use every new -ar verb right away (dançar, cantar, comprar, surfar…). All you have to learn is the meaning. Tomorrow: weekly test! Don’t worry, you know more than you think."
+  }
+ ]
+}

@@ -1,0 +1,371 @@
+{
+ "id": "tag26",
+ "title": "O que é que fizeste?",
+ "subtitle": "Week 4 · Day 26 · Talking about yesterday · Simple past (regular verbs) · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 25)",
+   "items": [
+    {
+     "q": "Bring me the menu (formal): Traga-___ a ementa.",
+     "a": "me"
+    },
+    {
+     "q": "Could you bring us the bill? (formal) Pode trazer-___ a conta?",
+     "a": "nos"
+    },
+    {
+     "q": "For me, the grilled fish.",
+     "satz": "Para mim, o peixe grelhado.",
+     "a": "Para mim, o peixe grelhado."
+    },
+    {
+     "q": "I’m ordering a soup: Eu ___ uma sopa.",
+     "a": "peço"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Ontem (12)",
+   "items": [
+    {
+     "pt": "ontem",
+     "de": "yesterday",
+     "ipa": "[ˈõtɐ̃j̃]",
+     "audio": "v2601"
+    },
+    {
+     "pt": "a semana passada",
+     "de": "last week",
+     "ipa": "[ɐ sɨˈmɐnɐ pɐˈsadɐ]",
+     "audio": "v2602"
+    },
+    {
+     "pt": "já",
+     "de": "already",
+     "ipa": "[ʒa]",
+     "audio": "v2603"
+    },
+    {
+     "pt": "ainda não",
+     "de": "not yet",
+     "ipa": "[ɐˈĩdɐ ˈnɐ̃w̃]",
+     "audio": "v2604"
+    },
+    {
+     "pt": "a primeira vez",
+     "de": "the first time",
+     "ipa": "[ɐ pɾiˈmɐjɾɐ ˈveʃ]",
+     "audio": "v2605"
+    },
+    {
+     "pt": "apanhar",
+     "de": "to catch (a bus, a wave)",
+     "ipa": "[ɐpɐˈɲaɾ]",
+     "audio": "v2606"
+    },
+    {
+     "pt": "cair",
+     "de": "to fall",
+     "ipa": "[kɐˈiɾ]",
+     "audio": "v2607"
+    },
+    {
+     "pt": "conseguir",
+     "de": "to manage, to succeed",
+     "ipa": "[kõsɨˈgiɾ]",
+     "audio": "v2608"
+    },
+    {
+     "pt": "adorar",
+     "de": "to love, to adore",
+     "ipa": "[ɐduˈɾaɾ]",
+     "audio": "v2609"
+    },
+    {
+     "pt": "tirar uma fotografia",
+     "de": "to take a photo",
+     "ipa": "[tiˈɾaɾ ˈumɐ futugɾɐˈfiɐ]",
+     "audio": "v2610"
+    },
+    {
+     "pt": "o medo",
+     "de": "fear (ter medo = to be afraid)",
+     "ipa": "[ˈmedu]",
+     "audio": "v2611"
+    },
+    {
+     "pt": "a areia",
+     "de": "sand",
+     "ipa": "[ɐˈɾɐjɐ]",
+     "audio": "v2612"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: what happened yesterday, the simple past",
+   "html": "<i>(Sunday morning, café by the harbor, Vasco with a bica:)</i> For four weeks you’ve only talked in the present tense. From today you can tell what happened <b>yesterday</b>, with the most important tense after the present. Portuguese calls it the <i>pretérito perfeito</i>. We’ll call it the <b>simple past</b>, the tense for “it happened”. And the best part: it’s ONE form for both “I surfed” and “I have surfed”, so you never have to choose.<br><br><b>-ar</b> (surfar): <i>surf<b>ei</b> · surf<b>aste</b> · surf<b>ou</b> · surf<b>ámos</b> · surf<b>aram</b></i><br><b>-er</b> (comer): <i>com<b>i</b> · com<b>este</b> · com<b>eu</b> · com<b>emos</b> · com<b>eram</b></i><br><b>-ir</b> (dormir): <i>dorm<b>i</b> · dorm<b>iste</b> · dorm<b>iu</b> · dorm<b>imos</b> · dorm<b>iram</b></i><br><br><b>Three things to remember:</b><br>1. The <b>eu</b> form of -ar verbs ends in <b>-ei</b>: <i>apanhei, jantei, falei</i>. (With <i>chegar</i> you write <i>che<b>gu</b>ei</i>: the u keeps the g hard.)<br>2. In Portugal the <b>nós</b> form of -ar verbs gets an accent: <i>jant<b>á</b>mos</i> (yesterday), but <i>jantamos</i> without one (today). One tiny accent mark, one day of difference.<br>3. With -er and -ir verbs the nós form is the same as in the present (<i>comemos, dormimos</i>). Context tells you which: <i>Ontem comemos peixe.</i><br><br><b>One trap:</b> Portuguese also has a tense built with <i>ter</i> + participle (<i>tenho surfado</i>). It looks like the English present perfect, but it isn’t. It means “I’ve been surfing lately”, and you won’t need it in Part 1. For “I have surfed” or “I haven’t surfed yet”, use the simple past: <i>surfei</i>, <i>Ainda não surfei</i>.<br><br><b>The matching question</b> is the title of today’s lesson: <i>O que é que <b>fizeste</b>?</i> – “What did you do?” (<i>fazer</i> is irregular. That comes tomorrow, promise.) And notice: Portuguese needs no helper word like “did”. <i>Dormiste bem?</i> is already “Did you sleep well?”<br><br><b>cair</b> gets an accent so the two vowels don’t blur together: <i>ca<b>í</b>, ca<b>í</b>ste, ca<b>iu</b>, ca<b>í</b>mos, ca<b>í</b>ram</i>. And you all fell plenty yesterday. Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "The informal “you” endings <b>-aste / -este / -iste</b> collapse into one “sht” sound in Portugal: <i>falaste</i> → <b>“fuh-LAHSHT”</b>, <i>comeste</i> → <b>“koo-MESHT”</b>. The last e is gone, and the s turns into “sh”. And the he/she ending <i>-ou</i> is not “ow” as in “ouch”, but a plain <b>“o”</b>, like the o in “go”, only short and without the glide: <i>apanhou</i> → “uh-puh-NYO”. If you ask someone <i>Dormiste bem?</i> and it comes out as “door-MEESHT bayn”, you’re in."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Domingo de manhã",
+   "hint": "Work it out: fizeste = you did (fazer comes tomorrow) · contar = to count · também contam = they count too · Eu vi = I saw (ver, irregular) · fechado = closed · sozinha = alone (f).",
+   "lines": [
+    {
+     "who": "Vasco",
+     "pt": "Bom dia, malta. Então, Marie: o que é que fizeste ontem?",
+     "audio": "d2601"
+    },
+    {
+     "who": "Marie",
+     "pt": "Surfei! Caí muitas vezes, mas apanhei três ondas.",
+     "audio": "d2602"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Três? Eu contei uma.",
+     "audio": "d2603"
+    },
+    {
+     "who": "Marie",
+     "pt": "Uma grande e duas pequenas. As pequenas também contam.",
+     "audio": "d2604"
+    },
+    {
+     "who": "Ana",
+     "pt": "Eu apanhei uma. E nadei muito. Muito.",
+     "audio": "d2605"
+    },
+    {
+     "who": "João",
+     "pt": "Eu descansei.",
+     "audio": "d2606"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Dormiste na areia, João. Eu vi.",
+     "audio": "d2607"
+    },
+    {
+     "who": "João",
+     "pt": "Descansei com os olhos fechados. É diferente.",
+     "audio": "d2608"
+    },
+    {
+     "who": "Marie",
+     "pt": "E depois jantámos no porto. Comi peixe e pedi tudo sozinha.",
+     "audio": "d2609"
+    },
+    {
+     "who": "Ana",
+     "pt": "E a Marie tirou cinquenta fotografias do mar. Cinquenta.",
+     "audio": "d2610"
+    },
+    {
+     "who": "Vasco",
+     "pt": "E hoje?",
+     "audio": "d2611"
+    },
+    {
+     "who": "Marie",
+     "pt": "Hoje vou apanhar dez.",
+     "audio": "d2612"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · -ar verbs in the simple past",
+   "items": [
+    {
+     "q": "Eu ___ (surfar) ontem.",
+     "a": "surfei"
+    },
+    {
+     "q": "Tu ___ (falar) com o Vasco?",
+     "a": "falaste"
+    },
+    {
+     "q": "A Ana ___ (apanhar) uma onda.",
+     "a": "apanhou"
+    },
+    {
+     "q": "Nós ___ (jantar) no porto.",
+     "opts": [
+      "jantámos",
+      "jantamos",
+      "jantaram"
+     ],
+     "a": "jantámos – nós form of the simple past, with an accent (European Portuguese); jantamos = present"
+    },
+    {
+     "q": "Eles ___ (descansar) na praia.",
+     "a": "descansaram"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · -er and -ir verbs in the simple past",
+   "items": [
+    {
+     "q": "Eu ___ (comer) peixe.",
+     "a": "comi"
+    },
+    {
+     "q": "Tu ___ (dormir) bem?",
+     "a": "dormiste"
+    },
+    {
+     "q": "O João ___ (dormir) na areia.",
+     "a": "dormiu"
+    },
+    {
+     "q": "Nós ___ (beber) um galão.",
+     "opts": [
+      "bebemos",
+      "bebémos",
+      "bebimos"
+     ],
+     "a": "bebemos – -er verbs: the nós form has no accent in the simple past"
+    },
+    {
+     "q": "Eles ___ (partir) às seis.",
+     "a": "partiram"
+    },
+    {
+     "q": "Eu ___ (cair) catorze vezes.",
+     "a": "caí"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Today or yesterday?",
+   "items": [
+    {
+     "q": "Ontem ___ (comer, eu) sopa.",
+     "a": "comi"
+    },
+    {
+     "q": "Hoje ___ (comer, eu) peixe.",
+     "opts": [
+      "como",
+      "comi",
+      "comes"
+     ],
+     "a": "como – hoje = present, eu → como"
+    },
+    {
+     "q": "A semana passada ___ (estudar, nós) muito.",
+     "a": "estudámos"
+    },
+    {
+     "q": "Agora ___ (estar, nós) a descansar.",
+     "a": "estamos"
+    },
+    {
+     "q": "Ontem ___ (chegar, eles) a Sagres.",
+     "a": "chegaram"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue · tap)",
+   "items": [
+    {
+     "q": "A Marie apanhou três ondas grandes.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – one big one and two small ones. “As pequenas também contam.”"
+    },
+    {
+     "q": "O João dormiu na areia.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – Vasco saw it. João calls it “descansar com os olhos fechados”."
+    },
+    {
+     "q": "A Marie tirou cinco fotografias.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – fifty."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "I surfed yesterday. → ___",
+     "a": "Surfei ontem. / Ontem surfei."
+    },
+    {
+     "q": "We ate fish. → ___",
+     "a": "Comemos peixe."
+    },
+    {
+     "q": "Did you sleep well? (informal) →",
+     "opts": [
+      "Dormiste bem?",
+      "Dormiu bem?",
+      "Dormes bem?"
+     ],
+     "a": "Dormiste bem? – tu form of the simple past: -iste; dormiu = he/she (or polite “you”)"
+    },
+    {
+     "q": "They rested on the beach.",
+     "satz": "Eles descansaram na praia.",
+     "a": "Eles descansaram na praia."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: O teu dia de ontem",
+   "html": "Tell the story of your yesterday out loud, using only regular verbs. Five sentences are enough: <i>Ontem acordei às… Tomei o pequeno-almoço… Trabalhei / Estudei… Jantei… Deitei-me às…</i><br><br>Then ask someone (or the mirror): <i>Dormiste bem? Comeste? Falaste português ontem?</i><br><br>And an honest answer: <i>Ainda não surfei. Mas já falei português!</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: O caderno, domingo",
+   "audio": "s26",
+   "text": "Domingo de manhã. O hostel ainda dorme; a Marie não. Está à janela do quarto, com o caderno, e vê o mar.<br>Escreve:<br>«Ontem apanhei a minha primeira onda. Caí catorze vezes. Não conto as vezes na areia.<br>O Vasco explicou tudo devagar. A Ana apanhou uma onda e gritou muito. O João dormiu na areia e depois jantou por três.<br>Comemos peixe no porto. Pedi tudo sozinha. Percebi tudo. Quase tudo.<br>À noite o farol piscou e eu não dormi durante uma hora, porque o mar faz barulho e eu adoro esse barulho.<br>Hoje quero apanhar dez ondas. O Vasco diz que cinco chegam.»<br>Fecha o caderno. Lá em baixo, na cozinha, alguém deixou cair uma chávena.<br>— Desculpem! — grita o João. — Estou acordado! São nove e meia!<br>A Marie sorri. Alguém acordou antes das dez. Também é a primeira vez.",
+   "gloss": "Work it out: estar à janela = to be at the window · contar = to count · explicar = to explain · por três = for three · durante = during, for · o barulho = the noise (the sound of the sea) · cinco chegam = five are enough · lá em baixo = down below · deixar cair = to drop · a chávena = the cup · Desculpem! = Sorry, everyone! (said to a group) · antes das dez = before ten",
+   "questions": [
+    {
+     "q": "A Marie caiu catorze vezes na água.",
+     "a": "True – and she doesn’t count the falls on the sand."
+    },
+    {
+     "q": "O João jantou pouco.",
+     "a": "False – “jantou por três”: he ate for three."
+    },
+    {
+     "q": "A Marie dormiu logo, sem problemas.",
+     "a": "False – she didn’t sleep for an hour, because of the sound of the sea. But she loves that sound."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now tell what happened yesterday, with every regular verb (<b>surfei, comi, dormi</b>) and the accent mark Portugal uses in <i>jantámos</i>. What’s still missing are the five most important irregular verbs: <i>ser, ir, ter, estar, fazer</i>. Tomorrow, watching the sunset at <b>Cabo de São Vicente</b>: <i>Foi um dia perfeito.</i>"
+  }
+ ]
+}

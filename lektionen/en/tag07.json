@@ -1,0 +1,260 @@
+{
+ "id": "tag07",
+ "title": "Revisão – weekly test",
+ "subtitle": "Week 1 · Day 7 · Mini test · 44 points · about 30 min",
+ "sections": [
+  {
+   "type": "note",
+   "title": "How it works",
+   "html": "Solve each task yourself first (out loud or in your notebook!), then reveal the answer and count your points. No peeking: the test shows you what needs reviewing in Week 2. Write down your score for each part!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "Best training before the test: <b>shadowing</b>. Listen to one line of a dialogue and immediately repeat it under your breath, imitating the melody instead of translating. Take the dialogues from Days 1–6 and repeat every line twice."
+  },
+  {
+   "type": "exercise",
+   "title": "A · Vocabulary: how do you say it in Portuguese? (8 pts)",
+   "items": [
+    {
+     "q": "see you tomorrow → ___",
+     "a": "até amanhã"
+    },
+    {
+     "q": "so-so",
+     "opts": [
+      "mais ou menos",
+      "muito bem",
+      "muito mal"
+     ],
+     "a": "mais ou menos – so-so; muito bem = very good"
+    },
+    {
+     "q": "language → ___",
+     "a": "a língua"
+    },
+    {
+     "q": "thank you (as a woman)",
+     "opts": [
+      "obrigada",
+      "obrigado"
+     ],
+     "a": "obrigada – women say obrigada"
+    },
+    {
+     "q": "sick → ___",
+     "a": "doente"
+    },
+    {
+     "q": "tired (f)",
+     "opts": [
+      "cansada",
+      "cansado",
+      "doente"
+     ],
+     "a": "cansada – feminine -a; doente = sick"
+    },
+    {
+     "q": "answer → ___",
+     "a": "a resposta"
+    },
+    {
+     "q": "at home → ___",
+     "a": "em casa"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "B · ser, estar or ter? (10 pts)",
+   "items": [
+    {
+     "q": "Eu ___ a Marie e ___ dezoito anos.",
+     "a": "sou / tenho"
+    },
+    {
+     "q": "Tu ___ de Lisboa?",
+     "a": "és"
+    },
+    {
+     "q": "Hoje ele ___ em casa porque ___ doente.",
+     "a": "está / está"
+    },
+    {
+     "q": "Nós ___ alemãs, de Hamburgo.",
+     "a": "somos"
+    },
+    {
+     "q": "Quantos anos ___ tu?",
+     "opts": [
+      "tens",
+      "és",
+      "estás"
+     ],
+     "a": "tens – age with ter"
+    },
+    {
+     "q": "A Ana e o João ___ amigos.",
+     "a": "são"
+    },
+    {
+     "q": "Eu ___ um pouco cansada, mas ___ feliz.",
+     "a": "estou / estou"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "C · de, do, da, em, no or na? (6 pts)",
+   "items": [
+    {
+     "q": "Sou ___ Alemanha.",
+     "a": "da"
+    },
+    {
+     "q": "Ele é ___ Porto.",
+     "a": "do"
+    },
+    {
+     "q": "És ___ Lisboa?",
+     "a": "de"
+    },
+    {
+     "q": "Moro ___ Hamburgo.",
+     "a": "em"
+    },
+    {
+     "q": "Ela mora ___ Porto.",
+     "opts": [
+      "no",
+      "em",
+      "na"
+     ],
+     "a": "no – em + o Porto (Porto has an article)"
+    },
+    {
+     "q": "Trabalhas ___ Alemanha?",
+     "a": "na"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "D · Numbers as words (6 pts)",
+   "items": [
+    {
+     "q": "5 → ___",
+     "a": "cinco"
+    },
+    {
+     "q": "11 → ___",
+     "a": "onze"
+    },
+    {
+     "q": "14 →",
+     "opts": [
+      "catorze",
+      "quatorze",
+      "catorse"
+     ],
+     "a": "catorze – European Portuguese spelling; quatorze is Brazilian"
+    },
+    {
+     "q": "16 → ___",
+     "a": "dezasseis"
+    },
+    {
+     "q": "19 → ___",
+     "a": "dezanove"
+    },
+    {
+     "q": "20 → ___",
+     "a": "vinte"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "E · Reading: O Diogo (5 pts)",
+   "audio": "r07",
+   "text": "Olá! Eu sou o Diogo e tenho dezoito anos. Sou português, de Faro, mas agora estudo em Lisboa. Falo português, espanhol e um pouco de inglês. Hoje estou um pouco cansado, mas estou muito feliz: a minha amiga Clara está cá em Lisboa! A Clara é espanhola, de Madrid, e tem dezanove anos. Ela fala espanhol e português muito bem — e agora estuda alemão. Porquê? É uma pergunta para a Clara!",
+   "gloss": "Read first, then listen. True or false:",
+   "questions": [
+    {
+     "q": "O Diogo é de Lisboa.",
+     "a": "False – he’s from Faro, he’s only studying in Lisbon."
+    },
+    {
+     "q": "O Diogo fala três línguas.",
+     "a": "True – português, espanhol, inglês."
+    },
+    {
+     "q": "A Clara é portuguesa.",
+     "a": "False – she’s Spanish."
+    },
+    {
+     "q": "A Clara tem dezanove anos.",
+     "a": "True."
+    },
+    {
+     "q": "O Diogo está triste.",
+     "a": "False – tired, but very happy."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "F · Forming questions, with “é que”! · build the sentence (4 pts)",
+   "items": [
+    {
+     "q": "You want to know where Diogo is from. Ask him directly (informal):",
+     "satz": "De onde é que és?",
+     "a": "De onde é que és?"
+    },
+    {
+     "q": "…how old Clara is. Ask her directly (informal):",
+     "satz": "Quantos anos é que tens?",
+     "a": "Quantos anos é que tens?"
+    },
+    {
+     "q": "…where she lives. Ask her directly (informal):",
+     "satz": "Onde é que moras?",
+     "a": "Onde é que moras?"
+    },
+    {
+     "q": "…how he’s doing today. Ask him directly (informal):",
+     "satz": "Como é que estás?",
+     "a": "Como é que estás?"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "G · Writing: yourself (5 pts)",
+   "html": "Five sentences about yourself, no cheat sheet: name · age · where you’re from · where you live + languages · how you’re doing today. 1 point per correct sentence.<br><br>Model: <i>Sou a Marie. Tenho … anos. Sou da Alemanha, de … . Moro em … e falo alemão, inglês e um pouco de português. Hoje estou …</i>"
+  },
+  {
+   "type": "note",
+   "title": "Scoring (44 points)",
+   "html": "<b>38–44:</b> Fantástico! You’re ready for Week 2 (family, Porto trip, café).<br><b>28–37:</b> Good! Look at the parts where you lost points, especially B and C. They are the foundations.<br><b>below 28:</b> Totally fine after one week! Repeat Day 3 (ser/estar) and Day 4 (ter, numbers), then take the test again.<br><br>Your points now show up in the Course tab next to the test, and the exercises you missed will come back by themselves in your review."
+  },
+  {
+   "type": "story",
+   "title": "Bonus · Short story: Domingo em Lisboa",
+   "audio": "s07",
+   "text": "Hoje é domingo e está sol. O grupo está na praia de Carcavelos. A água está fria, mas a praia é fantástica. O João não está cá — está no Porto, em casa da irmã. Na praia, a Marie fala com uma rapariga portuguesa:<br>— Olá! És de cá?<br>— Sou, sim. Sou de Lisboa. E tu, de onde és?<br>— Sou da Alemanha. Moro em Lisboa e estudo português!<br>— Falas muito bem!<br>— Obrigada! Tenho bons amigos portugueses… e um projeto com vinte perguntas!",
+   "gloss": "A reward, no points. Work it out: o domingo = Sunday · bons amigos = good friends · está sol = it’s sunny · a água = water · fria = cold · com = with · a rapariga = the girl (Portugal!). Cliffhanger for Week 2: João will tell you about a surf teacher in the south later…",
+   "questions": [
+    {
+     "q": "Hoje está sol.",
+     "a": "True."
+    },
+    {
+     "q": "O João está na praia.",
+     "a": "False – he’s in Porto with his sister Inês."
+    }
+   ]
+  }
+ ]
+}

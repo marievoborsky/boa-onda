@@ -1,0 +1,270 @@
+{
+ "id": "tag01",
+ "title": "Olá!",
+ "subtitle": "Week 1 · Day 1 · Greetings & introducing yourself · about 25 min",
+ "sections": [
+  {
+   "type": "note",
+   "title": "1 · Pronunciation first",
+   "html": "European Portuguese “swallows” unstressed vowels. Four rules cover 80 %:<br><br><b>1.</b> An unstressed <b>-o</b> at the end = [u] → obrigad<b>o</b> sounds like “obrigadoo”<br><b>2.</b> An unstressed <b>-e</b> = [ɨ], almost silent → boa noit<b>e</b> sounds like “boa noit(uh)”<br><b>3.</b> <b>s</b> at the end of a syllable = [ʃ], like “sh” → boa<b>s</b> tarde<b>s</b>. Before a vowel it buzzes like a normal English “z” instead: o<b>s</b> amigos<br><b>4.</b> <b>ão / -em</b> = nasal, through the nose → n<b>ão</b>, b<b>em</b><br><br><b>Say out loud 3×:</b> olá · bom dia · boa tarde · boa noite · obrigado · não"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "The <b>“bayn” trick</b> for nasal sounds: say <b>bem</b> like “bayn”, but stop <i>before</i> you really say the n. Your tongue doesn’t touch anything, the air goes through your nose. Same with <i>também</i> = “tam-bayn” and <i>não</i> = “now” through the nose. And remember: at the end of a word <b>-o</b> always sounds like [u]: “obrigadoo”, “tudoo”."
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words (12)",
+   "items": [
+    {
+     "pt": "olá",
+     "de": "hello",
+     "ipa": "[ɔˈla]"
+    },
+    {
+     "pt": "bom dia",
+     "de": "good morning (until about noon)",
+     "ipa": "[bõ ˈdiɐ]"
+    },
+    {
+     "pt": "boa tarde",
+     "de": "good afternoon (noon until dusk)",
+     "ipa": "[ˈboɐ ˈtaɾdɨ]"
+    },
+    {
+     "pt": "boa noite",
+     "de": "good evening / good night",
+     "ipa": "[ˈboɐ ˈnojtɨ]"
+    },
+    {
+     "pt": "adeus",
+     "de": "bye",
+     "ipa": "[ɐˈdewʃ]"
+    },
+    {
+     "pt": "até amanhã",
+     "de": "see you tomorrow",
+     "ipa": "[ɐˈtɛ amɐˈɲɐ̃]"
+    },
+    {
+     "pt": "eu",
+     "de": "I",
+     "ipa": "[ew]"
+    },
+    {
+     "pt": "tu",
+     "de": "you (informal)",
+     "ipa": "[tu]"
+    },
+    {
+     "pt": "ele / ela",
+     "de": "he / she",
+     "ipa": "[ˈelɨ] / [ˈɛlɐ]"
+    },
+    {
+     "pt": "sim",
+     "de": "yes",
+     "ipa": "[sĩ]"
+    },
+    {
+     "pt": "não",
+     "de": "not, no",
+     "ipa": "[nɐ̃w̃]"
+    },
+    {
+     "pt": "obrigado / obrigada",
+     "de": "thank you (man: -o, woman: -a!)",
+     "ipa": "[obɾiˈɡadu] / [obɾiˈɡadɐ]"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: ser, your first verb",
+   "html": "With <b>ser</b> you say who you are and where you’re from. It means “to be”:<br><br><b>eu sou</b> [so] – Eu sou a Marie.<br><b>tu és</b> [ɛʃ] – Tu és o João?<br><b>ele/ela/você é</b> [ɛ] – Ela é de Lisboa.<br><br><b>Typically Portuguese:</b> names come with an article! <i>Eu sou <b>a</b> Ana. Tu és <b>o</b> João?</i> (Literally “I am the Ana”. That’s standard Portuguese.) And <i>eu</i> can disappear: <i>Sou a Ana.</i> is enough."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: first conversation",
+   "hint": "Read it out loud (twice!) and listen to every line. Work it out yourself: Muito prazer = Nice to meet you · do Porto = de + o Porto (the city is called “o Porto”). And: the first não means “no”, the second one means “not”.",
+   "lines": [
+    {
+     "who": "Ana",
+     "pt": "Olá, bom dia!",
+     "audio": "d0101"
+    },
+    {
+     "who": "Marie",
+     "pt": "Bom dia!",
+     "audio": "d0102"
+    },
+    {
+     "who": "Ana",
+     "pt": "Eu sou a Ana. E tu?",
+     "audio": "d0103"
+    },
+    {
+     "who": "Marie",
+     "pt": "Eu sou a Marie. Muito prazer.",
+     "audio": "d0104"
+    },
+    {
+     "who": "Ana",
+     "pt": "Muito prazer, Marie. És de Berlim?",
+     "audio": "d0105"
+    },
+    {
+     "who": "Marie",
+     "pt": "Não, não sou de Berlim. Sou de Hamburgo. E tu és de Lisboa?",
+     "audio": "d0106"
+    },
+    {
+     "who": "Ana",
+     "pt": "Não, não sou de Lisboa. Sou do Porto.",
+     "audio": "d0107"
+    },
+    {
+     "who": "Marie",
+     "pt": "Ah, obrigada — e até amanhã!",
+     "audio": "d0108"
+    },
+    {
+     "who": "Ana",
+     "pt": "Adeus, Marie!",
+     "audio": "d0109"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Which greeting fits? (tap)",
+   "intro": "Answer out loud first, then tap.",
+   "items": [
+    {
+     "q": "9:00 a.m. →",
+     "opts": [
+      "Bom dia!",
+      "Boa tarde!",
+      "Boa noite!"
+     ],
+     "a": "Bom dia! – in the morning until noon"
+    },
+    {
+     "q": "3:00 p.m. →",
+     "opts": [
+      "Boa tarde!",
+      "Bom dia!",
+      "Boa noite!"
+     ],
+     "a": "Boa tarde! – in the afternoon"
+    },
+    {
+     "q": "10:00 p.m. →",
+     "opts": [
+      "Boa noite!",
+      "Boa tarde!",
+      "Bom dia!"
+     ],
+     "a": "Boa noite! – in the evening and at night"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Fill in sou / és / é",
+   "items": [
+    {
+     "q": "Eu ___ a Marie.",
+     "a": "sou"
+    },
+    {
+     "q": "Tu ___ de Berlim?",
+     "a": "és"
+    },
+    {
+     "q": "Ela ___ a Ana.",
+     "a": "é"
+    },
+    {
+     "q": "Ele ___ do Porto.",
+     "a": "é"
+    },
+    {
+     "q": "Eu não ___ de Lisboa.",
+     "opts": [
+      "sou",
+      "é",
+      "és"
+     ],
+     "a": "sou – eu → sou"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · True or false? (about the dialogue · tap)",
+   "items": [
+    {
+     "q": "A Ana é de Lisboa.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – she’s from Porto."
+    },
+    {
+     "q": "A Marie é de Hamburgo.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – that’s what the dialogue says."
+    },
+    {
+     "q": "A Ana é do Porto.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – that’s what the dialogue says."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · Translate",
+   "items": [
+    {
+     "q": "Hello, I’m Marie.",
+     "satz": "Olá, eu sou a Marie.",
+     "a": "Olá, eu sou a Marie."
+    },
+    {
+     "q": "Are you João? (informal)",
+     "satz": "Tu és o João?",
+     "a": "Tu és o João?"
+    },
+    {
+     "q": "No, I’m not from Lisbon. → ___",
+     "a": "Não, não sou de Lisboa."
+    },
+    {
+     "q": "Thank you and see you tomorrow! (as a woman)",
+     "satz": "Obrigada e até amanhã!",
+     "a": "Obrigada e até amanhã!"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking & writing",
+   "html": "Write your first three Portuguese sentences about yourself in your notebook, and say them out loud as if you were really introducing yourself:<br><br><i>Olá! Eu sou … · Sou de … · Muito prazer!</i>"
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "All correct? → Tomorrow: Day 2 (where you’re from & nationalities). Two or more mistakes in 5b? → Say the three forms of ser out loud again tomorrow before Day 2: <b>sou, és, é</b>."
+  }
+ ]
+}

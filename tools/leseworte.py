@@ -6,7 +6,7 @@ Die App hängt diese Einträge als unterste Stufe ans Reader-Wörterbuch (ohne �
 Nomen mit Artikel (dann bildet die App Plural), Verben im Infinitiv (dann bildet die App
 die regelmäßigen Formen); unregelmäßige Formen stehen extra. Nur europäisches Portugiesisch.
 
-  python3 tools/leseworte.py
+  python3 tools/leseworte.py [--sprache en]
 """
 import json, os
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -158,7 +158,16 @@ W = {
  'pigarreiam': 'sie räuspern sich (pigarrear)', 'comecei': 'ich fing an (começar)', 'agradeço': 'ich danke (agradecer)', 'agradeças': 'du dankst (agradecer, conjuntivo)', 'releu': 'las noch einmal (reler)', 'riu': 'lachte (rir)', 'riram': 'sie lachten (rir)',
 }
 
-out = [{'pt': k, 'de': v} for k, v in W.items()]
-p = os.path.join(BASE, 'lektionen', 'leseworte.json')
+import sys
+if '--sprache' in sys.argv and sys.argv[sys.argv.index('--sprache') + 1] == 'en':
+    # Englische Fassung: nur Einträge, für die es eine englische Bedeutung gibt (Staffel-1-Anteil, siehe tools/uebersetzung-en/leseworte-en.json).
+    # Das Feld heißt weiter „de“ (die App liest es so); es enthält die englische Bedeutung.
+    en = json.load(open(os.path.join(BASE, 'tools', 'uebersetzung-en', 'leseworte-en.json'), encoding='utf-8'))
+    out = [{'pt': k, 'de': en[k]} for k in W if k in en]
+    p = os.path.join(BASE, 'lektionen', 'en', 'leseworte.json')
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+else:
+    out = [{'pt': k, 'de': v} for k, v in W.items()]
+    p = os.path.join(BASE, 'lektionen', 'leseworte.json')
 json.dump(out, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(out), 'Einträge →', os.path.relpath(p, BASE))
