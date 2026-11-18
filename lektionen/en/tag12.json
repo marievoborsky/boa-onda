@@ -1,0 +1,352 @@
+{
+ "id": "tag12",
+ "title": "Quanto custa?",
+ "subtitle": "Week 2 · Day 12 · Numbers 20–100 & prices · about 25 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 11)",
+   "items": [
+    {
+     "q": "Order an espresso (use the European Portuguese word!):",
+     "opts": [
+      "Queria uma bica, se faz favor.",
+      "Queria um cafezinho, por favor."
+     ],
+     "a": "Queria uma bica, se faz favor. – bica is the Lisbon word; cafezinho is Brazilian"
+    },
+    {
+     "q": "The bill, please: ___",
+     "a": "A conta, se faz favor!"
+    },
+    {
+     "q": "“Coming right up!”: ___",
+     "a": "É para já!"
+    },
+    {
+     "q": "20 = ___ (from Day 4!)",
+     "a": "vinte"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Números e preços (12)",
+   "items": [
+    {
+     "pt": "trinta",
+     "de": "thirty",
+     "ipa": "[ˈtɾĩtɐ]",
+     "audio": "v1201"
+    },
+    {
+     "pt": "quarenta",
+     "de": "forty",
+     "ipa": "[kwɐˈɾẽtɐ]",
+     "audio": "v1202"
+    },
+    {
+     "pt": "cinquenta",
+     "de": "fifty",
+     "ipa": "[sĩˈkwẽtɐ]",
+     "audio": "v1203"
+    },
+    {
+     "pt": "sessenta",
+     "de": "sixty",
+     "ipa": "[sɨˈsẽtɐ]",
+     "audio": "v1204"
+    },
+    {
+     "pt": "setenta",
+     "de": "seventy",
+     "ipa": "[sɨˈtẽtɐ]",
+     "audio": "v1205"
+    },
+    {
+     "pt": "oitenta",
+     "de": "eighty",
+     "ipa": "[ojˈtẽtɐ]",
+     "audio": "v1206"
+    },
+    {
+     "pt": "noventa",
+     "de": "ninety",
+     "ipa": "[nuˈvẽtɐ]",
+     "audio": "v1207"
+    },
+    {
+     "pt": "cem",
+     "de": "one hundred",
+     "ipa": "[sɐ̃j̃]",
+     "audio": "v1208"
+    },
+    {
+     "pt": "o cêntimo",
+     "de": "cent",
+     "ipa": "[ˈsẽtimu]",
+     "audio": "v1209"
+    },
+    {
+     "pt": "custar",
+     "de": "to cost (-ar verb)",
+     "ipa": "[kuʃˈtaɾ]",
+     "audio": "v1210"
+    },
+    {
+     "pt": "caro / cara",
+     "de": "expensive",
+     "ipa": "[ˈkaɾu] / [ˈkaɾɐ]",
+     "audio": "v1211"
+    },
+    {
+     "pt": "barato / barata",
+     "de": "cheap, inexpensive",
+     "ipa": "[bɐˈɾatu] / [bɐˈɾatɐ]",
+     "audio": "v1212"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: the numbers toolkit 20–100",
+   "html": "<i>(Voice message from Sagres:)</i> Olá! You know the tens now. The rest is pure Lego with <b>e</b> (“and”):<br><br><b>tens + e + ones:</b> vinte <b>e</b> um (21) · trinta <b>e</b> cinco (35) · noventa <b>e</b> nove (99)<br><b>cem</b> = exactly 100 · from 101 on: <b>cento e</b> um, cento e catorze…<br><br><b>Prices:</b> <i>Quanto custa?</i> (one thing) · <i>Quanto custa<b>m</b>?</i> (several things, like as laranjas!). Answer: <i>São três euros e cinquenta.</i><br><br>And here’s the sister of do/da: <b>em + o = no, em + a = na</b>: <i>no mercado, na praia, no verão</i>. You already know it from <i>no Porto</i>, so now it’s official. Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "You’ll understand prices faster once you know what gets dropped: <b>“Um euro e cinquenta”</b> actually means “…cinquenta <i>cêntimos</i>”, but everybody leaves the word cêntimos out. And when you pay, you’ll often hear just <b>“São três e vinte”</b>: euros AND cêntimos both dropped. Another classic: <b>dois/duas</b> also applies to prices and quantities: <i>dois euros</i>, but <i>duas laranjas</i>. Get that right and you sound like you live here."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: No mercado",
+   "hint": "Work it out yourself: Desculpe = excuse me (polite, to strangers) · comprar = to buy · tudo = everything · a viagem = the trip (from Day 8!) · a laranja = the orange · o quilo = the kilo · a vendedora = the saleswoman (at the stall) · o protetor solar = the sunscreen · o autocarro = the bus (Portugal! Brazil: ônibus) · ida e volta = round trip (UK: return) · o verão = the summer. The Mercado da Ribeira in Lisbon really exists, and it’s wonderful.",
+   "lines": [
+    {
+     "who": "Ana",
+     "pt": "Mercado da Ribeira! Aqui compramos tudo para a viagem.",
+     "audio": "d1201"
+    },
+    {
+     "who": "Marie",
+     "pt": "Quanto custa a fruta? … Desculpe, quanto custam as laranjas?",
+     "audio": "d1202"
+    },
+    {
+     "who": "Vendedora",
+     "pt": "Um euro e cinquenta o quilo. São muito boas!",
+     "audio": "d1203"
+    },
+    {
+     "who": "Marie",
+     "pt": "Então queria dois quilos, se faz favor.",
+     "audio": "d1204"
+    },
+    {
+     "who": "Vendedora",
+     "pt": "Três euros, se faz favor.",
+     "audio": "d1205"
+    },
+    {
+     "who": "João",
+     "pt": "E o protetor solar? Quanto custa?",
+     "audio": "d1206"
+    },
+    {
+     "who": "Ana",
+     "pt": "Doze euros e noventa. É caro!",
+     "audio": "d1207"
+    },
+    {
+     "who": "João",
+     "pt": "No verão o sol é grátis… o protetor não.",
+     "audio": "d1208"
+    },
+    {
+     "who": "Marie",
+     "pt": "E o autocarro para Sagres? Quanto custa?",
+     "audio": "d1209"
+    },
+    {
+     "who": "Ana",
+     "pt": "Vinte e dois euros. Ida e volta: quarenta e quatro.",
+     "audio": "d1210"
+    },
+    {
+     "who": "João",
+     "pt": "Barato! Sagres, aqui vamos nós!",
+     "audio": "d1211"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Write the number as a word",
+   "items": [
+    {
+     "q": "31 = ___",
+     "a": "trinta e um"
+    },
+    {
+     "q": "44 = ___",
+     "a": "quarenta e quatro"
+    },
+    {
+     "q": "67 = ___",
+     "a": "sessenta e sete"
+    },
+    {
+     "q": "89 = ___",
+     "a": "oitenta e nove"
+    },
+    {
+     "q": "100 = ___",
+     "opts": [
+      "cem",
+      "cento",
+      "cien"
+     ],
+     "a": "cem – 100 on its own is cem; cento only in 101–199"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · custa or custam?",
+   "items": [
+    {
+     "q": "Quanto ___ o galão?",
+     "a": "custa"
+    },
+    {
+     "q": "Quanto ___ as laranjas?",
+     "opts": [
+      "custam",
+      "custa"
+     ],
+     "a": "custam – plural: as laranjas"
+    },
+    {
+     "q": "Quanto ___ os pastéis de nata?",
+     "a": "custam"
+    },
+    {
+     "q": "Quanto ___ a aula de surf?",
+     "a": "custa"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · no or na? (em + o/a)",
+   "items": [
+    {
+     "q": "___ mercado (o mercado)",
+     "a": "no"
+    },
+    {
+     "q": "___ praia (a praia)",
+     "a": "na"
+    },
+    {
+     "q": "___ café (o café)",
+     "a": "no"
+    },
+    {
+     "q": "___ estação (a estação)",
+     "opts": [
+      "na",
+      "no",
+      "em"
+     ],
+     "a": "na – em + a"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue · tap)",
+   "items": [
+    {
+     "q": "As laranjas custam um euro e cinquenta o quilo.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – that’s what the dialogue says."
+    },
+    {
+     "q": "O protetor solar é barato.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – doze euros e noventa, é caro!"
+    },
+    {
+     "q": "O autocarro para Sagres custa quarenta euros ida e volta.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – quarenta e quatro (2 × 22)."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "How much does it cost? → ___",
+     "a": "Quanto custa?"
+    },
+    {
+     "q": "That comes to five euros fifty.",
+     "satz": "São cinco euros e cinquenta.",
+     "a": "São cinco euros e cinquenta."
+    },
+    {
+     "q": "That’s expensive! → ___",
+     "a": "É caro!"
+    },
+    {
+     "q": "Two kilos of oranges, please.",
+     "satz": "Dois quilos de laranjas, se faz favor.",
+     "a": "Dois quilos de laranjas, se faz favor."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: mental math in Portuguese",
+   "html": "Say out loud in Portuguese: your age + 20 · your house number · the price of your last purchase · and count in tens from 20 to 100 (<i>vinte, trinta, quarenta…</i>).<br><br>Pro challenge: next time you go shopping, say every price to yourself in Portuguese."
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A conta de Sagres",
+   "audio": "s12",
+   "text": "À noite, em casa da Marie. Na mesa: papel, uma calculadora e três cafés.<br>— Então — diz a Ana. — O autocarro: quarenta e quatro euros por pessoa. O hostel em Sagres: vinte e cinco euros por noite. Duas noites: cinquenta.<br>— A primeira aula é grátis — diz o João. — E a segunda custa vinte euros, com prancha e fato.<br>A Marie conta: — Quarenta e quatro… mais cinquenta… mais vinte… São cento e catorze euros.<br>— Mais os pastéis de nata — diz o João. — Importante.<br>O telemóvel da Ana toca. É o Tomás, do Porto: — Ana! A mãe diz que sim! Posso ir a Sagres com vocês? POSSO IR? Por favor, por favor, POR FAVOR!<br>A Ana olha para a Marie. A Marie olha para o João. O João faz um sorriso:<br>— O fã número um do Vasco? Claro que sim.",
+   "gloss": "Work it out: a calculadora = the calculator · o fato (de surf) = the wetsuit (Portugal!) · por pessoa / por noite = per person / per night · o hostel = the hostel · contar = to count, to calculate · tocar = to ring (phone) · o fã = the fan · Claro que sim! = Of course!",
+   "questions": [
+    {
+     "q": "O hostel custa vinte e cinco euros por noite.",
+     "a": "True – duas noites: cinquenta."
+    },
+    {
+     "q": "A segunda aula de surf é grátis.",
+     "a": "False – the first one! The second costs twenty euros."
+    },
+    {
+     "q": "O Tomás pode ir a Sagres.",
+     "a": "True – “O fã número um do Vasco? Claro que sim.”"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "Can you do 44, 67 and 99 without hesitating? And do you know when to use <i>custam</i>? Then you’re market-ready. Tomorrow: <b>days of the week & telling the time</b>, because Sagres needs a date in the calendar. And Vasco… has a condition."
+  }
+ ]
+}

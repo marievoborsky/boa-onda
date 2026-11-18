@@ -1,0 +1,356 @@
+{
+ "id": "tag23",
+ "title": "Onde é a estação?",
+ "subtitle": "Week 4 · Day 23 · Asking for directions · Polite command form · about 25 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 22)",
+   "items": [
+    {
+     "q": "What is this? → O que é ___?",
+     "a": "isto"
+    },
+    {
+     "q": "That bottle over there: ___ garrafa",
+     "a": "aquela"
+    },
+    {
+     "q": "We need water.",
+     "satz": "Precisamos de água.",
+     "a": "Precisamos de água."
+    },
+    {
+     "q": "The store is nearby: A loja fica ___ da praia.",
+     "a": "perto"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: O caminho (12)",
+   "items": [
+    {
+     "pt": "Desculpe, …",
+     "de": "Excuse me, … (formal)",
+     "ipa": "[dɨʃˈkuɫpɨ]",
+     "audio": "v2301"
+    },
+    {
+     "pt": "a estação de autocarros",
+     "de": "the bus station",
+     "ipa": "[ɨʃtɐˈsɐ̃w̃ dɨ awtɔˈkaʁuʃ]",
+     "audio": "v2302"
+    },
+    {
+     "pt": "a rua",
+     "de": "the street",
+     "ipa": "[ˈʁuɐ]",
+     "audio": "v2303"
+    },
+    {
+     "pt": "à esquerda",
+     "de": "left, to the left",
+     "ipa": "[a ɨʃˈkeɾdɐ]",
+     "audio": "v2304"
+    },
+    {
+     "pt": "à direita",
+     "de": "right, to the right",
+     "ipa": "[a diˈɾɐjtɐ]",
+     "audio": "v2305"
+    },
+    {
+     "pt": "em frente",
+     "de": "straight ahead",
+     "ipa": "[ɐ̃j̃ ˈfɾẽtɨ]",
+     "audio": "v2306"
+    },
+    {
+     "pt": "virar",
+     "de": "to turn",
+     "ipa": "[viˈɾaɾ]",
+     "audio": "v2307"
+    },
+    {
+     "pt": "seguir",
+     "de": "to keep going, to follow",
+     "ipa": "[sɨˈgiɾ]",
+     "audio": "v2308"
+    },
+    {
+     "pt": "atravessar",
+     "de": "to cross",
+     "ipa": "[ɐtɾɐvɨˈsaɾ]",
+     "audio": "v2309"
+    },
+    {
+     "pt": "a praça",
+     "de": "the square",
+     "ipa": "[ˈpɾasɐ]",
+     "audio": "v2310"
+    },
+    {
+     "pt": "a paragem",
+     "de": "the (bus) stop",
+     "ipa": "[pɐˈɾaʒɐ̃j̃]",
+     "audio": "v2311"
+    },
+    {
+     "pt": "a pé",
+     "de": "on foot",
+     "ipa": "[ɐ ˈpɛ]",
+     "audio": "v2312"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: the polite command form",
+   "html": "<i>(Voice message, 8:35 a.m.:)</i> You’ve already seen the command form (the imperative) a few times: <i>Diz-me! · Lê! · Reservem! · Tragam!</i> Today you’ll learn to build it <b>yourself</b>, starting with the polite form, the one every Portuguese person will use with you on the street. That’s the formal “you”, for strangers, older people, anyone you’d call “sir” or “madam”. No pronoun needed: the verb does the job.<br><br><b>The recipe (formal):</b> Take the verb and swap the ending:<br>• <b>-ar</b> verbs → <b>-e</b>: <i>virar → <b>Vire</b> à esquerda. · atravessar → <b>Atravesse</b> a praça. · falar → <b>Fale</b> devagar.</i><br>• <b>-er / -ir</b> verbs → <b>-a</b>: <i>seguir → <b>Siga</b> em frente. · beber → <b>Beba</b> água.</i> (For -ir verbs like <i>seguir</i>, start from the eu form: <i>sigo → Siga</i>.)<br>• Several people (you all): <b>-em / -am</b>: <i><b>Virem</b> à direita. · <b>Sigam</b> em frente.</i><br><br><b>Memory trick:</b> The endings are “swapped”: -ar verbs get an <b>e</b>, all the others get an <b>a</b>.<br><br><b>And with friends (informal)?</b> Then the command is simply the <b>ele/ela form</b> of the present: <i>Vira! · Segue! · Fala! · Olha!</i> That’s why Ana keeps saying <i>Olha, …</i><br><br><b>Desculpe</b> is itself one of these forms (from <i>desculpar</i>, to excuse): <i>Desculp<b>e</b></i> to strangers, <i>Desculp<b>a</b></i> to friends. Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "Three things that will really happen to you on the street. First, people say <b>“Não é longe”</b> (“it’s not far”), even when it’s twenty minutes. Second, Portuguese people give directions with <i>sempre em frente</i> (“straight ahead, all the way”) and a hand gesture that explains everything. Third: <i>esquerda</i> sounds like <b>“shKAYR-duh”</b>. The e at the start is almost gone, and the s turns into “sh”. Practice it three times, and even the bus driver will understand you."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Desculpe, onde é…?",
+   "hint": "Work it out yourself: até à = up to, as far as · a ponte = the bridge · depois da ponte = after the bridge · ter razão = to be right · Corram! = Run! (correr, command form for “you all”) · o senhor = the gentleman (“sir”).",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "Desculpe, onde é a estação de autocarros?",
+     "audio": "d2301"
+    },
+    {
+     "who": "Senhor",
+     "pt": "A estação? Não é longe. Siga em frente até à praça.",
+     "audio": "d2302"
+    },
+    {
+     "who": "Marie",
+     "pt": "Até à praça… sim.",
+     "audio": "d2303"
+    },
+    {
+     "who": "Senhor",
+     "pt": "Na praça, vire à esquerda. Depois atravesse a ponte.",
+     "audio": "d2304"
+    },
+    {
+     "who": "Marie",
+     "pt": "A ponte? Há uma ponte?",
+     "audio": "d2305"
+    },
+    {
+     "who": "Senhor",
+     "pt": "Há. Depois da ponte, a estação fica à direita. Cinco minutos a pé.",
+     "audio": "d2306"
+    },
+    {
+     "who": "Marie",
+     "pt": "Muito obrigada!",
+     "audio": "d2307"
+    },
+    {
+     "who": "Senhor",
+     "pt": "De nada. Vão para Sagres?",
+     "audio": "d2308"
+    },
+    {
+     "who": "João",
+     "pt": "Vamos. O autocarro é às nove e um quarto.",
+     "audio": "d2309"
+    },
+    {
+     "who": "Senhor",
+     "pt": "Então não sigam em frente. Corram!",
+     "audio": "d2310"
+    },
+    {
+     "who": "Ana",
+     "pt": "Ele tem razão. São nove e cinco!",
+     "audio": "d2311"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Building the command form (formal)",
+   "items": [
+    {
+     "q": "to turn → ___ à esquerda.",
+     "a": "Vire"
+    },
+    {
+     "q": "to keep going → ___ em frente.",
+     "a": "Siga"
+    },
+    {
+     "q": "to cross → ___ a praça.",
+     "a": "Atravesse"
+    },
+    {
+     "q": "to excuse → ___!",
+     "a": "Desculpe"
+    },
+    {
+     "q": "to speak (slowly, please) → ___ devagar, se faz favor.",
+     "opts": [
+      "Fale",
+      "Fala",
+      "Falar"
+     ],
+     "a": "Fale – formal: -ar → -e"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Formal → informal",
+   "items": [
+    {
+     "q": "Vire à direita. → (informal) ___ à direita.",
+     "a": "Vira"
+    },
+    {
+     "q": "Siga em frente. → (informal) ___ em frente.",
+     "a": "Segue"
+    },
+    {
+     "q": "Desculpe. → (informal) ___.",
+     "opts": [
+      "Desculpa",
+      "Desculpe",
+      "Desculpas"
+     ],
+     "a": "Desculpa – informal: -ar → -a"
+    },
+    {
+     "q": "Fale devagar. → (informal) ___ devagar.",
+     "a": "Fala"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Where is it?",
+   "items": [
+    {
+     "q": "The store is on the left: A loja fica ___.",
+     "a": "à esquerda"
+    },
+    {
+     "q": "The café is straight ahead: O café é ___.",
+     "a": "em frente"
+    },
+    {
+     "q": "The beach is close: A praia é ___.",
+     "opts": [
+      "perto",
+      "longe",
+      "em frente"
+     ],
+     "a": "perto – close; longe = far"
+    },
+    {
+     "q": "The station is far away: A estação é ___.",
+     "a": "longe"
+    },
+    {
+     "q": "Five minutes on foot: cinco minutos ___",
+     "a": "a pé"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue · tap)",
+   "items": [
+    {
+     "q": "A estação de autocarros é longe.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – “Não é longe”, five minutes on foot."
+    },
+    {
+     "q": "Na praça, a Marie vira à direita.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – left (“vire à esquerda”). Only after the bridge is the bus station on the right."
+    },
+    {
+     "q": "O autocarro para Sagres é às nove e um quarto.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – and it’s already 9:05. Corram!"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate (build the sentence)",
+   "items": [
+    {
+     "q": "Excuse me, where is the beach? (formal)",
+     "satz": "Desculpe, onde é a praia?",
+     "a": "Desculpe, onde é a praia?"
+    },
+    {
+     "q": "Go straight ahead. (formal)",
+     "satz": "Siga em frente.",
+     "a": "Siga em frente."
+    },
+    {
+     "q": "Turn right. (formal)",
+     "satz": "Vire à direita.",
+     "a": "Vire à direita."
+    },
+    {
+     "q": "It’s not far.",
+     "satz": "Não é longe.",
+     "a": "Não é longe."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: O caminho para casa",
+   "html": "Give someone directions from your front door to the nearest supermarket, out loud, with your hand in the air: <i>Siga em frente… vire à esquerda… atravesse a rua… fica à direita.</i><br><br>Then the question you can now ask anywhere, three times, with an ear for that “shKAYR-duh” sound: <i>Desculpe, onde é a estação? Onde é a praia? Onde é a casa de banho?</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: Cinco minutos a pé",
+   "audio": "s23",
+   "text": "Nove e seis. Três sacos, três pessoas, uma ponte.<br>— Corram! — grita a Ana.<br>A Marie corre. A Ana corre. O João corre dez metros, para, e diz:<br>— Eu não corro com pão.<br>— Então dá-me o pão!<br>A Ana leva o pão. O João corre. Atravessam a praça, viram à esquerda, atravessam a ponte. As laranjas saltam dentro do saco como bolas.<br>Nove e treze. A estação. Um autocarro azul com a porta aberta e um motorista com cara de quem tem tempo.<br>— Sagres? — pergunta a Marie, sem ar.<br>— Sagres. Mas calma, menina. Este autocarro sai às nove e meia. O das nove e um quarto é o de Lagos para Lagos.<br>Silêncio.<br>— Isso existe? — pergunta o João.<br>— Não. Estou a brincar. Entrem.<br>A Ana senta-se, fecha os olhos e diz para ninguém:<br>— Odeio o sentido de humor deste país.<br>Mas está a sorrir. Todos estão. Daqui a quinze minutos, o autocarro parte para o fim do mundo.",
+   "gloss": "Work it out: daqui a quinze minutos = in fifteen minutes · gritar = to shout · parar = to stop · dá-me = give me (informal) · saltar = to jump, to bounce · a bola = the ball · o motorista = the driver (tomorrow’s vocabulary) · existir = to exist · azul = blue · aberto, aberta = open · com cara de quem tem tempo = with the face of someone who has time · sem ar = out of breath · a menina = the girl, “young lady” · sair = to leave, to go out · Estou a brincar = I’m only joking · Entrem! = Get on! (you all) · odiar = to hate · o sentido de humor = the sense of humor · o país = the country · sorrir = to smile · o fim do mundo = the end of the world (that’s what people call Sagres)",
+   "questions": [
+    {
+     "q": "O João corre até à estação com o pão.",
+     "a": "False – after ten meters he stops (“Eu não corro com pão”). Ana takes the bread from him."
+    },
+    {
+     "q": "O autocarro para Sagres sai às nove e um quarto.",
+     "a": "False – at 9:30. The driver was only teasing them (“Estou a brincar”)."
+    },
+    {
+     "q": "No fim, todos estão a sorrir.",
+     "a": "True – even Ana, although she claims to hate this country’s sense of humor."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now ask for directions, understand a route description and build the <b>polite command form</b> yourself (<i>Vire! Siga! Desculpe!</i>). The bus leaves at 9:30. Tomorrow: <b>De autocarro para Sagres</b>: getting around, <i>poder</i> and <i>querer</i>… and at ten o’clock someone is waiting on the beach."
+  }
+ ]
+}

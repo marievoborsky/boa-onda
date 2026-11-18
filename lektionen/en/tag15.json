@@ -1,0 +1,351 @@
+{
+ "id": "tag15",
+ "title": "O meu dia",
+ "subtitle": "Week 3 · Day 15 · Daily routine · the full -ar pattern · about 25 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Week 2)",
+   "items": [
+    {
+     "q": "What time is it?",
+     "satz": "Que horas são?",
+     "a": "Que horas são?"
+    },
+    {
+     "q": "7:30 → ___",
+     "a": "São sete e meia."
+    },
+    {
+     "q": "On Monday: ___ segunda-feira",
+     "a": "na"
+    },
+    {
+     "q": "I like bread: Gosto ___ pão.",
+     "a": "do"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: O dia a dia (12)",
+   "items": [
+    {
+     "pt": "acordar",
+     "de": "to wake up",
+     "ipa": "[ɐkuɾˈdaɾ]",
+     "audio": "v1501"
+    },
+    {
+     "pt": "tomar",
+     "de": "to take, to have (breakfast, a shower, coffee)",
+     "ipa": "[tuˈmaɾ]",
+     "audio": "v1502"
+    },
+    {
+     "pt": "começar",
+     "de": "to start, to begin",
+     "ipa": "[kumɨˈsaɾ]",
+     "audio": "v1503"
+    },
+    {
+     "pt": "chegar",
+     "de": "to arrive",
+     "ipa": "[ʃɨˈɡaɾ]",
+     "audio": "v1504"
+    },
+    {
+     "pt": "almoçar",
+     "de": "to have lunch",
+     "ipa": "[aɫmuˈsaɾ]",
+     "audio": "v1505"
+    },
+    {
+     "pt": "jantar",
+     "de": "to have dinner (also a noun: dinner)",
+     "ipa": "[ʒɐ̃ˈtaɾ]",
+     "audio": "v1506"
+    },
+    {
+     "pt": "descansar",
+     "de": "to rest",
+     "ipa": "[dɨʃkɐ̃ˈsaɾ]",
+     "audio": "v1507"
+    },
+    {
+     "pt": "de manhã",
+     "de": "in the morning",
+     "ipa": "[dɨ mɐˈɲɐ̃]",
+     "audio": "v1508"
+    },
+    {
+     "pt": "à tarde",
+     "de": "in the afternoon",
+     "ipa": "[a ˈtaɾdɨ]",
+     "audio": "v1509"
+    },
+    {
+     "pt": "à noite",
+     "de": "in the evening, at night",
+     "ipa": "[a ˈnojtɨ]",
+     "audio": "v1510"
+    },
+    {
+     "pt": "cedo",
+     "de": "early",
+     "ipa": "[ˈsedu]",
+     "audio": "v1511"
+    },
+    {
+     "pt": "tarde",
+     "de": "late",
+     "ipa": "[ˈtaɾdɨ]",
+     "audio": "v1512"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: the full -ar pattern",
+   "html": "<i>(Voice message from Sagres:)</i> Olá! You know <i>falo, falas, fala</i> from Day 6. Today you get the last two forms, and then you can handle <b>every</b> -ar verb. That’s hundreds of verbs.<br><br><b>falar (to speak):</b><br>eu fal<b>o</b> · tu fal<b>as</b> · ele/ela fal<b>a</b><br>nós fal<b>amos</b> · eles/elas/vocês fal<b>am</b><br><br>Drop the <i>-ar</i>, add the ending, done: <i>acordo, acordas, acorda, acordamos, acordam</i>. Same for: trabalhar, estudar, morar, gostar, começar, almoçar, jantar, descansar, custar, comprar…<br><br>And you simply tack the times of day onto the end: <i>Estudo <b>de manhã</b>. Trabalho <b>à tarde</b>. Descanso <b>à noite</b>.</i> Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "Here’s a trick that makes you sound more natural right away: <b>drop the pronoun</b>. English needs “I” every single time, Portuguese doesn’t: the verb ending already tells everyone who you mean. So not <i>Eu acordo às sete</i>, but simply <b>Acordo às sete.</b> Portuguese people use <i>eu</i> and <i>tu</i> mostly for emphasis (“I get up early, you don’t”). Start every sentence with <i>eu</i> and you sound like a textbook. Leave it out and you sound like you live here."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: De volta a Lisboa",
+   "hint": "Work it out: outra vez = again, once more · de volta = back · a aula = the class (you know it from “aula de surf”) · tomar um duche = to take a shower · normalmente = normally · juntas = together (feminine) · há = there is, there are (it comes up properly on Day 19) · ao lado de = next to · dormes = you sleep (informal; dormir is an -ir verb, which is tomorrow’s topic!) · fechados = closed.",
+   "lines": [
+    {
+     "who": "Ana",
+     "pt": "De volta a Lisboa! Amanhã começamos as aulas outra vez.",
+     "audio": "d1501"
+    },
+    {
+     "who": "Marie",
+     "pt": "A que horas começam?",
+     "audio": "d1502"
+    },
+    {
+     "who": "Ana",
+     "pt": "Às nove. Normalmente acordo às sete e tomo o pequeno-almoço em casa.",
+     "audio": "d1503"
+    },
+    {
+     "who": "Marie",
+     "pt": "Eu acordo às sete e meia. Tomo um duche e chego cedo.",
+     "audio": "d1504"
+    },
+    {
+     "who": "Ana",
+     "pt": "E almoçamos juntas? Há um café bom ao lado da escola.",
+     "audio": "d1505"
+    },
+    {
+     "who": "Marie",
+     "pt": "Boa ideia! E o João? A que horas acorda?",
+     "audio": "d1506"
+    },
+    {
+     "who": "João",
+     "pt": "Tarde. Muito tarde. Estudo à noite e descanso de manhã.",
+     "audio": "d1507"
+    },
+    {
+     "who": "Ana",
+     "pt": "Tu não descansas de manhã. Tu dormes de manhã!",
+     "audio": "d1508"
+    },
+    {
+     "who": "João",
+     "pt": "Descanso com os olhos fechados. É diferente.",
+     "audio": "d1509"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Fill in the -ar verbs",
+   "items": [
+    {
+     "q": "Eu ___ às sete. (acordar)",
+     "a": "acordo"
+    },
+    {
+     "q": "Tu ___ às nove? (começar)",
+     "a": "começas"
+    },
+    {
+     "q": "A Ana ___ em casa. (almoçar)",
+     "a": "almoça"
+    },
+    {
+     "q": "Nós ___ juntas. (estudar)",
+     "opts": [
+      "estudamos",
+      "estudam",
+      "estudas"
+     ],
+     "a": "estudamos – nós → -amos"
+    },
+    {
+     "q": "Os pais ___ muito. (trabalhar)",
+     "a": "trabalham"
+    },
+    {
+     "q": "Vocês ___ tarde. (jantar)",
+     "a": "jantam"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · de manhã, à tarde or à noite?",
+   "items": [
+    {
+     "q": "Tomo o pequeno-almoço ___ (7:30)",
+     "a": "de manhã"
+    },
+    {
+     "q": "Estudo na biblioteca ___ (15:00)",
+     "opts": [
+      "à tarde",
+      "de manhã",
+      "à noite"
+     ],
+     "a": "à tarde – 15:00 (3 p.m.) is the afternoon"
+    },
+    {
+     "q": "Janto ___ (20:00)",
+     "a": "à noite"
+    },
+    {
+     "q": "Acordo cedo ___ (6:00)",
+     "a": "de manhã"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Your turn to ask (with é que!)",
+   "items": [
+    {
+     "q": "You want to know when Ana wakes up:",
+     "opts": [
+      "A que horas é que acordas?",
+      "Que horas é que acordas?",
+      "A que horas acordas é que?"
+     ],
+     "a": "A que horas é que acordas? – a que horas = at what time, é que goes right after the question word"
+    },
+    {
+     "q": "…where she has lunch (ask her directly, informal):",
+     "satz": "Onde é que almoças?",
+     "a": "Onde é que almoças?"
+    },
+    {
+     "q": "…when classes start: ___",
+     "a": "A que horas é que começam as aulas?"
+    },
+    {
+     "q": "…what João studies at night:",
+     "opts": [
+      "O que é que o João estuda à noite?",
+      "Quem é que o João estuda à noite?",
+      "Onde é que o João estuda à noite?"
+     ],
+     "a": "O que é que o João estuda à noite? – what = o que"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue · tap)",
+   "items": [
+    {
+     "q": "As aulas começam às nove.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – that’s what the dialogue says."
+    },
+    {
+     "q": "A Marie acorda às sete.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – às sete e meia. A Ana acorda às sete."
+    },
+    {
+     "q": "O João acorda cedo.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – tarde, muito tarde!"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "I get up at seven.",
+     "satz": "Acordo às sete.",
+     "a": "Acordo às sete."
+    },
+    {
+     "q": "We have lunch together. → ___",
+     "a": "Almoçamos juntos. / Almoçamos juntas."
+    },
+    {
+     "q": "The classes start at nine.",
+     "satz": "As aulas começam às nove.",
+     "a": "As aulas começam às nove."
+    },
+    {
+     "q": "In the evening I rest.",
+     "satz": "À noite descanso.",
+     "a": "À noite descanso."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: O teu dia",
+   "html": "Tell your own day out loud: five sentences, each with an -ar verb and a time:<br><br><i>Acordo às… Tomo o pequeno-almoço… Começo a trabalhar às… Almoço… À noite janto e descanso.</i><br><br>Then once more in the <b>nós</b> form, as if there were two of you: <i>Acordamos, tomamos, começamos…</i> Remember Ana’s tip: drop the <i>eu</i>!"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A rotina e o mar",
+   "audio": "s15",
+   "text": "Segunda-feira, seis e meia da manhã. Lisboa acorda devagar.<br>A Marie acorda cedo — mas não por causa das aulas. Primeiro pega no telemóvel e olha para a previsão do tempo em Sagres.<br>Ondas: dois metros. Vento: forte.<br>— Ainda não — diz baixinho.<br>Depois: duche, pequeno-almoço, autocarro, aulas às nove. Ao meio-dia almoça com a Ana. À tarde estudam juntas na biblioteca. À noite janta em casa e escreve as palavras novas no caderno.<br>Na terça: ondas de dois metros. Na quarta: dois metros e meio.<br>Na quinta, à noite, o João pergunta:<br>— Marie, olhas para a previsão quantas vezes por dia?<br>A Marie pensa.<br>— Uma. Ou duas… — e depois, honesta: — Ou seis.<br>— Boa onda — diz o João, com um sorriso. — Já és portuguesa: falas do tempo o dia todo.",
+   "gloss": "Work it out: ainda = still, yet · ainda não = not yet · devagar = slowly · por causa de = because of · pegar em = to pick up · baixinho = quietly · a biblioteca = the library · quantas vezes = how often · pensar = to think · honesta = honest · o dia todo = all day long",
+   "questions": [
+    {
+     "q": "A Marie acorda cedo por causa das aulas.",
+     "a": "False – because of the wave forecast!"
+    },
+    {
+     "q": "Na quarta as ondas têm dois metros e meio.",
+     "a": "True."
+    },
+    {
+     "q": "A Marie olha para a previsão seis vezes por dia.",
+     "a": "True – she admits it at the end."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "Can you do any -ar verb in all five forms? Try <i>descansar</i> from memory. If yes: you’ve just mastered the biggest verb group in Portuguese. Tomorrow you get the other two, <b>-er and -ir</b>, plus the reflexive verbs, the ones that point back at yourself: <i>levantar-<b>se</b></i>."
+  }
+ ]
+}

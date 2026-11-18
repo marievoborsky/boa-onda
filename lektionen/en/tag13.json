@@ -1,0 +1,360 @@
+{
+ "id": "tag13",
+ "title": "Os dias e as horas",
+ "subtitle": "Week 2 · Day 13 · Days of the week & telling the time · about 25 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 12)",
+   "items": [
+    {
+     "q": "67 = ___",
+     "a": "sessenta e sete"
+    },
+    {
+     "q": "Quanto ___ os pastéis de nata?",
+     "a": "custam"
+    },
+    {
+     "q": "em + o = ___ (… mercado)",
+     "a": "no"
+    },
+    {
+     "q": "That comes to three euros fifty.",
+     "satz": "São três euros e cinquenta.",
+     "a": "São três euros e cinquenta."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: A semana e as horas (12)",
+   "items": [
+    {
+     "pt": "segunda-feira",
+     "de": "Monday",
+     "ipa": "[sɨˈɡũdɐ ˈfɐjɾɐ]",
+     "audio": "v1301"
+    },
+    {
+     "pt": "terça-feira",
+     "de": "Tuesday",
+     "ipa": "[ˈteɾsɐ ˈfɐjɾɐ]",
+     "audio": "v1302"
+    },
+    {
+     "pt": "quarta-feira",
+     "de": "Wednesday",
+     "ipa": "[ˈkwaɾtɐ ˈfɐjɾɐ]",
+     "audio": "v1303"
+    },
+    {
+     "pt": "quinta-feira",
+     "de": "Thursday",
+     "ipa": "[ˈkĩtɐ ˈfɐjɾɐ]",
+     "audio": "v1304"
+    },
+    {
+     "pt": "sexta-feira",
+     "de": "Friday",
+     "ipa": "[ˈsɐjʃtɐ ˈfɐjɾɐ]",
+     "audio": "v1305"
+    },
+    {
+     "pt": "o sábado",
+     "de": "Saturday",
+     "ipa": "[ˈsabɐdu]",
+     "audio": "v1306"
+    },
+    {
+     "pt": "o domingo",
+     "de": "Sunday",
+     "ipa": "[duˈmĩɡu]",
+     "audio": "v1307"
+    },
+    {
+     "pt": "o fim de semana",
+     "de": "the weekend",
+     "ipa": "[fĩ dɨ sɨˈmɐnɐ]",
+     "audio": "v1308"
+    },
+    {
+     "pt": "a hora",
+     "de": "the hour, the time of day",
+     "ipa": "[ˈɔɾɐ]",
+     "audio": "v1309"
+    },
+    {
+     "pt": "Que horas são?",
+     "de": "What time is it?",
+     "ipa": "[kɨ ˈɔɾɐʃ ˈsɐ̃w̃]",
+     "audio": "v1310"
+    },
+    {
+     "pt": "o meio-dia",
+     "de": "noon",
+     "ipa": "[ˈmɐju ˈdiɐ]",
+     "audio": "v1311"
+    },
+    {
+     "pt": "e meia",
+     "de": "half past",
+     "ipa": "[i ˈmɐjɐ]",
+     "audio": "v1312"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: the time-telling toolkit",
+   "html": "<i>(Voice message from Sagres:)</i> Olá! Telling time is like counting waves. Two rules, and you’re done:<br><br><b>São + number:</b> São duas. · São sete horas. · São oito <b>e meia</b> (8:30) · São dez <b>e vinte</b> (10:20)<br>And listen closely: before <i>e</i>, the final s buzzes. <i>São seis e meia</i> sounds like “sayz-ee-may-uh”, not “saysh” (more on that on Day 4).<br><b>É + singular:</b> <b>É</b> uma hora. · <b>É</b> meio-dia. · <b>É</b> meia-noite.<br><br><b>“At what time?” → às:</b> A aula é <b>às</b> nove. · <b>à</b> uma · <b>ao</b> meio-dia. (That’s a + as = às, the sister of no/na!)<br><br><b>And the days:</b> Every Portuguese noun is masculine or feminine, and so are the days. The -feira days are feminine → <b>na</b> segunda, <b>na</b> sexta. Sábado and domingo are masculine → <b>no</b> sábado, <b>no</b> domingo. “Every Saturday” = <b>aos</b> sábados. Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "In everyday life, almost everybody drops the <b>-feira</b>: <i>na segunda, na terça, na sexta</i>. Only sábado and domingo stay as they are. And Portugal’s most famous time trap: <b>12:30 = meio-dia e meia</b> (not “e meio”!), because you really mean <i>meia hora</i> (half an hour), and hora is feminine, so meia. Get it right and you’ll earn approving looks."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: A chamada",
+   "hint": "Work it out yourself: a chamada = the call · ligar = to call (by phone) · pronto/prontos = ready · o principiante = the beginner · perigoso = dangerous · esperar = to wait · eu digo = I say (dizer). Speakerphone on: Vasco is on the line!",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "João, que horas são?",
+     "audio": "d1301"
+    },
+    {
+     "who": "João",
+     "pt": "São seis e meia. Porquê?",
+     "audio": "d1302"
+    },
+    {
+     "who": "Marie",
+     "pt": "A chamada com o Vasco é às sete!",
+     "audio": "d1303"
+    },
+    {
+     "who": "Ana",
+     "pt": "São sete horas. Eu ligo… Olá, Vasco!",
+     "audio": "d1304"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Olá, olá! Então, prontos para Sagres?",
+     "audio": "d1305"
+    },
+    {
+     "who": "Marie",
+     "pt": "Sim! Vamos no sábado?",
+     "audio": "d1306"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Este fim de semana, não. As ondas estão muito grandes para principiantes.",
+     "audio": "d1307"
+    },
+    {
+     "who": "João",
+     "pt": "E no domingo?",
+     "audio": "d1308"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Também não. É perigoso. Esperamos.",
+     "audio": "d1309"
+    },
+    {
+     "who": "Ana",
+     "pt": "Então quando é que vamos?",
+     "audio": "d1310"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Calma! Eu digo quando. Boa onda!",
+     "audio": "d1311"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · The week",
+   "items": [
+    {
+     "q": "Monday = ___",
+     "a": "segunda-feira / segunda"
+    },
+    {
+     "q": "Friday = ___",
+     "a": "sexta-feira / sexta"
+    },
+    {
+     "q": "Saturday = ___",
+     "opts": [
+      "sábado",
+      "sétima-feira",
+      "sexta-feira"
+     ],
+     "a": "sábado – not a -feira day; sexta-feira = Friday"
+    },
+    {
+     "q": "Sunday = ___",
+     "a": "domingo / o domingo"
+    },
+    {
+     "q": "Weekend = ___",
+     "a": "o fim de semana / fim de semana"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · What time is it? (São… / É…)",
+   "items": [
+    {
+     "q": "7:00 → ___",
+     "a": "São sete horas. / São sete."
+    },
+    {
+     "q": "1:00 →",
+     "opts": [
+      "É uma hora.",
+      "São uma hora.",
+      "É um hora."
+     ],
+     "a": "É uma hora. – singular at one o’clock; hora is feminine"
+    },
+    {
+     "q": "12:00 (noon) → ___",
+     "a": "É meio-dia."
+    },
+    {
+     "q": "2:30 → ___",
+     "a": "São duas e meia."
+    },
+    {
+     "q": "12:30 → (Ana’s trap!)",
+     "opts": [
+      "É meio-dia e meia.",
+      "É meio-dia e meio.",
+      "São meio-dia e meia."
+     ],
+     "a": "É meio-dia e meia. – meia (hora) is feminine, meio-dia is singular"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · na or no?",
+   "items": [
+    {
+     "q": "___ segunda-feira",
+     "a": "na"
+    },
+    {
+     "q": "___ sábado",
+     "opts": [
+      "no",
+      "na",
+      "em"
+     ],
+     "a": "no – o sábado is masculine"
+    },
+    {
+     "q": "___ sexta-feira",
+     "a": "na"
+    },
+    {
+     "q": "___ domingo",
+     "a": "no"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue · tap)",
+   "items": [
+    {
+     "q": "A chamada com o Vasco é às sete.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – that’s what the dialogue says."
+    },
+    {
+     "q": "O grupo vai a Sagres no sábado.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – not this weekend. The waves are too big."
+    },
+    {
+     "q": "O Vasco diz quando vão.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – “Eu digo quando.”"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "What time is it?",
+     "satz": "Que horas são?",
+     "a": "Que horas são?"
+    },
+    {
+     "q": "It’s half past two.",
+     "satz": "São duas e meia.",
+     "a": "São duas e meia."
+    },
+    {
+     "q": "On Monday I have classes.",
+     "satz": "Na segunda-feira tenho aulas.",
+     "a": "Na segunda-feira tenho aulas."
+    },
+    {
+     "q": "See you Saturday! → ___",
+     "a": "Até sábado!"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: A tua semana",
+   "html": "Say your week out loud, day by day: <i>Na segunda estudo português. Na terça trabalho. No sábado…</i><br><br>Then clock practice: look at the clock three times today and say the time out loud in Portuguese: <i>São quatro e vinte…</i> And if someone gives you a funny look: <i>É segredo.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: Boa onda não tem pressa",
+   "audio": "s13",
+   "text": "Sexta-feira à noite. O telemóvel da Marie toca. É uma mensagem do Tomás, do Porto: «Olá! É amanhã? Vamos a Sagres amanhã?»<br>A Marie responde: «Não, Tomás. Este fim de semana não. As ondas estão muito grandes.»<br>«E no domingo?»<br>«Também não.»<br>«Ohhh…»<br>No sábado, a Marie está na praia de Carcavelos com a Ana. O mar está grande e o vento está forte.<br>— O Vasco tem razão — diz a Ana. — Isto não é para principiantes.<br>Agora, todos os dias, a Marie olha para a previsão do tempo: segunda… terça… quarta… Quando é que o mar está calmo?<br>— Calma, Marie — diz o João. — O Vasco conhece o mar. E boa onda não tem pressa.",
+   "gloss": "Work it out: a mensagem = the message · responder = to answer · o vento = the wind · forte = strong · ter razão = to be right · a previsão do tempo = the weather forecast · calmo = calm · ter pressa = to be in a hurry",
+   "questions": [
+    {
+     "q": "A mensagem do Tomás é do Porto.",
+     "a": "True."
+    },
+    {
+     "q": "No sábado, o mar está calmo.",
+     "a": "False – big, and the wind is strong."
+    },
+    {
+     "q": "A Marie olha para a previsão do tempo todos os dias.",
+     "a": "True – the weather watching begins!"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "Can you answer <i>Que horas são?</i> even at 1:00 and 12:30? And do you know why it’s <b>na</b> sexta but <b>no</b> sábado? Then you’re calendar-ready. Tomorrow: <b>Revisão II</b>, the big Week 2 test. After that, Week 3 is waiting… and Vasco’s weather report."
+  }
+ ]
+}

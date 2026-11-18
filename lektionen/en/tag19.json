@@ -1,0 +1,347 @@
+{
+ "id": "tag19",
+ "title": "Onde é que fica?",
+ "subtitle": "Week 3 · Day 19 · Home · há, ficar & location words · about 25 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 18)",
+   "items": [
+    {
+     "q": "Tomorrow I’m going to study: Amanhã ___ ___.",
+     "a": "vou estudar"
+    },
+    {
+     "q": "We’re going to book the tickets.",
+     "satz": "Vamos reservar os bilhetes.",
+     "a": "Vamos reservar os bilhetes."
+    },
+    {
+     "q": "See you later! ___",
+     "a": "Até logo!"
+    },
+    {
+     "q": "next week = ___",
+     "a": "a semana que vem"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Em casa (12)",
+   "items": [
+    {
+     "pt": "o apartamento",
+     "de": "apartment (UK: flat)",
+     "ipa": "[ɐpɐɾtɐˈmẽtu]",
+     "audio": "v1901"
+    },
+    {
+     "pt": "o quarto",
+     "de": "room, bedroom",
+     "ipa": "[ˈkwaɾtu]",
+     "audio": "v1902"
+    },
+    {
+     "pt": "a sala",
+     "de": "living room",
+     "ipa": "[ˈsalɐ]",
+     "audio": "v1903"
+    },
+    {
+     "pt": "a cozinha",
+     "de": "kitchen",
+     "ipa": "[kuˈziɲɐ]",
+     "audio": "v1904"
+    },
+    {
+     "pt": "a casa de banho",
+     "de": "bathroom (Portugal! Brazil: banheiro)",
+     "ipa": "[ˈkazɐ dɨ ˈbɐɲu]",
+     "audio": "v1905"
+    },
+    {
+     "pt": "a janela",
+     "de": "window",
+     "ipa": "[ʒɐˈnɛlɐ]",
+     "audio": "v1906"
+    },
+    {
+     "pt": "a porta",
+     "de": "door",
+     "ipa": "[ˈpɔɾtɐ]",
+     "audio": "v1907"
+    },
+    {
+     "pt": "ficar",
+     "de": "to be located (also: to stay)",
+     "ipa": "[fiˈkaɾ]",
+     "audio": "v1908"
+    },
+    {
+     "pt": "em cima de",
+     "de": "on top of, above",
+     "ipa": "[ɐ̃j̃ ˈsimɐ dɨ]",
+     "audio": "v1909"
+    },
+    {
+     "pt": "debaixo de",
+     "de": "under",
+     "ipa": "[dɨˈbajʃu dɨ]",
+     "audio": "v1910"
+    },
+    {
+     "pt": "perto de",
+     "de": "near, close to",
+     "ipa": "[ˈpɛɾtu dɨ]",
+     "audio": "v1911"
+    },
+    {
+     "pt": "longe de",
+     "de": "far from",
+     "ipa": "[ˈlõʒɨ dɨ]",
+     "audio": "v1912"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: há, fica, and where things are",
+   "html": "<i>(Voice message from Sagres:)</i> Olá! Three tools for everything to do with places.<br><br><b>1. há = there is / there are.</b> One single word that never changes, whether there’s one thing or a hundred:<br><i><b>Há</b> um quarto. · <b>Há</b> dois quartos. · <b>Não há</b> casa de banho!</i><br>(By the way, it’s a form of <i>haver</i>, but this one form is all you need.)<br><br><b>2. ficar = to be located.</b> Where English says “is”, Portuguese likes to say <b>fica</b>:<br><i>O apartamento <b>fica</b> perto do rio. · Onde é que <b>fica</b> a estação?</i><br>And the same verb also means “to stay”: <i><b>Fico</b> em casa.</i><br><br><b>3. The location words almost all end in <i>de</i></b>, and <i>de</i> melts into the article, as always:<br>em cima <b>da</b> mesa · debaixo <b>da</b> cama · ao lado <b>do</b> café · perto <b>do</b> mar · longe <b>da</b> praia.<br>Learn one word, and you already know the rest. Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "When you ask for directions in Portugal, you almost never say <i>Onde está…?</i> For buildings, streets and places, people ask <b>Onde é que fica…?</b> <i>Onde é que fica a estação? Onde é que fica a casa de banho?</i> And that last sentence is pure gold when you’re traveling: in Portugal it’s <b>casa de banho</b>, not banheiro, and if you ask for the <i>restroom</i> (or the loo), you’ll mostly get blank stares. One word, one coffee break saved."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: O apartamento da Ana",
+   "hint": "Work it out: pequeno = small · o prédio = the apartment building · o andar = the floor · o elevador = the elevator (UK: lift) · a cama = the bed · a vista = the view · o miradouro = the viewpoint · a Graça = a neighborhood in Lisbon · a pé = on foot · vê-se = you can see · por isso = that’s why · usadas = used · a partir de = starting from.",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "Onde é que fica o teu apartamento?",
+     "audio": "d1901"
+    },
+    {
+     "who": "Ana",
+     "pt": "Fica na Graça, perto do miradouro. Longe da escola, mas gosto.",
+     "audio": "d1902"
+    },
+    {
+     "who": "Marie",
+     "pt": "É grande?",
+     "audio": "d1903"
+    },
+    {
+     "who": "Ana",
+     "pt": "Não! Há dois quartos, uma sala pequena, cozinha e casa de banho.",
+     "audio": "d1904"
+    },
+    {
+     "who": "Marie",
+     "pt": "E há elevador?",
+     "audio": "d1905"
+    },
+    {
+     "who": "Ana",
+     "pt": "Não há. Quarto andar, a pé. É o meu desporto.",
+     "audio": "d1906"
+    },
+    {
+     "who": "Marie",
+     "pt": "E a vista?",
+     "audio": "d1907"
+    },
+    {
+     "who": "Ana",
+     "pt": "Da janela da cozinha vê-se o rio. Por isso fico aqui.",
+     "audio": "d1908"
+    },
+    {
+     "who": "João",
+     "pt": "E debaixo da cama dela há três pranchas de surf. Nunca usadas.",
+     "audio": "d1909"
+    },
+    {
+     "who": "Ana",
+     "pt": "A partir da semana que vem, usadas!",
+     "audio": "d1910"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · há or não há?",
+   "items": [
+    {
+     "q": "___ um quarto no apartamento.",
+     "a": "Há"
+    },
+    {
+     "q": "___ dois quartos e uma sala.",
+     "a": "Há"
+    },
+    {
+     "q": "No prédio da Ana ___ elevador. (there’s none!)",
+     "opts": [
+      "não há",
+      "não tem",
+      "há não"
+     ],
+     "a": "não há – there isn’t one; “tem” for “there is” is Brazilian"
+    },
+    {
+     "q": "___ casa de banho no comboio?",
+     "a": "Há"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Melting together: de + article",
+   "items": [
+    {
+     "q": "em cima ___ mesa (a mesa)",
+     "a": "da"
+    },
+    {
+     "q": "debaixo ___ cama (a cama)",
+     "a": "da"
+    },
+    {
+     "q": "ao lado ___ café (o café)",
+     "a": "do"
+    },
+    {
+     "q": "perto ___ mar (o mar)",
+     "a": "do"
+    },
+    {
+     "q": "longe ___ praias (as praias)",
+     "opts": [
+      "das",
+      "dos",
+      "da"
+     ],
+     "a": "das – de + as"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · ficar: the right form",
+   "items": [
+    {
+     "q": "O apartamento ___ perto do rio.",
+     "a": "fica"
+    },
+    {
+     "q": "Hoje eu ___ em casa.",
+     "a": "fico"
+    },
+    {
+     "q": "Onde é que ___ a estação?",
+     "opts": [
+      "fica",
+      "ficam",
+      "fico"
+     ],
+     "a": "fica – a estação → he/she/it form (3rd person singular)"
+    },
+    {
+     "q": "Nós ___ no hostel duas noites.",
+     "a": "ficamos"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue · tap)",
+   "items": [
+    {
+     "q": "O apartamento da Ana fica perto da escola.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – far from school, close to the miradouro."
+    },
+    {
+     "q": "Não há elevador no prédio.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – fourth floor, on foot."
+    },
+    {
+     "q": "Debaixo da cama da Ana há três pranchas.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – and from next week they’ll finally get used."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate (build the sentence)",
+   "items": [
+    {
+     "q": "Where is the train station?",
+     "satz": "Onde é que fica a estação?",
+     "a": "Onde é que fica a estação?"
+    },
+    {
+     "q": "There’s no bathroom.",
+     "satz": "Não há casa de banho.",
+     "a": "Não há casa de banho."
+    },
+    {
+     "q": "The book is on the table.",
+     "satz": "O livro está em cima da mesa.",
+     "a": "O livro está em cima da mesa."
+    },
+    {
+     "q": "Today I’m staying at home.",
+     "satz": "Hoje fico em casa.",
+     "a": "Hoje fico em casa."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: A tua casa",
+   "html": "Describe your home out loud, six sentences:<br><br><i>Moro num apartamento / numa casa. Há … quartos. A cozinha fica ao lado da sala. Da janela vê-se… O meu quarto é… Não há…</i><br><br>Then the “where is it?” game: pick three things in your room and say where they are: <i>em cima da mesa, debaixo da cama, ao lado da janela</i>. If you can do that, you can ask for directions in Portugal, too."
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: O hostel",
+   "audio": "s19",
+   "text": "— Encontrei — diz o João, com o telemóvel na mão. — Hostel em Sagres, quarto para quatro pessoas.<br>— Quatro? — pergunta a Marie. — Somos três.<br>— Somos quatro. O Tomás chega na sexta-feira com a mãe da Ana. A mãe fica em Lagos, ele fica connosco.<br>A Ana levanta os olhos ao céu.<br>— Ele vai falar do Vasco o fim de semana todo.<br>— Ele vai falar do Vasco a vida toda — diz o João.<br>A Marie olha para as fotos do hostel: uma sala com sofás velhos, uma cozinha pequena, uma janela grande.<br>— Fica longe da praia?<br>— Cinco minutos a pé. E há uma coisa importante…<br>— O quê?<br>— Da janela do quarto vê-se o mar.<br>Silêncio. Depois a Ana diz baixinho, para ninguém:<br>— Nunca dormi tão perto do mar.<br>E a Marie percebe que não é só ela que está à espera.",
+   "gloss": "Work it out: encontrei = I found (simple past, Week 4!) · a mão = the hand · levantar os olhos ao céu = to roll your eyes · a vida toda = a whole lifetime · o sofá = the sofa · a pé = on foot · vê-se = you can see · nunca dormi = I’ve never slept (simple past) · tão = so · estar à espera = to be waiting, to be in suspense · ninguém = nobody",
+   "questions": [
+    {
+     "q": "O quarto do hostel é para quatro pessoas.",
+     "a": "True – Tomás is coming along!"
+    },
+    {
+     "q": "O hostel fica longe da praia.",
+     "a": "False – five minutes on foot."
+    },
+    {
+     "q": "Só a Marie está à espera da viagem.",
+     "a": "False – in the end she realizes that Ana feels the same way."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "Three sentences from memory: <i>There are two rooms. · The kitchen is next to the living room. · Where is the bathroom?</i> If those stick, you can find your way around an unfamiliar apartment, and an unfamiliar city, too. Tomorrow, the last new topic of the week: <b>the weather</b>. And with it, the question everyone is waiting for."
+  }
+ ]
+}

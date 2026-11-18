@@ -1,0 +1,375 @@
+{
+ "id": "tag04",
+ "title": "Quantos anos tens?",
+ "subtitle": "Week 1 · Day 4 · Numbers 0–20 · ter · age · about 25 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up",
+   "items": [
+    {
+     "q": "Como ___? – ___ bem, obrigada. (estar)",
+     "a": "estás / Estou"
+    },
+    {
+     "q": "Ela ___ alemã. · Ela ___ cansada.",
+     "opts": [
+      "é / está",
+      "está / é"
+     ],
+     "a": "é / está – nationality = ser, state = estar"
+    },
+    {
+     "q": "From Day 1: it’s 10:00 p.m. →",
+     "opts": [
+      "Boa noite!",
+      "Boa tarde!",
+      "Bom dia!"
+     ],
+     "a": "Boa noite! – from the evening on"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · The numbers 0–10",
+   "items": [
+    {
+     "pt": "zero",
+     "de": "zero",
+     "ipa": "[ˈzɛɾu]",
+     "audio": "v0401"
+    },
+    {
+     "pt": "um",
+     "de": "one",
+     "ipa": "[ũ]"
+    },
+    {
+     "pt": "dois",
+     "de": "two",
+     "ipa": "[dojʃ]"
+    },
+    {
+     "pt": "três",
+     "de": "three",
+     "ipa": "[tɾeʃ]"
+    },
+    {
+     "pt": "quatro",
+     "de": "four",
+     "ipa": "[ˈkwatɾu]"
+    },
+    {
+     "pt": "cinco",
+     "de": "five",
+     "ipa": "[ˈsĩku]"
+    },
+    {
+     "pt": "seis",
+     "de": "six",
+     "ipa": "[sɐjʃ]"
+    },
+    {
+     "pt": "sete",
+     "de": "seven",
+     "ipa": "[ˈsɛtɨ]"
+    },
+    {
+     "pt": "oito",
+     "de": "eight",
+     "ipa": "[ˈojtu]"
+    },
+    {
+     "pt": "nove",
+     "de": "nine",
+     "ipa": "[ˈnɔvɨ]"
+    },
+    {
+     "pt": "dez",
+     "de": "ten",
+     "ipa": "[dɛʃ]"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2b · The numbers 11–20",
+   "items": [
+    {
+     "pt": "onze",
+     "de": "eleven",
+     "ipa": "[ˈõzɨ]",
+     "audio": "v0402"
+    },
+    {
+     "pt": "doze",
+     "de": "twelve",
+     "ipa": "[ˈdozɨ]",
+     "audio": "v0403"
+    },
+    {
+     "pt": "treze",
+     "de": "thirteen",
+     "ipa": "[ˈtɾezɨ]",
+     "audio": "v0404"
+    },
+    {
+     "pt": "catorze",
+     "de": "fourteen",
+     "ipa": "[kɐˈtoɾzɨ]",
+     "audio": "v0405"
+    },
+    {
+     "pt": "quinze",
+     "de": "fifteen",
+     "ipa": "[ˈkĩzɨ]",
+     "audio": "v0406"
+    },
+    {
+     "pt": "dezasseis",
+     "de": "sixteen (Portugal! Brazil: dezesseis)",
+     "ipa": "[dɨzɐˈsɐjʃ]",
+     "audio": "v0407"
+    },
+    {
+     "pt": "dezassete",
+     "de": "seventeen (Portugal! Brazil: dezessete)",
+     "ipa": "[dɨzɐˈsɛtɨ]",
+     "audio": "v0408"
+    },
+    {
+     "pt": "dezoito",
+     "de": "eighteen",
+     "ipa": "[dɨˈzɔjtu]",
+     "audio": "v0409"
+    },
+    {
+     "pt": "dezanove",
+     "de": "nineteen (Portugal! Brazil: dezenove)",
+     "ipa": "[dɨzɐˈnɔvɨ]",
+     "audio": "v0410"
+    },
+    {
+     "pt": "vinte",
+     "de": "twenty",
+     "ipa": "[ˈvĩtɨ]"
+    },
+    {
+     "pt": "Quantos anos tens?",
+     "de": "How old are you? (informal; literally: how many years do you have?)",
+     "ipa": "[ˈkwɐ̃tuz ˈɐnuʃ tɐ̃j̃ʃ]",
+     "audio": "v0411"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: ter, “to have”",
+   "html": "<b>eu tenho [ˈtɐɲu] · tu tens [tɐ̃j̃ʃ] · ele/ela/você tem [tɐ̃j̃]</b><br><br><b>You say your age with “have”:</b> <i>Tenho dezoito anos.</i> – literally “I have eighteen years.” (Never with ser!)<br><b>And possession:</b> <i>Tenho um amigo em Lisboa.</i><br><br><b>Pronunciation trap:</b> in tenho, the <b>nh</b> sounds like the “ny” in “canyon”: [ˈtɐ-nju]. And tens/tem are nasal, so don’t really say the n!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "Number trap: <b>dois</b> is masculine, <b>duas</b> is feminine: <i>dois cafés</i>, but <i>duas praias</i>. And in Portugal <i>seis</i> sounds like “saysh”: at the end of a word the s turns into “sh”, even before a hard sound as in <i>seis cafés</i>. Only when the next word starts with a vowel does it buzz softly like the English z in “zoo”: <i>seis e meia</i> sounds like “sayz-ee-may-uh”. That’s not Brazilian, people speak like this in Lisbon too."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: O bebé do grupo",
+   "hint": "Work it out: então = so, then · cá = here (an everyday word, like aqui) · como sempre = as always. And typical João: tired again…",
+   "lines": [
+    {
+     "who": "Ana",
+     "pt": "Marie, quantos anos tens?",
+     "audio": "d0401"
+    },
+    {
+     "who": "Marie",
+     "pt": "Tenho dezoito anos. E tu?",
+     "audio": "d0402"
+    },
+    {
+     "who": "Ana",
+     "pt": "Eu tenho vinte.",
+     "audio": "d0403"
+    },
+    {
+     "who": "Marie",
+     "pt": "E o João, quantos anos tem?",
+     "audio": "d0404"
+    },
+    {
+     "who": "Ana",
+     "pt": "O João tem dezanove anos.",
+     "audio": "d0405"
+    },
+    {
+     "who": "Marie",
+     "pt": "Então eu sou o bebé do grupo!",
+     "audio": "d0406"
+    },
+    {
+     "who": "Ana",
+     "pt": "Sim! E o João hoje não está cá — está em casa.",
+     "audio": "d0407"
+    },
+    {
+     "who": "Marie",
+     "pt": "Está doente?",
+     "audio": "d0408"
+    },
+    {
+     "who": "Ana",
+     "pt": "Não, não! Está bem. Mas está cansado… como sempre.",
+     "audio": "d0409"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Write the number as a word",
+   "items": [
+    {
+     "q": "7 → ___",
+     "a": "sete"
+    },
+    {
+     "q": "12 → ___",
+     "a": "doze"
+    },
+    {
+     "q": "16 →",
+     "opts": [
+      "dezasseis",
+      "dezesseis",
+      "dezaseis"
+     ],
+     "a": "dezasseis – European Portuguese spelling; dezesseis is Brazilian"
+    },
+    {
+     "q": "19 → ___",
+     "a": "dezanove"
+    },
+    {
+     "q": "20 → ___",
+     "a": "vinte"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Mental math in Portuguese",
+   "items": [
+    {
+     "q": "dois + três = ___",
+     "a": "cinco"
+    },
+    {
+     "q": "dez + quatro =",
+     "opts": [
+      "catorze",
+      "quatorze",
+      "doze"
+     ],
+     "a": "catorze – 14; quatorze is Brazilian"
+    },
+    {
+     "q": "vinte − cinco = ___",
+     "a": "quinze"
+    },
+    {
+     "q": "oito + oito = ___",
+     "a": "dezasseis"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Fill in tenho / tens / tem",
+   "items": [
+    {
+     "q": "Eu ___ dezoito anos.",
+     "a": "tenho"
+    },
+    {
+     "q": "Quantos anos ___ tu?",
+     "opts": [
+      "tens",
+      "és",
+      "estás"
+     ],
+     "a": "tens – age with ter: Quantos anos tens?"
+    },
+    {
+     "q": "A Ana ___ vinte anos.",
+     "a": "tem"
+    },
+    {
+     "q": "Tu ___ amigos em Portugal?",
+     "a": "tens"
+    },
+    {
+     "q": "O João ___ uma amiga alemã.",
+     "a": "tem"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue · tap)",
+   "items": [
+    {
+     "q": "A Marie tem dezoito anos.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – that’s what the dialogue says."
+    },
+    {
+     "q": "A Marie é o bebé do grupo.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – she’s the youngest."
+    },
+    {
+     "q": "O João está doente.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – just tired. As always."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking & writing",
+   "html": "Your profile is growing! Four sentences, out loud, without looking at the page:<br><br><i>Sou a … · Tenho … anos · Sou de/da … · Hoje estou …</i><br><br>Bonus: count out loud from 0 to 20 today, while making coffee or climbing the stairs. Numbers have to become automatic."
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: É segredo!",
+   "audio": "s04",
+   "text": "A Ana tem vinte anos e o João tem dezanove. A Marie tem dezoito — é o bebé do grupo! Hoje o grupo está em casa da Ana. O João já não está doente, está muito bem e está feliz.<br>— Uma pergunta, Ana: o teu pai é do Porto?<br>— É, sim. E a minha mãe também é do Porto.<br>— E quantos anos tem o teu pai?<br>— O meu pai tem… não, não! É segredo!",
+   "gloss": "Work it out: o teu pai / a minha mãe = your father / my mother · já não = no longer · o segredo = the secret · uma pergunta = a question (more tomorrow) · em casa da Ana = at Ana’s place.",
+   "questions": [
+    {
+     "q": "O João tem dezanove anos.",
+     "a": "True."
+    },
+    {
+     "q": "A mãe da Ana é de Coimbra.",
+     "a": "False – also from Porto."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "Numbers not sticking yet? No stress, they’ll show up every day from now on (prices, time). What matters today: <b>tenho, tens, tem</b> + “Tenho … anos” have to stick. Tomorrow: asking questions, and the magic Portuguese “é que”."
+  }
+ ]
+}

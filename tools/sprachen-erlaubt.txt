@@ -1,0 +1,47 @@
+# Wörter, die in englischen Lektionstexten stehen dürfen, obwohl die Spracherkennung sie als Deutsch einstuft.
+# Ein Wort pro Zeile, klein geschrieben. Portugiesische Wörter aus deutschen Klammern, spanische Vergleichswörter, Abkürzungen.
+vs
+elas
+eles
+dezesseis
+dezessete
+dezenove
+quatorze
+catorse
+dezaseis
+alemana
+inglesa
+espanhola
+suco
+espresso
+euro
+trem
+trem
+esporte
+banheiro
+trem
+foto
+gostar
+desculpar
+ei
+acender-se
+# portugiesische Wörter, die im deutschen Korpus (Glossen) vorkommen und deshalb als Deutsch erkannt würden
+da
+das
+um
+trazer
+fechar
+odiar
+sentar-se
+sentir-se
+grau
+# bewusst: die portugiesische Geschichte von Tag 28 enthält das deutsche Wort „Staffel 2: a volta“ (Audio, Entscheidung offen, siehe Bericht)
+staffel
+encontrar
+# Eigennamen und portugiesische Fachbegriffe in englischen Glossen (Wörterbuch, Kursliste)
+pombal
+peniche
+fizer
+composto
+infinitivo
+pessoal

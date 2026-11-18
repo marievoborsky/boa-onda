@@ -17,7 +17,7 @@ Automatische Auswahl: zuerst die Lektion, in der das Wort neu ist; dann die zeit
 Innerhalb einer Lektion gewinnen Zeilen aus einem einzigen Satz, dann selten benutzte, dann kurze.
 Falsche Treffer (Wort in anderer Bedeutung) kommen in KEIN_SATZ oder FEST.
 
-Aufruf (von überall):  python3 tools/beispielsaetze.py [--liste]
+Aufruf (von überall):  python3 tools/beispielsaetze.py [--liste] [--sprache en]
 --liste gibt die automatisch gefundenen Paare zum Gegenlesen aus. freischalten.py ruft das Skript selbst auf.
 """
 import glob, json, os, re, sys
@@ -25,6 +25,10 @@ import glob, json, os, re, sys
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEK = os.path.join(BASE, 'lektionen')
 TEXTE = os.path.join(BASE, 'tools', 'beispiele-texte.json')
+# Englische Fassung (--sprache en): gleiche Sätze und Töne, Übersetzung aus tools/uebersetzung-en/beispiele-texte-en.json
+# ({ "<schluessel>": "<englische Übersetzung>" }), nur Staffel 1 und Kernvokabeln, Ausgabe lektionen/en/beispiele.json.
+EN = '--sprache' in sys.argv and sys.argv[sys.argv.index('--sprache') + 1] == 'en'
+TEXTE_EN = os.path.join(BASE, 'tools', 'uebersetzung-en', 'beispiele-texte-en.json')
 MAX_ZEICHEN = 110
 MIN_WOERTER = 3
 
@@ -286,7 +290,15 @@ def main():
     gefunden = suche(d)
     texte = lade_texte()
     out, liste, ohne_text, veraltet, ohne_satz, wartet = {}, [], [], [], [], set()
+    if EN:
+        texte_en = json.load(open(TEXTE_EN, encoding='utf-8'))
+        s1 = set(d['ids'][:d['ids'].index('tag28') + 2])          # tag01–tag28 und sagres
+        kern_ids = {v['id'] for v in lade_vokabeln()}
     for e in d['eintraege']:
+        if EN:
+            k = schluessel(e['pt'])
+            if not (e['id'] in kern_ids or e['lid'] in s1) or k not in texte_en or k not in texte:
+                continue                                              # nur Staffel 1 und Kernwörter, nur mit englischer Übersetzung
         t = texte.get(schluessel(e['pt']))
         if t and t['a'].startswith('b') and not os.path.exists(os.path.join(BASE, 'audio', t['a'] + '.m4a')):
             wartet.add(t['a'])                  # noch nicht vertont: Karte bleibt solange ohne Satz
@@ -299,7 +311,7 @@ def main():
             h = wortnummern(pt, t['h'])
             if not h:
                 sys.exit(f"beispiele-texte.json: „{t['h']}“ steht nicht im Satz „{pt}“ ({e['pt']})")
-            out[e['id']] = {'pt': pt, 'a': a, 'h': h, 'de': t['de']}
+            out[e['id']] = {'pt': pt, 'a': a, 'h': h, 'de': texte_en[schluessel(e['pt'])] if EN else t['de']}
         elif e['id'] in gefunden:
             z, h = gefunden[e['id']]
             out[e['id']] = {'pt': z['pt'], 'a': z['a'], 'h': h}
@@ -307,13 +319,15 @@ def main():
             ohne_text.append(e['pt'])
         else:
             ohne_satz.append(e['pt'])
-    ziel = os.path.join(LEK, 'beispiele.json')
+    ziel = os.path.join(LEK, 'en', 'beispiele.json') if EN else os.path.join(LEK, 'beispiele.json')
+    if EN:
+        os.makedirs(os.path.dirname(ziel), exist_ok=True)
     with open(ziel, 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     if '--liste' in sys.argv:
         for e, z in liste:
             print(f"{e['pt']} | {e['de'][:22]} | {z['lid'][3:] if z['lid'].startswith('tag') else z['lid']} | {z['pt']}")
-    print(f"beispiele.json: {len(out)} von {len(d['eintraege'])} Einträgen mit Satz ({os.path.getsize(ziel) // 1024} KB)", file=sys.stderr)
+    print(f"{os.path.relpath(ziel, BASE)}: {len(out)} von {len(d['eintraege'])} Einträgen mit Satz ({os.path.getsize(ziel) // 1024} KB)", file=sys.stderr)
     if ohne_text:
         print(f"  {len(ohne_text)} automatisch gefunden, noch ohne Übersetzung: {', '.join(ohne_text[:12])} …", file=sys.stderr)
     if wartet:

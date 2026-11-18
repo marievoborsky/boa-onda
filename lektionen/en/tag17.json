@@ -1,0 +1,348 @@
+{
+ "id": "tag17",
+ "title": "O que é que fazes?",
+ "subtitle": "Week 3 · Day 17 · Free time · fazer & ir · about 25 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 16)",
+   "items": [
+    {
+     "q": "Eu ___ às sete. (levantar-se)",
+     "a": "levanto-me"
+    },
+    {
+     "q": "Nós ___ português. (aprender)",
+     "a": "aprendemos"
+    },
+    {
+     "q": "I don’t understand: ___",
+     "a": "Não percebo."
+    },
+    {
+     "q": "Make it negative: Deito-me tarde.",
+     "satz": "Não me deito tarde.",
+     "a": "Não me deito tarde."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Tempos livres (12)",
+   "items": [
+    {
+     "pt": "fazer",
+     "de": "to do, to make",
+     "ipa": "[fɐˈzeɾ]",
+     "audio": "v1701"
+    },
+    {
+     "pt": "ir",
+     "de": "to go",
+     "ipa": "[iɾ]",
+     "audio": "v1702"
+    },
+    {
+     "pt": "o desporto",
+     "de": "sports (Portugal! Brazil: esporte)",
+     "ipa": "[dɨʃˈpoɾtu]",
+     "audio": "v1703"
+    },
+    {
+     "pt": "nadar",
+     "de": "to swim",
+     "ipa": "[nɐˈdaɾ]",
+     "audio": "v1704"
+    },
+    {
+     "pt": "correr",
+     "de": "to run",
+     "ipa": "[kuˈʁeɾ]",
+     "audio": "v1705"
+    },
+    {
+     "pt": "ouvir música",
+     "de": "to listen to music",
+     "ipa": "[oˈviɾ ˈmuzikɐ]",
+     "audio": "v1706"
+    },
+    {
+     "pt": "o filme",
+     "de": "movie (UK: film)",
+     "ipa": "[ˈfiɫmɨ]",
+     "audio": "v1707"
+    },
+    {
+     "pt": "o livro",
+     "de": "book",
+     "ipa": "[ˈlivɾu]",
+     "audio": "v1708"
+    },
+    {
+     "pt": "sempre",
+     "de": "always",
+     "ipa": "[ˈsẽpɾɨ]",
+     "audio": "v1709"
+    },
+    {
+     "pt": "nunca",
+     "de": "never",
+     "ipa": "[ˈnũkɐ]",
+     "audio": "v1710"
+    },
+    {
+     "pt": "às vezes",
+     "de": "sometimes",
+     "ipa": "[aʒ ˈvezɨʃ]",
+     "audio": "v1711"
+    },
+    {
+     "pt": "muitas vezes",
+     "de": "often",
+     "ipa": "[ˈmũjtɐʒ ˈvezɨʃ]",
+     "audio": "v1712"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: fazer, ir, and how often",
+   "html": "<i>(Voice message from Sagres:)</i> Olá! Two verbs you’ll need every day. Both are irregular, and both are quick to learn:<br><br><b>fazer (to do, to make):</b> fa<b>ço</b> · fa<b>zes</b> · fa<b>z</b> · fa<b>zemos</b> · fa<b>zem</b><br><b>ir (to go):</b> <b>vou</b> · <b>vais</b> · <b>vai</b> · <b>vamos</b> · <b>vão</b><br><br><b>Where to? ir + a</b> (“to”). That little word a melts into the article, just like de and em did:<br>a + o = <b>ao</b> (vou <b>ao</b> cinema) · a + a = <b>à</b> (vou <b>à</b> praia) · a + as = <b>às</b> (you know that one from telling the time!)<br>For “home” there’s no article: <i>vou <b>para</b> casa</i>.<br><br><b>How often?</b> The frequency word usually sits right after the verb: <i>Corro <b>sempre</b> de manhã. Vou <b>muitas vezes</b> à praia.</i><br>Only <b>nunca</b> likes to jump in front of the verb: <i><b>Nunca</b> corro à noite.</i> Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<b>fazer</b> hides in an expression that no textbook teaches early enough: <b>fazer anos</b> = to have a birthday. <i>Faço anos em maio.</i> – “My birthday is in May.” And when someone asks <b>Quando é que fazes anos?</b>, that’s exactly what they mean. A second classic: the question <b>O que é que fazes?</b> can mean two things: “What do you do (for a living)?” or “What are you doing (right now)?” The context sorts it out, and if in doubt, you just ask back."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Planos de sábado",
+   "hint": "Work it out: a prima = the cousin (female) · os tempos livres = free time · o cinema = the movie theater (UK: cinema) · o ginásio = the gym · a piscina = the swimming pool · connosco = with us (Portugal! Brazil: conosco) · leio = I read (ler) · ouço = I hear, I listen to (ouvir) · vens? = are you coming? (vir) · fico em casa = I stay at home (ficar, Day 19) · há = there is, there are (Day 19) · andar de um lado para o outro = to walk back and forth · a fome = hunger.",
+   "lines": [
+    {
+     "who": "Ana",
+     "pt": "O que é que fazes aos sábados, Marie?",
+     "audio": "d1701"
+    },
+    {
+     "who": "Marie",
+     "pt": "Às vezes vou à praia. Muitas vezes fico em casa e leio um livro.",
+     "audio": "d1702"
+    },
+    {
+     "who": "Ana",
+     "pt": "Eu vou sempre correr de manhã com a minha prima. Vens connosco?",
+     "audio": "d1703"
+    },
+    {
+     "who": "Marie",
+     "pt": "Corro muito mal! Mas nado bem. Há piscina no ginásio?",
+     "audio": "d1704"
+    },
+    {
+     "who": "Ana",
+     "pt": "Há, sim. E à tarde vamos ao cinema. Há um filme português.",
+     "audio": "d1705"
+    },
+    {
+     "who": "João",
+     "pt": "Eu nunca corro de manhã. Faço desporto à noite.",
+     "audio": "d1706"
+    },
+    {
+     "who": "Marie",
+     "pt": "Que desporto é que fazes à noite?",
+     "audio": "d1707"
+    },
+    {
+     "who": "João",
+     "pt": "Ouço música e ando de um lado para o outro na cozinha.",
+     "audio": "d1708"
+    },
+    {
+     "who": "Ana",
+     "pt": "Isso não é desporto, João. Isso é fome.",
+     "audio": "d1709"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · fazer or ir? Fill in the blanks",
+   "items": [
+    {
+     "q": "Eu ___ desporto. (fazer)",
+     "a": "faço"
+    },
+    {
+     "q": "Tu ___ à praia? (ir)",
+     "a": "vais"
+    },
+    {
+     "q": "A Ana ___ ao cinema. (ir)",
+     "a": "vai"
+    },
+    {
+     "q": "Nós ___ os exercícios. (fazer)",
+     "a": "fazemos"
+    },
+    {
+     "q": "Eles ___ ao ginásio. (ir)",
+     "a": "vão"
+    },
+    {
+     "q": "O que é que vocês ___? (fazer)",
+     "opts": [
+      "fazem",
+      "fazeis",
+      "fazes"
+     ],
+     "a": "fazem – vocês (you all) → same as eles"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · ao, à or para?",
+   "items": [
+    {
+     "q": "Vou ___ cinema. (o cinema)",
+     "a": "ao"
+    },
+    {
+     "q": "Vou ___ praia. (a praia)",
+     "a": "à"
+    },
+    {
+     "q": "Vou ___ casa. (home)",
+     "opts": [
+      "para",
+      "à",
+      "ao"
+     ],
+     "a": "para – “home” = para casa, no article"
+    },
+    {
+     "q": "Vamos ___ ginásio. (o ginásio)",
+     "a": "ao"
+    },
+    {
+     "q": "Vamos ___ piscina. (a piscina)",
+     "a": "à"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · How often? Build the sentence",
+   "items": [
+    {
+     "q": "I always run in the morning. (correr · sempre · de manhã)",
+     "satz": "Corro sempre de manhã.",
+     "a": "Corro sempre de manhã."
+    },
+    {
+     "q": "I never swim in the evening. (nunca · nadar · à noite)",
+     "satz": "Nunca nado à noite.",
+     "a": "Nunca nado à noite."
+    },
+    {
+     "q": "Sometimes we go to the movies. (às vezes · ir · ao cinema)",
+     "satz": "Às vezes vamos ao cinema.",
+     "a": "Às vezes vamos ao cinema."
+    },
+    {
+     "q": "João often sleeps late. (muitas vezes · dormir · até tarde)",
+     "satz": "O João dorme muitas vezes até tarde.",
+     "a": "O João dorme muitas vezes até tarde."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue · tap)",
+   "items": [
+    {
+     "q": "A Marie corre muito bem.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – “Corro muito mal!” She swims well."
+    },
+    {
+     "q": "A Ana corre sempre de manhã com a prima.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – and João never does."
+    },
+    {
+     "q": "O João faz desporto à noite.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – at least he says so. (Ana thinks it’s more fome than desporto, though.)"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "What do you do on the weekend? (informal) → ___",
+     "a": "O que é que fazes ao fim de semana? / O que é que fazes no fim de semana?"
+    },
+    {
+     "q": "Sometimes I go to the movies.",
+     "satz": "Às vezes vou ao cinema.",
+     "a": "Às vezes vou ao cinema."
+    },
+    {
+     "q": "We never do sports.",
+     "satz": "Nunca fazemos desporto.",
+     "a": "Nunca fazemos desporto."
+    },
+    {
+     "q": "My birthday is in May.",
+     "satz": "Faço anos em maio.",
+     "a": "Faço anos em maio."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Os teus tempos livres",
+   "html": "Answer out loud, each time with a frequency word:<br><br><i>O que é que fazes de manhã? · O que é que fazes ao fim de semana? · Fazes desporto? · Vais muitas vezes ao cinema? · Quando é que fazes anos?</i><br><br>Then three honest sentences with <b>nunca</b>: <i>Nunca corro. Nunca acordo às cinco. Nunca…</i> Mind the word order: <i>nunca</i> goes before the verb, the rest comes after it."
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: Domingo de manhã",
+   "audio": "s17",
+   "text": "Domingo, oito da manhã. A Ana corre. A Marie nada. O João dorme.<br>Na piscina, a Marie conta as voltas: uma, duas, três… dez. Não pensa em nada. Não pensa nas ondas de Sagres. Não pensa na previsão do tempo.<br>Está a mentir a si própria, claro. Pensa sempre nas ondas.<br>Às dez horas, os três encontram-se num café ao pé do rio. A Ana bebe água, a Marie come uma torrada, o João olha para o café como quem olha para um milagre.<br>— Marie — diz a Ana. — Quantas vezes olhas hoje para a previsão?<br>— Nenhuma.<br>— A sério?<br>— … Duas.<br>O João levanta a chávena, muito sério:<br>— À Marie, que nunca mente. Quase nunca.",
+   "gloss": "Work it out: a volta = the lap (in the pool) · não pensa em nada = she isn’t thinking about anything · mentir a si própria = to lie to herself · encontrar-se = to meet up · ao pé de = next to, near · o rio = the river · o milagre = the miracle · a chávena = the cup (Portugal! Brazil: xícara) · nenhuma = none · a sério? = seriously?",
+   "questions": [
+    {
+     "q": "A Marie nada dez voltas.",
+     "a": "True."
+    },
+    {
+     "q": "A Marie não pensa nas ondas.",
+     "a": "False – she’s lying to herself, she always thinks about the waves."
+    },
+    {
+     "q": "A Marie olha duas vezes para a previsão.",
+     "a": "True – she admits it hesitantly."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "Can you use <b>fazer</b> and <b>ir</b> without thinking? And do you know when it’s <i>ao</i>, when <i>à</i> and when <i>para</i>? Then you’ve just learned two verbs you’ll run into every day. Tomorrow it gets exciting: with <b>ir</b> you’ll build the <b>future</b>, and the group starts planning Sagres for real."
+  }
+ ]
+}

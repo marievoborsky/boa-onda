@@ -1,0 +1,381 @@
+{
+ "id": "sagres",
+ "title": "Sagres!",
+ "subtitle": "Special · Bonus · Surf school, beach & ordering · about 30 min",
+ "sections": [
+  {
+   "type": "note",
+   "title": "Why this day is different",
+   "html": "Everything here is something you can <b>actually say</b> in Sagres, using what you learned in Week 1 plus three magic phrases. Sagres sits at the far southwestern tip of Europe. Sailors called it <i>o fim do mundo</i>, “the end of the world”, and it has some of the best beginner surf spots in Portugal. And yes, the Sagres beer is named after the town. <i>(This special day is a sneak preview outside the Part 1 storyline. In the story, the group only meets Vasco in person in Week 4!)</i>"
+  },
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up",
+   "items": [
+    {
+     "q": "Question with “é que”: (de onde / tu / ser)? → ___",
+     "a": "De onde é que és?"
+    },
+    {
+     "q": "Eu ___ dezoito anos e ___ de Hamburgo. (ter / ser)",
+     "a": "tenho / sou"
+    },
+    {
+     "q": "A água ___ fria hoje. (Hint: right now!)",
+     "opts": [
+      "está",
+      "é"
+     ],
+     "a": "está – today: state!"
+    },
+    {
+     "q": "20 = ___",
+     "a": "vinte"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: beach & surf (15)",
+   "items": [
+    {
+     "pt": "a praia",
+     "de": "beach",
+     "ipa": "[ˈpɾajɐ]",
+     "audio": "vb01"
+    },
+    {
+     "pt": "o mar",
+     "de": "sea",
+     "ipa": "[maɾ]",
+     "audio": "vb02"
+    },
+    {
+     "pt": "a onda",
+     "de": "wave",
+     "ipa": "[ˈõdɐ]",
+     "audio": "vb03"
+    },
+    {
+     "pt": "o surf / fazer surf",
+     "de": "surfing / to go surfing",
+     "ipa": "[ˈsɐɾf(ɨ)]",
+     "audio": "vb04"
+    },
+    {
+     "pt": "a prancha",
+     "de": "surfboard",
+     "ipa": "[ˈpɾɐ̃ʃɐ]",
+     "audio": "vb05"
+    },
+    {
+     "pt": "o fato de surf",
+     "de": "wetsuit",
+     "ipa": "[ˈfatu]",
+     "audio": "vb06"
+    },
+    {
+     "pt": "a aula (de surf)",
+     "de": "(surf) lesson, class",
+     "ipa": "[ˈawlɐ]",
+     "audio": "vb07"
+    },
+    {
+     "pt": "alugar",
+     "de": "to rent (-ar verb!)",
+     "ipa": "[ɐluˈɡaɾ]",
+     "audio": "vb08"
+    },
+    {
+     "pt": "nadar",
+     "de": "to swim (-ar verb!)",
+     "ipa": "[nɐˈdaɾ]",
+     "audio": "vb09"
+    },
+    {
+     "pt": "o sol / o vento",
+     "de": "sun / wind",
+     "ipa": "[sɔɫ] / [ˈvẽtu]",
+     "audio": "vb10"
+    },
+    {
+     "pt": "quente / frio, fria",
+     "de": "warm, hot / cold",
+     "ipa": "[ˈkẽtɨ] / [ˈfɾiu]",
+     "audio": "vb11"
+    },
+    {
+     "pt": "grande / pequeno, pequena",
+     "de": "big / small",
+     "ipa": "[ˈɡɾɐ̃dɨ] / [pɨˈkenu]",
+     "audio": "vb12"
+    },
+    {
+     "pt": "o protetor solar",
+     "de": "sunscreen",
+     "ipa": "[pɾutɛˈtoɾ suˈlaɾ]",
+     "audio": "vb13"
+    },
+    {
+     "pt": "o euro",
+     "de": "euro",
+     "ipa": "[ˈewɾu]",
+     "audio": "vb14"
+    },
+    {
+     "pt": "a água",
+     "de": "water",
+     "ipa": "[ˈaɡwɐ]",
+     "audio": "vb15"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: the three magic phrases",
+   "html": "<b>Queria…</b> [kɨˈɾiɐ] – I’d like… (THE polite ordering phrase): <i>Queria uma aula de surf. · Queria uma água, por favor.</i><br><b>Posso…?</b> [ˈpɔsu] – Can/may I…?: <i>Posso alugar uma prancha? · Posso nadar aqui?</i><br><b>Quanto custa…?</b> – How much does… cost?: <i>Quanto custa a aula? – Vinte euros.</i><br><br><b>No need to analyze, just use them!</b> Queria + noun, Posso + verb: with these you can order, rent and ask for just about anything. The full grammar behind them comes in Week 4.<br><br>For the weather, use your <b>estar</b> from Day 3: <i>Está sol. · Está vento. · A água está fria! · As ondas estão grandes.</i><br><b>A small sneak peek:</b> <i>estão</i> [ɨʃˈtɐ̃w̃] = estar in the plural (“they are”). You’ll need it all the time for waves; officially it comes in Week 3."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<b>Queria</b> is Portugal’s politeness wild card. Literally it means “I wanted”, but what you’re saying is “I’d like”. Say it like <b>“kree-uh”</b>: the first e disappears completely! And don’t be shy: say <i>Queria um pastel de nata, por favor</i> with a smile and doors open all over Portugal. <i>Por favor</i> goes at the end, <i>obrigada</i> after it. That’s all the politeness you need."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Na escola de surf",
+   "hint": "Work it out yourself: a experiência = experience · perfeita = perfect · a minha primeira aula = my first lesson · Boa sorte! = Good luck! · Não há problema = no problem. Actual Sagres spots: Praia do Martinhal (flat, beginners), Praia do Tonel (more waves), Praia da Mareta (in between).",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "Bom dia! Queria uma aula de surf, por favor.",
+     "audio": "db01"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Olá, bom dia! És alemã?",
+     "audio": "db02"
+    },
+    {
+     "who": "Marie",
+     "pt": "Sou, sim. Sou a Marie.",
+     "audio": "db03"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Muito prazer, sou o Vasco. Tens experiência?",
+     "audio": "db04"
+    },
+    {
+     "who": "Marie",
+     "pt": "Não, é a minha primeira aula!",
+     "audio": "db05"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Não há problema. Hoje as ondas estão pequenas — a praia do Martinhal é perfeita.",
+     "audio": "db06"
+    },
+    {
+     "who": "Marie",
+     "pt": "A água está fria?",
+     "audio": "db07"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Um pouco… mas tens um fato de surf!",
+     "audio": "db08"
+    },
+    {
+     "who": "Marie",
+     "pt": "E quanto custa a aula?",
+     "audio": "db09"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Vinte euros, com prancha e fato.",
+     "audio": "db10"
+    },
+    {
+     "who": "Marie",
+     "pt": "Fantástico! E posso alugar uma prancha amanhã?",
+     "audio": "db11"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Sim! Sagres é perfeita para o surf. Boa sorte, Marie!",
+     "audio": "db12"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · What do you say? Queria…, Posso…? or Quanto custa…?",
+   "items": [
+    {
+     "q": "You want to know what the wetsuit costs: ___",
+     "a": "Quanto custa o fato de surf?"
+    },
+    {
+     "q": "You want to order a water, politely: ___",
+     "a": "Queria uma água, por favor."
+    },
+    {
+     "q": "You want to ask if you’re allowed to swim here:",
+     "satz": "Posso nadar aqui?",
+     "a": "Posso nadar aqui?"
+    },
+    {
+     "q": "You want to rent a surfboard (politely, with Queria):",
+     "satz": "Queria alugar uma prancha.",
+     "a": "Queria alugar uma prancha."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · ser or estar? (ID card vs. mood report! · tap)",
+   "items": [
+    {
+     "q": "A água ___ fria hoje.",
+     "opts": [
+      "está",
+      "é"
+     ],
+     "a": "está – today: state"
+    },
+    {
+     "q": "Sagres ___ pequena, mas fantástica.",
+     "opts": [
+      "é",
+      "está"
+     ],
+     "a": "é – always like this: ID card"
+    },
+    {
+     "q": "As ondas ___ grandes — cuidado!",
+     "opts": [
+      "estão",
+      "são"
+     ],
+     "a": "estão – right now: state"
+    },
+    {
+     "q": "A praia do Martinhal ___ perfeita para a primeira aula.",
+     "opts": [
+      "é",
+      "está"
+     ],
+     "a": "é – a characteristic of the beach"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Your -ar pattern is working for you (alugar · nadar · surfar)",
+   "items": [
+    {
+     "q": "Eu ___ uma prancha amanhã. (to rent)",
+     "a": "alugo"
+    },
+    {
+     "q": "Tu ___ muito bem! (to surf)",
+     "opts": [
+      "surfas",
+      "surfa",
+      "surfes"
+     ],
+     "a": "surfas – tu → -as"
+    },
+    {
+     "q": "Ela ___ no mar. (to swim)",
+     "a": "nada"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue · tap)",
+   "items": [
+    {
+     "q": "A Marie tem experiência.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – first lesson!"
+    },
+    {
+     "q": "Hoje as ondas estão grandes.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – they’re small."
+    },
+    {
+     "q": "A aula custa vinte euros, com prancha e fato.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – that’s what the dialogue says."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate: your Sagres sentences",
+   "items": [
+    {
+     "q": "I’d like a surf lesson for tomorrow.",
+     "satz": "Queria uma aula de surf para amanhã.",
+     "a": "Queria uma aula de surf para amanhã."
+    },
+    {
+     "q": "Is the water cold?",
+     "satz": "A água está fria?",
+     "a": "A água está fria?"
+    },
+    {
+     "q": "Can I rent a surfboard and a wetsuit? → ___",
+     "a": "Posso alugar uma prancha e um fato de surf?"
+    },
+    {
+     "q": "It’s sunny and the waves are small. Perfect! → ___",
+     "a": "Está sol e as ondas estão pequenas. Perfeito! / Está sol e as ondas estão pequenas, perfeito!"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: your surf school role-play",
+   "html": "Write your own mini dialogue at the surf school (4–5 lines): greet, book a lesson, ask about the price, ask about the water. Then <b>act it out loud, playing both roles!</b><br><br><b>Bonus: 3 sentences that make you instantly likable in Sagres:</b><br><i>Que ondas!</i> – What waves! · <i>O mar está fantástico hoje.</i> · <i>Obrigada, até amanhã!</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: O fim do mundo",
+   "audio": "sb",
+   "text": "Férias! O grupo está em Sagres. Está sol, está vento — e as ondas estão perfeitas. Hoje a Marie tem uma aula de surf com o Vasco. A água está fria, mas a Marie tem um fato de surf.<br>— Vasco, as ondas estão muito grandes!<br>— Não, Marie, estão pequenas. Não há problema!<br>Uma hora na água… e a Marie surfa! Está muito feliz.<br>— Fantástico! Agora queria um chá quente. Quanto custa o chá no café da praia?<br>— Dois euros.<br>A Marie e a Ana estão no café. O Vasco surfa e nada no mar. E o João? O João está na toalha — está muito cansado!",
+   "gloss": "Your longest story so far! Work it out: as férias = vacation (UK: holiday) · a toalha = the towel · uma hora = an hour · o chá = tea · com = with.",
+   "questions": [
+    {
+     "q": "As ondas estão muito grandes.",
+     "a": "False – Vasco says: small!"
+    },
+    {
+     "q": "O chá custa dois euros.",
+     "a": "True."
+    },
+    {
+     "q": "O João surfa com o Vasco.",
+     "a": "False – he’s lying on the towel, tired."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "If 5a and 5e are sticking, you’re ready for the surf school, language-wise. The three magic phrases are your cheat sheet for everything: café, restaurant, board rental. <b>Boa onda!</b>"
+  }
+ ]
+}
