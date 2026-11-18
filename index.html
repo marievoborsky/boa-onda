@@ -829,7 +829,7 @@ function zeigeSprache() {
     el.onclick = e => { if (e.target === el) dialogSchliessen(el); };
     document.body.appendChild(el);
   }
-  const knopf = (s, name, sub) => `<button class="mixbtn" style="margin:0 0 .6rem; transform:none${s === SPRACHE ? '' : '; background:var(--card-2); color:var(--ink); box-shadow:none'}" onclick="spracheSetzen('${s}')" lang="${s}" aria-pressed="${s === SPRACHE}">${name}<span class="mono" style="display:block; font-size:.75rem; font-weight:300; margin-top:.15rem">${sub}</span></button>`;
+  const knopf = (s, name, sub) => `<button class="mixbtn" style="margin:0 0 .6rem; transform:none${s === SPRACHE ? '' : '; background:var(--card-2); color:var(--ink); box-shadow:inset 0 0 0 1.5px var(--line)'}" onclick="spracheSetzen('${s}')" lang="${s}" aria-pressed="${s === SPRACHE}">${name}<span class="mono" style="display:block; font-size:.75rem; font-weight:300; margin-top:.15rem">${sub}</span></button>`;
   el.innerHTML = `
     <div style="background:var(--card); width:100%; max-width:480px; border-radius:22px 22px 0 0; padding:1.4rem 1.3rem calc(1.4rem + env(safe-area-inset-bottom)); box-shadow:0 -10px 40px rgba(51,41,74,.25)">
       <div class="kicker">Deutsch · English</div>
@@ -1637,7 +1637,7 @@ function renderLessons() {
   if (maxW >= 4) {
     kn.style.cssText = ''; kn.innerHTML = '';
   } else if (SPRACHE === 'en') {
-    kn.style.cssText = 'margin-top:1rem'; kn.innerHTML = teilHinweisHTML();
+    kn.className = ''; kn.style.cssText = 'margin-top:1.2rem'; kn.innerHTML = teilHinweisHTML();
   } else {
     // Staffel 1 komplett in der Liste: Staffel-2-Teaser statt „nächste Woche"
     kn.style.cssText = 'display:flex; align-items:center; gap:.55rem; opacity:.7';

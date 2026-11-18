@@ -72,7 +72,7 @@
     },
     {
      "pt": "simpático / simpática",
-     "de": "nice, likeable",
+     "de": "nice, likable (not “sympathetic”!)",
      "ipa": "[sĩˈpatiku] / [sĩˈpatikɐ]",
      "audio": "v0907"
     },
@@ -111,17 +111,17 @@
   {
    "type": "note",
    "title": "3 · Dica do Vasco: adjectives adapt",
-   "html": "<i>(Voice message from Sagres:)</i> Olá! Adjectives are like wetsuits: they adapt to whoever is wearing them (grammar books say “agree”):<br><br><b>-o / -a:</b> o pai é alt<b>o</b> · a mãe é alt<b>a</b><br><b>-e and consonant endings stay the same:</b> ele é jov<b>em</b> · ela é jov<b>em</b> · o mar é grand<b>e</b><br><b>Plural: +s:</b> os primos são alt<b>os</b> · as primas são alt<b>as</b><br><br><b>Position:</b> the adjective usually comes AFTER the noun, the opposite of English: <i>o cabelo castanho, os olhos bonitos</i> (literally “the hair brown”).<br><br>And to describe looks you use <b>ser</b> (the ID card verb): <i>Ela é alta.</i> That’s how she is, and that’s how she stays. Boa onda!"
+   "html": "<i>(Voice message from Sagres:)</i> Olá! Adjectives are like wetsuits: they adapt to whoever is wearing them (grammar books say “agree”):<br><br><b>-o / -a:</b> o pai é alt<b>o</b> · a mãe é alt<b>a</b><br><b>-e and consonant endings stay the same:</b> ele é jov<b>em</b> · ela é jov<b>em</b> · o mar é grand<b>e</b><br><b>Plural: +s:</b> os primos são alt<b>os</b> · as primas são alt<b>as</b><br><br><b>Position:</b> the adjective usually comes AFTER the noun, the opposite of English: <i>o cabelo castanho, os olhos bonitos</i> (literally “the hair brown”).<br><br>And to describe how someone looks, you use <b>ser</b> (the ID card verb): <i>Ela é alta.</i> That’s how she is, and that’s how she stays. Boa onda!"
   },
   {
    "type": "note",
    "title": "Dica da Ana",
-   "html": "<b>giro / gira</b> is one of the most Portuguese words there is: cute, pretty, cool. <i>Que giro!</i> (“How cool / cute is that!”) You’ll hear it in Lisbon twenty times a day. In Brazil <i>giro</i> only means “turn” or “spin”. So say giro and you instantly give yourself away (in a good way) as a speaker of European Portuguese. Pronunciation: <b>“ZHEE-roo”</b>, with the g like the s in “measure”. One classic trap is no trap for you: <i>os óculos</i> (glasses) is <b>plural</b> in Portuguese, just like in English, even if there’s only one pair."
+   "html": "<b>giro / gira</b> is one of the most Portuguese words there is: cute, pretty, cool. <i>Que giro!</i> (“How cool / cute is that!”) You’ll hear it in Lisbon twenty times a day. In Brazil <i>giro</i> only means “turn” or “spin.” So say giro and you instantly give yourself away (in a good way) as a speaker of European Portuguese. Pronunciation: <b>“ZHEE-roo”</b>, with the g like the s in “measure.” One classic trap is no trap for you: <i>os óculos</i> (glasses) is <b>plural</b> in Portuguese, just like in English, even if there’s only one pair."
   },
   {
    "type": "reading",
    "title": "4 · Reading: Ao almoço",
-   "hint": "Work it out: como o pai = like the father · o vosso pai = your father (plural “your”: you all, a sneak preview!) · tão = so · a voz = the voice · azuis = blue (plural of azul) · ter sono = to be sleepy (literally “to have sleep”).",
+   "hint": "Work it out: como o pai = like the father · o vosso pai = your father (the “your” for several people, a sneak preview!) · tão = so · a voz = the voice · azuis = blue (plural of azul) · ter sono = to be sleepy (literally “to have sleep”).",
    "lines": [
     {
      "who": "Marie",
@@ -282,7 +282,7 @@
       "True",
       "False"
      ],
-     "a": "True – Ana’s answer: what he mostly has is sleepiness."
+     "a": "True – Ana’s comeback: he’s mostly just sleepy."
     }
    ]
   },
@@ -318,14 +318,14 @@
   {
    "type": "speak",
    "title": "6 · Speaking: Describe your people",
-   "html": "Describe two people from your life, two sentences each, out loud: <i>A minha mãe é… Tem os olhos… O meu amigo é… Tem o cabelo…</i><br><br>And one honest round in front of the mirror: <i>Eu sou… e muito giro/gira!</i> Then record yourself and compare."
+   "html": "Describe two people from your life, two sentences each, out loud: <i>A minha mãe é… Tem os olhos… O meu amigo é… Tem o cabelo…</i><br><br>And now, in front of the mirror, be honest: <i>Eu sou… e muito giro/gira!</i> Then record yourself and compare."
   },
   {
    "type": "story",
    "title": "7 · Short story: O almoço",
    "audio": "s09",
    "text": "Domingo. Almoço em casa da família da Ana — a mesa é grande e a comida é fantástica. O pai da Ana é alto e simpático. A mãe tem os olhos castanhos, como a Ana. O Tomás é jovem e muito engraçado.<br>A avó fala e fala — muito rápido: „EntãoMarieegostasdoPortoéumacidadelindanãoé?“<br>A Marie compreende… uma palavra: Porto.<br>— Avó, mais devagar! — diz a Ana. — A Marie está a aprender!<br>A avó fala devagar: — Gostas… do… Porto?<br>— Sim! O Porto é muito bonito! — diz a Marie.<br>A avó está feliz: — Ela compreende! A alemã é gira!<br>O Tomás pergunta: — João, tu surfas? O Vasco de Sagres é o melhor professor de surf!<br>O João abre os olhos: — Como é que tu sabes do Vasco…?",
-   "gloss": "Work it out: o almoço = lunch · a comida = the food · mais devagar = slower · está a aprender = she is learning (the European Portuguese way to say “is …ing”, a sneak preview) · perguntar = to ask · saber = to know (a fact) · gostas = you like (gostar, a sneak preview of tomorrow) · linda = gorgeous · abrir os olhos = to open your eyes · a mesa = the table · o melhor = the best. The Avó line without spaces is on purpose: that’s what fast Portuguese sounds like at first! Listen to the story twice.",
+   "gloss": "Work it out: o almoço = lunch · a comida = the food · mais devagar = slower · está a aprender = she is learning (the European Portuguese way to say “is …ing,” a sneak preview) · perguntar = to ask · saber = to know (a fact) · gostas = you like (informal; gostar, a sneak preview of tomorrow) · linda = gorgeous · abrir os olhos = to open your eyes · a mesa = the table · o melhor = the best. Grandma’s line without spaces is on purpose: that’s what fast Portuguese sounds like at first! Listen to the story twice.",
    "questions": [
     {
      "q": "A comida é fantástica.",

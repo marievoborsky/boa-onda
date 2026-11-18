@@ -171,7 +171,7 @@ async function abschliessen(L, naechste) {
 }
 
 async function zurKursliste(id) {
-  await tippeText('#abschluss button', SPRACHE === 'en' ? 'To the course' : 'Zum Kurs', 'Abschluss: Zum Kurs');
+  await tippeText('#abschluss button', SPRACHE === 'en' ? 'Go to Course' : 'Zum Kurs', 'Abschluss: Zum Kurs');
   if (!(await warte(() => document.getElementById('kurs').style.display === 'block', 2500))) { await befund('Zum Kurs geht nicht', 'Abschluss'); return false; }
   if (!id) return true;
   const zu = await page.evaluate(id => { const t = document.getElementById('lek-' + id); return !t || !t.offsetParent; }, id);

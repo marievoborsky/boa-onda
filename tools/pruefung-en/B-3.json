@@ -1,0 +1,56 @@
+[
+ {
+  "lektion": "tag19",
+  "pfad": "sections.3.html",
+  "vorher": "you’ll mostly get blank stares",
+  "nachher": "you may get blank stares",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Zu absolut für UK und USA: „toilet“, „WC“ und oft auch „restroom“ werden in Portugal verstanden, „loo“ eher selten. Das Deutsche („wer nach der toilette sucht, findet oft nur ratlose Blicke“) meinte ein erfundenes portugiesisch klingendes Wort; im Englischen darum nur vorsichtig („may“)."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.10.html",
+  "vorher": "That comes much later. Until then, use",
+  "nachher": "You don’t need it yet. For now, use",
+  "art": "versprechen",
+  "schwere": 2,
+  "grund": "Deutsch: „Das kommt in Staffel 2. Bis dahin nimm…“. „That comes much later“ verspricht der englischen Leserin, die nur Part 1 hat, weiterhin späteren Stoff; neutral sagen, dass sie die Form noch nicht braucht."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.5.items.1.a",
+  "vorher": "ir + infinitive with no a; vas is Spanish",
+  "nachher": "ir + infinitive with no “a” in between; vas is Spanish",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "Im Englischen ist „a“ auch der Artikel; „with no a“ ist missverständlich (Deutsch: „ohne a“, gemeint ist das Wörtchen a in „vais a nadar“)."
+ },
+ {
+  "lektion": "tag19",
+  "pfad": "sections.11.gloss",
+  "vorher": "to be waiting, to be in suspense",
+  "nachher": "to be waiting, to be full of anticipation",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "Deutsch: „warten, gespannt sein“ (freudig erwartend, wie Marie und Ana vor der Reise); „in suspense“ klingt nach bangem Ungewissen."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.1.items.8.de",
+  "vorher": "the bag",
+  "nachher": "the bag (plastic or paper)",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "Deutsch: „die Tüte, der Beutel“ (Tragetüte im Laden). „the bag“ allein deckt sich mit „a mala = suitcase, bag“ aus Tag 18; die Tüte von der Tasche/dem Koffer unterscheiden."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.4.lines.6.pt",
+  "vorher": "Com o Tomás em Sagres numa carrinha velha?",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "Möglicher Fehler im portugiesischen Original (Audio d1807): „em Sagres“ liest sich seltsam, gemeint ist wohl die Fahrt dorthin („a Sagres“ oder „para Sagres“). Kein Problem der Übersetzung; eine Änderung bräuchte neues Audio. Bitte von Marie oder einer Portugiesin prüfen lassen."
+ }
+]

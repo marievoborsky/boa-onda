@@ -1,0 +1,1505 @@
+[
+ {
+  "lektion": "tag08",
+  "pfad": "sections.2.html",
+  "vorher": "<i><b>A</b> minha família</i>, never just “minha família” (literally “the my family”).",
+  "nachher": "<i><b>A</b> minha família</i> (literally “the my family”), never just “minha família”.",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Die Wörtlich-Glosse steht hinter der falschen Form und liest sich, als hieße „minha família“ wörtlich „the my family“; sie gehört zu „A minha família“. DE: „A minha família, nie nur ‚minha família‘.“"
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.3.html",
+  "vorher": "makes you sound Portuguese right away",
+  "nachher": "makes you sound more Portuguese right away",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "DE: „das dich sofort portugiesischer klingen lässt“ (Komparativ); „sound Portuguese“ klingt nach einem Versprechen, das ein Wort nicht hält."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.11.gloss",
+  "vorher": "compreendes = you understand",
+  "nachher": "compreendes = you understand (informal)",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "DE: „compreendes = du verstehst“. Stil-Blatt 4: bei „you“ mit Anrede immer Zusatz; tag11 schreibt bei vens/Traz ebenfalls „(informal)“."
+ },
+ {
+  "lektion": "tag09",
+  "pfad": "sections.11.gloss",
+  "vorher": "gostas = you like (gostar, a sneak preview of tomorrow)",
+  "nachher": "gostas = you like (informal; gostar, a sneak preview of tomorrow)",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "DE: „gostas = magst du“. tu-Form ohne „(informal)“; tag11 hat den Zusatz bei vens/Traz („you come (informal; …)“)."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.2.html",
+  "vorher": "(several things, like as laranjas!)",
+  "nachher": "(several things: as laranjas, “the oranges”!)",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "DE: „(mehrere – as laranjas!)“. „like as laranjas“ liest sich im Englischen als „like as“; das portugiesische „as“ (= die) wird nicht als Wort erkannt. Das Wort laranja steht erst im Hinweis weiter unten."
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.7.items.2.q",
+  "vorher": "when classes start",
+  "nachher": "what time classes start",
+  "art": "aufgabe",
+  "schwere": 2,
+  "grund": "Tippaufgabe, Lösung „A que horas é que começam as aulas?“; das englische „when“ (deutsch „wann“) lädt zu „Quando é que começam as aulas?“ ein, das als falsch gewertet würde. „what time“ passt zu „a que horas“ (im Deutschen dieselbe Zweideutigkeit; alternativ „ / Quando é que começam as aulas?“ als zweite Lösung im Portugiesischen ergänzen)."
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.7.items.0.q",
+  "vorher": "You want to know when Ana wakes up:",
+  "nachher": "You want to know when Ana wakes up (ask her directly, informal):",
+  "art": "aufgabe",
+  "schwere": 2,
+  "grund": "Alle drei Optionen sind tu-Formen (acordas), und Aufgabe 2 derselben Übung sagt „ask her directly, informal“; ohne Hinweis legt „when Ana wakes up“ die 3. Person (acorda) nahe. Deutsch „Du willst wissen, wann Ana aufwacht“ hat dieselbe Lücke."
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.2.html",
+  "vorher": "Today you get the last two forms, and then you can handle",
+  "nachher": "Today you get the last two forms (nós = we, eles/elas/vocês = they or you all), and then you can handle",
+  "art": "treue",
+  "schwere": 2,
+  "grund": "„vocês“ (you all) wird im englischen Kurs vor Tag 14 nirgends erklärt (auch das Deutsche erklärt es nie, Deutsche kennen aber „ihr“), steht hier aber in der Formenreihe und in 5a „Vocês ___ tarde“; Englischsprachige haben kein Plural-„you“."
+ },
+ {
+  "lektion": "tag17",
+  "pfad": "sections.4.hint",
+  "vorher": "vens? = are you coming? (vir)",
+  "nachher": "vens? = are you coming? (informal; vir)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "Stil-Blatt 4: „you“ in Glossen bekommt immer (informal)/(formal); „vens“ ist die tu-Form (deutsch „kommst du?“), so wie „dormes = you sleep (informal; …)“ in Tag 15."
+ },
+ {
+  "lektion": "tag14",
+  "pfad": "sections.8.html",
+  "vorher": "1 pt for local flavor like",
+  "nachher": "1 pt for European Portuguese flavor like",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "Deutsch „1 P. für EP-Würze wie se faz favor oder bica“: gemeint ist europäisches Portugiesisch; „local flavor“ verliert den EP/Brasilien-Gegensatz, den dieser Test sonst durchgehend betont."
+ },
+ {
+  "lektion": "tag13",
+  "pfad": "sections.2.html",
+  "vorher": "“sayz-ee-may-uh”",
+  "nachher": "“SAYZ-ee-MAY-uh”",
+  "art": "aussprache",
+  "schwere": 1,
+  "grund": "Stil-Blatt 11: Betonung in Großbuchstaben bei mehr als einer Silbe. Tag 4 (Dica da Ana) hat dieselbe Näherung klein geschrieben, also dort entweder mitändern oder beides lassen; Näherung vorläufig, Muttersprachler prüfen."
+ },
+ {
+  "lektion": "tag19",
+  "pfad": "sections.3.html",
+  "vorher": "you’ll mostly get blank stares",
+  "nachher": "you may get blank stares",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Zu absolut für UK und USA: „toilet“, „WC“ und oft auch „restroom“ werden in Portugal verstanden, „loo“ eher selten. Das Deutsche („wer nach der toilette sucht, findet oft nur ratlose Blicke“) meinte ein erfundenes portugiesisch klingendes Wort; im Englischen darum nur vorsichtig („may“)."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.10.html",
+  "vorher": "That comes much later. Until then, use",
+  "nachher": "You don’t need it yet. For now, use",
+  "art": "versprechen",
+  "schwere": 2,
+  "grund": "Deutsch: „Das kommt in Staffel 2. Bis dahin nimm…“. „That comes much later“ verspricht der englischen Leserin, die nur Part 1 hat, weiterhin späteren Stoff; neutral sagen, dass sie die Form noch nicht braucht."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.5.items.1.a",
+  "vorher": "ir + infinitive with no a; vas is Spanish",
+  "nachher": "ir + infinitive with no “a” in between; vas is Spanish",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "Im Englischen ist „a“ auch der Artikel; „with no a“ ist missverständlich (Deutsch: „ohne a“, gemeint ist das Wörtchen a in „vais a nadar“)."
+ },
+ {
+  "lektion": "tag19",
+  "pfad": "sections.11.gloss",
+  "vorher": "to be waiting, to be in suspense",
+  "nachher": "to be waiting, to be full of anticipation",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "Deutsch: „warten, gespannt sein“ (freudig erwartend, wie Marie und Ana vor der Reise); „in suspense“ klingt nach bangem Ungewissen."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.1.items.8.de",
+  "vorher": "the bag",
+  "nachher": "the bag (plastic or paper)",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "Deutsch: „die Tüte, der Beutel“ (Tragetüte im Laden). „the bag“ allein deckt sich mit „a mala = suitcase, bag“ aus Tag 18; die Tüte von der Tasche/dem Koffer unterscheiden."
+ },
+ {
+  "lektion": "tag28",
+  "pfad": "sections.10.html",
+  "vorher": "Until then, three things that make it all stick:",
+  "nachher": "Here are three things that make it all stick:",
+  "art": "versprechen",
+  "schwere": 2,
+  "grund": "„Until then“ ist der Rest von „Bis dahin“ aus dem deutschen Staffel-2-Satz und deutet an, dass die nächsten Teile kommen; die App sagt selbst nur „not available in English yet“ und fragt per Warteliste, ob übersetzt wird."
+ },
+ {
+  "lektion": "tag27",
+  "pfad": "sections.2.html",
+  "vorher": "which goes at the front:",
+  "nachher": "which goes before the time, not after it:",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Zusatz des Übersetzers (deutsch nur „Ganz einfach mit há“): „há goes at the front“ klingt wie eine Regel, aber „Cheguei há quatro semanas“ ist genauso üblich; gemeint ist: há steht vor der Zeitangabe, englisch „ago“ danach."
+ },
+ {
+  "lektion": "tag26",
+  "pfad": "sections.2.html",
+  "vorher": "and you won’t need it in Part 1.",
+  "nachher": "and you won’t need it at this level.",
+  "art": "versprechen",
+  "schwere": 1,
+  "grund": "Zusatz des Übersetzers (Falle mit ter + Partizip); „in Part 1“ legt nahe, dass das Tempus in einem späteren Teil drankommt, was die App nicht zusagt."
+ },
+ {
+  "lektion": "tag28",
+  "pfad": "sections.10.html",
+  "vorher": "with room to spare",
+  "nachher": "with room to grow",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "Deutsch: „das ist A1, und zwar mit Luft nach oben“ (es geht noch mehr); „room to spare“ heißt „mehr als genug“ und ist etwas anderes."
+ },
+ {
+  "lektion": "tag24",
+  "pfad": "sections.12.questions.2.a",
+  "vorher": "like it’s the World Cup final",
+  "nachher": "like it’s a big soccer final (UK: football)",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "Portugiesisch „como se fosse uma final de futebol“, deutsch „wie beim Fußballfinale“: „World Cup“ ist dazugekommen (harmlos, nur ungetreu)."
+ },
+ {
+  "lektion": "sagres",
+  "pfad": "sections.4.html",
+  "vorher": "“kree-uh”",
+  "nachher": "“kREE-uh”",
+  "art": "aussprache",
+  "schwere": 1,
+  "grund": "Stilblatt 5.2: bei mehr als einer Silbe steht die Betonung in Großbuchstaben (Queria = [kɨˈɾiɐ], betont auf -ri-); alle anderen Näherungen in Tag 23 bis 27 sind so geschrieben."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.12.html",
+  "vorher": "And Vasco… has a condition.",
+  "nachher": "And Vasco… has one condition.",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„has a condition“ liest sich zuerst medizinisch; „has one condition“ ist eindeutig eine Bedingung."
+ },
+ {
+  "lektion": "tag10",
+  "pfad": "sections.11.gloss",
+  "vorher": "Não acredito! = I don’t believe it!",
+  "nachher": "Não acredito! = I can’t believe it!",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„I don’t believe it!“ klingt nach Zweifel; gemeint ist der Ausruf „I can’t believe it!“ (passt auch zur Antwort „João can’t believe his eyes“)."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.2.html",
+  "vorher": "<b>-ão</b> words have more than one plural. <i>o irmão → os irmãos</i> is an exception: most -ão words form <b>-ões</b> (<i>o coração → os corações</i>, that comes later).",
+  "nachher": "<b>-ão</b> words have more than one plural pattern. Most form <b>-ões</b> (<i>o coração → os corações</i>, more on that later), so <i>o irmão → os irmãos</i> is an exception.",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "Die Logik ist verdreht („hat mehrere Plurale. X ist eine Ausnahme: die meisten…“) und „that comes later“ ist ein Kommafehler; erst die Regel, dann die Ausnahme."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.3.html",
+  "vorher": "<b>dois/duas</b> also applies to prices and quantities:",
+  "nachher": "the <b>dois/duas</b> rule (masculine and feminine “two”) also applies to prices and quantities:",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Das Verb passt nicht zum Subjekt, und Englischsprachige wissen nicht, was gemeint ist, ohne den Hinweis auf maskulin/feminin (Tag 4)."
+ },
+ {
+  "lektion": "tag09",
+  "pfad": "sections.8.items.2.a",
+  "vorher": "Ana’s answer: what he mostly has is sleepiness.",
+  "nachher": "Ana’s comeback: he’s mostly just sleepy.",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„what he mostly has is sleepiness“ ist wörtlich aus dem Deutschen; „comeback“ trifft Anas trockenen Ton."
+ },
+ {
+  "lektion": "tag09",
+  "pfad": "sections.10.html",
+  "vorher": "And one honest round in front of the mirror:",
+  "nachher": "And now, in front of the mirror, be honest:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„one honest round“ ist nicht idiomatisch (deutsch „einmal ehrlich“)."
+ },
+ {
+  "lektion": "tag10",
+  "pfad": "sections.10.html",
+  "vorher": "And once, very concretely, with a contraction: <i>Gosto do/da…</i> about your favorite food.",
+  "nachher": "And one concrete sentence with a contraction, about your favorite food: <i>Gosto do/da…</i>",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„And once, very concretely“ ist wörtlich aus dem Deutschen („Und einmal ganz konkret“)."
+ },
+ {
+  "lektion": "tag10",
+  "pfad": "sections.11.gloss",
+  "vorher": "(the days of the week come on Day 13)",
+  "nachher": "(you’ll meet the days of the week on Day 13)",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„come on Day 13“ klingt steif und lässt an „come on!“ denken."
+ },
+ {
+  "lektion": "tag09",
+  "pfad": "sections.1.items.6.de",
+  "vorher": "nice, likeable",
+  "nachher": "nice, likable (not “sympathetic”!)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "Falscher Freund für Englischsprachige (simpático ist nicht „sympathetic“); US-Schreibung „likable“ wie in sagres.json."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.3.html",
+  "vorher": "(like the aw in “saw”)",
+  "nachher": "(like the aw in “saw”, with rounded lips)",
+  "art": "aussprache",
+  "schwere": 1,
+  "grund": "Muttersprachler prüfen: Viele Amerikaner sprechen „saw“ wie „sah“; die gerundeten Lippen halten das offene ó vom „ah“ fern."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.2.html",
+  "vorher": "Today you’ll show what’s YOURS:",
+  "nachher": "Today you’ll learn to say what’s YOURS:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„show what’s yours“ klingt, als solle man etwas vorzeigen; gemeint ist: sagen, was einem gehört."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.2.html",
+  "vorher": "Marie says <i>o meu pai</i> too, because pai is masculine.",
+  "nachher": "even Marie says <i>o meu pai</i>, because pai is masculine.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„too“ ist mehrdeutig; „even Marie“ macht den Punkt klar (auch eine Frau sagt o meu pai)."
+ },
+ {
+  "lektion": "tag09",
+  "pfad": "sections.2.html",
+  "vorher": "And to describe looks you use <b>ser</b>",
+  "nachher": "And to describe how someone looks, you use <b>ser</b>",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„describe looks“ ist holprig (deutsch „fürs Aussehen“)."
+ },
+ {
+  "lektion": "tag09",
+  "pfad": "sections.4.hint",
+  "vorher": "(plural “your”: you all, a sneak preview!)",
+  "nachher": "(the “your” for several people, a sneak preview!)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Der Doppelpunkt in der Klammer wirkt wie eine Übersetzung Wort für Wort."
+ },
+ {
+  "lektion": "tag11",
+  "pfad": "sections.3.html",
+  "vorher": "The coffee moment is THE everyday test.",
+  "nachher": "Ordering coffee is THE everyday test.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„The coffee moment“ ist wörtlich aus dem Deutschen."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.12.html",
+  "vorher": "Can you do 44, 67 and 99 without hesitating?",
+  "nachher": "Can you say 44, 67 and 99 without hesitating?",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Das deutsche „Kannst du 44… ohne Zögern?“ lässt das Verb weg; im Englischen braucht es „say“."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.12.html",
+  "vorher": "days of the week & telling the time</b>, because Sagres needs a date in the calendar.",
+  "nachher": "days of the week & telling time</b>, because Sagres needs a date on the calendar.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "US: „telling time“ und „on the calendar“ (tag13 benutzt in der Dica schon „Telling time“; dort steht im Untertitel noch „the time“)."
+ },
+ {
+  "lektion": "tag11",
+  "pfad": "sections.12.html",
+  "vorher": "E depois… Sagres?",
+  "nachher": "E depois… Sagres? (“And then… Sagres?”)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "„E depois“ kam bisher nicht vor; wie in Tag 10 bekommt der portugiesische Satz eine kurze englische Glosse."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.7.title",
+  "vorher": "Who is that?",
+  "nachher": "Who’s who?",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Bei Verwandtschaftsrätseln sagt man „Who’s who?“; „Who is that?“ passt eher zu einem Foto."
+ },
+ {
+  "lektion": "tag08",
+  "pfad": "sections.10.html",
+  "vorher": "Then take a grandma, an uncle or your pet:",
+  "nachher": "Then pick a grandma, an uncle or your pet:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„take“ ist Deutsch-Englisch („nimm“); „pick“ ist natürlich."
+ },
+ {
+  "lektion": "tag09",
+  "pfad": "sections.11.gloss",
+  "vorher": "The Avó line without spaces is on purpose:",
+  "nachher": "Grandma’s line without spaces is on purpose:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Großschreibung „Avó“ ist ein Rest der deutschen Substantivschreibung (in der Antwort steht „the avó“); „Grandma’s line“ ist klarer."
+ },
+ {
+  "lektion": "tag10",
+  "pfad": "sections.3.html",
+  "vorher": "(milky coffee in a glass)",
+  "nachher": "(coffee with milk, in a glass)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gleiches Wort für gleiche Sache: Tag 11 sagt in Vokabel und Aufgaben „coffee with milk, in a glass“ (alternativ dort „milky coffee“ nehmen)."
+ },
+ {
+  "lektion": "tag11",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out yourself:",
+  "nachher": "Work it out:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Die Lesetext-Hinweise in Tag 8 bis 10 und die Geschichten-Glossen in Tag 11 und 12 sagen „Work it out:“ (so auch im Stil-Blatt); nur dieser Hinweis weicht ab."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out yourself:",
+  "nachher": "Work it out:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Wie Tag 11: Tag 8 bis 10 und das Stil-Blatt benutzen „Work it out:“."
+ },
+ {
+  "lektion": "tag11",
+  "pfad": "sections.10.title",
+  "vorher": "your café role-play",
+  "nachher": "Your café role-play",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Die Titel der Sprechabschnitte beginnen nach dem Doppelpunkt mit Großbuchstaben (Your family, Your menu)."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.10.title",
+  "vorher": "mental math in Portuguese",
+  "nachher": "Mental math in Portuguese",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Wie Tag 11: Sprechtitel nach dem Doppelpunkt groß (Your family, Your menu)."
+ },
+ {
+  "lektion": "tag11",
+  "pfad": "sections.4.hint",
+  "vorher": "The Café Majestic really exists.",
+  "nachher": "The Café Majestic is a real place.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„really exists“ ist wörtlich („gibt es wirklich“); „is a real place“ klingt natürlicher."
+ },
+ {
+  "lektion": "tag12",
+  "pfad": "sections.4.hint",
+  "vorher": "The Mercado da Ribeira in Lisbon really exists, and it’s wonderful.",
+  "nachher": "The Mercado da Ribeira in Lisbon is a real place, and it’s wonderful.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Wie Tag 11: „really exists“ ist wörtlich aus dem Deutschen."
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.9.items.0.q",
+  "vorher": "I get up at seven.",
+  "nachher": "I wake up at seven.",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "„acordar“ heißt „to wake up“ (Vokabelliste); „get up“ wäre levantar-se (Tag 16) und führt in der Übersetzungsaufgabe in die Irre."
+ },
+ {
+  "lektion": "tag17",
+  "pfad": "sections.2.html",
+  "vorher": "That little word a melts into the article",
+  "nachher": "That little word melts into the article",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Das portugiesische „a“ steht im Fließtext wie der englische Artikel und liest sich falsch („That little word a melts“); der Bezug ist durch „ir + a“ davor klar."
+ },
+ {
+  "lektion": "tag16",
+  "pfad": "sections.3.html",
+  "vorher": "That’s the polite form.",
+  "nachher": "The polite form is pode.",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Unklar, was „the polite form“ meint (den englischen Satz?); das Wort pode (Höflichkeitsform, formal „you“) nennen."
+ },
+ {
+  "lektion": "tag16",
+  "pfad": "sections.3.html",
+  "vorher": "One word gives you away in Portugal",
+  "nachher": "One word gives you away as an insider in Portugal",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„gives you away“ ohne Ergänzung ist unklar (was verrät das Wort?); mit „as an insider“ bleibt der Witz und wird verständlich."
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.10.html",
+  "vorher": "Tell your own day out loud:",
+  "nachher": "Talk through your own day out loud:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Tell your day“ ist wörtlich aus „Erzähl deinen Tag“; „talk through“ ist die Wendung einer Lehrerin."
+ },
+ {
+  "lektion": "tag16",
+  "pfad": "sections.10.html",
+  "vorher": "Tell your day once more",
+  "nachher": "Talk through your day once more",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "Wie in Tag 15: „Tell your day“ klingt übersetzt, „talk through your day“ ist natürlich."
+ },
+ {
+  "lektion": "tag13",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out yourself:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ fordert auf, liefert aber sofort die Lösungen; ein neutrales Etikett ist klarer (global für alle Lektionen und im Stil-Blatt ändern). Hier ist außerdem „yourself“ angeglichen (Tag 15 bis 17 haben „Work it out:“)."
+ },
+ {
+  "lektion": "tag13",
+  "pfad": "sections.11.gloss",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ fordert auf, liefert aber sofort die Lösungen; ein neutrales Etikett ist klarer (global für alle Lektionen und im Stil-Blatt ändern)."
+ },
+ {
+  "lektion": "tag14",
+  "pfad": "sections.7.gloss",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ fordert auf, liefert aber sofort die Lösungen; ein neutrales Etikett ist klarer (global für alle Lektionen und im Stil-Blatt ändern)."
+ },
+ {
+  "lektion": "tag14",
+  "pfad": "sections.10.gloss",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ fordert auf, liefert aber sofort die Lösungen; ein neutrales Etikett ist klarer (global für alle Lektionen und im Stil-Blatt ändern)."
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ fordert auf, liefert aber sofort die Lösungen; ein neutrales Etikett ist klarer (global für alle Lektionen und im Stil-Blatt ändern)."
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.11.gloss",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ fordert auf, liefert aber sofort die Lösungen; ein neutrales Etikett ist klarer (global für alle Lektionen und im Stil-Blatt ändern)."
+ },
+ {
+  "lektion": "tag16",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ fordert auf, liefert aber sofort die Lösungen; ein neutrales Etikett ist klarer (global für alle Lektionen und im Stil-Blatt ändern)."
+ },
+ {
+  "lektion": "tag16",
+  "pfad": "sections.11.gloss",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ fordert auf, liefert aber sofort die Lösungen; ein neutrales Etikett ist klarer (global für alle Lektionen und im Stil-Blatt ändern)."
+ },
+ {
+  "lektion": "tag17",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ fordert auf, liefert aber sofort die Lösungen; ein neutrales Etikett ist klarer (global für alle Lektionen und im Stil-Blatt ändern)."
+ },
+ {
+  "lektion": "tag17",
+  "pfad": "sections.11.gloss",
+  "vorher": "Work it out:",
+  "nachher": "Words you can figure out:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Work it out:“ fordert auf, liefert aber sofort die Lösungen; ein neutrales Etikett ist klarer (global für alle Lektionen und im Stil-Blatt ändern)."
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.3.html",
+  "vorher": "(“I get up early, you don’t”)",
+  "nachher": "(“I wake up early, YOU don’t”)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "acordar = wake up (get up wäre levantar-se); im Deutschen trägt ICH die Betonung, im Englischen zeigen Großbuchstaben den Kontrast."
+ },
+ {
+  "lektion": "tag13",
+  "pfad": "sections.2.html",
+  "vorher": "(more on that on Day 4)",
+  "nachher": "(Day 4 has more on that)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„more on that on Day 4“ klingt nach einer kommenden Lektion; Tag 4 liegt aber zurück."
+ },
+ {
+  "lektion": "tag14",
+  "pfad": "sections.0.html",
+  "vorher": "(out loud or in your notebook!)",
+  "nachher": "(out loud or on paper)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "„notebook“ kann mit dem Notebook-Tab der App verwechselt werden (gemeint ist ein Papierheft); das Ausrufezeichen entfällt, der Absatz hat sonst zwei (derselbe Satz steht in tag07)."
+ },
+ {
+  "lektion": "tag14",
+  "pfad": "sections.1.html",
+  "vorher": "speak BOTH parts, waiter and customer,",
+  "nachher": "play BOTH roles, waiter and customer,",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Einheitlich mit Tag 11 („Play both roles“) und mit dem Namen „two-role trick“."
+ },
+ {
+  "lektion": "tag14",
+  "pfad": "sections.9.html",
+  "vorher": "will come back by themselves in your review",
+  "nachher": "will come back on their own in your review",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„by themselves“ klingt bei Sachen wörtlich; „on their own“ ist üblich (derselbe Satz steht in tag07 und tag21)."
+ },
+ {
+  "lektion": "tag14",
+  "pfad": "sections.10.questions.1.a",
+  "vorher": "I wonder why?",
+  "nachher": "wonder why?",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„I wonder why?“ mit Fragezeichen ist holprig; die gesprochene Form ist „wonder why?“."
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.9.items.2.q",
+  "vorher": "The classes start at nine.",
+  "nachher": "Classes start at nine.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Mit Artikel klingt es übersetzt; Englisch sagt „Classes start at nine.“"
+ },
+ {
+  "lektion": "tag15",
+  "pfad": "sections.12.html",
+  "vorher": "Can you do any -ar verb in all five forms? Try <i>descansar</i> from memory. If yes: you’ve",
+  "nachher": "Can you say all five forms of any -ar verb? Try <i>descansar</i> from memory. If so, you’ve",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„do a verb“ und „If yes:“ sind deutsche Muster (Wenn ja:); „say all five forms“ und „If so,“ sind üblich."
+ },
+ {
+  "lektion": "tag16",
+  "pfad": "sections.1.items.3.de",
+  "vorher": "(typical in Portugal!)",
+  "nachher": "(typical of Portugal!)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Präposition: „typical of Portugal“."
+ },
+ {
+  "lektion": "tag16",
+  "pfad": "sections.2.html",
+  "vorher": "In Brazil it always goes in front, so in Portugal you hear the difference right away.",
+  "nachher": "In Brazil it always goes in front. In Portugal, you hear the difference right away.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Das „so“ stiftet einen falschen Ursache-Folge-Bezug; zwei kurze Sätze sind klarer (Stil-Blatt: kurze Sätze)."
+ },
+ {
+  "lektion": "tag17",
+  "pfad": "sections.10.html",
+  "vorher": "Mind the word order:",
+  "nachher": "Watch the word order:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„Mind the …“ ist britisch; für die US-Fassung „Watch the word order“."
+ },
+ {
+  "lektion": "tag17",
+  "pfad": "sections.11.questions.1.a",
+  "vorher": "lying to herself, she always",
+  "nachher": "lying to herself. She always",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Zwei Hauptsätze nur mit Komma verbunden; ein Punkt ist sauberer."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.11.questions.1.a",
+  "vorher": "the wind will be weak",
+  "nachher": "the wind will be light",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Weak wind“ klingt unidiomatisch; in Surf- und Wettervorhersagen heißt es „light wind“."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.11.gloss",
+  "vorher": "(command form, like Reservem!, Week 4)",
+  "nachher": "(command form, like Reservem!; it comes in Week 4)",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„Reservem!, Week 4“ (Ausrufezeichen, Komma, Wochenangabe) liest sich wie ein Tippfehler; der Satzbau muss klar werden."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.4.hint",
+  "vorher": "(both command forms, coming in Week 4, here just to work out)",
+  "nachher": "(both command forms; they come in Week 4, so just work them out for now)",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„here just to work out“ ist steif und halb übersetzt; so sagt es eine Lehrerin."
+ },
+ {
+  "lektion": "tag21",
+  "pfad": "sections.9.html",
+  "vorher": "your first weeks in the country",
+  "nachher": "your first weeks in Portugal",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "„in the country“ heißt auf Englisch „auf dem Land“; gemeint ist Portugal."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.2.html",
+  "vorher": "(Buy water! This is a command form, you’ll learn it tomorrow.)",
+  "nachher": "(Buy water! That’s a command form, which you’ll learn tomorrow.)",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "Komma statt Satzende (comma splice); der Relativsatz macht es rund."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "subtitle",
+  "vorher": "demonstratives",
+  "nachher": "this, that & that over there",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "Fachwort für Hobbylernende; Stil-Blatt 2: Fachwörter sparsam, Alltagssprache. Gilt auch für die Titelzeile der Lektion."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.2.title",
+  "vorher": "The future in two words",
+  "nachher": "the future in two words",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Nach dem Doppelpunkt in Dica-Titeln klein (Stil-Blatt 2: „Dica do Vasco: ser, your first verb“; so auch alle anderen Tage)."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.2.html",
+  "vorher": "Today you learn the future, and it’s a gift, because you already know",
+  "nachher": "Today you’ll learn the future. It comes for free, because you already know",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Zwei Kommas und „it’s a gift“ (für „geschenkt“) klingen schwerfällig; kürzere Sätze, „you’ll“ wie in den anderen Dicas."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.10.html",
+  "vorher": "use the very Portuguese <i>se calhar</i> instead",
+  "nachher": "use the very Portuguese <i>se calhar</i> (it also means “maybe”) instead",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "Die Bedeutung von „se calhar“ steht nirgends; Anglophone sollen nicht raten müssen."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.10.html",
+  "vorher": "Say out loud what you’re planning, five sentences with",
+  "nachher": "Say out loud what you’re planning, in five sentences with",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Telegrammstil mit Komma; „in five sentences“ ist der natürliche Satz (Muster auch in Tag 19 und 20)."
+ },
+ {
+  "lektion": "tag18",
+  "pfad": "sections.11.gloss",
+  "vorher": "fraco = weak",
+  "nachher": "fraco = weak, light (for wind)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "Stützt die Antwort „light wind“; „Vento fraco“ ist leichter Wind."
+ },
+ {
+  "lektion": "tag19",
+  "pfad": "sections.2.html",
+  "vorher": "Three tools for everything to do with places.",
+  "nachher": "Three tools for talking about places.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„Everything to do with“ ist steif und eher britisch; so ist es direkter."
+ },
+ {
+  "lektion": "tag19",
+  "pfad": "sections.2.html",
+  "vorher": "<b>3. The location words almost all end in <i>de</i></b>",
+  "nachher": "<b>3. Almost all location words end in <i>de</i></b>",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Wortstellung aus dem Deutschen („Die Ortswörter enden fast alle“); „Almost all … end in“ ist natürlicher."
+ },
+ {
+  "lektion": "tag19",
+  "pfad": "sections.10.html",
+  "vorher": "Describe your home out loud, six sentences:",
+  "nachher": "Describe your home out loud in six sentences:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Telegrammstil mit Komma; wie in Tag 8 und 9 („in four sentences, out loud“)."
+ },
+ {
+  "lektion": "tag19",
+  "pfad": "sections.12.html",
+  "vorher": "Three sentences from memory:",
+  "nachher": "Three sentences, in Portuguese, from memory:",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "Die Sätze stehen auf Englisch; ohne „in Portuguese“ ist die Aufgabe nicht ganz klar."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out yourself:",
+  "nachher": "Work it out:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Stil-Blatt 5/7 und die meisten Tage: „Work it out:“."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.3.html",
+  "vorher": "Now the quickest way to tell Portugal from Brazil by ear:",
+  "nachher": "Now the quickest way to hear whether someone is from Portugal or Brazil:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„Tell Portugal from Brazil“ klingt, als unterscheide man Länder; gemeint sind die Sprecher."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.10.html",
+  "vorher": "describe the weather out loud, three sentences:",
+  "nachher": "describe the weather out loud in three sentences:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Telegrammstil mit Komma; „in three sentences“ ist natürlicher."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.8.items.1.a",
+  "vorher": "one meter. Perfect for beginners!",
+  "nachher": "one meter (about 3 feet). Perfect for beginners!",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "US-Lernende denken bei Wellenhöhe in Fuß; ein Hinweis macht die Pointe sofort sichtbar."
+ },
+ {
+  "lektion": "tag21",
+  "pfad": "sections.0.html",
+  "vorher": "(out loud or in your notebook!)",
+  "nachher": "(out loud or on paper!)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "„Notebook“ ist der Name des App-Tabs (Heft); hier ist Papier gemeint. Gilt ähnlich in Tag 1."
+ },
+ {
+  "lektion": "tag21",
+  "pfad": "sections.1.html",
+  "vorher": "Walk around your apartment for five minutes",
+  "nachher": "Walk around your place for five minutes",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Viele Anglophone wohnen im Haus; „your place“ passt für alle (Tag 19 sagt „home“)."
+ },
+ {
+  "lektion": "tag21",
+  "pfad": "sections.9.html",
+  "vorher": "(verbs, the full set)",
+  "nachher": "(all three verb groups)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Tag 15 und 16 sprechen von „all three verb groups“; „the full set“ ist halb übersetzt."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out yourself:",
+  "nachher": "Work it out:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Stil-Blatt 5/7 und die meisten Tage: „Work it out:“."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.4.hint",
+  "vorher": "o vendedor = the salesman",
+  "nachher": "o vendedor = the shopkeeper",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„Salesman“ klingt nach Vertreter oder Autohaus; im kleinen Laden sagt man „shopkeeper“."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.4.hint",
+  "vorher": "o quilo = the kilo",
+  "nachher": "o quilo = the kilo (about 2.2 lb)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "US-Lernende denken in pounds; der Preis „1,20 pro Kilo“ wird so greifbar."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.3.html",
+  "vorher": "Listen for the <b>vowel</b>:",
+  "nachher": "Listen for the first <b>vowel</b>:",
+  "art": "aussprache",
+  "schwere": 1,
+  "grund": "Gemeint ist der betonte erste Vokal (IPA [e] gegen [ɛ]); ohne „first“ könnte man auf die Endung (-tɨ / -tɐ) hören."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.2.html",
+  "vorher": "Até já!",
+  "nachher": "Até já! (see you in a bit)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "„Até já“ wird nirgends erklärt; „Até logo“ ist in Tag 18 mit Klammer übersetzt."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.10.html",
+  "vorher": "one far away: <i>Queria este…",
+  "nachher": "one far away. Say: <i>Queria este…",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Zwei Doppelpunkte im selben Satz stolpern; so bleibt jede Anweisung klar."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.3.html",
+  "vorher": "half a local in that store",
+  "nachher": "half a local in any store",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„That store“ meint ein bestimmtes Geschäft; gemeint ist jedes."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.1.items.0.de",
+  "vorher": "the weather (also: time)",
+  "nachher": "weather (also: time)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.1.items.1.de",
+  "vorher": "the sun",
+  "nachher": "sun",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.1.items.2.de",
+  "vorher": "the rain",
+  "nachher": "rain",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.1.items.4.de",
+  "vorher": "the heat, the warmth",
+  "nachher": "heat, warmth",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.1.items.5.de",
+  "vorher": "the cold",
+  "nachher": "cold",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.1.items.6.de",
+  "vorher": "the cloud",
+  "nachher": "cloud",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag20",
+  "pfad": "sections.1.items.7.de",
+  "vorher": "the sky",
+  "nachher": "sky",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.1.items.4.de",
+  "vorher": "the supermarket",
+  "nachher": "supermarket",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.1.items.5.de",
+  "vorher": "the store (UK: shop)",
+  "nachher": "store (UK: shop)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.1.items.7.de",
+  "vorher": "the bottle",
+  "nachher": "bottle",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.1.items.8.de",
+  "vorher": "the bag",
+  "nachher": "bag",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.1.items.10.de",
+  "vorher": "the orange",
+  "nachher": "orange",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag22",
+  "pfad": "sections.1.items.11.de",
+  "vorher": "the change (money back)",
+  "nachher": "change (money back)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Gesamtentscheidung (Artikel in Wörterglossen): Tag 1–19 glossen Nomen fast durchgehend ohne „the“, Tag 20 und 22 (und 23 bis 27) mit. Als Block anwenden oder verwerfen."
+ },
+ {
+  "lektion": "tag24",
+  "pfad": "sections.12.gloss",
+  "vorher": "Eles chegaram! = They’re here!",
+  "nachher": "Eles chegaram! = They’ve arrived!",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "„They’re here“ versteckt das Verb (chegar = arrive) und die Vergangenheit, auf die der Zusatz („simple past“, Day 26) zeigt; „They’ve arrived!“ ist genauso idiomatisch."
+ },
+ {
+  "lektion": "tag23",
+  "pfad": "sections.2.html",
+  "vorher": "8:35 a.m.:)",
+  "nachher": "8:35 a.m.)",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„:)“ am Ende der Regieanweisung liest sich im Englischen wie ein Smiley (so in fast allen Dicas, siehe Bericht)."
+ },
+ {
+  "lektion": "tag24",
+  "pfad": "sections.2.html",
+  "vorher": "Vasco is standing on the beach:)",
+  "nachher": "Vasco is standing on the beach.)",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„:)“ liest sich wie ein Smiley."
+ },
+ {
+  "lektion": "tag25",
+  "pfad": "sections.2.html",
+  "vorher": "while João reads the menu like a novel:)",
+  "nachher": "while João reads the menu like a novel)",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„:)“ liest sich wie ein Smiley."
+ },
+ {
+  "lektion": "tag26",
+  "pfad": "sections.2.html",
+  "vorher": "Vasco with a bica:)",
+  "nachher": "Vasco with a bica)",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„:)“ liest sich wie ein Smiley."
+ },
+ {
+  "lektion": "tag27",
+  "pfad": "sections.2.html",
+  "vorher": "Vasco sits on the rock:)",
+  "nachher": "Vasco sits on the rock.)",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„:)“ liest sich wie ein Smiley."
+ },
+ {
+  "lektion": "tag23",
+  "pfad": "sections.2.html",
+  "vorher": "the one every Portuguese person will use with you on the street",
+  "nachher": "the one you’ll hear from everyone on the street",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„will use with you“ ist wörtlich aus dem Deutschen; „you’ll hear from everyone“ sagt dasselbe natürlich."
+ },
+ {
+  "lektion": "tag25",
+  "pfad": "sections.3.html",
+  "vorher": "<i>cardápio</i> is Brazil.",
+  "nachher": "<i>cardápio</i> is the Brazilian word.",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„cardápio is Brazil“ ist als Satz holprig (ein Wort „ist“ kein Land)."
+ },
+ {
+  "lektion": "tag27",
+  "pfad": "sections.3.html",
+  "vorher": "That <i>ser</i> and <i>ir</i> share the same forms confuses you at first, but never in practice:",
+  "nachher": "It’s confusing at first that <i>ser</i> and <i>ir</i> share the same forms, but never in practice:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "Satz mit „That …“ als Subjekt ist steif (deutscher Satzbau)."
+ },
+ {
+  "lektion": "tag28",
+  "pfad": "sections.1.html",
+  "vorher": "every day that you’ve never said before",
+  "nachher": "every day, one you’ve never said before",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„one sentence … every day that you’ve never said“: Bezug von „that“ ist weit auseinandergerissen und holprig."
+ },
+ {
+  "lektion": "sagres",
+  "pfad": "sections.3.html",
+  "vorher": "You’ll need it all the time for waves;",
+  "nachher": "You’ll need it all the time when you talk about waves;",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„need it for waves“ ist wörtlich übersetzt („für Wellen“); gemeint ist: wenn man über Wellen spricht."
+ },
+ {
+  "lektion": "tag27",
+  "pfad": "sections.3.html",
+  "vorher": "(the “oo” of “moon” plus a quick “y”)",
+  "nachher": "(the “oo” of “moon” plus a quick “y”, all in one syllable)",
+  "art": "aussprache",
+  "schwere": 1,
+  "grund": "Muttersprachler prüfen: „fooy“ kann wie „phooey“ (zwei Silben) gelesen werden; fui ist eine Silbe."
+ },
+ {
+  "lektion": "tag26",
+  "pfad": "sections.2.html",
+  "vorher": "form of -ar verbs gets an accent:",
+  "nachher": "form of -ar verbs gets an accent mark:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„an accent“ allein heißt für Englischsprachige Sprechweise (Akzent); gemeint ist das Zeichen (der nächste Satz sagt schon „accent mark“)."
+ },
+ {
+  "lektion": "tag26",
+  "pfad": "sections.2.html",
+  "vorher": "<b>cair</b> gets an accent so the two vowels",
+  "nachher": "<b>cair</b> gets an accent mark so the two vowels",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Wie oben: „accent mark“ statt „accent“ (Akzent = Sprechweise)."
+ },
+ {
+  "lektion": "tag26",
+  "pfad": "sections.2.html",
+  "vorher": "We’ll call it the <b>simple past</b>,",
+  "nachher": "In this course it’s the <b>simple past</b>,",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Stil-Blatt 1.2: kein „we“ im Sinn von „du und ich“."
+ },
+ {
+  "lektion": "tag26",
+  "pfad": "sections.2.html",
+  "vorher": "Portuguese calls it the <i>pretérito perfeito</i>.",
+  "nachher": "Portuguese calls it the <i>pretérito perfeito</i> (grammar books also say “preterite”).",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "Vorschlag zu Stil-Blatt 8.7: Wer später nachschlägt, findet Material unter „preterite“. Marie/Muttersprachler entscheiden."
+ },
+ {
+  "lektion": "tag26",
+  "pfad": "sections.2.html",
+  "vorher": "<b>The matching question</b> is the title of today’s lesson:",
+  "nachher": "<b>The question that goes with it</b> is the title of today’s lesson:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„matching question“ ist deutscher Satzbau („Die Frage dazu“)."
+ },
+ {
+  "lektion": "tag26",
+  "pfad": "sections.2.html",
+  "vorher": "And you all fell plenty yesterday.",
+  "nachher": "And you all fell plenty of times yesterday.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„fell plenty“ klingt verkürzt; „plenty of times“ ist die übliche Form."
+ },
+ {
+  "lektion": "tag27",
+  "pfad": "sections.7.items.1.q",
+  "vorher": "It was great (European Portuguese). → ___ fixe.",
+  "nachher": "It was great (in Portugal!). → ___ fixe.",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Stil-Blatt 11: in Fragen „(in Portugal!)“ (so Tag 14, 21, 28). Abwägung: „(European Portuguese)“ ist im ganzen Satz eindeutiger; einmal für alle entscheiden."
+ },
+ {
+  "lektion": "tag27",
+  "pfad": "sections.12.html",
+  "vorher": "the past with the five irregular verbs",
+  "nachher": "the simple past, including the five irregular verbs",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Name der Zeit ist überall „simple past“; „the past with the irregular verbs“ klingt, als gäbe es nur die unregelmäßigen."
+ },
+ {
+  "lektion": "tag23",
+  "pfad": "sections.2.html",
+  "vorher": "Take the verb and swap the ending:",
+  "nachher": "Take the infinitive and swap the ending:",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "Gemeint ist die Grundform; „the verb“ lässt offen, von welcher Form man ausgeht."
+ },
+ {
+  "lektion": "tag23",
+  "pfad": "sections.3.html",
+  "vorher": "Three things that will really happen to you on the street.",
+  "nachher": "Three things that will definitely happen to you on the street.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„will really happen“ ist wörtlich („wirklich passieren“)."
+ },
+ {
+  "lektion": "tag23",
+  "pfad": "sections.10.html",
+  "vorher": "three times, with an ear for that “shKAYR-duh” sound:",
+  "nachher": "three times, listening for that “shKAYR-duh” sound:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„with an ear for that sound“ ist eine Eins-zu-eins-Übersetzung („mit schkérda-Ohr“)."
+ },
+ {
+  "lektion": "tag23",
+  "pfad": "sections.11.gloss",
+  "vorher": "Estou a brincar = I’m only joking",
+  "nachher": "Estou a brincar = I’m just kidding",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„I’m only joking“ klingt eher britisch; „just kidding“ ist die amerikanische Form."
+ },
+ {
+  "lektion": "tag23",
+  "pfad": "sections.12.html",
+  "vorher": "understand a route description",
+  "nachher": "understand the answer",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„route description“ ist steif (Wegbeschreibung); gemeint ist: die Antwort verstehen."
+ },
+ {
+  "lektion": "tag23",
+  "pfad": "sections.12.html",
+  "vorher": "Sagres</b>: getting around",
+  "nachher": "Sagres</b>. Getting around",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Zwei Doppelpunkte hintereinander; Tag 22 löst dieselbe Stelle mit Punkt („Tomorrow: … Asking for directions“)."
+ },
+ {
+  "lektion": "tag24",
+  "pfad": "sections.2.html",
+  "vorher": "Finally, live.",
+  "nachher": "Finally, in person.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„live“ im Sinn von „persönlich“ ist eine Eindeutschung; „in person“ ist die gewohnte Wendung."
+ },
+ {
+  "lektion": "tag24",
+  "pfad": "sections.4.hint",
+  "vorher": "(a command form with me attached; the little words come tomorrow)",
+  "nachher": "(a command form with me attached; the little words me, te, lhe and nos come tomorrow)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "„the little words“ wird hier zum ersten Mal erwähnt; die Aufzählung macht klar, was gemeint ist."
+ },
+ {
+  "lektion": "tag24",
+  "pfad": "sections.11.html",
+  "vorher": "Then the politeness round: ask three questions",
+  "nachher": "Then a round of good manners: ask three questions",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„the politeness round“ ist wörtlich („Höflichkeits-Runde“)."
+ },
+ {
+  "lektion": "tag24",
+  "pfad": "sections.11.html",
+  "vorher": "And last, out loud, with Vasco’s calm:",
+  "nachher": "And last, out loud and calm like Vasco:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„with Vasco’s calm“ ist wörtlich („mit Vascos Ruhe“)."
+ },
+ {
+  "lektion": "tag24",
+  "pfad": "sections.13.html",
+  "vorher": "Tonight that earns her fish at the harbor:",
+  "nachher": "Tonight that earns her a fish dinner at the harbor:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„earns her fish“ ist verkürzt; „a fish dinner“ ist die übliche Wendung."
+ },
+ {
+  "lektion": "tag25",
+  "pfad": "sections.10.html",
+  "vorher": "Act the whole scene out loud and play every role:",
+  "nachher": "Act out the whole scene and play every role, out loud:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„act … out loud“ verschluckt das Phrasal Verb „act out“."
+ },
+ {
+  "lektion": "tag25",
+  "pfad": "sections.10.html",
+  "vorher": "And last, with Ana’s pride:",
+  "nachher": "And last, proud like Ana:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„with Ana’s pride“ ist wörtlich („mit Anas Stolz“)."
+ },
+ {
+  "lektion": "tag25",
+  "pfad": "sections.12.html",
+  "vorher": "<b>O que é que fizeste?</b>, telling what happened yesterday.",
+  "nachher": "<b>O que é que fizeste?</b> Telling what happened yesterday.",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Komma hinter Fragezeichen; Tag 22 löst „Tomorrow: Titel. Erklärung“ mit Punkt."
+ },
+ {
+  "lektion": "tag28",
+  "pfad": "sections.0.html",
+  "vorher": "(out loud or in your notebook)",
+  "nachher": "(out loud or on paper)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "„in your notebook“ kann mit dem Notebook tab verwechselt werden, der zwei Absätze weiter unten vorkommt (gleiche Stelle in Tag 7; Marie klären, was „Heft“ hier meint)."
+ },
+ {
+  "lektion": "tag28",
+  "pfad": "sections.1.html",
+  "vorher": "you lived through with Ana, João and Vasco",
+  "nachher": "you experienced with Ana, João and Vasco",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„lived through“ klingt nach überstandener Prüfung; gemeint ist „erlebt“."
+ },
+ {
+  "lektion": "tag28",
+  "pfad": "sections.10.html",
+  "vorher": "In Portugal, that gets you through every day.",
+  "nachher": "In Portugal, that gets you through any day.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„gets you through every day“ ist wörtlich („kommst du durch jeden Tag“)."
+ },
+ {
+  "lektion": "sagres",
+  "pfad": "sections.0.html",
+  "vorher": "Everything here is something you can <b>actually say</b> in Sagres, using",
+  "nachher": "You can <b>actually say</b> everything here in Sagres, using",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„Everything … is something you can say“ ist schwerfällig."
+ },
+ {
+  "lektion": "sagres",
+  "pfad": "sections.3.html",
+  "vorher": "Can/may I…?:",
+  "nachher": "Can/may I…?",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Doppelpunkt direkt hinter Fragezeichen; die Beispiele folgen auch ohne ihn klar."
+ },
+ {
+  "lektion": "sagres",
+  "pfad": "sections.3.html",
+  "vorher": "How much does… cost?:",
+  "nachher": "How much does… cost?",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Wie oben: „?:“ vermeiden."
+ },
+ {
+  "lektion": "sagres",
+  "pfad": "sections.4.html",
+  "vorher": "with a smile and doors open all over Portugal",
+  "nachher": "with a smile, and doors open all over Portugal",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Ohne Komma liest man zuerst „with a smile and doors“; der zweite Satzteil wird erst spät klar."
+ },
+ {
+  "lektion": "sagres",
+  "pfad": "sections.5.hint",
+  "vorher": "Actual Sagres spots: Praia do Martinhal (flat, beginners)",
+  "nachher": "Real Sagres spots: Praia do Martinhal (flat, good for beginners)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„Actual spots“ ist steif („Echte Spots“); „(flat, beginners)“ ist als Telegrammstil schwer lesbar."
+ },
+ {
+  "lektion": "tag23",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out yourself:",
+  "nachher": "Work it out:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Stil-Blatt 7 (Typische Fallen): „Work it out:“; in Tag 26/27 steht schon diese Form, 11 Hints im Kurs sagen „yourself“, 12 nicht. Außerdem widerspricht „yourself“ den Lösungen, die direkt dahinter stehen."
+ },
+ {
+  "lektion": "tag24",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out yourself:",
+  "nachher": "Work it out:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Stil-Blatt 7 (Typische Fallen): „Work it out:“; in Tag 26/27 steht schon diese Form, 11 Hints im Kurs sagen „yourself“, 12 nicht. Außerdem widerspricht „yourself“ den Lösungen, die direkt dahinter stehen."
+ },
+ {
+  "lektion": "tag24",
+  "pfad": "sections.5.hint",
+  "vorher": "Work it out yourself:",
+  "nachher": "Work it out:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Stil-Blatt 7 (Typische Fallen): „Work it out:“; in Tag 26/27 steht schon diese Form, 11 Hints im Kurs sagen „yourself“, 12 nicht. Außerdem widerspricht „yourself“ den Lösungen, die direkt dahinter stehen."
+ },
+ {
+  "lektion": "tag25",
+  "pfad": "sections.4.hint",
+  "vorher": "Work it out yourself:",
+  "nachher": "Work it out:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Stil-Blatt 7 (Typische Fallen): „Work it out:“; in Tag 26/27 steht schon diese Form, 11 Hints im Kurs sagen „yourself“, 12 nicht. Außerdem widerspricht „yourself“ den Lösungen, die direkt dahinter stehen."
+ },
+ {
+  "lektion": "sagres",
+  "pfad": "sections.5.hint",
+  "vorher": "Work it out yourself:",
+  "nachher": "Work it out:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Stil-Blatt 7 (Typische Fallen): „Work it out:“; in Tag 26/27 steht schon diese Form, 11 Hints im Kurs sagen „yourself“, 12 nicht. Außerdem widerspricht „yourself“ den Lösungen, die direkt dahinter stehen."
+ }
+]

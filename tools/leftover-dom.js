@@ -5,6 +5,7 @@
 const puppeteer = require('../../03_STORE/tools/node_modules/puppeteer-core');
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const BASE = process.env.BASE || 'http://localhost:8130/';
+const SPR = process.env.SPRACHE === 'de' ? 'de' : 'en';   // de = zum Vergleich: gleiche Ansichten auf Deutsch
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 (async () => {
   const browser = await puppeteer.launch({ executablePath: CHROME, headless: 'new', args: ['--no-sandbox', '--mute-audio'] });
@@ -14,11 +15,11 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   const stand = { words: { w001: { box: 1, due: heute }, w002: { box: 2, due: heute }, v0101: { box: 0, due: heute, neu: true }, v0301: { box: 1, due: heute } },
     lessons: { tag01: heute, tag02: heute, tag03: heute, tag04: heute, tag05: heute, tag06: heute, tag07: heute },
     streak: { last: heute, count: 4 }, fehler: { w001: 2, v0101: 1 }, tage: { [heute]: { karten: 12, richtig: 9, lektionen: 1 } },
-    uebungen: {}, tests: { tag07: { punkte: 40, max: 44, datum: heute } }, sprechen: {}, ui: {}, v2: true, v4: true, v3: true };
-  await page.evaluateOnNewDocument((s, hatStand) => {
-    try { localStorage.setItem('ep-sprache', 'en'); if (hatStand) localStorage.setItem('ep-sagres', JSON.stringify(s)); } catch (e) {}
+    uebungen: {}, tests: { tag07: { punkte: 40, max: 44, datum: heute } }, sprechen: {}, ui: {}, premium: { seit: heute, art: 'code' }, v2: true, v4: true, v3: true };
+  await page.evaluateOnNewDocument((s, hatStand, sp) => {
+    try { localStorage.setItem('ep-sprache', sp); if (hatStand) localStorage.setItem('ep-sagres', JSON.stringify(s)); } catch (e) {}
     Math.random = () => 0.5;
-  }, stand, false);
+  }, stand, false, SPR);
   const ansichten = {};
   async function sammle(name) {
     await sleep(500);

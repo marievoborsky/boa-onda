@@ -1,0 +1,29 @@
+[
+ {
+  "lektion": "tag26",
+  "pfad": "sections.3.html",
+  "vorher": "collapse into one “sht” sound in Portugal:",
+  "nachher": "collapse into one quick hiss in Portugal:",
+  "art": "aussprache",
+  "schwere": 2,
+  "grund": "„sht“ als einzelnes Wort liest sich wie ein zensiertes Schimpfwort und steht nicht in der Näherungsliste (Stil-Blatt 11); „hiss“ plus die Beispiele (“fuh-LAHSHT”) reichen. Muttersprachler prüfen."
+ },
+ {
+  "lektion": "tag27",
+  "pfad": "sections.2.html",
+  "vorher": "which goes before the time, not after it:",
+  "nachher": "which goes before the amount of time, where English puts “ago” after it:",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "„the time“ kann als Uhrzeit gelesen werden; der Hinweis auf „ago“ macht den Unterschied zum Englischen sichtbar."
+ },
+ {
+  "lektion": "tag25",
+  "pfad": "sections.7.items.4.q",
+  "vorher": "I order (pedir): Eu ___ a dourada.",
+  "nachher": "I’m ordering (pedir): Eu ___ a dourada.",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Dieselbe Aufgabe steht in Tag 26 als „I’m ordering a soup“; „I order“ klingt nach Gewohnheit, nicht nach „jetzt bestelle ich“."
+ }
+]
