@@ -14,7 +14,7 @@ window.I18N_EN = {
 " · Änderungen warten auf Netz": " · Changes waiting for a connection",
 " – Premium": " – Premium",
 " – gesperrt, Premium freischalten": " – locked, unlock Premium",
-"-am klingt wie -ão: falam = „falãu“.": "-am sounds like -ão: falam = “FAH-low”, through your nose.",
+"-am klingt wie -ão: falam = „falãu“.": "-am sounds like -ão: falam = “FAH-loun” (the ow of “now”), through your nose.",
 "-er/-ir-Verben · reflexiv": "-er/-ir verbs · reflexive",
 ". Dein Lernstand wird abgeglichen.": ". Your progress is being synced.",
 "0 Tage": "0 days",
