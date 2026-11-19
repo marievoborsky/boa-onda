@@ -791,6 +791,9 @@ function uebersetzeStatisch() {
       const k = el.getAttribute(a), v = T(k);
       if (v !== k) el.setAttribute(a, v);
     }
+  // Rechtstexte: auf Englisch die englischen Seiten (datenschutz-en.html, impressum-en.html)
+  for (const a of document.querySelectorAll('a[href^="datenschutz.html"], a[href^="impressum.html"]'))
+    a.setAttribute('href', a.getAttribute('href').replace(/^(datenschutz|impressum)\.html/, '$1-en.html'));
 }
 uebersetzeStatisch();
 if (SPRACHE === 'en' && window.VOCAB_EN) for (const v of VOCAB) if (window.VOCAB_EN[v.id]) v.de = window.VOCAB_EN[v.id];   // Kernvokabeln: englische Bedeutungen
