@@ -1,0 +1,344 @@
+[
+ {
+  "lektion": "tag36",
+  "pfad": "sections.2.html",
+  "vorher": "<i>(Voice message, with seagulls:)</i>",
+  "nachher": "<i>(Voice message, with seagulls in the background:)</i>",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„with seagulls“ klingt, als säßen die Möwen mit am Mikrofon; Part 2 schreibt sonst „with … in the background“ (tag32, tag47)."
+ },
+ {
+  "lektion": "tag36",
+  "pfad": "sections.3.html",
+  "vorher": "<b>“k(uh)”</b>, almost swallowed",
+  "nachher": "<b>“k(uh),”</b> almost swallowed",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "US-Zeichensetzung (Stil-Blatt 11): Komma vor dem schließenden Anführungszeichen."
+ },
+ {
+  "lektion": "tag36",
+  "pfad": "sections.7.items.2.q",
+  "vorher": "The friend (f) I live with",
+  "nachher": "The friend (fem.) I live with",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Einheitliche Geschlechtsmarker in Part 2: „(masc.)“ / „(fem.)“."
+ },
+ {
+  "lektion": "tag36",
+  "pfad": "sections.9.items.2.q",
+  "vorher": "The friend I told you about. (informal)",
+  "nachher": "The friend (masc.) I told you about. (informal)",
+  "art": "aufgabe",
+  "schwere": 1,
+  "grund": "Tippaufgabe mit einziger Lösung „O amigo de quem te falei.“; das englische „friend“ lässt auch „A amiga …“ zu (wird als falsch gewertet). Deutsch „Der Freund“ ist eindeutig; 5c derselben Lektion markiert „(fem.)“ genauso."
+ },
+ {
+  "lektion": "tag36",
+  "pfad": "sections.11.questions.2.a",
+  "vorher": "Marie reminds her that a year ago she couldn’t say “olá” herself.",
+  "nachher": "Marie’s reminder: a year ago, she herself couldn’t say “olá.”",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„reminds her that … she couldn’t … herself“ liest man englisch zuerst auf Ana (wie „He reminded her that she had a meeting“). Gemeint ist Marie („Há um ano eu não sabia dizer «olá»“); dazu US-Punkt vor dem Anführungszeichen."
+ },
+ {
+  "lektion": "tag37",
+  "pfad": "sections.2.html",
+  "vorher": "You’ve known <i>Queria um café</i> since Week 2: the polite form of <i>quero</i>. Today you’ll see that politeness has a system: the <b>conditional</b>. It turns every wish into a request.",
+  "nachher": "You’ve known <i>Queria um café</i> since Week 2: the polite form of <i>quero</i>. Strictly speaking, it’s the imperfect, a past tense that softens a wish (Day 31). Today you go one step further: the <b>conditional</b>, the “would” form. It turns every wish into a request.",
+  "art": "sachlich",
+  "schwere": 3,
+  "grund": "Entscheidung 11: Die deutsche Dica stellt queria als Konditional hin; auch „politeness has a system: the conditional“ legt das noch nahe. queria ist Imperfekt (so schon Tag 31 und 5b.1 dieser Lektion); der Konditional ist die nächste Stufe (quero → queria → gostaria, wie in der Faustregel unten)."
+ },
+ {
+  "lektion": "tag37",
+  "pfad": "sections.2.html",
+  "vorher": "<b>Memory trick:</b>",
+  "nachher": "<b>Rule of thumb:</b>",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "„Merkregel“ heißt in tag43 und tag53 „Rule of thumb“; „Memory trick“ steht im Kurs für Eselsbrücke/Merkhilfe (tag03, tag23, tag41). Hier ist es eine Faustregel, keine Eselsbrücke."
+ },
+ {
+  "lektion": "tag37",
+  "pfad": "sections.3.html",
+  "vorher": "(counted like in the UK, so the US second floor)",
+  "nachher": "(counted like in the UK, so it’s the second floor in the US)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„so the US second floor“ ist abgehackt; vollständiger Satz, Zählweise wie in tag19."
+ },
+ {
+  "lektion": "tag37",
+  "pfad": "sections.3.html",
+  "vorher": "<b>“REZH doo SHOUN”</b>, with the ow",
+  "nachher": "<b>“REZH doo SHOUN,”</b> with the ow",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "US-Zeichensetzung (Stil-Blatt 11), wie bei „goosh-tuh-REE-uh,“ im selben Absatz."
+ },
+ {
+  "lektion": "tag37",
+  "pfad": "sections.6.items.0.a",
+  "vorher": "conditional for strangers and official offices",
+  "nachher": "conditional for strangers and officials",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„official offices“ ist doppelt und unidiomatisch (deutsch „Ämter“); die Dica sagt „to a landlord, a boss, an official“."
+ },
+ {
+  "lektion": "tag37",
+  "pfad": "sections.6.items.3.q",
+  "vorher": "Could you repeat that? (formal, to a stranger)",
+  "nachher": "Could you repeat that? (to a stranger)",
+  "art": "aufgabe",
+  "schwere": 2,
+  "grund": "Entscheidung 7: Die Übung „How polite?“ prüft gerade die Wahl der Anrede (Podia vs. Podes); „(formal)“ verrät die Lösung. Die anderen drei Aufgaben geben auch nur die Situation an."
+ },
+ {
+  "lektion": "tag37",
+  "pfad": "sections.8.items.0.a",
+  "vorher": "not electricity and internet.",
+  "nachher": "not electricity or internet.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Nach Verneinung steht im Englischen „or“."
+ },
+ {
+  "lektion": "tag37",
+  "pfad": "sections.9.items.0.q",
+  "vorher": "I’d like to see the apartment. → ___",
+  "nachher": "I’d like to see the apartment (UK: flat). → ___",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Entscheidung 4: apartment (UK: flat) einmal in der Lektion, in der es darum geht (Wohnungssuche); einzige Erwähnung in tag37."
+ },
+ {
+  "lektion": "tag37",
+  "pfad": "sections.11.gloss",
+  "vorher": "o Sporting = a soccer club from Lisbon",
+  "nachher": "o Sporting = a soccer (UK: football) club from Lisbon",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "US-Form zuerst, britische einmal in Klammern (Stil-Blatt 1.1), wie tag24 „soccer final (UK: football)“."
+ },
+ {
+  "lektion": "tag37",
+  "pfad": "sections.11.questions.2.a",
+  "vorher": "and Tiago has already heard everything",
+  "nachher": "and Tiago heard every word",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„has already heard everything“ ist wörtlich aus „hat schon alles mitgehört“ und klingt schief; gemeint ist, dass er das ganze Telefonat mitgehört hat („que ouviu tudo“)."
+ },
+ {
+  "lektion": "tag37",
+  "pfad": "sections.12.html",
+  "vorher": "You can now ask, wish and negotiate politely (<b>gostaria de, seria, teria, podia</b>) and understand a rental ad. Tomorrow things get physical:",
+  "nachher": "You can now ask for things, say what you’d like and negotiate, all politely (<b>gostaria de, seria, teria, podia</b>), and you can understand a rental ad. Tomorrow it’s all about the body:",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„wish“ ohne Objekt ist kein natürliches Verb in dieser Reihe; „things get physical“ heißt im Englischen meist Handgreiflichkeit oder Intimes, nicht „Körper und Krankheit“."
+ },
+ {
+  "lektion": "tag38",
+  "pfad": "sections.0.items.3.q",
+  "vorher": "(formal, the short form in Portugal)",
+  "nachher": "(formal, the short form, in Portugal!)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Entscheidung 5: EP-Marker in Fragen „(in Portugal!)“, wie tag36 „Maybe (spoken, in Portugal!):“. „(formal)“ bleibt, beide Optionen sind formell, nichts wird verraten."
+ },
+ {
+  "lektion": "tag38",
+  "pfad": "sections.3.html",
+  "vorher": "<b>“DAW-ayn”</b>: the same open o, then a nasal ending",
+  "nachher": "<b>“DAW-ayn”</b>: the open o from “doy” again, then a nasal ending",
+  "art": "aussprache",
+  "schwere": 1,
+  "grund": "„the same open o“ bezieht sich auf „doy“, ist aber als „aw“ geschrieben; so ist klar, dass beides dasselbe offene o [ɔ] meint. Näherung selbst geprüft und beibehalten (doem [ˈdɔɐ̃j̃]; „aw“ für [ɔ] wie oxalá „aw-shuh-LAH“, -em als „ayn“ wie „bayn“)."
+ },
+ {
+  "lektion": "tag38",
+  "pfad": "sections.7.items.1.q",
+  "vorher": "You (plural) should drink water:",
+  "nachher": "You should drink water (you all):",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Entscheidung 7: „ihr“ = „you all“, als Marker wie „(informal)“ in 5c.0 und wie in tag50–52."
+ },
+ {
+  "lektion": "tag39",
+  "pfad": "sections.2.html",
+  "vorher": "a photo and a video:",
+  "nachher": "a photo and a film:",
+  "art": "konsistenz",
+  "schwere": 2,
+  "grund": "Entscheidung 1: Die Foto/Film-Eselsbrücke heißt in ganz Part 2 „photo“ / „film“ (tag31, tag35, tag47, tag55), nicht „video“."
+ },
+ {
+  "lektion": "tag39",
+  "pfad": "sections.3.html",
+  "vorher": "<b>“fee-KAY”</b>.",
+  "nachher": "<b>“fee-KAY.”</b>",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "US-Zeichensetzung (Stil-Blatt 11): Punkt vor dem schließenden Anführungszeichen."
+ },
+ {
+  "lektion": "tag39",
+  "pfad": "sections.11.questions.1.a",
+  "vorher": "saudade for Sagres and the prancha that’s waiting.",
+  "nachher": "saudade for Sagres and for the big surfboard (prancha) that’s waiting.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„the prancha“ mitten im englischen Satz ist ein Rest der deutschen Lehnwort-Schreibung („der Prancha“); in der Geschichte steht „numa prancha grande que está à espera“. „prancha“ bleibt in Klammern stehen (pruefe-sprachen verlangt das portugiesische Wort aus der deutschen Antwort)."
+ },
+ {
+  "lektion": "tag40",
+  "pfad": "sections.4.hint",
+  "vorher": "(a negative command, tomorrow)",
+  "nachher": "(a negative command, more on that tomorrow)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„a negative command, tomorrow“ ist zu knapp und liest sich wie eine Zeitangabe zum Befehl."
+ },
+ {
+  "lektion": "tag40",
+  "pfad": "sections.11.gloss",
+  "vorher": "sozinha = alone (f)",
+  "nachher": "sozinha = alone (fem.)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Einheitliche Geschlechtsmarker in Part 2: „(masc.)“ / „(fem.)“."
+ },
+ {
+  "lektion": "tag41",
+  "pfad": "sections.3.html",
+  "vorher": "pree-o-KOOPSH",
+  "nachher": "pree-aw-KOOPSH",
+  "art": "aussprache",
+  "schwere": 1,
+  "grund": "preocupes hat ein offenes o [ɔ] ([pɾiɔ-], vgl. IPA bei preocupar-se); „o“ liest man englisch als „oh“ mit Gleitlaut. Part 2 schreibt [ɔ] als „aw“ (oxalá „aw-shuh-LAH“, holandês „aw-lun-DAYSH“)."
+ },
+ {
+  "lektion": "tag41",
+  "pfad": "sections.3.html",
+  "vorher": "isn’t a ban: it’s surprise",
+  "nachher": "isn’t a command at all: it’s surprise",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„a ban“ passt nicht zu einem Ausruf; gemeint ist: kein (verneinter) Befehl, sondern Überraschung."
+ },
+ {
+  "lektion": "tag41",
+  "pfad": "sections.3.html",
+  "vorher": "In Portuguese, arguments are loud and over fast.",
+  "nachher": "Portuguese-style arguments are loud and over fast.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„In Portuguese“ klingt nach der Sprache; gemeint ist, wie man in Portugal streitet."
+ },
+ {
+  "lektion": "tag42",
+  "pfad": "sections.2.items.1.q",
+  "vorher": "furnished (m)",
+  "nachher": "furnished (masc.)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Einheitliche Geschlechtsmarker in Part 2: „(masc.)“ / „(fem.)“."
+ },
+ {
+  "lektion": "tag42",
+  "pfad": "sections.2.items.3.q",
+  "vorher": "having a cold (f, in Portugal!)",
+  "nachher": "having a cold (fem., in Portugal!)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Einheitliche Geschlechtsmarker in Part 2: „(masc.)“ / „(fem.)“."
+ },
+ {
+  "lektion": "tag42",
+  "pfad": "sections.2.items.5.q",
+  "vorher": "moved, touched (f)",
+  "nachher": "moved, touched (fem.)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Einheitliche Geschlechtsmarker in Part 2: „(masc.)“ / „(fem.)“."
+ },
+ {
+  "lektion": "tag42",
+  "pfad": "sections.5.items.5.q",
+  "vorher": "You (plural) should go to the doctor:",
+  "nachher": "You should go to the doctor (you all):",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Entscheidung 7: „ihr“ = „you all“, als Marker wie „(informal)“ in D.4."
+ },
+ {
+  "lektion": "tag42",
+  "pfad": "sections.6.items.3.q",
+  "vorher": "We (f) got emotional:",
+  "nachher": "We (fem.) got emotional:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Einheitliche Geschlechtsmarker in Part 2: „(masc.)“ / „(fem.)“."
+ },
+ {
+  "lektion": "tag42",
+  "pfad": "sections.9.gloss",
+  "vorher": "whenever you want (a form for Week 8)",
+  "nachher": "whenever you want (a more advanced form, just recognize it)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Entscheidung 2: Hinweise auf später gelernte Formen einheitlich „(a more advanced form, just recognize it)“ (Part-1-Stil, Tag 18)."
+ },
+ {
+  "lektion": "tag36",
+  "pfad": "sections.10.html",
+  "vorher": "",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "Fehler im deutschen Original, EN folgt ihm: „Dann Tiagos Vorstellung nachsprechen, mit dem kurzen „kö“: Esta é a faculdade onde vocês vão ter aulas.“ Der Satz enthält kein que. Vorschlag: Tiagos Satz mit que nehmen („Aquela torre que vês ali tem um sino que se chama Cabra.“) oder den Hinweis streichen."
+ },
+ {
+  "lektion": "tag38",
+  "pfad": "sections.10.html",
+  "vorher": "",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "Fehler im deutschen Original, EN folgt ihm: „Inês’ Ratschläge nachsprechen, mit dem offenen „dój“: Deves ficar em casa, beber muita água e dormir.“ Der Satz enthält kein dói. Vorschlag: Maries Satz „Dói-me a garganta. E a cabeça.“ dazunehmen oder den Hinweis streichen."
+ },
+ {
+  "lektion": "tag39",
+  "pfad": "sections.1.items.8.pt",
+  "vorher": "",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "Deutsches Wort im portugiesischen Feld: pt = „ficar + Adjektiv“ erscheint so auch in der englischen Lektion (pt darf EN nicht ändern). Vorschlag für die deutsche Datei: „ficar + adjetivo“ (portugiesisch, passt für beide Sprachen)."
+ },
+ {
+  "lektion": "tag39",
+  "pfad": "sections.2.html",
+  "vorher": "",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "Didaktische Unstimmigkeit im deutschen Original, EN folgt ihm: In tag31/35/47/55 ist Foto = Ereignis (Perfekt) und Film = Zustand/Hintergrund (Imperfekt). Tag 39 dreht das Bild um: Foto = Zustand (estar), Film/Wechsel = Moment der Änderung (ficar), und 5b hat als Zustands-Lösung ausgerechnet das Perfekt „estive“. Marie entscheiden lassen, ob Tag 39 ein anderes Bild bekommt (z. B. „Zustand oder Wechsel?“)."
+ },
+ {
+  "lektion": "tag37",
+  "pfad": "sections.2.html",
+  "vorher": "",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "Fehler im deutschen Original (bekannt, Entscheidung 11): „Ihr kennt Queria um café … Heute lernt ihr, dass das ein System ist: der Konditional.“ queria ist Imperfekt, nicht Konditional. EN ist korrigiert; die deutsche Fassung sollte nachziehen."
+ }
+]

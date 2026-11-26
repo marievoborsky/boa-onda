@@ -160,7 +160,7 @@ W = {
 
 import sys
 if '--sprache' in sys.argv and sys.argv[sys.argv.index('--sprache') + 1] == 'en':
-    # Englische Fassung: nur Einträge, für die es eine englische Bedeutung gibt (Staffel-1-Anteil, siehe tools/uebersetzung-en/leseworte-en.json).
+    # Englische Fassung: nur Einträge, für die es eine englische Bedeutung gibt (seit 26.11. alle drei Staffeln, siehe tools/uebersetzung-en/leseworte-en.json).
     # Das Feld heißt weiter „de“ (die App liest es so); es enthält die englische Bedeutung.
     en = json.load(open(os.path.join(BASE, 'tools', 'uebersetzung-en', 'leseworte-en.json'), encoding='utf-8'))
     out = [{'pt': k, 'de': en[k]} for k in W if k in en]

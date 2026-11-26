@@ -1,0 +1,360 @@
+{
+ "id": "tag50",
+ "title": "A primeira aula",
+ "subtitle": "Part 2 · Week 8 · Day 50 · Giving instructions · Imperative: informal / formal / you all · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Days 48 & 49)",
+   "items": [
+    {
+     "q": "I hope you all arrive safely: Espero que ___ bem. (chegar)",
+     "a": "cheguem"
+    },
+    {
+     "q": "Maybe it’ll rain (talvez): ",
+     "opts": [
+      "Talvez chova.",
+      "Talvez chove."
+     ],
+     "a": "Talvez chova."
+    },
+    {
+     "q": "We had to stop: ___ parar.",
+     "a": "Tivemos de"
+    },
+    {
+     "q": "Good luck! → Que ___ bem!",
+     "a": "corra"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Na escola de surf (14)",
+   "items": [
+    {
+     "pt": "o aluno / a aluna",
+     "de": "student (m / f)",
+     "ipa": "[ɐˈlunu / ɐˈlunɐ]",
+     "audio": "v5001"
+    },
+    {
+     "pt": "o instrutor / a instrutora",
+     "de": "sports instructor (m / f)",
+     "ipa": "[ĩʃtɾuˈtoɾ / ĩʃtɾuˈtoɾɐ]",
+     "audio": "v5002"
+    },
+    {
+     "pt": "explicar",
+     "de": "to explain",
+     "ipa": "[ɨʃpliˈkaɾ]",
+     "audio": "v5003"
+    },
+    {
+     "pt": "repetir",
+     "de": "to repeat",
+     "ipa": "[ʁɨpɨˈtiɾ]",
+     "audio": "v5004"
+    },
+    {
+     "pt": "a regra",
+     "de": "rule",
+     "ipa": "[ˈʁɛgɾɐ]",
+     "audio": "v5005"
+    },
+    {
+     "pt": "a segurança",
+     "de": "safety, security",
+     "ipa": "[sɨguˈɾɐ̃sɐ]",
+     "audio": "v5006"
+    },
+    {
+     "pt": "deitar-se",
+     "de": "to lie down",
+     "ipa": "[dɐjˈtaɾsɨ]",
+     "audio": "v5007"
+    },
+    {
+     "pt": "remar",
+     "de": "to paddle",
+     "ipa": "[ʁɨˈmaɾ]",
+     "audio": "v5008"
+    },
+    {
+     "pt": "o equilíbrio",
+     "de": "balance",
+     "ipa": "[ikiˈlibɾju]",
+     "audio": "v5009"
+    },
+    {
+     "pt": "a espuma",
+     "de": "foam, white water",
+     "ipa": "[ɨʃˈpumɐ]",
+     "audio": "v5010"
+    },
+    {
+     "pt": "a corrente",
+     "de": "current (in the water)",
+     "ipa": "[kuˈʁẽtɨ]",
+     "audio": "v5011"
+    },
+    {
+     "pt": "Cuidado!",
+     "de": "Careful! Watch out!",
+     "ipa": "[kujˈdadu]",
+     "audio": "v5012"
+    },
+    {
+     "pt": "devagar / depressa",
+     "de": "slowly / quickly",
+     "ipa": "[dɨvɐˈgaɾ / dɨˈpɾɛsɐ]",
+     "audio": "v5013"
+    },
+    {
+     "pt": "outra vez",
+     "de": "again, once more",
+     "ipa": "[ˈotɾɐ ˈveʃ]",
+     "audio": "v5014"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: commands for everyone",
+   "html": "<i>(Live this time, on the beach, with eight beginners behind him)</i> Marie, today you’re teaching the lesson. For that you need the <b>imperative in all three forms</b>, and you already know all the pieces:<br><br><b>informal</b> (a friend, a child): the ele/ela form of the present → <i><b>Rema!</b> · <b>Levanta-te!</b> · <b>Olha</b> para a onda!</i><br><b>formal</b> (an adult stranger, anyone you’d call “sir” or “madam”): the subjunctive form → <i><b>Reme!</b> · <b>Levante-se!</b> · <b>Olhe</b> para a onda!</i><br><b>you all</b> (the whole group): the subjunctive plural → <i><b>Remem!</b> · <b>Levantem-se!</b> · <b>Olhem</b> para a onda!</i><br><br><b>Negative</b> commands always use the subjunctive, and the pronoun moves to the front: <i>Não <b>te</b> levantes! · Não <b>se</b> levante! · Não <b>se</b> levantem!</i><br><br><b>The irregular ones you’ll need in the water:</b> <i>ir → Vai! / Vá! / Vão! · vir → Vem! / Venha! / Venham! · fazer → Faz! / Faça! / Façam! · ter → Tem cuidado! / Tenha! / Tenham!</i><br><br><b>And the tone:</b> short, loud, friendly. <i>Deita-te. Rema. Rema! Agora – de pé! Boa!</i> On the beach, adults get the formal form in the first lesson and tu from the second one on. Children always get tu. Boa onda. Now it’s your turn."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "A surf lesson in Portugal comes down to four words: <b>Deita! Rema! De pé! Boa!</b> The last one is the most important. <i>Boa!</i> means “that’s it!” Portuguese people say it to anyone who tries, whether they stand up or fall off. Two warnings you need to know: <b>Cuidado!</b> (careful!) and <b>Corrente!</b> If an instructor shouts that one, get out of the water right away. Pronunciation: <i>devagar</i> = “d(uh)-vuh-GAR,” <i>depressa</i> = “d(uh)-PRESS-uh.”"
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Deita, rema, de pé",
+   "hint": "Work it out: o Martim = the young guy from Lisbon who’s afraid of everything · ao lado = at the side, next to it · a barriga = the belly · as mãos = the hands · agarrar = to hold on to · aguentar = to hang on, to hold out · o joelho = the knee · se vier = if … comes (you’ll meet this form on Day 53) · Boa! = That’s it! · Não faz mal = never mind. Vasco stands nearby and says nothing.",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "Bom dia a todos. Primeiro na areia. Deitem-se na prancha, com a barriga para baixo.",
+     "audio": "d5001"
+    },
+    {
+     "who": "Martim",
+     "pt": "Assim?",
+     "audio": "d5002"
+    },
+    {
+     "who": "Marie",
+     "pt": "Assim. Agora remem. Devagar. As mãos entram na água aqui, ao lado.",
+     "audio": "d5003"
+    },
+    {
+     "who": "Martim",
+     "pt": "E se vier uma onda grande?",
+     "audio": "d5004"
+    },
+    {
+     "who": "Marie",
+     "pt": "Hoje não vêm ondas grandes. E se vier, agarra a prancha e aguenta. A prancha é tua amiga.",
+     "audio": "d5005"
+    },
+    {
+     "who": "Martim",
+     "pt": "A prancha não me conhece.",
+     "audio": "d5006"
+    },
+    {
+     "who": "Marie",
+     "pt": "Vai conhecer. Agora: mãos ao lado do peito, um joelho à frente, e de pé. Um, dois, três – de pé!",
+     "audio": "d5007"
+    },
+    {
+     "who": "Martim",
+     "pt": "Caí.",
+     "audio": "d5008"
+    },
+    {
+     "who": "Marie",
+     "pt": "Na areia? Isso é novo. Outra vez. Não olhes para os pés. Olha para a frente.",
+     "audio": "d5009"
+    },
+    {
+     "who": "Martim",
+     "pt": "De pé!",
+     "audio": "d5010"
+    },
+    {
+     "who": "Marie",
+     "pt": "Boa! Viste? Repete dez vezes. Depois vamos à água. Martim, não faças essa cara. Eu caí catorze vezes no primeiro dia.",
+     "audio": "d5011"
+    },
+    {
+     "who": "Martim",
+     "pt": "Catorze? Então eu vou cair vinte.",
+     "audio": "d5012"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Imperative: informal, formal, you all",
+   "items": [
+    {
+     "q": "Paddle! (informal) → ___!",
+     "a": "Rema"
+    },
+    {
+     "q": "Paddle! (formal) → ___!",
+     "a": "Reme"
+    },
+    {
+     "q": "Paddle! (you all) → ___!",
+     "a": "Remem"
+    },
+    {
+     "q": "Stand up! (informal, levantar-se) → ___!",
+     "a": "Levanta-te"
+    },
+    {
+     "q": "Stand up! (formal) → ___!",
+     "a": "Levante-se"
+    },
+    {
+     "q": "Stand up! (you all) → ___!",
+     "a": "Levantem-se"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Negative commands (tap)",
+   "items": [
+    {
+     "q": "Don’t look at your feet! (informal) →",
+     "opts": [
+      "Não olhes para os pés!",
+      "Não olha para os pés!"
+     ],
+     "a": "Não olhes para os pés! – negative: subjunctive"
+    },
+    {
+     "q": "Don’t stand up! (formal) →",
+     "opts": [
+      "Não se levante!",
+      "Não levante-se!"
+     ],
+     "a": "Não se levante! – after não, the pronoun jumps in front of the verb"
+    },
+    {
+     "q": "Don’t be afraid! (you all) →",
+     "opts": [
+      "Não tenham medo!",
+      "Não têm medo!"
+     ],
+     "a": "Não tenham medo! – ter → tenham"
+    },
+    {
+     "q": "Don’t go into the water! (informal) →",
+     "opts": [
+      "Não vás para a água!",
+      "Não vai para a água!"
+     ],
+     "a": "Não vás para a água! – ir → vás"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "Lie down on the board. (you all)",
+     "satz": "Deitem-se na prancha.",
+     "a": "Deitem-se na prancha."
+    },
+    {
+     "q": "Look ahead, not at your feet. (informal)",
+     "satz": "Olha para a frente, não para os pés.",
+     "a": "Olha para a frente, não para os pés."
+    },
+    {
+     "q": "The board is your friend. (informal)",
+     "satz": "A prancha é tua amiga.",
+     "a": "A prancha é tua amiga."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "A primeira parte da aula é dentro de água.",
+     "a": "False – first on the sand, just like Marie a year ago."
+    },
+    {
+     "q": "O Martim cai na areia.",
+     "a": "True – “Isso é novo.”"
+    },
+    {
+     "q": "A Marie diz que caiu catorze vezes no primeiro dia.",
+     "a": "True – and Martim says he’ll fall twenty times."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "Careful, current! → ___",
+     "a": "Cuidado, corrente!"
+    },
+    {
+     "q": "Again, slowly. → ___",
+     "a": "Outra vez, devagar."
+    },
+    {
+     "q": "Please repeat that. (formal) → ___",
+     "a": "Repita, se faz favor. / Repita, por favor."
+    },
+    {
+     "q": "Come here! (you all) → ___",
+     "a": "Venham cá!"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: A tua aula",
+   "html": "You’re the instructor. Give a group eight instructions, loud and short, in the “you all” form: <i>Deitem-se… Remem… Olhem para a frente… Não olhem para os pés… De pé! … Não tenham medo… Outra vez… Boa!</i><br><br>Then the same lesson for a single child, informal: <i>Deita-te. Rema. Levanta-te. Boa!</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: Vinte vezes",
+   "audio": "s50",
+   "text": "O Martim caiu vinte e três vezes. Contou. Depois parou de contar, porque na vez vinte e quatro ficou de pé.<br>Não foi bonito. Ficou de pé como quem se levanta de uma cadeira com medo, com os braços abertos e a boca aberta, durante dois segundos e meio. Mas ficou. E a espuma levou-o até à areia, e ele saiu da água a gritar coisas que a Marie não percebeu e que provavelmente não eram português.<br>— Viste? VISTE?<br>— Vi.<br>— Ficaste com medo de eu cair?<br>— Fiquei com medo de tu não te levantares.<br>Ao meio-dia, com os oito alunos a comerem sandes à sombra da escola, o Vasco sentou-se ao lado da Marie.<br>— Então?<br>— Doem-me as pernas. E a garganta, de gritar «rema».<br>— E?<br>— E foi a melhor manhã da minha vida.<br>O Vasco assentiu, como se já soubesse.<br>— Amanhã tens um grupo de alemães. Uma família. O pai diz que fala português.<br>— E fala?<br>— Fala «obrigado» e «cerveja». Vais precisar das duas línguas.<br>— Vasco… porque é que me deste os principiantes? Tu explicas melhor.<br>— Eu explico melhor. Tu percebes melhor. Tu ainda te lembras de como é não saber. Eu já não. — Levantou-se. — Isso é a coisa mais importante que um instrutor pode ter. Não a percas.<br>A Marie ficou sentada, com a sandes na mão, a ver o Martim, na areia, a deitar-se e a levantar-se sozinho, outra vez e outra vez, sem ninguém a mandar.",
+   "gloss": "Work it out: parar de = to stop (doing something) · como quem = like someone who · com os braços abertos = with arms wide open · levou-o = carried him · assentir = to nod · como se já soubesse = as if he already knew · Não a percas = don’t lose it (perder, negative command) · mandar = to tell someone what to do",
+   "questions": [
+    {
+     "q": "O Martim ficou de pé na vez vinte e quatro.",
+     "a": "True – not pretty, but for two and a half seconds."
+    },
+    {
+     "q": "A Marie teve medo de o Martim cair.",
+     "a": "False – she was afraid he wouldn’t get up again."
+    },
+    {
+     "q": "Segundo o Vasco, a Marie explica melhor do que ele.",
+     "a": "False – he explains better, she understands better: she still remembers what it’s like not to know how."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now give instructions to a friend, to a stranger and to a group (<b>Rema! Reme! Remem!</b>), and put all of them in the negative. Marie has taught her first lesson. Tomorrow a German family arrives: <b>customers from all over the world</b>, and the question of when to be formal."
+  }
+ ]
+}

@@ -292,13 +292,13 @@ def main():
     out, liste, ohne_text, veraltet, ohne_satz, wartet = {}, [], [], [], [], set()
     if EN:
         texte_en = json.load(open(TEXTE_EN, encoding='utf-8'))
-        s1 = set(d['ids'][:d['ids'].index('tag28') + 2])          # tag01–tag28 und sagres
+        s1 = {i for i in d['ids'] if os.path.exists(os.path.join(LEK, 'en', i + '.json'))}   # nur Lektionen, die es auf Englisch gibt (Part 1 mit Sagres, Part 2 …)
         kern_ids = {v['id'] for v in lade_vokabeln()}
     for e in d['eintraege']:
         if EN:
             k = schluessel(e['pt'])
             if not (e['id'] in kern_ids or e['lid'] in s1) or k not in texte_en or k not in texte:
-                continue                                              # nur Staffel 1 und Kernwörter, nur mit englischer Übersetzung
+                continue                                              # nur englische Lektionen und Kernwörter, nur mit englischer Übersetzung
         t = texte.get(schluessel(e['pt']))
         if t and t['a'].startswith('b') and not os.path.exists(os.path.join(BASE, 'audio', t['a'] + '.m4a')):
             wartet.add(t['a'])                  # noch nicht vertont: Karte bleibt solange ohne Satz

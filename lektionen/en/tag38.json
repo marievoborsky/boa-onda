@@ -1,0 +1,356 @@
+{
+ "id": "tag38",
+ "title": "Dói-me a garganta",
+ "subtitle": "Part 2 · Week 6 · Day 38 · Body & illness · doer, dever · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 37)",
+   "items": [
+    {
+     "q": "I’d like to see the room: ___ de ver o quarto.",
+     "a": "Gostaria"
+    },
+    {
+     "q": "Would it be possible? → ___ possível?",
+     "a": "Seria"
+    },
+    {
+     "q": "the rent: a ___",
+     "a": "renda"
+    },
+    {
+     "q": "Could you repeat that? (formal, the short form, in Portugal!): ",
+     "opts": [
+      "Podia repetir?",
+      "Quer repetir?"
+     ],
+     "a": "Podia repetir?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: O corpo (14)",
+   "items": [
+    {
+     "pt": "a cabeça",
+     "de": "head",
+     "ipa": "[kɐˈbesɐ]",
+     "audio": "v3801"
+    },
+    {
+     "pt": "a garganta",
+     "de": "throat",
+     "ipa": "[gɐɾˈgɐ̃tɐ]",
+     "audio": "v3802"
+    },
+    {
+     "pt": "o estômago",
+     "de": "stomach",
+     "ipa": "[ɨʃˈtomɐgu]",
+     "audio": "v3803"
+    },
+    {
+     "pt": "as costas",
+     "de": "back (body part)",
+     "ipa": "[ɐʃ ˈkɔʃtɐʃ]",
+     "audio": "v3804"
+    },
+    {
+     "pt": "o braço",
+     "de": "arm",
+     "ipa": "[ˈbɾasu]",
+     "audio": "v3805"
+    },
+    {
+     "pt": "a perna",
+     "de": "leg",
+     "ipa": "[ˈpɛɾnɐ]",
+     "audio": "v3806"
+    },
+    {
+     "pt": "doer (dói-me)",
+     "de": "to hurt, to ache (dói-me … = my … hurts)",
+     "ipa": "[duˈeɾ / ˈdɔjmɨ]",
+     "audio": "v3807"
+    },
+    {
+     "pt": "a febre",
+     "de": "fever",
+     "ipa": "[ˈfɛbɾɨ]",
+     "audio": "v3808"
+    },
+    {
+     "pt": "a tosse",
+     "de": "cough",
+     "ipa": "[ˈtɔsɨ]",
+     "audio": "v3809"
+    },
+    {
+     "pt": "constipado / constipada",
+     "de": "having a cold (Portugal!)",
+     "ipa": "[kõʃtiˈpadu / kõʃtiˈpadɐ]",
+     "audio": "v3810"
+    },
+    {
+     "pt": "a receita",
+     "de": "prescription (also: recipe)",
+     "ipa": "[ʁɨˈsɐjtɐ]",
+     "audio": "v3811"
+    },
+    {
+     "pt": "o comprimido",
+     "de": "pill, tablet",
+     "ipa": "[kõpɾiˈmidu]",
+     "audio": "v3812"
+    },
+    {
+     "pt": "a farmácia",
+     "de": "pharmacy",
+     "ipa": "[fɐɾˈmasjɐ]",
+     "audio": "v3813"
+    },
+    {
+     "pt": "dever",
+     "de": "should, ought to (advice)",
+     "ipa": "[dɨˈveɾ]",
+     "audio": "v3814"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: what hurts, and what you should do",
+   "html": "<i>(Voice message, worried:)</i> If you surf, you’ll get sick now and then: sun, cold water, wind. So today, the sentences for the doctor and the pharmacy.<br><br><b>doer</b> = to hurt. Just like in “my head hurts,” the body part is the subject. The person comes in as a small pronoun on the verb, literally “hurts-me the head”:<br><i><b>Dói-me</b> a cabeça.</i> – My head hurts. · <i><b>Dói-te</b> a garganta?</i> – Does your throat hurt? · <i><b>Dói-lhe</b> o estômago.</i> – His/her stomach hurts.<br>Body parts in the plural → plural verb: <i><b>Doem-me</b> as costas. <b>Doem-me</b> as pernas.</i><br><br><b>Symptoms without doer:</b> <i>Tenho febre. · Tenho tosse. · Estou constipada. · Estou com dores de cabeça.</i> (“constipado” means you have a cold, not that you’re constipated!)<br><br><b>Advice with dever</b> = should: <i>devo, deves, deve, devemos, devem</i> + infinitive.<br><i><b>Deves</b> descansar.</i> – You should rest. Even softer in the imperfect: <i><b>Devias</b> ir ao médico.</i> – You should probably go to the doctor.<br><br><b>At the pharmacy:</b> <i>Tem alguma coisa para a garganta? · Preciso de uma receita? · Quantos comprimidos por dia?</i> Boa onda – e melhoras!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<b>Melhoras!</b> is what you say to anyone who’s sick: “get well soon,” literally “improvements.” The answer: <i>Obrigada!</i> And here’s a word English speakers always get wrong: <b>constipado</b> means <b>having a cold</b>. If someone tells you <i>Estou constipada</i>, all she needs is a tissue. Pronunciation tip: <i>dói</i> is an open <b>“doy”</b> (as in “boy”), and <i>doem</i> sounds like <b>“DAW-ayn”</b>: the open o from “doy” again, then a nasal ending, as in the “bayn” trick."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: A consulta na cozinha",
+   "hint": "Work it out: a consulta = the checkup, the doctor’s appointment · Abre a boca = Open your mouth · vermelho = red · a temperatura · trinta e oito e dois = 38.2 · ontem à noite = last night · o Mondego = the river in Coimbra · isto passa = this will pass · de oito em oito horas = every eight hours · um chá de limão = a lemon tea.",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "Inês… dói-me a garganta. E a cabeça. E acho que tenho febre.",
+     "audio": "d3801"
+    },
+    {
+     "who": "Inês",
+     "pt": "Abre a boca. Diz «aaa».",
+     "audio": "d3802"
+    },
+    {
+     "who": "Marie",
+     "pt": "Aaa.",
+     "audio": "d3803"
+    },
+    {
+     "who": "Inês",
+     "pt": "Está vermelha. Temperatura?",
+     "audio": "d3804"
+    },
+    {
+     "who": "Marie",
+     "pt": "Trinta e oito e dois.",
+     "audio": "d3805"
+    },
+    {
+     "who": "Inês",
+     "pt": "Estás constipada. O que é que fizeste ontem à noite?",
+     "audio": "d3806"
+    },
+    {
+     "who": "Marie",
+     "pt": "Fomos ao rio. O Tiago disse que a água do Mondego em julho está quente.",
+     "audio": "d3807"
+    },
+    {
+     "who": "Inês",
+     "pt": "O Tiago é de Coimbra. Para ele tudo é quente. Doem-te as costas?",
+     "audio": "d3808"
+    },
+    {
+     "who": "Marie",
+     "pt": "Um bocadinho. E o braço direito, mas isso é do surf do ano passado.",
+     "audio": "d3809"
+    },
+    {
+     "who": "Inês",
+     "pt": "Isto passa em três dias. Deves ficar em casa, beber muita água e dormir. Um comprimido de oito em oito horas para a febre.",
+     "audio": "d3810"
+    },
+    {
+     "who": "Marie",
+     "pt": "Não preciso de receita?",
+     "audio": "d3811"
+    },
+    {
+     "who": "Inês",
+     "pt": "Para um chá de limão não. E Marie: não devias ouvir o Tiago. Ele canta bem, mas de medicina não percebe nada.",
+     "audio": "d3812"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · dói-me or doem-me?",
+   "items": [
+    {
+     "q": "___ a cabeça. (me)",
+     "a": "Dói-me"
+    },
+    {
+     "q": "___ as costas. (me)",
+     "a": "Doem-me"
+    },
+    {
+     "q": "___ a garganta? (you, informal)",
+     "a": "Dói-te"
+    },
+    {
+     "q": "___ as pernas. (him)",
+     "a": "Doem-lhe"
+    },
+    {
+     "q": "___ o estômago. (us)",
+     "a": "Dói-nos"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Symptoms (tap)",
+   "items": [
+    {
+     "q": "I have a cold. →",
+     "opts": [
+      "Estou constipada.",
+      "Estou constipado com o estômago."
+     ],
+     "a": "Estou constipada. – constipado = having a cold"
+    },
+    {
+     "q": "I have a fever. →",
+     "opts": [
+      "Tenho febre.",
+      "Sou febre."
+     ],
+     "a": "Tenho febre. – symptoms are something you have (ter)"
+    },
+    {
+     "q": "My back hurts. →",
+     "opts": [
+      "Doem-me as costas.",
+      "Dói-me as costas."
+     ],
+     "a": "Doem-me as costas. – costas is plural"
+    },
+    {
+     "q": "She has a cough. →",
+     "opts": [
+      "Ela tem tosse.",
+      "Ela está tosse."
+     ],
+     "a": "Ela tem tosse."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · dever: advice",
+   "items": [
+    {
+     "q": "You should rest (informal): ___ descansar.",
+     "a": "Deves"
+    },
+    {
+     "q": "You should drink water (you all): ___ beber água.",
+     "a": "Devem"
+    },
+    {
+     "q": "I should go to the doctor (softer, imperfect): ___ ir ao médico.",
+     "a": "Devia"
+    },
+    {
+     "q": "We shouldn’t go into the water: Não ___ entrar na água.",
+     "a": "devemos"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "A Marie tem trinta e sete graus de temperatura.",
+     "a": "False – 38.2. She has a fever."
+    },
+    {
+     "q": "Segundo a Inês, a Marie deve ficar em casa três dias.",
+     "a": "True – stay at home, lots of water, sleep, one pill every eight hours."
+    },
+    {
+     "q": "A Marie precisa de uma receita.",
+     "a": "False – “Para um chá de limão não.”"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Build the sentence",
+   "items": [
+    {
+     "q": "My throat hurts.",
+     "satz": "Dói-me a garganta.",
+     "a": "Dói-me a garganta."
+    },
+    {
+     "q": "You should stay at home. (informal)",
+     "satz": "Deves ficar em casa.",
+     "a": "Deves ficar em casa."
+    },
+    {
+     "q": "Do you have anything for a cough? (formal)",
+     "satz": "Tem alguma coisa para a tosse?",
+     "a": "Tem alguma coisa para a tosse?"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Na farmácia",
+   "html": "You’re at the pharmacy. In six sentences, say what’s wrong and what you need: <i>Bom dia. Dói-me… Tenho… Estou constipada. Tem alguma coisa para…? Preciso de receita? Quantos comprimidos por dia?</i><br><br>Then repeat Inês’s advice, with the open “doy”: <i>Deves ficar em casa, beber muita água e dormir.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: Três dias",
+   "audio": "s38",
+   "text": "Três dias de cama na sala da Inês, com o Alberto ao lado. Não é o pior sítio do mundo para estar doente.<br>No primeiro dia, a Marie dorme catorze horas. A Ana vai ver o quarto na república e volta com a cara vermelha de felicidade e um contrato de duas páginas escrito à mão, que termina com «e ninguém pode dizer mal do Sporting».<br>— Assinei — diz. — Sou uma Kágada.<br>No segundo dia, a Marie consegue ler. Lê o caderno de Sagres do ano passado, do princípio ao fim. Ri-se dos erros. Há um ano escrevia «eu sou dezoito ano» – dois erros numa frase de quatro palavras. Hoje escreve cartas ao senhorio no condicional.<br>No terceiro dia, a Inês chega do hospital às nove da noite, cansada, com a bata ainda no saco, e senta-se na cama da Marie.<br>— Como está a garganta?<br>— Melhor. Obrigada, doutora.<br>— Não me chames doutora. Chama-me Inês. — Faz uma pausa. — Duas noites, disse a Ana. Vão ser oito.<br>— Eu sei. Desculpa.<br>— Não peças desculpa. Gosto de ter a casa cheia. — Outra pausa. — O João disse-me uma coisa ao telefone.<br>— O quê?<br>— Que tu és a pessoa mais teimosa que ele conhece. Depois da Ana. Depois de mim.<br>— Isso é um elogio?<br>— Vindo do João, é uma declaração de amor. — A Inês levanta-se. — Amanhã já podes sair. Vais ouvir o Tiago cantar. Leva um casaco. E não te ponhas ao pé do rio.",
+   "gloss": "Work it out: a bata = the white coat (a doctor’s coat) · Não me chames = Don’t call me (a negative command, Day 41) · Não peças desculpa = Don’t apologize · o sítio = the place · a felicidade = happiness · escrito à mão = handwritten · terminar = to end · do princípio ao fim = from beginning to end · rir-se de = to laugh at · a carta = the letter · a pausa = the pause · teimoso, teimosa = stubborn · o elogio = the compliment · vindo de = coming from · a declaração de amor = the declaration of love · o casaco = the jacket · não te ponhas = don’t stand (a negative command, Day 41) · ao pé de = next to, near",
+   "questions": [
+    {
+     "q": "A Ana assinou o contrato da república.",
+     "a": "True – a two-page handwritten contract that ends with the Sporting rule. “Sou uma Kágada.”"
+    },
+    {
+     "q": "Há um ano a Marie já escrevia no condicional.",
+     "a": "False – a year ago she wrote “eu sou dezoito ano,” with two mistakes."
+    },
+    {
+     "q": "Segundo o João, a Marie é mais teimosa do que a Ana.",
+     "a": "False – Marie is the most stubborn person he knows, “depois da Ana, depois de mim.” So she’s number three."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now say what hurts (<b>dói-me, doem-me</b>), what you’ve got (<b>tenho febre, estou constipada</b>) and what someone should do (<b>deves, devias</b>). Tomorrow Marie is allowed out again, to the steps of the Sé Velha, where Tiago sings. It’s going to get emotional: <b>Fiquei emocionada.</b>"
+  }
+ ]
+}

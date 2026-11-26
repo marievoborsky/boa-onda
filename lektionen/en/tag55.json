@@ -1,0 +1,368 @@
+{
+ "id": "tag55",
+ "title": "A decisão",
+ "subtitle": "Part 2 · Week 8 · Day 55 · What was, what is, what’s coming · all the tenses · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 54)",
+   "items": [
+    {
+     "q": "I was a lawyer (background): ___ advogado.",
+     "opts": [
+      "Era",
+      "Fui"
+     ],
+     "a": "Era"
+    },
+    {
+     "q": "I quit my job: ___. (despedir-se)",
+     "a": "Despedi-me"
+    },
+    {
+     "q": "Was it worth it? → ___ a pena?",
+     "a": "Valeu"
+    },
+    {
+     "q": "I had never surfed: Nunca ___ surfado.",
+     "a": "tinha"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: O futuro (14)",
+   "items": [
+    {
+     "pt": "o sócio / a sócia",
+     "de": "business partner (m / f)",
+     "ipa": "[ˈsɔsju / ˈsɔsjɐ]",
+     "audio": "v5501"
+    },
+    {
+     "pt": "a proposta",
+     "de": "offer, proposal",
+     "ipa": "[pɾuˈpɔʃtɐ]",
+     "audio": "v5502"
+    },
+    {
+     "pt": "aceitar",
+     "de": "to accept",
+     "ipa": "[ɐsɐjˈtaɾ]",
+     "audio": "v5503"
+    },
+    {
+     "pt": "recusar",
+     "de": "to turn down, to refuse",
+     "ipa": "[ʁɨkuˈzaɾ]",
+     "audio": "v5504"
+    },
+    {
+     "pt": "regressar",
+     "de": "to return, to go back",
+     "ipa": "[ʁɨgɾɨˈsaɾ]",
+     "audio": "v5505"
+    },
+    {
+     "pt": "o outono",
+     "de": "fall (UK: autumn)",
+     "ipa": "[oˈtonu]",
+     "audio": "v5506"
+    },
+    {
+     "pt": "a responsabilidade",
+     "de": "responsibility",
+     "ipa": "[ʁɨʃpõsɐbiliˈdadɨ]",
+     "audio": "v5507"
+    },
+    {
+     "pt": "a esperança",
+     "de": "hope",
+     "ipa": "[ɨʃpɨˈɾɐ̃sɐ]",
+     "audio": "v5508"
+    },
+    {
+     "pt": "a despedida",
+     "de": "goodbye, farewell",
+     "ipa": "[dɨʃpɨˈdidɐ]",
+     "audio": "v5509"
+    },
+    {
+     "pt": "a promessa",
+     "de": "promise",
+     "ipa": "[pɾuˈmɛsɐ]",
+     "audio": "v5510"
+    },
+    {
+     "pt": "combinar",
+     "de": "to agree on, to arrange",
+     "ipa": "[kõbiˈnaɾ]",
+     "audio": "v5511"
+    },
+    {
+     "pt": "a bolsa",
+     "de": "scholarship; bag",
+     "ipa": "[ˈboɫsɐ]",
+     "audio": "v5512"
+    },
+    {
+     "pt": "a formação",
+     "de": "training, education",
+     "ipa": "[fuɾmɐˈsɐ̃w̃]",
+     "audio": "v5513"
+    },
+    {
+     "pt": "de vez",
+     "de": "for good, once and for all",
+     "ipa": "[dɨ ˈveʃ]",
+     "audio": "v5514"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: all the tenses at a glance",
+   "html": "<i>(In front of the school, the morning Ana leaves)</i> This is the last grammar Dica of Part 2. No new form, just the map of everything you can do. Take one verb, <i>ficar</i>, and look:<br><br><b>What is:</b> <i>Fico em Sagres.</i> (present)<br><b>What’s happening right now:</b> <i>Estou a ficar.</i> (estar a + infinitive)<br><b>What was:</b> <i>Fiquei um verão.</i> (simple past: the photo) · <i>Ficava sempre até setembro.</i> (imperfect: the film)<br><b>What came before:</b> <i>Nunca tinha ficado.</i> (past perfect)<br><b>What’s coming:</b> <i>Vou ficar.</i> (ir + infinitive) · <i>Ficarei.</i> (future, formal style)<br><b>What could be:</b> <i>Ficaria, se pudesse.</i> (conditional; se pudesse = if I could, a more advanced form, just recognize it)<br><b>What I hope:</b> <i>Espero que fiques.</i> (subjunctive)<br><b>What I tell you to do:</b> <i>Fica! · Fique! · Fiquem! · Não fiques!</i> (imperative)<br><b>If (in the future):</b> <i>Se ficares, ajudo-te.</i> (future subjunctive, just recognize it)<br><br>Nine forms, one verb. A year ago you had one. And yes, in <i>fiquei / fique / fiques</i> the c turns into qu. You know why. That’s all. The rest is life. Boa onda."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<b>Combinado?</b> (“Deal?”) is the word the Portuguese use to seal every plan, and <b>Combinado.</b> is the answer. If you do something <b>de vez</b>, you do it for good: <i>mudou-se de vez para Sagres</i>. And <i>despedida</i> has its own ritual in Portugal: you say <i>então adeus</i> ten times, but you don’t move. A goodbye that takes less than three minutes counts as rude. Pronunciation: <i>esperança</i> = “shp(uh)-RUN-suh” (the un through the nose), <i>de vez</i> = “d(uh) VAYSH.”"
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Duas propostas",
+   "hint": "Work it out: o curso de português = the Portuguese course · para estrangeiros = for foreigners · a nota = the grade · Combinado = deal, agreed · não vai a lado nenhum = isn’t going anywhere. Ana is packing for Coimbra. João is taking her to the train in Lagos later today.",
+   "lines": [
+    {
+     "who": "Vasco",
+     "pt": "Marie, antes de a Ana ir: tenho uma proposta. Duas, na verdade.",
+     "audio": "d5501"
+    },
+    {
+     "who": "Marie",
+     "pt": "Duas?",
+     "audio": "d5502"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Primeira: para o ano, na época alta, vens como instrutora a sério. Com salário. Não como ajudante.",
+     "audio": "d5503"
+    },
+    {
+     "who": "Marie",
+     "pt": "Aceito. Já.",
+     "audio": "d5504"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Espera. Segunda: o inverno. Há um curso de português para estrangeiros na universidade, em Lisboa, de outubro a maio. Com bolsa, se tiveres boas notas. A Inês conhece a professora.",
+     "audio": "d5505"
+    },
+    {
+     "who": "Marie",
+     "pt": "A Inês conhece toda a gente.",
+     "audio": "d5506"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Conhece. Se fizeres o curso, em junho falas melhor do que eu. E em julho estás aqui, de vez.",
+     "audio": "d5507"
+    },
+    {
+     "who": "Ana",
+     "pt": "Diz que sim, Marie. Diz que sim, ou eu digo por ti.",
+     "audio": "d5508"
+    },
+    {
+     "who": "Marie",
+     "pt": "E Hamburgo?",
+     "audio": "d5509"
+    },
+    {
+     "who": "Ana",
+     "pt": "Hamburgo não vai a lado nenhum. Hamburgo tem mais de mil anos. Espera mais um.",
+     "audio": "d5510"
+    },
+    {
+     "who": "Marie",
+     "pt": "…Preciso de pensar. Sozinha. Mas só até logo à noite. Prometi.",
+     "audio": "d5511"
+    },
+    {
+     "who": "Ana",
+     "pt": "Combinado. Logo à noite. E Marie – desta vez conta-nos primeiro.",
+     "audio": "d5512"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · All the tenses (ficar)",
+   "items": [
+    {
+     "q": "I’m staying in Sagres (present): ___ em Sagres.",
+     "a": "Fico"
+    },
+    {
+     "q": "I stayed for one summer: ___ um verão.",
+     "a": "Fiquei"
+    },
+    {
+     "q": "I always used to stay until September: ___ sempre até setembro.",
+     "a": "Ficava"
+    },
+    {
+     "q": "I’m going to stay: ___ ficar.",
+     "a": "Vou"
+    },
+    {
+     "q": "I hope you stay (informal): Espero que ___.",
+     "a": "fiques"
+    },
+    {
+     "q": "Stay! (informal) → ___!",
+     "a": "Fica"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · What was, what is, what’s coming (tap)",
+   "items": [
+    {
+     "q": "A year ago I ___ no Portuguese. (saber)",
+     "opts": [
+      "sabia",
+      "sei"
+     ],
+     "a": "sabia – back then, a state → imperfect"
+    },
+    {
+     "q": "Last Saturday I ___ my first lesson. (dar)",
+     "opts": [
+      "dei",
+      "dava"
+     ],
+     "a": "dei – an event → simple past"
+    },
+    {
+     "q": "Now I ___ lessons every day. (dar)",
+     "opts": [
+      "dou",
+      "dei"
+     ],
+     "a": "dou – present"
+    },
+    {
+     "q": "Next year I ___ back as an instructor. (vir)",
+     "opts": [
+      "vou vir",
+      "vim"
+     ],
+     "a": "vou vir – future"
+    },
+    {
+     "q": "I hope it’s worth it. (valer)",
+     "opts": [
+      "Espero que valha a pena.",
+      "Espero que vale a pena."
+     ],
+     "a": "Espero que valha a pena. – subjunctive after espero que"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "Next year you’ll come as a real instructor. (informal)",
+     "satz": "Para o ano vens como instrutora a sério.",
+     "a": "Para o ano vens como instrutora a sério."
+    },
+    {
+     "q": "I need to think on my own.",
+     "satz": "Preciso de pensar sozinha.",
+     "a": "Preciso de pensar sozinha."
+    },
+    {
+     "q": "This time, tell us first. (informal)",
+     "satz": "Desta vez conta-nos primeiro.",
+     "a": "Desta vez conta-nos primeiro."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "O Vasco propõe à Marie voltar para o ano como ajudante.",
+     "a": "False – as a real instructor, with a salary."
+    },
+    {
+     "q": "O curso de português é em Sagres, no inverno.",
+     "a": "False – in Lisbon, at the university, October to May, with a scholarship if she gets good grades."
+    },
+    {
+     "q": "A Marie aceita as duas propostas logo.",
+     "a": "False – the first one right away. For the second, she wants to think it over until this evening. Alone, but not in secret."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "I accept. → ___",
+     "a": "Aceito."
+    },
+    {
+     "q": "I need time to think. → ___",
+     "a": "Preciso de tempo para pensar."
+    },
+    {
+     "q": "Hamburg isn’t going anywhere. → ___",
+     "a": "Hamburgo não vai a lado nenhum."
+    },
+    {
+     "q": "Deal. → ___",
+     "a": "Combinado."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: A tua decisão",
+   "html": "Imagine you’re Marie. Say out loud what you decide, in ten sentences: past, present, future. <i>Há um ano cheguei… Este verão… Hoje… Para o ano vou… Espero que…</i><br><br>Then Ana’s line, firm but loving: <i>Desta vez conta-nos primeiro.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A resposta da Marie",
+   "audio": "s55",
+   "text": "A Ana partiu às cinco, no comboio de Lagos, com uma mala pequena, o martelo do Tomás emprestado «para dar sorte» e a cara de quem vai chorar em Tunes. O João levou-a à estação na carrinha. A carrinha pegou à primeira, o que a Ana considerou um sinal.<br>— Ligas-me quando chegares? — disse a Marie, à porta do comboio.<br>— Ligo — disse a Ana.<br>— E Ana… obrigada. Por tudo. Pelo ano passado. Por este.<br>— Deixa lá. — E depois, porque é a Ana: — No Porto era melhor. Mas aqui também não foi mau.<br>À noite, a Marie sentou-se no muro da escola com o telemóvel e o caderno. Tinha pensado o dia inteiro. Tinha feito listas. Tinha ligado à mãe, em Hamburgo, que disse: «Tu já sabes o que queres. Só queres que eu diga que sim.» E disse que sim.<br>Escreveu no grupo:<br>«Vou fazer o curso em Lisboa. De outubro a maio. Vou viver com o João, que diz que tem um sofá. Em junho venho para Sagres, de vez. Se a bolsa não vier, trabalho na padaria do tio do João às quatro da manhã. Ele diz que preciso de aprender a fazer pão. Digo isto primeiro a vocês, como prometi. Depois digo ao Vasco. Depois digo a Hamburgo.»<br>A resposta da Ana chegou em quatro segundos, de Tunes:<br>«EU SABIA.»<br>A do João em dez:<br>«O sofá é mau. Mas o pão é bom.»<br>A do Tomás em vinte, do quarto ao lado:<br>«Posso ir a Lisboa nas férias do Natal?»<br>E a do Vasco, que não estava no grupo, mas ao lado dela no muro, sem telemóvel, a olhar para o farol:<br>— Boa resposta, Marie.<br>— Tu nem leste.<br>— Não preciso. Vi a tua cara. É a cara do miúdo na praia.",
+   "gloss": "Work it out: dar sorte = to bring luck · Tunes = the station where you change trains · considerar = to consider, to see as · o sinal = the sign · Por tudo = for everything · o dia inteiro = the whole day · a mãe = the mother · Digo isto primeiro a vocês = I’m telling you all first · as férias do Natal = the Christmas break · nem leste = you didn’t even read it",
+   "questions": [
+    {
+     "q": "A Ana levou o martelo do Tomás para Coimbra.",
+     "a": "True – borrowed, “para dar sorte.”"
+    },
+    {
+     "q": "A mãe da Marie disse que não.",
+     "a": "False – “Tu já sabes o que queres. Só queres que eu diga que sim.” And she said yes."
+    },
+    {
+     "q": "A Marie contou a decisão primeiro ao Vasco.",
+     "a": "False – the group first, as promised. Vasco was sitting next to her and saw it in her face."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "Today you saw all the tenses in one verb: nine forms you didn’t have a year ago. Marie is staying: a course in Lisbon in the winter, Sagres in the summer. Tomorrow: the <b>A2 final test</b>, and after that one last evening at Cabo de São Vicente."
+  }
+ ]
+}

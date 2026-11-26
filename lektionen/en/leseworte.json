@@ -1,5 +1,9 @@
 [
  {
+  "pt": "apaixonar-se",
+  "de": "to fall in love"
+ },
+ {
   "pt": "aprenderes",
   "de": "you (informal) learn (form of aprender)"
  },
@@ -12,6 +16,30 @@
   "de": "blue (plural)"
  },
  {
+  "pt": "o centímetro",
+  "de": "centimeter"
+ },
+ {
+  "pt": "o cheque",
+  "de": "check (UK: cheque)"
+ },
+ {
+  "pt": "a corda",
+  "de": "string (of an instrument); rope"
+ },
+ {
+  "pt": "cuidar",
+  "de": "to take care, to look after (cuidar de)"
+ },
+ {
+  "pt": "depender",
+  "de": "to depend (depender de)"
+ },
+ {
+  "pt": "dói",
+  "de": "hurts (form of doer)"
+ },
+ {
   "pt": "o estudante",
   "de": "student (m / f)"
  },
@@ -20,8 +48,20 @@
   "de": "beginner (m / f)"
  },
  {
+  "pt": "o cliente",
+  "de": "customer, client (m / f)"
+ },
+ {
   "pt": "o ginásio",
   "de": "gym"
+ },
+ {
+  "pt": "gostaríamos",
+  "de": "we would like (form of gostar)"
+ },
+ {
+  "pt": "habituar-se",
+  "de": "to get used to"
  },
  {
   "pt": "a ideia",
@@ -32,8 +72,44 @@
   "de": "impossible"
  },
  {
+  "pt": "possível",
+  "de": "possible"
+ },
+ {
+  "pt": "inclui",
+  "de": "includes, contains (form of incluir)"
+ },
+ {
+  "pt": "inscrever-se",
+  "de": "to sign up, to enroll"
+ },
+ {
+  "pt": "lavar",
+  "de": "to wash"
+ },
+ {
+  "pt": "preocupar-se",
+  "de": "to worry"
+ },
+ {
+  "pt": "pá",
+  "de": "man!, dude! (é pá: exclamation)"
+ },
+ {
+  "pt": "repita",
+  "de": "repeat (you, formal; form of repetir)"
+ },
+ {
   "pt": "siga",
   "de": "keep going, follow (you, formal; form of seguir)"
+ },
+ {
+  "pt": "sinto",
+  "de": "I feel (form of sentir)"
+ },
+ {
+  "pt": "inscrever",
+  "de": "to register, to enroll (someone)"
  },
  {
   "pt": "depois",
@@ -116,6 +192,14 @@
   "de": "hundred (in compound numbers: cento e um)"
  },
  {
+  "pt": "duzentos",
+  "de": "two hundred"
+ },
+ {
+  "pt": "trezentos",
+  "de": "three hundred"
+ },
+ {
   "pt": "metade",
   "de": "half"
  },
@@ -156,6 +240,10 @@
   "de": "sixth (fem.); Friday (sexta-feira)"
  },
  {
+  "pt": "cada",
+  "de": "each, every"
+ },
+ {
   "pt": "todo",
   "de": "whole, every"
  },
@@ -192,6 +280,14 @@
   "de": "same (fem.)"
  },
  {
+  "pt": "tanto",
+  "de": "so much, so many"
+ },
+ {
+  "pt": "demais",
+  "de": "too much, too"
+ },
+ {
   "pt": "qualquer",
   "de": "any, whichever"
  },
@@ -220,8 +316,36 @@
   "de": "everything"
  },
  {
+  "pt": "nem",
+  "de": "not even; not … either, nor"
+ },
+ {
+  "pt": "assim",
+  "de": "like this, like that, this way"
+ },
+ {
   "pt": "quê",
   "de": "what (stressed, at the end of a sentence)"
+ },
+ {
+  "pt": "junho",
+  "de": "June"
+ },
+ {
+  "pt": "julho",
+  "de": "July"
+ },
+ {
+  "pt": "agosto",
+  "de": "August"
+ },
+ {
+  "pt": "setembro",
+  "de": "September"
+ },
+ {
+  "pt": "outubro",
+  "de": "October"
  },
  {
   "pt": "maio",
@@ -242,6 +366,22 @@
  {
   "pt": "te",
   "de": "you, to you (informal)"
+ },
+ {
+  "pt": "lhe",
+  "de": "to him, to her; to you (formal)"
+ },
+ {
+  "pt": "lhes",
+  "de": "to them"
+ },
+ {
+  "pt": "nos",
+  "de": "us, to us; in the (em + os)"
+ },
+ {
+  "pt": "vos",
+  "de": "you all, to you all"
  },
  {
   "pt": "mim",
@@ -284,6 +424,14 @@
   "de": "of this, from this (masc.)"
  },
  {
+  "pt": "nesta",
+  "de": "in this (fem.)"
+ },
+ {
+  "pt": "neste",
+  "de": "in this (masc.)"
+ },
+ {
   "pt": "aí",
   "de": "there (where you are)"
  },
@@ -320,8 +468,20 @@
   "de": "middle (no meio = in the middle)"
  },
  {
+  "pt": "o fundo",
+  "de": "background; bottom (ao fundo = at the back)"
+ },
+ {
+  "pt": "o canto",
+  "de": "corner"
+ },
+ {
   "pt": "o resto",
   "de": "the rest"
+ },
+ {
+  "pt": "o princípio",
+  "de": "beginning, start"
  },
  {
   "pt": "o ponto",
@@ -344,12 +504,24 @@
   "de": "dark (plural, fem.)"
  },
  {
+  "pt": "a verdade",
+  "de": "truth"
+ },
+ {
   "pt": "sério",
   "de": "serious (a sério = seriously)"
  },
  {
+  "pt": "normal",
+  "de": "normal"
+ },
+ {
   "pt": "raro",
   "de": "rare"
+ },
+ {
+  "pt": "estranho",
+  "de": "strange, odd"
  },
  {
   "pt": "perigoso",
@@ -384,6 +556,10 @@
   "de": "famous"
  },
  {
+  "pt": "oficial",
+  "de": "official"
+ },
+ {
   "pt": "rápido",
   "de": "fast, quick"
  },
@@ -400,12 +576,32 @@
   "de": "thin, fine"
  },
  {
+  "pt": "largo",
+  "de": "wide, broad (not “large”!)"
+ },
+ {
+  "pt": "liso",
+  "de": "smooth, flat"
+ },
+ {
   "pt": "molhado",
   "de": "wet"
  },
  {
   "pt": "molhada",
   "de": "wet (fem.)"
+ },
+ {
+  "pt": "quieta",
+  "de": "still, quiet"
+ },
+ {
+  "pt": "magra",
+  "de": "thin, slim"
+ },
+ {
+  "pt": "torto",
+  "de": "crooked, lopsided"
  },
  {
   "pt": "sozinha",
@@ -424,8 +620,24 @@
   "de": "sitting, seated (fem.)"
  },
  {
+  "pt": "caído",
+  "de": "fallen, fallen over"
+ },
+ {
+  "pt": "escrito",
+  "de": "written"
+ },
+ {
+  "pt": "ligado",
+  "de": "on, switched on; called (ligar)"
+ },
+ {
   "pt": "correta",
   "de": "correct, right"
+ },
+ {
+  "pt": "único",
+  "de": "only, single"
  },
  {
   "pt": "próxima",
@@ -440,8 +652,16 @@
   "de": "honest"
  },
  {
+  "pt": "exatamente",
+  "de": "exactly"
+ },
+ {
   "pt": "baixinho",
   "de": "very quietly, softly"
+ },
+ {
+  "pt": "um bocadinho",
+  "de": "a little bit"
  },
  {
   "pt": "bem-vinda",
@@ -454,6 +674,14 @@
  {
   "pt": "grátis",
   "de": "free (of charge)"
+ },
+ {
+  "pt": "útil",
+  "de": "useful (dias úteis = business days)"
+ },
+ {
+  "pt": "úteis",
+  "de": "useful (plural; dias úteis = business days)"
  },
  {
   "pt": "breve",
@@ -480,6 +708,18 @@
   "de": "white (plural, fem.)"
  },
  {
+  "pt": "preto",
+  "de": "black"
+ },
+ {
+  "pt": "verde",
+  "de": "green"
+ },
+ {
+  "pt": "amarelo",
+  "de": "yellow"
+ },
+ {
   "pt": "vermelho",
   "de": "red"
  },
@@ -496,6 +736,10 @@
   "de": "golden (fem.)"
  },
  {
+  "pt": "cor-de-rosa",
+  "de": "pink"
+ },
+ {
   "pt": "a cor",
   "de": "color"
  },
@@ -508,8 +752,24 @@
   "de": "people; we (colloquial)"
  },
  {
+  "pt": "o senhor",
+  "de": "gentleman, sir; you (formal, to a man)"
+ },
+ {
+  "pt": "a senhora",
+  "de": "lady, madam; you (formal, to a woman)"
+ },
+ {
+  "pt": "a dona",
+  "de": "Mrs. … (before an older woman’s first name: Dona Lurdes)"
+ },
+ {
   "pt": "a menina",
   "de": "girl"
+ },
+ {
+  "pt": "o miúdo",
+  "de": "kid, boy"
  },
  {
   "pt": "a malta",
@@ -520,8 +780,24 @@
   "de": "baby"
  },
  {
+  "pt": "a doutora",
+  "de": "doctor (fem.); Doctor (as a form of address)"
+ },
+ {
+  "pt": "a enfermeira",
+  "de": "nurse (fem.)"
+ },
+ {
+  "pt": "o pescador",
+  "de": "fisherman"
+ },
+ {
   "pt": "o vendedor",
   "de": "seller, vendor"
+ },
+ {
+  "pt": "o chefe",
+  "de": "boss"
  },
  {
   "pt": "o surfista",
@@ -536,6 +812,10 @@
   "de": "Germans"
  },
  {
+  "pt": "o animal",
+  "de": "animal"
+ },
+ {
   "pt": "o gato",
   "de": "cat"
  },
@@ -548,12 +828,36 @@
   "de": "mouth"
  },
  {
+  "pt": "o nariz",
+  "de": "nose"
+ },
+ {
   "pt": "a mão",
   "de": "hand"
  },
  {
+  "pt": "as mãos",
+  "de": "hands"
+ },
+ {
+  "pt": "o dedo",
+  "de": "finger"
+ },
+ {
   "pt": "o polegar",
   "de": "thumb"
+ },
+ {
+  "pt": "o ombro",
+  "de": "shoulder"
+ },
+ {
+  "pt": "o joelho",
+  "de": "knee"
+ },
+ {
+  "pt": "o colo",
+  "de": "lap"
  },
  {
   "pt": "o corpo",
@@ -568,6 +872,14 @@
   "de": "voice"
  },
  {
+  "pt": "o gesto",
+  "de": "gesture"
+ },
+ {
+  "pt": "as palmas",
+  "de": "clapping, applause (bater palmas = to clap)"
+ },
+ {
   "pt": "o talento",
   "de": "talent"
  },
@@ -578,6 +890,10 @@
  {
   "pt": "a pressa",
   "de": "hurry, rush"
+ },
+ {
+  "pt": "a saudade",
+  "de": "longing, nostalgia (missing someone or something)"
  },
  {
   "pt": "o segredo",
@@ -624,12 +940,52 @@
   "de": "bed"
  },
  {
+  "pt": "o armário",
+  "de": "closet, cupboard, wardrobe"
+ },
+ {
+  "pt": "a gaveta",
+  "de": "drawer"
+ },
+ {
+  "pt": "a cadeira",
+  "de": "chair"
+ },
+ {
   "pt": "o teto",
   "de": "ceiling"
  },
  {
+  "pt": "o corredor",
+  "de": "hallway, corridor"
+ },
+ {
+  "pt": "a varanda",
+  "de": "balcony"
+ },
+ {
+  "pt": "o prédio",
+  "de": "building, apartment building"
+ },
+ {
+  "pt": "o muro",
+  "de": "wall (outdoors, free-standing)"
+ },
+ {
   "pt": "a ponte",
   "de": "bridge"
+ },
+ {
+  "pt": "a avenida",
+  "de": "avenue"
+ },
+ {
+  "pt": "o caminho",
+  "de": "way, path"
+ },
+ {
+  "pt": "a vila",
+  "de": "small town"
  },
  {
   "pt": "o campo",
@@ -638,6 +994,22 @@
  {
   "pt": "o rio",
   "de": "river"
+ },
+ {
+  "pt": "o sul",
+  "de": "south"
+ },
+ {
+  "pt": "o norte",
+  "de": "north"
+ },
+ {
+  "pt": "o sítio",
+  "de": "place, spot"
+ },
+ {
+  "pt": "o banco",
+  "de": "bench, seat; bank"
  },
  {
   "pt": "o hospital",
@@ -656,8 +1028,16 @@
   "de": "shower"
  },
  {
+  "pt": "a luz",
+  "de": "light"
+ },
+ {
   "pt": "o ar",
   "de": "air"
+ },
+ {
+  "pt": "o fogo",
+  "de": "fire"
  },
  {
   "pt": "o sal",
@@ -672,8 +1052,36 @@
   "de": "tide"
  },
  {
+  "pt": "a falésia",
+  "de": "cliff"
+ },
+ {
+  "pt": "o tronco",
+  "de": "trunk (of a tree)"
+ },
+ {
+  "pt": "o navio",
+  "de": "ship"
+ },
+ {
+  "pt": "o camião",
+  "de": "truck (UK: lorry)"
+ },
+ {
+  "pt": "o motor",
+  "de": "engine, motor"
+ },
+ {
+  "pt": "o quilómetro",
+  "de": "kilometer"
+ },
+ {
   "pt": "o metro",
   "de": "meter (length); metro (subway)"
+ },
+ {
+  "pt": "o litro",
+  "de": "liter"
  },
  {
   "pt": "o grupo",
@@ -684,6 +1092,18 @@
   "de": "list"
  },
  {
+  "pt": "a caixa",
+  "de": "box; cash register, checkout"
+ },
+ {
+  "pt": "o envelope",
+  "de": "envelope"
+ },
+ {
+  "pt": "o selo",
+  "de": "postage stamp"
+ },
+ {
   "pt": "o papel",
   "de": "paper"
  },
@@ -692,12 +1112,28 @@
   "de": "page"
  },
  {
+  "pt": "a letra",
+  "de": "letter (of the alphabet); handwriting; lyrics"
+ },
+ {
   "pt": "a palavra",
   "de": "word"
  },
  {
+  "pt": "a frase",
+  "de": "sentence, phrase"
+ },
+ {
+  "pt": "a conversa",
+  "de": "conversation, talk"
+ },
+ {
   "pt": "a mensagem",
   "de": "message"
+ },
+ {
+  "pt": "o telefone",
+  "de": "phone, telephone"
  },
  {
   "pt": "o número",
@@ -716,16 +1152,44 @@
   "de": "calculator"
  },
  {
+  "pt": "o lápis",
+  "de": "pencil"
+ },
+ {
+  "pt": "o despertador",
+  "de": "alarm clock"
+ },
+ {
+  "pt": "a roupa",
+  "de": "clothes"
+ },
+ {
   "pt": "o casaco",
   "de": "jacket, coat"
+ },
+ {
+  "pt": "o vestido",
+  "de": "dress"
+ },
+ {
+  "pt": "o pijama",
+  "de": "pajamas (UK: pyjamas)"
  },
  {
   "pt": "a t-shirt",
   "de": "T-shirt"
  },
  {
+  "pt": "o boné",
+  "de": "cap, baseball cap"
+ },
+ {
   "pt": "a toalha",
   "de": "towel"
+ },
+ {
+  "pt": "a mochila",
+  "de": "backpack (UK: rucksack)"
  },
  {
   "pt": "a bata",
@@ -736,8 +1200,16 @@
   "de": "plastic"
  },
  {
+  "pt": "o esqueleto",
+  "de": "skeleton"
+ },
+ {
   "pt": "a chávena",
   "de": "cup"
+ },
+ {
+  "pt": "a fatia",
+  "de": "slice"
  },
  {
   "pt": "a manteiga",
@@ -748,6 +1220,10 @@
   "de": "bread"
  },
  {
+  "pt": "os pães",
+  "de": "loaves (of bread)"
+ },
+ {
   "pt": "o pastel",
   "de": "pastry (small tart or pie)"
  },
@@ -756,8 +1232,32 @@
   "de": "pastries (small tarts or pies)"
  },
  {
+  "pt": "as flores",
+  "de": "flowers"
+ },
+ {
+  "pt": "o bico",
+  "de": "beak; tip, point"
+ },
+ {
+  "pt": "o quadrado",
+  "de": "square"
+ },
+ {
   "pt": "a venda",
   "de": "sale; blindfold"
+ },
+ {
+  "pt": "o campeonato",
+  "de": "championship"
+ },
+ {
+  "pt": "o fado",
+  "de": "fado (traditional Portuguese song)"
+ },
+ {
+  "pt": "o marquês",
+  "de": "marquis (Marquês de Pombal)"
  },
  {
   "pt": "olhar",
@@ -796,12 +1296,24 @@
   "de": "to smile"
  },
  {
+  "pt": "subir",
+  "de": "to go up, to climb"
+ },
+ {
   "pt": "descer",
   "de": "to go down"
  },
  {
+  "pt": "sair",
+  "de": "to go out, to leave"
+ },
+ {
   "pt": "entrar",
   "de": "to go in, to enter"
+ },
+ {
+  "pt": "buscar",
+  "de": "to fetch, to get, to pick up"
  },
  {
   "pt": "levantar",
@@ -832,6 +1344,10 @@
   "de": "to show"
  },
  {
+  "pt": "apontar",
+  "de": "to point (at); to note down"
+ },
+ {
   "pt": "tirar",
   "de": "to take, to take out; to take (a photo)"
  },
@@ -846,6 +1362,14 @@
  {
   "pt": "passar",
   "de": "to pass by; to spend (time)"
+ },
+ {
+  "pt": "continuar",
+  "de": "to continue, to keep going"
+ },
+ {
+  "pt": "tentar",
+  "de": "to try"
  },
  {
   "pt": "acabar",
@@ -864,16 +1388,32 @@
   "de": "to appear, to show up"
  },
  {
+  "pt": "parecer",
+  "de": "to seem, to look like"
+ },
+ {
   "pt": "acreditar",
   "de": "to believe"
+ },
+ {
+  "pt": "achar",
+  "de": "to think, to find"
  },
  {
   "pt": "compreender",
   "de": "to understand"
  },
  {
+  "pt": "ler",
+  "de": "to read"
+ },
+ {
   "pt": "escrever",
   "de": "to write"
+ },
+ {
+  "pt": "cantar",
+  "de": "to sing"
  },
  {
   "pt": "bater",
@@ -884,8 +1424,36 @@
   "de": "to beep, to honk, to whistle"
  },
  {
+  "pt": "pigarrear",
+  "de": "to clear your throat"
+ },
+ {
+  "pt": "tossir",
+  "de": "to cough"
+ },
+ {
   "pt": "cheirar",
   "de": "to smell"
+ },
+ {
+  "pt": "provar",
+  "de": "to taste, to try; to prove"
+ },
+ {
+  "pt": "nascer",
+  "de": "to be born; to rise (sun)"
+ },
+ {
+  "pt": "defender",
+  "de": "to defend"
+ },
+ {
+  "pt": "odiar",
+  "de": "to hate"
+ },
+ {
+  "pt": "irritar",
+  "de": "to annoy, to irritate"
  },
  {
   "pt": "mentir",
@@ -900,12 +1468,24 @@
   "de": "to fit in"
  },
  {
+  "pt": "arranjar",
+  "de": "to get, to find; to fix"
+ },
+ {
+  "pt": "acampar",
+  "de": "to camp"
+ },
+ {
   "pt": "surfar",
   "de": "to surf"
  },
  {
   "pt": "piscar",
   "de": "to blink, to wink"
+ },
+ {
+  "pt": "desistir",
+  "de": "to give up"
  },
  {
   "pt": "precisar",
@@ -956,6 +1536,14 @@
   "de": "he/she laughs (rir)"
  },
  {
+  "pt": "riu-se",
+  "de": "laughed (rir-se)"
+ },
+ {
+  "pt": "ri-se",
+  "de": "he/she laughs (rir-se)"
+ },
+ {
   "pt": "sobe",
   "de": "he/she goes up (subir)"
  },
@@ -980,8 +1568,28 @@
   "de": "you can see (ver-se)"
  },
  {
+  "pt": "ouve-se",
+  "de": "you can hear (ouvir-se)"
+ },
+ {
+  "pt": "pôs",
+  "de": "put, placed (pôr)"
+ },
+ {
+  "pt": "põe",
+  "de": "he/she puts, places (pôr)"
+ },
+ {
+  "pt": "havia",
+  "de": "there was, there were (haver)"
+ },
+ {
   "pt": "há",
   "de": "there is, there are; ago, for (haver)"
+ },
+ {
+  "pt": "houver",
+  "de": "if there is, if there are (haver, future subjunctive)"
  },
  {
   "pt": "fosse",
@@ -992,6 +1600,10 @@
   "de": "had, would have (ter, imperfect subjunctive)"
  },
  {
+  "pt": "for",
+  "de": "if/when … is/goes (ser/ir, future subjunctive)"
+ },
+ {
   "pt": "mantiver",
   "de": "if … keeps up (manter)"
  },
@@ -1000,12 +1612,60 @@
   "de": "they fit in (caber)"
  },
  {
+  "pt": "disse-me",
+  "de": "told me, said to me (dizer)"
+ },
+ {
+  "pt": "diz-lhe",
+  "de": "tell him/her (informal); he/she tells him/her (dizer)"
+ },
+ {
+  "pt": "dá-lhe",
+  "de": "gives him/her (dar)"
+ },
+ {
+  "pt": "põe-na",
+  "de": "puts it, places it (pôr)"
+ },
+ {
+  "pt": "leva-se",
+  "de": "you take it along (levar)"
+ },
+ {
   "pt": "encontra-o",
   "de": "finds him, finds it (encontrar)"
  },
  {
+  "pt": "abriu-o",
+  "de": "opened it (abrir)"
+ },
+ {
+  "pt": "doíam-lhe",
+  "de": "hurt him/her (doer)"
+ },
+ {
+  "pt": "doíam",
+  "de": "hurt, were hurting (doer)"
+ },
+ {
+  "pt": "irrita-me",
+  "de": "annoys me (irritar)"
+ },
+ {
+  "pt": "mudava-lhe",
+  "de": "changed his/her … (mudar)"
+ },
+ {
+  "pt": "pôs-lhe",
+  "de": "put on it; put in his/her … (pôr)"
+ },
+ {
   "pt": "tragam",
   "de": "bring (trazer, subjunctive/imperative plural)"
+ },
+ {
+  "pt": "acho",
+  "de": "I think, I believe (achar)"
  },
  {
   "pt": "preciso",
@@ -1028,6 +1688,10 @@
   "de": "you (informal) like (gostar)"
  },
  {
+  "pt": "parece",
+  "de": "it seems (parecer)"
+ },
+ {
   "pt": "a coisa",
   "de": "thing"
  },
@@ -1048,12 +1712,24 @@
   "de": "favor"
  },
  {
+  "pt": "a posição",
+  "de": "position, posture"
+ },
+ {
+  "pt": "procurar",
+  "de": "to look for, to search"
+ },
+ {
   "pt": "odeia",
   "de": "he/she hates (odiar)"
  },
  {
   "pt": "odeio",
   "de": "I hate (odiar)"
+ },
+ {
+  "pt": "pigarreia",
+  "de": "he/she clears his/her throat (pigarrear)"
  },
  {
   "pt": "o fã",
@@ -1168,6 +1844,18 @@
   "de": "to squeak"
  },
  {
+  "pt": "a parede",
+  "de": "wall (of a room)"
+ },
+ {
+  "pt": "satisfeito",
+  "de": "satisfied, pleased"
+ },
+ {
+  "pt": "furiosa",
+  "de": "furious (fem.)"
+ },
+ {
   "pt": "casar",
   "de": "to marry, to get married"
  },
@@ -1176,8 +1864,44 @@
   "de": "right, certain"
  },
  {
+  "pt": "explodir",
+  "de": "to explode"
+ },
+ {
+  "pt": "o ouro",
+  "de": "gold"
+ },
+ {
   "pt": "fotografar",
   "de": "to photograph"
+ },
+ {
+  "pt": "a esquina",
+  "de": "street corner"
+ },
+ {
+  "pt": "milhares",
+  "de": "thousands"
+ },
+ {
+  "pt": "a martelada",
+  "de": "hammer blow"
+ },
+ {
+  "pt": "desaparecer",
+  "de": "to disappear"
+ },
+ {
+  "pt": "guardar",
+  "de": "to keep, to put away"
+ },
+ {
+  "pt": "o texto",
+  "de": "text"
+ },
+ {
+  "pt": "hum",
+  "de": "hmm"
  },
  {
   "pt": "ah",
@@ -1196,12 +1920,92 @@
   "de": "ping (message alert sound)"
  },
  {
+  "pt": "janeiro",
+  "de": "January"
+ },
+ {
+  "pt": "fevereiro",
+  "de": "February"
+ },
+ {
+  "pt": "março",
+  "de": "March"
+ },
+ {
   "pt": "abril",
   "de": "April"
  },
  {
+  "pt": "novembro",
+  "de": "November"
+ },
+ {
+  "pt": "dezembro",
+  "de": "December"
+ },
+ {
+  "pt": "junho–setembro",
+  "de": "June to September"
+ },
+ {
+  "pt": "os meses",
+  "de": "months"
+ },
+ {
+  "pt": "o momento",
+  "de": "moment"
+ },
+ {
+  "pt": "o intervalo",
+  "de": "break, intermission"
+ },
+ {
+  "pt": "a data",
+  "de": "date"
+ },
+ {
+  "pt": "a antecedência",
+  "de": "advance notice (com antecedência = in advance)"
+ },
+ {
+  "pt": "anterior",
+  "de": "previous, earlier"
+ },
+ {
+  "pt": "prévio",
+  "de": "prior, previous (aviso prévio = notice period)"
+ },
+ {
+  "pt": "mensalmente",
+  "de": "monthly"
+ },
+ {
+  "pt": "sétimo",
+  "de": "seventh"
+ },
+ {
+  "pt": "oitavo",
+  "de": "eighth"
+ },
+ {
+  "pt": "nono",
+  "de": "ninth"
+ },
+ {
+  "pt": "décimo",
+  "de": "tenth"
+ },
+ {
+  "pt": "trigésimo",
+  "de": "thirtieth"
+ },
+ {
   "pt": "comigo",
   "de": "with me"
+ },
+ {
+  "pt": "consigo",
+  "de": "with himself, with herself; with you (formal); I can, I manage (conseguir)"
  },
  {
   "pt": "contra",
@@ -1212,20 +2016,240 @@
   "de": "from here (daqui a = … from now)"
  },
  {
+  "pt": "abaixo",
+  "de": "below, down"
+ },
+ {
+  "pt": "àquele",
+  "de": "to that, to that one (a + aquele)"
+ },
+ {
+  "pt": "àquela",
+  "de": "to that, to that one (a + aquela)"
+ },
+ {
+  "pt": "desse",
+  "de": "of that, from that (de + esse)"
+ },
+ {
+  "pt": "dessa",
+  "de": "of that, from that (de + essa)"
+ },
+ {
+  "pt": "desses",
+  "de": "of those, from those (de + esses)"
+ },
+ {
+  "pt": "nesse",
+  "de": "in that (em + esse)"
+ },
+ {
+  "pt": "nessa",
+  "de": "in that (em + essa)"
+ },
+ {
+  "pt": "nesses",
+  "de": "in those (em + esses)"
+ },
+ {
+  "pt": "nessas",
+  "de": "in those (em + essas)"
+ },
+ {
+  "pt": "nele",
+  "de": "in him, in it (em + ele)"
+ },
+ {
+  "pt": "nela",
+  "de": "in her, in it (em + ela)"
+ },
+ {
+  "pt": "neles",
+  "de": "in them (em + eles)"
+ },
+ {
+  "pt": "nelas",
+  "de": "in them (em + elas)"
+ },
+ {
+  "pt": "nisso",
+  "de": "in that, about that (em + isso)"
+ },
+ {
+  "pt": "noutro",
+  "de": "in another (em + outro)"
+ },
+ {
+  "pt": "noutra",
+  "de": "in another (em + outra)"
+ },
+ {
+  "pt": "cujo",
+  "de": "whose"
+ },
+ {
+  "pt": "demasiado",
+  "de": "too, too much"
+ },
+ {
+  "pt": "claramente",
+  "de": "clearly"
+ },
+ {
+  "pt": "nitidamente",
+  "de": "clearly, distinctly"
+ },
+ {
+  "pt": "estranhamente",
+  "de": "strangely, oddly"
+ },
+ {
+  "pt": "igualmente",
+  "de": "likewise, same to you"
+ },
+ {
+  "pt": "devagarinho",
+  "de": "very slowly"
+ },
+ {
+  "pt": "comprido",
+  "de": "long"
+ },
+ {
   "pt": "longo",
   "de": "long"
+ },
+ {
+  "pt": "curto",
+  "de": "short"
+ },
+ {
+  "pt": "estreito",
+  "de": "narrow"
  },
  {
   "pt": "plano",
   "de": "flat, level; plan"
  },
  {
+  "pt": "redondo",
+  "de": "round"
+ },
+ {
+  "pt": "enorme",
+  "de": "huge, enormous"
+ },
+ {
+  "pt": "pesado",
+  "de": "heavy"
+ },
+ {
+  "pt": "lento",
+  "de": "slow"
+ },
+ {
+  "pt": "tranquilo",
+  "de": "calm, peaceful"
+ },
+ {
+  "pt": "silencioso",
+  "de": "silent, quiet"
+ },
+ {
+  "pt": "simples",
+  "de": "simple"
+ },
+ {
   "pt": "livre",
   "de": "free"
  },
  {
+  "pt": "rico",
+  "de": "rich"
+ },
+ {
+  "pt": "moderno",
+  "de": "modern"
+ },
+ {
+  "pt": "excelente",
+  "de": "excellent"
+ },
+ {
+  "pt": "ótimo",
+  "de": "great, excellent"
+ },
+ {
+  "pt": "horrível",
+  "de": "horrible, terrible"
+ },
+ {
+  "pt": "péssimo",
+  "de": "terrible, awful"
+ },
+ {
+  "pt": "brilhante",
+  "de": "shiny, gleaming, bright"
+ },
+ {
+  "pt": "necessário",
+  "de": "necessary"
+ },
+ {
+  "pt": "desnecessário",
+  "de": "unnecessary"
+ },
+ {
+  "pt": "suficiente",
+  "de": "enough, sufficient"
+ },
+ {
+  "pt": "máximo",
+  "de": "highest; maximum (no máximo = at most)"
+ },
+ {
+  "pt": "verdadeiro",
+  "de": "true, real"
+ },
+ {
+  "pt": "errado",
+  "de": "wrong"
+ },
+ {
   "pt": "próprio",
   "de": "own; -self (ele próprio = he himself)"
+ },
+ {
+  "pt": "ocupado",
+  "de": "busy; taken, occupied"
+ },
+ {
+  "pt": "ofendido",
+  "de": "offended"
+ },
+ {
+  "pt": "surpreendido",
+  "de": "surprised"
+ },
+ {
+  "pt": "atrevido",
+  "de": "cheeky, bold"
+ },
+ {
+  "pt": "teimoso",
+  "de": "stubborn"
+ },
+ {
+  "pt": "paciente",
+  "de": "patient (adjective); patient (at the doctor’s)"
+ },
+ {
+  "pt": "assustador",
+  "de": "scary, frightening"
+ },
+ {
+  "pt": "caríssimo",
+  "de": "very expensive; dearest"
  },
  {
   "pt": "cinzento",
@@ -1236,6 +2260,42 @@
   "de": "golden"
  },
  {
+  "pt": "aceso",
+  "de": "on, switched on; lit"
+ },
+ {
+  "pt": "encostado",
+  "de": "leaning (against something)"
+ },
+ {
+  "pt": "pendurado",
+  "de": "hanging, hung up"
+ },
+ {
+  "pt": "dobrado",
+  "de": "folded; doubled"
+ },
+ {
+  "pt": "cruzado",
+  "de": "crossed; folded (arms)"
+ },
+ {
+  "pt": "alinhado",
+  "de": "lined up, in a row"
+ },
+ {
+  "pt": "colado",
+  "de": "glued, stuck"
+ },
+ {
+  "pt": "destruído",
+  "de": "destroyed"
+ },
+ {
+  "pt": "despenteado",
+  "de": "tousled, with messy hair"
+ },
+ {
   "pt": "cozido",
   "de": "cooked, boiled"
  },
@@ -1244,24 +2304,160 @@
   "de": "fried"
  },
  {
+  "pt": "culpado",
+  "de": "guilty; culprit"
+ },
+ {
+  "pt": "morto",
+  "de": "dead"
+ },
+ {
   "pt": "vivo",
   "de": "alive, living"
+ },
+ {
+  "pt": "nu",
+  "de": "naked, bare"
  },
  {
   "pt": "limpo",
   "de": "clean"
  },
  {
+  "pt": "nasal",
+  "de": "nasal (nasal sound: ão, em, im …)"
+ },
+ {
+  "pt": "alentejano",
+  "de": "from the Alentejo"
+ },
+ {
+  "pt": "bávaro",
+  "de": "Bavarian (also a person from Bavaria)"
+ },
+ {
+  "pt": "presente",
+  "de": "this (o presente contrato = this contract); present (in attendance); gift; present tense"
+ },
+ {
   "pt": "calculado",
   "de": "calculated"
+ },
+ {
+  "pt": "emprestado",
+  "de": "borrowed, on loan"
+ },
+ {
+  "pt": "o verbo",
+  "de": "verb"
+ },
+ {
+  "pt": "o conjuntivo",
+  "de": "subjunctive (grammar)"
+ },
+ {
+  "pt": "o imperfeito",
+  "de": "imperfect (past tense for states and habits: “used to”, “was …ing”)"
+ },
+ {
+  "pt": "o condicional",
+  "de": "conditional (the “would” form)"
+ },
+ {
+  "pt": "a concordância",
+  "de": "agreement (also in grammar)"
+ },
+ {
+  "pt": "o artigo",
+  "de": "article"
+ },
+ {
+  "pt": "a exclamação",
+  "de": "exclamation (ponto de exclamação = exclamation mark)"
+ },
+ {
+  "pt": "o algarismo",
+  "de": "digit, numeral"
+ },
+ {
+  "pt": "o teste",
+  "de": "test"
+ },
+ {
+  "pt": "o verso",
+  "de": "back (of a page); verse"
+ },
+ {
+  "pt": "a forma",
+  "de": "form, shape"
+ },
+ {
+  "pt": "o termo",
+  "de": "deadline, fixed period; term, word (contrato a termo = fixed-term contract)"
+ },
+ {
+  "pt": "o tipo",
+  "de": "kind, sort; guy"
  },
  {
   "pt": "a diferença",
   "de": "difference"
  },
  {
+  "pt": "o sinal",
+  "de": "sign, signal; road sign"
+ },
+ {
+  "pt": "o valor",
+  "de": "value; amount"
+ },
+ {
+  "pt": "o exemplo",
+  "de": "example"
+ },
+ {
+  "pt": "B1",
+  "de": "B1 language level (Common European Framework of Reference)"
+ },
+ {
+  "pt": "Exmo.",
+  "de": "Dear … (formal letter opening; short for Excelentíssimo: Exmo. Senhor = Dear Sir)"
+ },
+ {
+  "pt": "o PDF",
+  "de": "PDF"
+ },
+ {
   "pt": "querido",
   "de": "dear (letter greeting: Querido …; also past participle of querer)"
+ },
+ {
+  "pt": "o mail",
+  "de": "email"
+ },
+ {
+  "pt": "o e-mail",
+  "de": "email"
+ },
+ {
+  "pt": "a internet",
+  "de": "internet"
+ },
+ {
+  "pt": "o site",
+  "de": "website"
+ },
+ {
+  "pt": "Herr",
+  "de": "German for “Mr.”"
+ },
+ {
+  "pt": "Nein",
+  "de": "German for “no”"
+ },
+ {
+  "pt": "paddeln",
+  "de": "German for “paddle!”"
  },
  {
   "pt": "Staffel",
@@ -1272,12 +2468,156 @@
   "de": "Grandma at full speed: Então, Marie, e gostas do Porto? É uma cidade linda, não é? – So, Marie, do you like Porto? It’s a lovely city, isn’t it?"
  },
  {
+  "pt": "o relógio",
+  "de": "clock, watch"
+ },
+ {
+  "pt": "o computador",
+  "de": "computer"
+ },
+ {
+  "pt": "o portátil",
+  "de": "laptop"
+ },
+ {
+  "pt": "o ecrã",
+  "de": "screen"
+ },
+ {
+  "pt": "a impressora",
+  "de": "printer"
+ },
+ {
+  "pt": "a televisão",
+  "de": "TV, television"
+ },
+ {
+  "pt": "a máquina",
+  "de": "machine, device"
+ },
+ {
+  "pt": "a caneta",
+  "de": "pen"
+ },
+ {
+  "pt": "a folha",
+  "de": "sheet (of paper); leaf"
+ },
+ {
+  "pt": "o quadro",
+  "de": "board (blackboard, whiteboard); picture, painting"
+ },
+ {
+  "pt": "a coluna",
+  "de": "column; pillar"
+ },
+ {
+  "pt": "a carta",
+  "de": "letter; playing card"
+ },
+ {
+  "pt": "o cartaz",
+  "de": "poster"
+ },
+ {
+  "pt": "o carimbo",
+  "de": "rubber stamp, official stamp"
+ },
+ {
+  "pt": "o passaporte",
+  "de": "passport"
+ },
+ {
+  "pt": "o recibo",
+  "de": "receipt"
+ },
+ {
+  "pt": "a declaração",
+  "de": "statement, declaration"
+ },
+ {
   "pt": "a fotografia",
   "de": "photo, photograph"
  },
  {
   "pt": "os telemóveis",
   "de": "phones (cell/mobile)"
+ },
+ {
+  "pt": "a lâmpada",
+  "de": "light bulb, lamp"
+ },
+ {
+  "pt": "a vela",
+  "de": "candle; sail"
+ },
+ {
+  "pt": "o espelho",
+  "de": "mirror"
+ },
+ {
+  "pt": "o vidro",
+  "de": "glass (the material); pane, window"
+ },
+ {
+  "pt": "a lata",
+  "de": "can (UK: tin)"
+ },
+ {
+  "pt": "o balde",
+  "de": "bucket"
+ },
+ {
+  "pt": "a panela",
+  "de": "pot, saucepan"
+ },
+ {
+  "pt": "a cafeteira",
+  "de": "coffee pot"
+ },
+ {
+  "pt": "o óleo",
+  "de": "oil"
+ },
+ {
+  "pt": "o sabão",
+  "de": "soap"
+ },
+ {
+  "pt": "a madeira",
+  "de": "wood; Madeira (the island)"
+ },
+ {
+  "pt": "o pau",
+  "de": "stick, piece of wood"
+ },
+ {
+  "pt": "o caco",
+  "de": "shard (bolo do caco = flatbread from Madeira)"
+ },
+ {
+  "pt": "a placa",
+  "de": "sign"
+ },
+ {
+  "pt": "o semáforo",
+  "de": "traffic light"
+ },
+ {
+  "pt": "o volante",
+  "de": "steering wheel"
+ },
+ {
+  "pt": "o táxi",
+  "de": "taxi, cab"
+ },
+ {
+  "pt": "o capacete",
+  "de": "helmet"
+ },
+ {
+  "pt": "a escada",
+  "de": "stairs, staircase"
  },
  {
   "pt": "o andar",
@@ -1288,60 +2628,544 @@
   "de": "floors (of a building)"
  },
  {
+  "pt": "a ombreira",
+  "de": "doorpost, doorframe"
+ },
+ {
+  "pt": "o armazém",
+  "de": "warehouse, storeroom"
+ },
+ {
+  "pt": "a cafetaria",
+  "de": "cafeteria, café"
+ },
+ {
+  "pt": "a papelaria",
+  "de": "stationery store"
+ },
+ {
+  "pt": "o negócio",
+  "de": "business; deal"
+ },
+ {
   "pt": "o centro",
   "de": "center"
+ },
+ {
+  "pt": "a câmara",
+  "de": "camera; city hall (Câmara Municipal)"
+ },
+ {
+  "pt": "a estátua",
+  "de": "statue"
+ },
+ {
+  "pt": "o palácio",
+  "de": "palace"
  },
  {
   "pt": "o quartel",
   "de": "barracks"
  },
  {
+  "pt": "a gare",
+  "de": "station hall, train station (Gare do Oriente)"
+ },
+ {
+  "pt": "as instalações",
+  "de": "premises, facilities"
+ },
+ {
+  "pt": "as finanças",
+  "de": "tax office; finances"
+ },
+ {
+  "pt": "a manifestação",
+  "de": "demonstration, protest"
+ },
+ {
+  "pt": "a eletricidade",
+  "de": "electricity, power"
+ },
+ {
+  "pt": "o quilowatt",
+  "de": "kilowatt"
+ },
+ {
   "pt": "o quilo",
   "de": "kilo (kilogram)"
+ },
+ {
+  "pt": "o bónus",
+  "de": "bonus"
+ },
+ {
+  "pt": "a gorjeta",
+  "de": "tip (money)"
+ },
+ {
+  "pt": "o ordenado",
+  "de": "salary, wages"
+ },
+ {
+  "pt": "a lotaria",
+  "de": "lottery"
+ },
+ {
+  "pt": "o vale",
+  "de": "voucher; vale = is worth, counts (valer)"
  },
  {
   "pt": "o bocado",
   "de": "piece; while (um bocado = a bit)"
  },
  {
+  "pt": "o pedacinho",
+  "de": "little piece, bit"
+ },
+ {
+  "pt": "o par",
+  "de": "pair (sem par = without equal)"
+ },
+ {
+  "pt": "o buraco",
+  "de": "hole"
+ },
+ {
+  "pt": "o cimo",
+  "de": "top (no cimo de = at the top of)"
+ },
+ {
+  "pt": "a reta",
+  "de": "straight line (reta final = home stretch)"
+ },
+ {
+  "pt": "a risca",
+  "de": "stripe"
+ },
+ {
+  "pt": "a roda",
+  "de": "circle; wheel"
+ },
+ {
+  "pt": "o raio",
+  "de": "radius; lightning bolt (num raio de = within a radius of)"
+ },
+ {
+  "pt": "o eco",
+  "de": "echo"
+ },
+ {
+  "pt": "a melodia",
+  "de": "melody, tune"
+ },
+ {
   "pt": "o acordeão",
   "de": "accordion"
+ },
+ {
+  "pt": "a badalada",
+  "de": "chime, stroke of a bell"
+ },
+ {
+  "pt": "a camisola",
+  "de": "sweater (UK: jumper)"
+ },
+ {
+  "pt": "o gorro",
+  "de": "beanie, knit hat"
  },
  {
   "pt": "as meias",
   "de": "socks, stockings"
  },
  {
+  "pt": "a manga",
+  "de": "sleeve; mango"
+ },
+ {
+  "pt": "o bolso",
+  "de": "pocket"
+ },
+ {
   "pt": "o salto",
   "de": "jump; heel (of a shoe)"
+ },
+ {
+  "pt": "o pescoço",
+  "de": "neck"
+ },
+ {
+  "pt": "o peito",
+  "de": "chest"
+ },
+ {
+  "pt": "a testa",
+  "de": "forehead"
  },
  {
   "pt": "o queixo",
   "de": "chin"
  },
  {
+  "pt": "a orelha",
+  "de": "ear"
+ },
+ {
+  "pt": "o bigode",
+  "de": "mustache"
+ },
+ {
+  "pt": "a cicatriz",
+  "de": "scar"
+ },
+ {
+  "pt": "o bafo",
+  "de": "breath, puff of breath"
+ },
+ {
+  "pt": "o riso",
+  "de": "laugh, laughter"
+ },
+ {
   "pt": "o sono",
   "de": "sleep (ter sono = to be sleepy)"
+ },
+ {
+  "pt": "a saúde",
+  "de": "health (centro de saúde = health center)"
+ },
+ {
+  "pt": "a medicina",
+  "de": "medicine (as a field of study)"
+ },
+ {
+  "pt": "o acidente",
+  "de": "accident"
+ },
+ {
+  "pt": "a gravidade",
+  "de": "seriousness (sem gravidade = nothing serious)"
+ },
+ {
+  "pt": "a reação",
+  "de": "reaction"
+ },
+ {
+  "pt": "o alho",
+  "de": "garlic"
  },
  {
   "pt": "a batata",
   "de": "potato"
  },
  {
+  "pt": "o ovo",
+  "de": "egg"
+ },
+ {
+  "pt": "o milho",
+  "de": "corn (UK: maize)"
+ },
+ {
+  "pt": "a canela",
+  "de": "cinnamon; shin"
+ },
+ {
+  "pt": "a uva",
+  "de": "grape"
+ },
+ {
+  "pt": "o rei",
+  "de": "king (bolo-rei = “king cake”, a Christmas cake)"
+ },
+ {
   "pt": "o menino",
   "de": "boy"
+ },
+ {
+  "pt": "o adulto",
+  "de": "adult"
+ },
+ {
+  "pt": "a neta",
+  "de": "granddaughter"
+ },
+ {
+  "pt": "o sobrinho",
+  "de": "nephew"
+ },
+ {
+  "pt": "o padre",
+  "de": "priest"
+ },
+ {
+  "pt": "o condutor",
+  "de": "driver"
+ },
+ {
+  "pt": "o turista",
+  "de": "tourist"
+ },
+ {
+  "pt": "o freguês",
+  "de": "customer, regular"
+ },
+ {
+  "pt": "a funcionária",
+  "de": "employee, clerk (fem.)"
+ },
+ {
+  "pt": "o ajudante",
+  "de": "helper, assistant (m / f)"
+ },
+ {
+  "pt": "o instrutor",
+  "de": "instructor, coach (at a surf school)"
+ },
+ {
+  "pt": "a instrutora",
+  "de": "instructor, coach (fem.)"
+ },
+ {
+  "pt": "a candidata",
+  "de": "applicant, candidate (fem.)"
+ },
+ {
+  "pt": "o candidato",
+  "de": "applicant, candidate"
+ },
+ {
+  "pt": "a personalidade",
+  "de": "personality"
+ },
+ {
+  "pt": "o respeito",
+  "de": "respect"
+ },
+ {
+  "pt": "a convicção",
+  "de": "conviction"
+ },
+ {
+  "pt": "a alma",
+  "de": "soul"
+ },
+ {
+  "pt": "o amor",
+  "de": "love"
+ },
+ {
+  "pt": "a felicidade",
+  "de": "happiness"
+ },
+ {
+  "pt": "a emoção",
+  "de": "emotion, feeling"
+ },
+ {
+  "pt": "o elogio",
+  "de": "praise, compliment"
  },
  {
   "pt": "a desculpa",
   "de": "apology; excuse"
  },
  {
+  "pt": "a ameaça",
+  "de": "threat"
+ },
+ {
+  "pt": "o defeito",
+  "de": "flaw, defect"
+ },
+ {
+  "pt": "a tentativa",
+  "de": "attempt, try"
+ },
+ {
+  "pt": "a queda",
+  "de": "fall"
+ },
+ {
+  "pt": "a aventura",
+  "de": "adventure"
+ },
+ {
+  "pt": "a vitória",
+  "de": "victory, win"
+ },
+ {
+  "pt": "o empate",
+  "de": "tie (UK: draw)"
+ },
+ {
+  "pt": "a guerra",
+  "de": "war"
+ },
+ {
+  "pt": "o discurso",
+  "de": "speech"
+ },
+ {
+  "pt": "o pormenor",
+  "de": "detail"
+ },
+ {
+  "pt": "a estimação",
+  "de": "esteem (animal de estimação = pet)"
+ },
+ {
+  "pt": "o friozinho",
+  "de": "slight chill, nip in the air"
+ },
+ {
+  "pt": "a saída",
+  "de": "exit, way out; departure"
+ },
+ {
+  "pt": "a cabra",
+  "de": "goat"
+ },
+ {
+  "pt": "a vaca",
+  "de": "cow"
+ },
+ {
+  "pt": "o leão",
+  "de": "lion"
+ },
+ {
+  "pt": "a alforreca",
+  "de": "jellyfish"
+ },
+ {
+  "pt": "a árvore",
+  "de": "tree"
+ },
+ {
+  "pt": "o pinheiro",
+  "de": "pine (tree)"
+ },
+ {
+  "pt": "a relva",
+  "de": "grass, lawn"
+ },
+ {
+  "pt": "a terra",
+  "de": "earth, soil; land, place; hometown"
+ },
+ {
+  "pt": "a costa",
+  "de": "coast"
+ },
+ {
+  "pt": "a baía",
+  "de": "bay"
+ },
+ {
+  "pt": "a tempestade",
+  "de": "storm"
+ },
+ {
+  "pt": "o beijo",
+  "de": "kiss"
+ },
+ {
+  "pt": "haver",
+  "de": "there to be (há = there is, there are); auxiliary verb (hei de = I will)"
+ },
+ {
   "pt": "pôr",
   "de": "to put, to place, to set"
  },
  {
+  "pt": "os fregueses",
+  "de": "customers, regulars"
+ },
+ {
   "pt": "rir",
   "de": "to laugh"
+ },
+ {
+  "pt": "fugir",
+  "de": "to flee, to run away"
+ },
+ {
+  "pt": "propor",
+  "de": "to propose, to suggest"
+ },
+ {
+  "pt": "sugerir",
+  "de": "to suggest"
+ },
+ {
+  "pt": "convir",
+  "de": "to suit, to be advisable (convém = it’s best to)"
+ },
+ {
+  "pt": "reler",
+  "de": "to reread, to read again"
+ },
+ {
+  "pt": "agradecer",
+  "de": "to thank"
+ },
+ {
+  "pt": "doer",
+  "de": "to hurt"
+ },
+ {
+  "pt": "acelerar",
+  "de": "to speed up, to accelerate"
+ },
+ {
+  "pt": "travar",
+  "de": "to brake"
+ },
+ {
+  "pt": "acertar",
+  "de": "to hit (the mark), to guess right"
+ },
+ {
+  "pt": "admirar",
+  "de": "to admire (admira-me = it surprises me)"
+ },
+ {
+  "pt": "admitir",
+  "de": "to admit; to hire"
+ },
+ {
+  "pt": "afastar",
+  "de": "to push away, to move (something) away (afastar-se = to move away)"
+ },
+ {
+  "pt": "afinar",
+  "de": "to tune (an instrument); to fine-tune"
+ },
+ {
+  "pt": "agarrar",
+  "de": "to grab, to hold (agarrar-se = to hold on)"
+ },
+ {
+  "pt": "apertar",
+  "de": "to squeeze, to tighten (apertar a mão = to shake hands)"
+ },
+ {
+  "pt": "apresentar",
+  "de": "to introduce, to present"
+ },
+ {
+  "pt": "arrastar",
+  "de": "to drag (arrastar-se = to drag yourself along)"
+ },
+ {
+  "pt": "assentir",
+  "de": "to agree, to nod"
+ },
+ {
+  "pt": "assustar",
+  "de": "to scare, to frighten (someone)"
  },
  {
   "pt": "atrasar",
@@ -1352,12 +3176,120 @@
   "de": "to sink, to go down; to lower"
  },
  {
+  "pt": "brilhar",
+  "de": "to shine, to gleam"
+ },
+ {
   "pt": "calcular",
   "de": "to calculate"
  },
  {
+  "pt": "candidatar",
+  "de": "to apply (candidatar-se a = to apply for)"
+ },
+ {
+  "pt": "carregar",
+  "de": "to carry, to load; to press (carregar em = to press)"
+ },
+ {
+  "pt": "cobrar",
+  "de": "to charge (money)"
+ },
+ {
+  "pt": "colar",
+  "de": "to glue, to stick (colar-se a = to stick to, to press up against)"
+ },
+ {
+  "pt": "comentar",
+  "de": "to comment, to remark"
+ },
+ {
+  "pt": "concluir",
+  "de": "to finish, to conclude"
+ },
+ {
+  "pt": "concordar",
+  "de": "to agree"
+ },
+ {
+  "pt": "discordar",
+  "de": "to disagree"
+ },
+ {
+  "pt": "considerar",
+  "de": "to consider, to regard as"
+ },
+ {
+  "pt": "conversar",
+  "de": "to talk, to chat"
+ },
+ {
+  "pt": "convidar",
+  "de": "to invite"
+ },
+ {
+  "pt": "copiar",
+  "de": "to copy"
+ },
+ {
+  "pt": "descobrir",
+  "de": "to discover, to find out"
+ },
+ {
+  "pt": "desenhar",
+  "de": "to draw"
+ },
+ {
+  "pt": "despedir",
+  "de": "to see off (despedir-se = to say goodbye); to fire, to dismiss"
+ },
+ {
+  "pt": "duvidar",
+  "de": "to doubt"
+ },
+ {
+  "pt": "emprestar",
+  "de": "to lend"
+ },
+ {
+  "pt": "encostar",
+  "de": "to lean (against)"
+ },
+ {
+  "pt": "engasgar",
+  "de": "to choke (engasgar-se)"
+ },
+ {
+  "pt": "esconder",
+  "de": "to hide"
+ },
+ {
+  "pt": "escorregar",
+  "de": "to slip"
+ },
+ {
+  "pt": "estender",
+  "de": "to stretch out, to hold out"
+ },
+ {
+  "pt": "festejar",
+  "de": "to celebrate"
+ },
+ {
   "pt": "filmar",
   "de": "to film"
+ },
+ {
+  "pt": "fingir",
+  "de": "to pretend"
+ },
+ {
+  "pt": "funcionar",
+  "de": "to work, to function"
+ },
+ {
+  "pt": "inventar",
+  "de": "to invent, to make up"
  },
  {
   "pt": "lembrar",
@@ -1372,8 +3304,20 @@
   "de": "to put in, to stick in (meter a terceira = to put it in third gear)"
  },
  {
+  "pt": "montar",
+  "de": "to set up, to assemble; to ride"
+ },
+ {
+  "pt": "morrer",
+  "de": "to die"
+ },
+ {
   "pt": "obrigar",
   "de": "to force, to oblige"
+ },
+ {
+  "pt": "perdoar",
+  "de": "to forgive"
  },
  {
   "pt": "pesar",
@@ -1384,16 +3328,96 @@
   "de": "to fish"
  },
  {
+  "pt": "pousar",
+  "de": "to put down, to set down"
+ },
+ {
+  "pt": "prender",
+  "de": "to hold, to arrest; to fasten"
+ },
+ {
+  "pt": "protestar",
+  "de": "to protest"
+ },
+ {
   "pt": "queixar",
   "de": "to complain (queixar-se de)"
+ },
+ {
+  "pt": "rasgar",
+  "de": "to tear, to rip"
+ },
+ {
+  "pt": "recuperar",
+  "de": "to recover; to win back"
+ },
+ {
+  "pt": "reparar",
+  "de": "to notice (reparar em); to repair"
+ },
+ {
+  "pt": "a reparação",
+  "de": "repair"
+ },
+ {
+  "pt": "riscar",
+  "de": "to cross out"
  },
  {
   "pt": "segurar",
   "de": "to hold (on to), to grip"
  },
  {
+  "pt": "servir",
+  "de": "to serve (para que serve? = what is it for?); to fit"
+ },
+ {
+  "pt": "sobreviver",
+  "de": "to survive"
+ },
+ {
+  "pt": "sonhar",
+  "de": "to dream"
+ },
+ {
+  "pt": "suspirar",
+  "de": "to sigh"
+ },
+ {
+  "pt": "terminar",
+  "de": "to finish, to end"
+ },
+ {
+  "pt": "tremer",
+  "de": "to tremble, to shake"
+ },
+ {
+  "pt": "usar",
+  "de": "to use; to wear"
+ },
+ {
+  "pt": "valer",
+  "de": "to be worth; to count, to be valid"
+ },
+ {
   "pt": "vender",
   "de": "to sell"
+ },
+ {
+  "pt": "vestir",
+  "de": "to put on, to dress (vestir-se = to get dressed)"
+ },
+ {
+  "pt": "viajar",
+  "de": "to travel"
+ },
+ {
+  "pt": "vibrar",
+  "de": "to vibrate"
+ },
+ {
+  "pt": "votar",
+  "de": "to vote"
  },
  {
   "pt": "chegares",
@@ -1412,6 +3436,10 @@
   "de": "they eat (comer, personal infinitive)"
  },
  {
+  "pt": "escorregares",
+  "de": "you (informal) slip (escorregar, future subjunctive)"
+ },
+ {
   "pt": "falares",
   "de": "you (informal) speak (falar, personal infinitive)"
  },
@@ -1420,16 +3448,120 @@
   "de": "you (informal) get up (levantar-se, personal infinitive)"
  },
  {
+  "pt": "saberes",
+  "de": "you (informal) know (saber, personal infinitive)"
+ },
+ {
   "pt": "voltares",
   "de": "you (informal) come back (voltar, personal infinitive)"
+ },
+ {
+  "pt": "acontecesse",
+  "de": "happened, would happen (acontecer, imperfect subjunctive)"
+ },
+ {
+  "pt": "atrasasse",
+  "de": "was late (atrasar-se, imperfect subjunctive)"
+ },
+ {
+  "pt": "baixassem",
+  "de": "they went down, they lowered (baixar, imperfect subjunctive)"
+ },
+ {
+  "pt": "chegasse",
+  "de": "arrived, would arrive (chegar, imperfect subjunctive)"
+ },
+ {
+  "pt": "contassem",
+  "de": "they counted, they told (contar, imperfect subjunctive)"
+ },
+ {
+  "pt": "continuasse",
+  "de": "continued, kept going (continuar, imperfect subjunctive)"
+ },
+ {
+  "pt": "deixássemos",
+  "de": "we left, we let (deixar, imperfect subjunctive)"
+ },
+ {
+  "pt": "encontrasse",
+  "de": "found, met (encontrar, imperfect subjunctive)"
+ },
+ {
+  "pt": "esperasse",
+  "de": "waited (esperar, imperfect subjunctive)"
+ },
+ {
+  "pt": "ligasse",
+  "de": "called (ligar, imperfect subjunctive)"
  },
  {
   "pt": "voltasse",
   "de": "would come back (voltar, imperfect subjunctive)"
  },
  {
+  "pt": "gostaria",
+  "de": "I/he/she would like (gostar, conditional)"
+ },
+ {
+  "pt": "dera",
+  "de": "quem me dera = I wish …, if only … (dar, pluperfect)"
+ },
+ {
+  "pt": "esqueças",
+  "de": "you (informal) forget (esquecer, subjunctive: não te esqueças = don’t forget)"
+ },
+ {
+  "pt": "doem",
+  "de": "they hurt (doer)"
+ },
+ {
+  "pt": "convém",
+  "de": "it’s advisable, it suits (convir)"
+ },
+ {
+  "pt": "proponho",
+  "de": "I propose, I suggest (propor)"
+ },
+ {
+  "pt": "sugiro",
+  "de": "I suggest (sugerir)"
+ },
+ {
+  "pt": "foge",
+  "de": "he/she flees, runs away (fugir)"
+ },
+ {
   "pt": "sobem",
   "de": "they go up (subir)"
+ },
+ {
+  "pt": "pigarreiam",
+  "de": "they clear their throats (pigarrear)"
+ },
+ {
+  "pt": "comecei",
+  "de": "I started, I began (começar)"
+ },
+ {
+  "pt": "agradeço",
+  "de": "I thank (agradecer)"
+ },
+ {
+  "pt": "agradeças",
+  "de": "you (informal) thank (agradecer, subjunctive)"
+ },
+ {
+  "pt": "releu",
+  "de": "read again, reread (reler)"
+ },
+ {
+  "pt": "riu",
+  "de": "laughed (rir)"
+ },
+ {
+  "pt": "riram",
+  "de": "they laughed (rir)"
  },
  {
   "pt": "primeiro",

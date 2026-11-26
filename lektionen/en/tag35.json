@@ -1,0 +1,301 @@
+{
+ "id": "tag35",
+ "title": "Revisão IV – weekly test",
+ "subtitle": "Part 2 · Week 5 · Day 35 · Mini test · 50 points · about 35 min",
+ "sections": [
+  {
+   "type": "note",
+   "title": "How it works",
+   "html": "Solve each task yourself first (out loud or on paper), then check and count your points. No peeking. The test shows you whether the two past tenses have stuck before you head to Coimbra. Write down your points for each part!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "Before the test, skip the grammar book and tell a <b>story</b> instead: for five minutes, tell yourself out loud how your last weekend went. First how things were (<i>Estava… Fazia… Tinha…</i>), then what happened (<i>Fui… Comi… Vi…</i>). Where you hesitate, that’s where the gap is. And the gap is almost always the same one: “was that a photo or a film?”"
+  },
+  {
+   "type": "exercise",
+   "title": "A · Vocabulary from Week 5 (10 pts)",
+   "items": [
+    {
+     "q": "to miss (to long for)",
+     "a": "ter saudades (de)"
+    },
+    {
+     "q": "in the old days",
+     "a": "antigamente"
+    },
+    {
+     "q": "to remember",
+     "a": "lembrar-se de"
+    },
+    {
+     "q": "suddenly",
+     "a": "de repente"
+    },
+    {
+     "q": "while (+ a clause: while he was talking …)",
+     "a": "enquanto"
+    },
+    {
+     "q": "to meet (for the first time)",
+     "a": "conhecer"
+    },
+    {
+     "q": "the crowd",
+     "a": "a multidão"
+    },
+    {
+     "q": "better",
+     "a": "melhor"
+    },
+    {
+     "q": "maybe (spoken, in Portugal!)",
+     "a": "se calhar"
+    },
+    {
+     "q": "to move (to)",
+     "a": "mudar-se (para)"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "B · Simple past, irregular verbs too (6 pts)",
+   "items": [
+    {
+     "q": "Eu ___ de avião. (vir)",
+     "a": "vim"
+    },
+    {
+     "q": "Tu ___ o fogo de artifício? (ver)",
+     "a": "viste"
+    },
+    {
+     "q": "A avó ___ que sim. (dizer)",
+     "a": "disse"
+    },
+    {
+     "q": "Nós ___ até às quatro. (dançar)",
+     "a": "dançámos"
+    },
+    {
+     "q": "O Tomás ___ dez centímetros. (crescer)",
+     "a": "cresceu"
+    },
+    {
+     "q": "Eles ___ na Ribeira. (estar)",
+     "a": "estiveram"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "C · The imperfect (8 pts)",
+   "items": [
+    {
+     "q": "Quando eu ___ pequena… (ser)",
+     "a": "era"
+    },
+    {
+     "q": "Eu ___ oito anos. (ter)",
+     "a": "tinha"
+    },
+    {
+     "q": "Nós ___ na rua. (brincar)",
+     "a": "brincávamos"
+    },
+    {
+     "q": "Tu ___ no Porto? (viver)",
+     "a": "vivias"
+    },
+    {
+     "q": "Não ___ carros. (haver)",
+     "a": "havia"
+    },
+    {
+     "q": "Eles ___ à escola a pé. (ir)",
+     "a": "iam"
+    },
+    {
+     "q": "___ oito horas. (ser)",
+     "a": "Eram"
+    },
+    {
+     "q": "A avó ___ muito rápido. (falar)",
+     "a": "falava"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "D · Simple past or imperfect? (6 pts)",
+   "items": [
+    {
+     "q": "Ontem ___ na Ribeira quando começou o fogo. (estar)",
+     "opts": [
+      "estávamos",
+      "estivemos"
+     ],
+     "a": "estávamos – background"
+    },
+    {
+     "q": "De repente ___ um balão. (ver, eu)",
+     "opts": [
+      "vi",
+      "via"
+     ],
+     "a": "vi – event"
+    },
+    {
+     "q": "Naquela altura a avó ___ dezassete anos. (ter)",
+     "opts": [
+      "tinha",
+      "teve"
+     ],
+     "a": "tinha – age"
+    },
+    {
+     "q": "A minha irmã ___ e eu fui. (insistir)",
+     "opts": [
+      "insistiu",
+      "insistia"
+     ],
+     "a": "insistiu – a one-time action"
+    },
+    {
+     "q": "Enquanto ele ___, eu já sabia. (falar)",
+     "opts": [
+      "falava",
+      "falou"
+     ],
+     "a": "falava – enquanto"
+    },
+    {
+     "q": "___ o Vasco há um ano. (conhecer, eu)",
+     "opts": [
+      "Conheci",
+      "Conhecia"
+     ],
+     "a": "Conheci – meeting someone = an event"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "E · o, a, os, as (6 pts)",
+   "items": [
+    {
+     "q": "Vejo o Tomás. → Vejo-___.",
+     "a": "o"
+    },
+    {
+     "q": "Não vejo a Ana. → Não ___ vejo.",
+     "a": "a"
+    },
+    {
+     "q": "Comprei os manjericos. → Comprei-___.",
+     "a": "os"
+    },
+    {
+     "q": "Vou comprar a sardinha. → Vou ___.",
+     "a": "comprá-la"
+    },
+    {
+     "q": "Onde encontraste as chaves? → Onde é que ___ encontraste?",
+     "a": "as"
+    },
+    {
+     "q": "Ela viu-me? → Sim, ela viu-___. (you, informal)",
+     "a": "te"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "F · Comparing (5 pts)",
+   "items": [
+    {
+     "q": "Lisboa é ___ (bigger) do que o Porto.",
+     "a": "maior"
+    },
+    {
+     "q": "O Porto é ___ (smaller, in Portugal!) do que Lisboa.",
+     "a": "mais pequeno"
+    },
+    {
+     "q": "A francesinha é ___ (better) do que o bacalhau? (opinion)",
+     "a": "melhor"
+    },
+    {
+     "q": "As pessoas são ___ simpáticas ___ as de Lisboa. (as … as)",
+     "a": "tão / como"
+    },
+    {
+     "q": "No Porto chove ___ do que em Lisboa. (more)",
+     "a": "mais"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "G · Reading: Mensagem da Ana para a Inês (5 pts)",
+   "audio": "r35",
+   "text": "Olá, Inês! Sou eu, a Ana, a amiga do teu irmão preferido. Tenho uma novidade: em setembro mudo-me para Coimbra! Recebi a resposta da universidade ontem. Ainda não acredito.<br>Preciso da tua ajuda. Tu vives lá há um ano, não é? Como é a cidade? Onde é que os estudantes moram? É mais cara do que o Porto? O João diz que tu conheces toda a gente.<br>Outra coisa: a Marie está cá. Sim, a alemã! Voltou há uma semana e vai trabalhar em Sagres o verão inteiro, na escola do Vasco. Em agosto o João leva-nos para o sul na carrinha velha do tio. Quando conheci o João, essa carrinha já era velha.<br>Se calhar passamos por Coimbra no caminho. Podemos dormir em tua casa? Só duas noites. Prometo que o João não dorme no teu sofá.<br>Beijinhos, Ana",
+   "gloss": "Read first, then listen. Work it out: preferido = favorite · toda a gente = everybody · passar por = to stop by, to pass through · Beijinhos = little kisses (to sign off a message). True or false:",
+   "questions": [
+    {
+     "q": "A Ana muda-se para Coimbra em setembro.",
+     "a": "True – the university’s answer came yesterday."
+    },
+    {
+     "q": "A Inês vive em Coimbra há um ano.",
+     "a": "True – for a year (before that she was a doctor in Porto)."
+    },
+    {
+     "q": "A Marie voltou há um mês.",
+     "a": "False – a week ago."
+    },
+    {
+     "q": "Em agosto, o grupo vai para o sul de comboio.",
+     "a": "False – in João’s uncle’s old van."
+    },
+    {
+     "q": "A Ana quer dormir em casa da Inês durante uma semana.",
+     "a": "False – only two nights."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "H · Writing: Como era, o que aconteceu (4 pts)",
+   "html": "Write four sentences about a memory, no cheat sheet, 1 point per correct sentence:<br><br>1. How old you were and where you lived (<i>Tinha… Vivia…</i>) · 2. What the weather was like (<i>Fazia… / Chovia…</i>) · 3. What suddenly happened (<i>De repente…</i>, simple past) · 4. How it ended (simple past)<br><br>Model: <i>Tinha sete anos e vivia em Hamburgo. Chovia. De repente vi o mar. Entrei na água com a roupa toda.</i>"
+  },
+  {
+   "type": "note",
+   "title": "Scoring (50 points)",
+   "html": "<b>43–50:</b> Fantástico! Both past tenses have stuck, and you can compare and make plans. Bring on Coimbra.<br><b>32–42:</b> Muito bem! Look at part D: simple past or imperfect is the question that will stay with you all the way to C1. Read the stories from Days 31 and 32 again and mark every verb form “photo” or “film.”<br><b>below 32:</b> Week 5 was a big step (A2 begins). Repeat Days 30 and 31, then take the test again.<br><br>Next week it’s <b>Coimbra</b>: the university, looking for a place to live, Inês at the hospital, fado at night."
+  },
+  {
+   "type": "story",
+   "title": "Bonus · Short story: A última noite no Porto",
+   "audio": "s35",
+   "text": "A última noite no Porto é quieta. O São João acabou, os martelos estão numa gaveta, o manjerico está na varanda e ainda vive.<br>A avó chama a Marie à cozinha.<br>— Vais para Sagres.<br>— Vou, avó. Em agosto.<br>— E vais falar português o verão todo.<br>— Vou tentar.<br>A avó abre um armário e tira uma caixa. Dentro da caixa está um martelo de plástico, velho, amarelo, com o cabo partido.<br>— Este é de 1968.<br>A Marie não diz nada. Não consegue.<br>— Não é para ti — diz a avó. — É para ficar aqui. Mas queria que o visses. Para saberes que as coisas importantes começam sempre com um martelo na cabeça.<br>— Isso é uma frase muito portuguesa, avó.<br>— Eu sei. Agora vai dormir. Amanhã o comboio é cedo.<br>No quarto, a Ana já está na cama, com o telemóvel.<br>— A Inês respondeu — diz. — Diz que podemos ficar lá. E na semana que vem há um dia para os alunos novos na universidade. Vamos as duas, e tu vens connosco. Diz que Coimbra é a cidade mais bonita de Portugal.<br>— Ela é de Lisboa.<br>— Por isso é que é grave.<br>A Marie deita-se. Pela janela vê o rio, escuro, e as luzes de Gaia. Amanhã Lisboa. Na semana que vem, Coimbra. Em agosto o sul. Fecha os olhos e, pela primeira vez, sonha em português.",
+   "gloss": "A reward, no points. Work it out: a gaveta = the drawer · tentar = to try · o armário = the cupboard · a caixa = the box · amarelo = yellow · o cabo partido = the broken handle · Não consegue = she can’t (manage it) · queria que o visses = I wanted you to see it (a more advanced form, just recognize it) · para saberes = so that you know · grave = serious · a luz = the light",
+   "questions": [
+    {
+     "q": "A avó dá o martelo de 1968 à Marie.",
+     "a": "False – it stays here. She just wanted Marie to see it."
+    },
+    {
+     "q": "Segundo a Inês, Coimbra é a cidade mais bonita de Portugal.",
+     "a": "True – and since Inês is from Lisbon, that’s “grave.”"
+    },
+    {
+     "q": "A Marie sonha em alemão.",
+     "a": "False – for the first time, in Portuguese."
+    }
+   ]
+  }
+ ]
+}

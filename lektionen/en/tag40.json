@@ -1,0 +1,360 @@
+{
+ "id": "tag40",
+ "title": "Está? Quem fala?",
+ "subtitle": "Part 2 · Week 6 · Day 40 · On the phone · What someone said · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 39)",
+   "items": [
+    {
+     "q": "I got emotional: ___ emocionada.",
+     "a": "Fiquei"
+    },
+    {
+     "q": "I feel good: ___ bem.",
+     "a": "Sinto-me"
+    },
+    {
+     "q": "She’s angry (right now): Ela ___ zangada.",
+     "opts": [
+      "está",
+      "é"
+     ],
+     "a": "está – a state in the moment"
+    },
+    {
+     "q": "the tear (when you cry): a ___",
+     "a": "lágrima"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Ao telefone (14)",
+   "items": [
+    {
+     "pt": "Está?",
+     "de": "Hello? (on the phone, Portugal!)",
+     "ipa": "[ɨʃˈta]",
+     "audio": "v4001"
+    },
+    {
+     "pt": "Quem fala?",
+     "de": "Who’s speaking? / Who is this?",
+     "ipa": "[kɐ̃j̃ ˈfalɐ]",
+     "audio": "v4002"
+    },
+    {
+     "pt": "ligar (a alguém)",
+     "de": "to call, to phone (someone)",
+     "ipa": "[liˈgaɾ]",
+     "audio": "v4003"
+    },
+    {
+     "pt": "atender",
+     "de": "to answer (the phone), to pick up",
+     "ipa": "[ɐtẽˈdeɾ]",
+     "audio": "v4004"
+    },
+    {
+     "pt": "desligar",
+     "de": "to hang up",
+     "ipa": "[dɨʒliˈgaɾ]",
+     "audio": "v4005"
+    },
+    {
+     "pt": "o recado",
+     "de": "message (to pass on)",
+     "ipa": "[ʁɨˈkadu]",
+     "audio": "v4006"
+    },
+    {
+     "pt": "marcar",
+     "de": "to dial (a number); to make (an appointment)",
+     "ipa": "[mɐɾˈkaɾ]",
+     "audio": "v4007"
+    },
+    {
+     "pt": "enganar-se",
+     "de": "to be mistaken, to dial the wrong number",
+     "ipa": "[ẽgɐˈnaɾsɨ]",
+     "audio": "v4008"
+    },
+    {
+     "pt": "a rede",
+     "de": "network, signal",
+     "ipa": "[ˈʁedɨ]",
+     "audio": "v4009"
+    },
+    {
+     "pt": "a bateria",
+     "de": "battery",
+     "ipa": "[bɐtɨˈɾiɐ]",
+     "audio": "v4010"
+    },
+    {
+     "pt": "dizer que",
+     "de": "to say that",
+     "ipa": "[diˈzeɾ kɨ]",
+     "audio": "v4011"
+    },
+    {
+     "pt": "perguntar se",
+     "de": "to ask if, to ask whether",
+     "ipa": "[pɨɾgũˈtaɾ sɨ]",
+     "audio": "v4012"
+    },
+    {
+     "pt": "combinar",
+     "de": "to arrange, to agree on",
+     "ipa": "[kõbiˈnaɾ]",
+     "audio": "v4013"
+    },
+    {
+     "pt": "avisar",
+     "de": "to let (someone) know, to warn",
+     "ipa": "[ɐviˈzaɾ]",
+     "audio": "v4014"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: what someone said",
+   "html": "<i>(No voice message this time: Vasco is calling. You’ll hear the call in the dialogue in a moment. First, the grammar that goes with it:)</i><br><br>To pass on what someone said or asked, you need three building blocks:<br><br><b>dizer que</b> = to say that: <i>O Vasco <b>diz que</b> precisa de ajuda. · A Ana <b>disse que</b> ia ao rio.</i><br><b>perguntar se</b> = to ask if: <i>O João <b>pergunta se</b> tens tempo. · Ela <b>perguntou se</b> eu estava bem.</i><br><b>pedir para</b> = to ask (someone) to: <i>A Inês <b>pediu para</b> não tocarmos no esqueleto.</i> (tocarmos = “for us to touch”: an infinitive with a personal ending. For now you only need to recognize it.)<br><br><b>The tense shifts back</b> when the saying happened in the past, just like in English (“I’m tired” → he said he was tired): <i>“Estou cansado” → Ele disse que <b>estava</b> cansado.</i> – The present becomes the imperfect. <i>“Vou a Sagres” → Disse que <b>ia</b> a Sagres.</i><br><br><b>On the phone:</b> <i><b>Está?</b></i> (that’s how you answer the phone in Portugal; literally “Are you there?”) · <i><b>Quem fala?</b></i> · <i>Posso falar com a Ana?</i> · <i>Quer deixar recado?</i> · <i>Enganou-se no número.</i> · <i>Não tenho rede.</i> · <i>Estou sem bateria.</i><br><br>And now: I’m calling you. Atende!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<b>Está?</b> is the Portuguese “Hello?” on the phone, but only in Portugal: in Brazil they say <i>alô</i>. You’ll often hear <b>Está sim?</b> or the very short <b>’tá?</b> The person on the other end answers <i>Está, sim. Quem fala?</i> And when the line is bad: <i>Não te oiço!</i> – “I can’t hear you!” (<i>oiço</i> is mostly heard in Portugal; there’s also <i>ouço</i>). The sentence that gets you out of any conversation: <b>Está bem, depois falamos.</b>"
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: A chamada do Vasco",
+   "hint": "Work it out: a pessoa = the person · a partir de = from, starting · quinze de julho = July 15 · desistir = to drop out, to give up · Pensa nisso = Think about it · Quem era? = Who was that? · não faças essa cara = don’t make that face (a negative command, more on that tomorrow) · Não te oiço = I can’t hear you.",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "Está?",
+     "audio": "d4001"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Marie! Estás em Coimbra? Não te oiço bem.",
+     "audio": "d4002"
+    },
+    {
+     "who": "Marie",
+     "pt": "Estou. A rede aqui é má. Espera… agora?",
+     "audio": "d4003"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Agora sim. Ouve: uma das minhas pessoas desistiu. Preciso de alguém a partir de quinze de julho, não de agosto.",
+     "audio": "d4004"
+    },
+    {
+     "who": "Marie",
+     "pt": "Quinze de julho? Isso é daqui a duas semanas.",
+     "audio": "d4005"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Eu sei. Não tens de responder já. Pensa nisso e avisa-me até sexta.",
+     "audio": "d4006"
+    },
+    {
+     "who": "Marie",
+     "pt": "Está bem. Eu aviso.",
+     "audio": "d4007"
+    },
+    {
+     "who": "Vasco",
+     "pt": "E Marie? A prancha grande está à espera. Boa onda.",
+     "audio": "d4008"
+    },
+    {
+     "who": "Ana",
+     "pt": "Quem era?",
+     "audio": "d4009"
+    },
+    {
+     "who": "Marie",
+     "pt": "O Vasco. Disse que uma pessoa desistiu e perguntou se posso ir a quinze de julho.",
+     "audio": "d4010"
+    },
+    {
+     "who": "Ana",
+     "pt": "A quinze de julho?! E tu, o que é que disseste?",
+     "audio": "d4011"
+    },
+    {
+     "who": "Marie",
+     "pt": "Disse que ia pensar. Ana, não faças essa cara. Ainda não decidi nada.",
+     "audio": "d4012"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · dizer que, perguntar se, pedir para",
+   "items": [
+    {
+     "q": "O Vasco: «Preciso de ajuda.» → O Vasco diz ___ precisa de ajuda.",
+     "a": "que"
+    },
+    {
+     "q": "O João: «Tens tempo?» → O João pergunta ___ tenho tempo.",
+     "a": "se"
+    },
+    {
+     "q": "A Inês: «Não toquem no esqueleto!» → A Inês pediu ___ não tocarmos no esqueleto.",
+     "a": "para"
+    },
+    {
+     "q": "A Ana: «Vou ao rio.» → A Ana disse ___ ia ao rio.",
+     "a": "que"
+    },
+    {
+     "q": "O Tiago: «Vens à serenata?» → O Tiago perguntou ___ eu ia à serenata.",
+     "a": "se"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · The tense shifts back (tap)",
+   "items": [
+    {
+     "q": "«Estou cansado.» → Ele disse que ___ cansado.",
+     "opts": [
+      "estava",
+      "está"
+     ],
+     "a": "estava – the present becomes the imperfect when the saying happened in the past"
+    },
+    {
+     "q": "«Vou a Sagres.» → Ela disse que ___ a Sagres.",
+     "opts": [
+      "ia",
+      "vai"
+     ],
+     "a": "ia – ir in the imperfect"
+    },
+    {
+     "q": "«Tenho febre.» → A Marie disse que ___ febre.",
+     "opts": [
+      "tinha",
+      "tem"
+     ],
+     "a": "tinha"
+    },
+    {
+     "q": "«Precisas de ajuda?» → Ele perguntou se eu ___ de ajuda.",
+     "opts": [
+      "precisava",
+      "preciso"
+     ],
+     "a": "precisava"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · On the phone",
+   "items": [
+    {
+     "q": "Hello? (on the phone, in Portugal!) → ___?",
+     "a": "Está"
+    },
+    {
+     "q": "Who’s speaking? → ___?",
+     "a": "Quem fala"
+    },
+    {
+     "q": "Can I speak to Ana? → Posso ___ com a Ana?",
+     "a": "falar"
+    },
+    {
+     "q": "You’ve got the wrong number. (formal) → ___-se no número.",
+     "a": "Enganou"
+    },
+    {
+     "q": "I have no signal. → Não tenho ___.",
+     "a": "rede"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "O Vasco precisa de alguém a partir de agosto.",
+     "a": "False – from July 15, because someone dropped out."
+    },
+    {
+     "q": "A Marie tem de responder hoje.",
+     "a": "False – by Friday. “Pensa nisso e avisa-me.”"
+    },
+    {
+     "q": "A Marie disse ao Vasco que vai a quinze de julho.",
+     "a": "False – she said she would think about it. Ana makes “that face” anyway."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Build the sentence",
+   "items": [
+    {
+     "q": "He said that he needed help.",
+     "satz": "Ele disse que precisava de ajuda.",
+     "a": "Ele disse que precisava de ajuda."
+    },
+    {
+     "q": "She asked if I could come.",
+     "satz": "Ela perguntou se eu podia vir.",
+     "a": "Ela perguntou se eu podia vir."
+    },
+    {
+     "q": "I’ll let you know by Friday. (informal)",
+     "satz": "Aviso-te até sexta.",
+     "a": "Aviso-te até sexta."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: O recado",
+   "html": "Someone called for your roommate. Pass on the message in six sentences: <i>Ligou o… Disse que… Perguntou se… Pediu para… Disse que ia… Combinámos que…</i><br><br>Then the phone ritual, three times, out loud and short: <i>Está? – Está, sim. Quem fala?</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: Até sexta",
+   "audio": "s40",
+   "text": "A Marie não diz mais nada sobre a chamada. A Ana também não. Mas a casa da Inês fica mais pequena nesse dia.<br>À noite, a Marie liga ao João.<br>— Está?<br>— João, sou eu. Tens um minuto?<br>— Tenho todos os minutos. Estou no sofá. O que é que se passa?<br>A Marie conta: o Vasco, o quinze de julho, a pessoa que desistiu. O João ouve sem interromper, o que é raro.<br>— E o que é que a Ana disse?<br>— Nada. Fez uma cara.<br>— Que cara?<br>— A cara de quem não diz nada.<br>— Essa é a pior cara dela. — Silêncio. — Marie, posso dizer uma coisa?<br>— Diz.<br>— A Ana não está zangada por causa de Sagres. Está zangada porque tu decidiste sozinha. Outra vez. Como no ano passado, quando compraste o bilhete para Hamburgo sem dizer a ninguém.<br>— Eu não decidi nada!<br>— Mas estás a pensar sozinha. Para ela é a mesma coisa.<br>A Marie fica calada. O João espera. Depois diz, mais baixo:<br>— Fala com ela. Antes de sexta. E Marie… quinze de julho ou agosto, a carrinha vai na mesma. Com ou sem ti.<br>— Isso é uma ameaça?<br>— É um recado. Boa noite.<br>Desliga. A Marie olha para o telemóvel. Depois olha para o sofá onde a Ana já não faz barulho nenhum.",
+   "gloss": "Work it out: fica mais pequena = feels smaller (the mood) · O que é que se passa? = What’s going on? · interromper = to interrupt · raro = rare · por causa de = because of · sozinha = alone (fem.) · o bilhete = the ticket · a mesma coisa = the same thing · mais baixo = more quietly · na mesma = anyway · a ameaça = the threat · barulho nenhum = no sound at all",
+   "questions": [
+    {
+     "q": "A Ana disse à Marie que estava zangada.",
+     "a": "False – she said nothing. She made “a cara de quem não diz nada.”"
+    },
+    {
+     "q": "Segundo o João, a Ana está zangada por causa de Sagres.",
+     "a": "False – because Marie is deciding on her own again, like last year with the ticket to Hamburg."
+    },
+    {
+     "q": "O João diz que a carrinha vai para o sul com ou sem a Marie.",
+     "a": "True – “É um recado.”"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now make phone calls (<b>Está? Quem fala?</b>) and pass on what someone said or asked (<b>disse que, perguntou se</b>). Something unspoken hangs between Marie and Ana. Tomorrow it gets said, out loud. And you’ll learn how to say “Don’t do that!” in Portuguese."
+  }
+ ]
+}

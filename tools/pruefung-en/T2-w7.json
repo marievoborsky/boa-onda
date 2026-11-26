@@ -1,0 +1,236 @@
+[
+ {
+  "lektion": "tag43",
+  "pfad": "sections.2.html",
+  "vorher": "<b>Rule of thumb:</b> “with” melts into one word, every other preposition takes <i>mim / ti</i>.",
+  "nachher": "<b>Rule of thumb:</b> “with” melts into one word, and every other preposition takes <i>mim / ti</i>.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Komma zwischen zwei Hauptsätzen (comma splice); mit „and“ wird daraus ein sauberer Satz."
+ },
+ {
+  "lektion": "tag43",
+  "pfad": "sections.11.questions.0.a",
+  "vorher": "that Ana has tried to hide, in vain.",
+  "nachher": "that Ana has tried (and failed) to hide.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„…, in vain“ am Satzende klingt steif und übersetzt; „tried (and failed)“ ist idiomatisch und trifft „vergeblich“."
+ },
+ {
+  "lektion": "tag43",
+  "pfad": "sections.11.questions.1.a",
+  "vorher": "Everyone still waits for the strange noise.",
+  "nachher": "Even so, everyone waits for the strange noise.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„still“ ist zweideutig (zeitlich oder „trotzdem“); gemeint ist „trotzdem“."
+ },
+ {
+  "lektion": "tag44",
+  "pfad": "sections.0.items.2.q",
+  "vorher": "the trunk (in Portugal!): a ___",
+  "nachher": "the trunk (UK: boot) (in Portugal!): a ___",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Entscheidung 4: erste Nennung in der Lektion, und das Stichwort ist der einzige Hinweis auf die Lösung (Form wie in der Vokabel von Tag 43)."
+ },
+ {
+  "lektion": "tag44",
+  "pfad": "sections.0.items.3.a",
+  "vorher": "gasóleo – gasolina is gasoline",
+  "nachher": "gasóleo – gasolina is gasoline (UK: petrol)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Entscheidung 4: erste Nennung in der Lektion; die Aufgabe dreht sich genau um den Unterschied Diesel/Benzin."
+ },
+ {
+  "lektion": "tag44",
+  "pfad": "sections.1.items.0.de",
+  "vorher": "plain",
+  "nachher": "plain (flat open land)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Allein in der Vokabelspalte liest man „plain“ zuerst als Adjektiv („schlicht“); gemeint ist das Nomen „Ebene“."
+ },
+ {
+  "lektion": "tag44",
+  "pfad": "sections.2.html",
+  "vorher": "Today we go all the way to the top, with the <b>superlative</b>:",
+  "nachher": "Today you go all the way up, to the <b>superlative</b>:",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Stilblatt 1.2: kein „we“ im Sinn von „du und ich“."
+ },
+ {
+  "lektion": "tag44",
+  "pfad": "sections.3.html",
+  "vorher": "And <i>Alentejo</i> = “uh-len-TAY-zhoo.”",
+  "nachher": "And <i>Alentejo</i> = “uh-len-TUH-zhoo”: in Lisbon, a stressed e before j sounds like the u in “cup.”",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Entscheidung 10: In Lissabon ist das betonte e vor j [ɐ] (wie in Tejo), also [ɐlẽˈtɐʒu]; „TAY“ führt zu einem falschen [e]. Kurzer Hinweis, weil die Schreibung sonst wie ein Tippfehler wirkt."
+ },
+ {
+  "lektion": "tag44",
+  "pfad": "sections.4.hint",
+  "vorher": "Levem = take (it) with you (said to a group)",
+  "nachher": "Levem = take with you (said to a group)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„(it)“ passt nicht: Das Objekt ist „água“ (Levem água. Muita água.)."
+ },
+ {
+  "lektion": "tag44",
+  "pfad": "sections.9.items.2.q",
+  "vorher": "Which is the best cake in the house?",
+  "nachher": "What’s the best cake in the house?",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„Which is the best …?“ ist Lehnstruktur; im Englischen fragt man „What’s the best …?“."
+ },
+ {
+  "lektion": "tag44",
+  "pfad": "sections.11.gloss",
+  "vorher": "como se fosse = as if it were (you only need to recognize this form)",
+  "nachher": "como se fosse = as if it were (a more advanced form, just recognize it)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Entscheidung 2: einheitlicher Hinweis auf spätere Formen wie in Part 1, Tag 18."
+ },
+ {
+  "lektion": "tag44",
+  "pfad": "sections.11.questions.2.a",
+  "vorher": "True – so loudly that João hits the brakes.",
+  "nachher": "True – he shouts it so loudly that João hits the brakes.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Im Englischen fehlt das Verb: „so loudly“ hängt in der Luft."
+ },
+ {
+  "lektion": "tag45",
+  "pfad": "sections.1.items.3.de",
+  "vorher": "to puncture, to get a hole (furou um pneu)",
+  "nachher": "to puncture, to get a flat (furou um pneu)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„to get a hole“ ist kein idiomatisches Englisch; bei Reifen sagt man „to get a flat“."
+ },
+ {
+  "lektion": "tag45",
+  "pfad": "sections.2.html",
+  "vorher": "<b>poder</b> (can, to be allowed to)",
+  "nachher": "<b>poder</b> (to be able to, to be allowed to)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Parallel zu „conseguir (to manage)“ und „ter de (to have to)“; „can“ ist keine Grundform und steht schief neben „to be allowed to“."
+ },
+ {
+  "lektion": "tag45",
+  "pfad": "sections.3.html",
+  "vorher": "so not in the trunk.",
+  "nachher": "so not in the trunk (UK: boot).",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Entscheidung 4: erste Nennung in der Lektion, und der praktische Tipp hängt am Wort."
+ },
+ {
+  "lektion": "tag45",
+  "pfad": "sections.3.html",
+  "vorher": "the e between the p and the n is barely there, and “nay-oo” is said as one syllable.",
+  "nachher": "a tiny, barely-there “(uh)” slips in between the p and the n, and “nay-oo” is said as one syllable.",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Zwischen p und n steht in „pneu“ kein geschriebenes e; gemeint ist ein eingeschobener Murmellaut [ɨ]. Die alte Fassung schickt Lernende zu einem Buchstaben, den es nicht gibt."
+ },
+ {
+  "lektion": "tag45",
+  "pfad": "sections.4.hint",
+  "vorher": "Puseram? = Did you (all) put it out? (pôr)",
+  "nachher": "Puseram? = Did you (all) set it up? (pôr)",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "„put it out“ heißt auch „löschen“, und im Dialog raucht gerade der Motor; gemeint ist das Aufstellen des Warndreiecks."
+ },
+ {
+  "lektion": "tag46",
+  "pfad": "sections.2.html",
+  "vorher": "From a thousand up: <i>mil e duzentos</i>.",
+  "nachher": "From a thousand up: <i>mil e duzentos</i> (1,200, which Portugal writes as 1.200).",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Entscheidung 11: „1.200“ im portugiesischen Feld liest man im Englischen als 1,2; hier kurz klären."
+ },
+ {
+  "lektion": "tag46",
+  "pfad": "sections.7.items.3.a",
+  "vorher": "mil e duzentos – with e",
+  "nachher": "mil e duzentos – with e (in Portugal, 1.200 means 1,200)",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Entscheidung 11: Die Frage „1.200 →“ bleibt unverändert; die Erklärung sagt, dass es eintausendzweihundert ist."
+ },
+ {
+  "lektion": "tag46",
+  "pfad": "sections.12.html",
+  "vorher": "Tonight there’s a fire on the beach",
+  "nachher": "Tonight there’s a campfire on the beach",
+  "art": "natuerlich",
+  "schwere": 2,
+  "grund": "„a fire on the beach“ klingt nach Notfall; gemeint ist das Lagerfeuer (fogueira, Tag 47)."
+ },
+ {
+  "lektion": "tag47",
+  "pfad": "sections.3.html",
+  "vorher": "<b>entretanto</b> sounds like “meanwhile,”",
+  "nachher": "<b>entretanto</b> seems to mean “meanwhile,”",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„sounds like“ liest man hier als Klang, zumal gleich danach die Aussprache kommt; gemeint ist die Bedeutung."
+ },
+ {
+  "lektion": "tag47",
+  "pfad": "sections.11.gloss",
+  "vorher": "se ninguém visse = if nobody saw (you only need to recognize this form)",
+  "nachher": "se ninguém visse = if nobody saw (a more advanced form, just recognize it)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Entscheidung 2: einheitlicher Hinweis auf spätere Formen wie in Part 1, Tag 18."
+ },
+ {
+  "lektion": "tag47",
+  "pfad": "sections.12.html",
+  "vorher": "João has told his secret",
+  "nachher": "João has revealed his secret",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„told his secret“ ist holprig; „revealed“ trifft „verraten“."
+ },
+ {
+  "lektion": "tag49",
+  "pfad": "sections.1.html",
+  "vorher": "you’ve already passed half the test.",
+  "nachher": "you’re already halfway to passing.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„passed half the test“ ist wörtlich aus „halb bestanden“; „halfway to passing“ ist idiomatisch."
+ },
+ {
+  "lektion": "tag49",
+  "pfad": "sections.2.items.0.q",
+  "vorher": "the trunk (in Portugal!)",
+  "nachher": "the trunk (UK: boot) (in Portugal!)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Entscheidung 4: erste Nennung in der Lektion, und im Test ist das Stichwort der einzige Hinweis (Form wie in der Vokabel von Tag 43)."
+ },
+ {
+  "lektion": "tag49",
+  "pfad": "sections.11.questions.2.a",
+  "vorher": "And Tomás claps, until he remembers that people clear their throats instead.",
+  "nachher": "And Tomás claps, then remembers that you don’t clap and clears his throat instead.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„until he remembers that people clear their throats instead“ ist unklar; die Geschichte sagt: er klatscht, merkt, dass man nicht klatscht, und räuspert sich."
+ }
+]

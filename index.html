@@ -751,8 +751,11 @@
    und landet in window.I18N_FEHLT (Leftover-Scan und tools/pruefe-i18n.py melden ihn).
    Texte nur für die englische Fassung haben Schlüssel mit @ (zum Beispiel '@teil23.titel'). */
 const SPRACHE = window.SPRACHE === 'en' ? 'en' : 'de';
-const ALLES_FREI = SPRACHE === 'en';       // englischer Pilot: Part 1 (Tag 1–28 und Bonus) ist kostenlos, keine Paywall
+const TEIL1_FREI = SPRACHE === 'en';       // Englisch: Part 1 (Tag 1–28 und Bonus) ist gratis, ab Part 2 gilt Premium (Spiele bleiben frei)
+const EN_WOCHEN = 8;                       // Englisch übersetzt: Woche 1–8 (Part 1 und 2). Mit Part 3 auf 12 stellen.
 const KONTO_EN = false;                    // Konto/Login im englischen Pilot aus, solange die Anmelde-Mail nur deutsch ist (siehe 07_SUPABASE)
+const OHNE_KONTO = SPRACHE === 'en' && !KONTO_EN;   // Paywall ohne Konto-Hinweise und Code-Feld (Kauf auf dem iPhone geht ohne Konto)
+function preisText(p) { return SPRACHE === 'en' ? '€' + p.replace(/\s*€$/, '').replace(',', '.') : p; }   // Ersatzpreis (Browser, bevor Apple antwortet): auf Englisch €6.99 statt 6,99 €
 const WARTELISTE_EN_AKTIV = false;         // „Part 2 und 3“-Warteliste (Tabelle launch_list, source 'app-en-teil2-3'): erst einschalten, wenn die englische Datenschutzerklärung sie nennt
 const I18N = SPRACHE === 'en' ? (window.I18N_EN || {}) : null;
 const I18N_REGELN = SPRACHE === 'en' ? (window.I18N_EN_REGELN || []) : [];
@@ -845,12 +848,12 @@ function zeigeSprache() {
       <h2 id="sprach-titel" style="font-size:1.5rem; font-weight:600; margin:.2rem 0 .7rem">${T('Sprache')}</h2>
       <div style="font-size:.9rem; line-height:1.55; margin-bottom:1rem">${T('Dein Lernstand bleibt erhalten. Die App lädt neu, wenn du die Sprache wechselst.')}</div>
       ${knopf('de', 'Deutsch', 'Kurs für Deutschsprachige · A1 bis B1')}
-      ${knopf('en', 'English', 'English course · Part 1 (A1) · free')}
+      ${knopf('en', 'English', 'English course · A1 and A2 · Part 1 free')}
       <button onclick="dialogSchliessen(document.getElementById('sprach-sheet'))" class="kicker" style="display:block; margin:1rem auto 0; border:none; background:none; cursor:pointer; min-height:44px; padding:0 1rem">${T('Schließen')}</button>
     </div>`;
   dialogOeffnen(el, 'sprach-titel');
 }
-/* Englischer Pilot: Hinweis auf Part 2 und 3 (Warteliste nur vorbereitet, siehe WARTELISTE_EN_AKTIV) */
+/* Englisch: Hinweis, dass Part 3 noch fehlt (Warteliste nur vorbereitet, siehe WARTELISTE_EN_AKTIV) */
 function teilHinweisHTML() {
   return `<div class="lsec" style="transform:rotate(-.3deg); border:1.5px dashed var(--sea); background:var(--card)">
     <div class="kicker" style="margin-bottom:.4rem">${T('@teil23.kicker')}</div>
@@ -1433,10 +1436,10 @@ const LESSONS = [
   { id: 'tag84', label: T('Tag 84 · Exame final B1'), sub: T('Abschlusstest · 60 Punkte'), w: 11 },
 ];
 if (SPRACHE === 'en') {
-  // Englischer Pilot: nur Part 1 (Tag 1–28 und Bonus Sagres). Staffel 2 und 3 gibt es auf Englisch nicht.
-  const weg = new Set(LESSONS.filter(l => l.w >= 4).flatMap(l => [l.label, l.sub]));
-  LESSONS.splice(0, LESSONS.length, ...LESSONS.filter(l => l.w < 4));
-  window.I18N_FEHLT = window.I18N_FEHLT.filter(k => !weg.has(k) && !/^(Staffel [23]|Woche (5|6|7|8|9|1[0-2]) )/.test(k));
+  // Englisch: nur die übersetzten Wochen (EN_WOCHEN, zurzeit Part 1 mit Bonus Sagres und Part 2). Part 3 gibt es auf Englisch noch nicht.
+  const weg = new Set(LESSONS.filter(l => l.w >= EN_WOCHEN).flatMap(l => [l.label, l.sub]));
+  LESSONS.splice(0, LESSONS.length, ...LESSONS.filter(l => l.w < EN_WOCHEN));
+  if (EN_WOCHEN < 12) window.I18N_FEHLT = window.I18N_FEHLT.filter(k => !weg.has(k) && !/^(Staffel 3|Woche (9|1[0-2]) )/.test(k));
 }
 /* ---------- Reisekarte (A Viagem) ---------- */
 const ETAPPEN = [
@@ -1643,10 +1646,10 @@ function renderLessons() {
   let letzteWoche = -1;
   const maxW = Math.max(...LESSONS.map(l => l.w));
   const kn = document.getElementById('kurs-naechste');
-  if (maxW >= 4) {
-    kn.style.cssText = ''; kn.innerHTML = '';
-  } else if (SPRACHE === 'en') {
+  if (SPRACHE === 'en' && EN_WOCHEN < 12) {   // Englisch: Hinweis, dass Part 3 noch fehlt (verspricht nichts)
     kn.className = ''; kn.style.cssText = 'margin-top:1.2rem'; kn.innerHTML = teilHinweisHTML();
+  } else if (maxW >= 4) {
+    kn.style.cssText = ''; kn.innerHTML = '';
   } else {
     // Staffel 1 komplett in der Liste: Staffel-2-Teaser statt „nächste Woche"
     kn.style.cssText = 'display:flex; align-items:center; gap:.55rem; opacity:.7';
@@ -1692,7 +1695,7 @@ function renderLessons() {
     const div = kachel('spot', () => openLesson(l.id));
     div.id = 'lek-' + l.id;
     if (zu) { div.style.opacity = '.72'; div.setAttribute('aria-label', l.label + T(' – gesperrt, Premium freischalten')); }
-    const probe = GRATIS.includes(l.id) && !istPremium() && !ALLES_FREI ? (appleKasseDa() ? T(' · zum Ausprobieren') : T(' · gratis zum Ausprobieren')) : '';
+    const probe = GRATIS.includes(l.id) && !istPremium() && !TEIL1_FREI ? (appleKasseDa() ? T(' · zum Ausprobieren') : T(' · gratis zum Ausprobieren')) : '';
     div.innerHTML = `
       <div class="icon">${l.bonus ? 'B' : 'L' + lessonNum(l)}</div>
       <div class="info">
@@ -2158,7 +2161,7 @@ function nachschlagen(n) {
 // Figuren und Orte der Geschichte – keine Vokabeln, aber antippbar
 const EIGENNAMEN = {
   marie: T('Marie, 18, aus Hamburg – unsere Hauptfigur'), ana: T('Ana, 20, aus Porto – Maries erste Freundin in Portugal'), 'joão': T('João, 19, aus Lissabon – Anas Freund, ständig müde'),
-  vasco: T('Vasco, Surflehrer in Sagres'), 'tomás': T('Tomás, 12, Anas kleiner Bruder'), 'inês': T('Inês, Anas große Schwester, Ärztin'), tiago: T('Tiago, Student in Coimbra, singt Fado'),
+  vasco: T('Vasco, Surflehrer in Sagres'), 'tomás': T('Tomás, 12, Anas kleiner Bruder'), 'inês': T('Inês, Joãos große Schwester, Ärztin'), tiago: T('Tiago, Student in Coimbra, singt Fado'),
   martim: T('Martim, 19, Surfschüler aus Lissabon'), carolina: T('Carolina, Anas Großmutter in Porto'), diogo: T('Diogo, aus Faro'), clara: T('Clara, aus Madrid'), sofia: T('Sofia, Maries Kollegin'),
   joana: T('Joana, Mitbewohnerin in Coimbra'), alberto: T('Alberto, das Plastikskelett in Inês’ Wohnung'), noor: T('Noor, 24, aus Rotterdam – Maries Kurskollegin'), lurdes: T('Dona Lurdes, die Nachbarin im dritten Stock'),
   teresa: T('Professora Teresa, leitet den B1-Kurs'), 'tó': T('Tio Tó (António), Joãos Onkel, Bäcker in Campo de Ourique'), weber: T('Familie Weber aus München'), 'zé': T('Zé – Kurzform von José'),
@@ -2634,7 +2637,7 @@ function renderMais() {
   el.innerHTML = '';
   const PREMIUM_MAIS = [T('Arbeitsblätter'), 'Jogos'];
   for (const [ic, title, sub, action] of items) {
-    const zu = PREMIUM_MAIS.includes(title) && !istPremium() && !ALLES_FREI;
+    const zu = PREMIUM_MAIS.includes(title) && !istPremium() && !TEIL1_FREI;
     const div = kachel('spot', null);
     div.setAttribute('onclick', zu ? 'zeigePaywall()' : action);
     if (zu) { div.style.opacity = '.72'; div.setAttribute('aria-label', title + T(' – Premium')); }
@@ -2659,7 +2662,7 @@ async function renderDescobrir() {
   const el = document.getElementById('descobrir-list');
   el.innerHTML = '';
   DESCOBRIR.forEach((a, i) => {
-    const zu = i >= DESCOBRIR_FREI && !istPremium() && !ALLES_FREI;
+    const zu = i >= DESCOBRIR_FREI && !istPremium() && !TEIL1_FREI;
     const div = kachel('spot', () => zu ? zeigePaywall() : openArtigo(a.id));
     if (zu) { div.style.opacity = '.72'; div.setAttribute('aria-label', a.title + T(' – Premium')); }
     div.innerHTML = `
@@ -2673,7 +2676,7 @@ async function renderDescobrir() {
 }
 function openArtigo(id) {
   const a = DESCOBRIR.find(x => x.id === id);
-  if (DESCOBRIR.indexOf(a) >= DESCOBRIR_FREI && !istPremium() && !ALLES_FREI) { zeigePaywall(); return; }
+  if (DESCOBRIR.indexOf(a) >= DESCOBRIR_FREI && !istPremium() && !TEIL1_FREI) { zeigePaywall(); return; }
   document.getElementById('art-title').textContent = a.title;
   document.getElementById('art-meta').textContent = a.meta;
   // Foto-Strecke (eigene Aufnahmen) über dem Text
@@ -3796,8 +3799,8 @@ function istPremium() {
   return true;
 }
 function gesperrt(id) {
-  if (ALLES_FREI) return false;
   const l = LESSONS.find(x => x.id === id);
+  if (TEIL1_FREI) return !!l && l.w >= 4 && !istPremium();   // Englisch: Part 1 mit Bonus gratis, Part 2 und 3 mit Premium
   return !!l && l.w >= 2 && !GRATIS.includes(id) && !istPremium();
 }
 function lvocabFrei() { return (LVOCAB || []).filter(w => !gesperrt(w.lid)); }
@@ -3812,22 +3815,22 @@ function zeigePaywall() {
     el.innerHTML = `
       <div style="background:var(--card); width:100%; max-width:480px; border-radius:22px 22px 0 0; padding:1.4rem 1.3rem calc(1.4rem + env(safe-area-inset-bottom)); box-shadow:0 -10px 40px rgba(51,41,74,.25)">
         <div class="kicker">${T('Boa Onda Premium')}</div>
-        <h2 id="paywall-titel" style="font-size:1.5rem; font-weight:600; margin:.2rem 0 .7rem">${T('Weiter bis Sagres – und darüber hinaus')}</h2>
-        <div style="font-size:.9rem; font-weight:400; line-height:1.55; margin-bottom:.9rem">${T('Mit Premium reist du weiter: durch den Alltag in Milfontes, bis zum Finale in Sagres, und danach durch Staffel 2 und 3.')}</div>
+        <h2 id="paywall-titel" style="font-size:1.5rem; font-weight:600; margin:.2rem 0 .7rem">${SPRACHE === 'en' ? T('@paywall.titel') : T('Weiter bis Sagres – und darüber hinaus')}</h2>
+        <div style="font-size:.9rem; font-weight:400; line-height:1.55; margin-bottom:.9rem">${SPRACHE === 'en' ? T('@paywall.text') : T('Mit Premium reist du weiter: durch den Alltag in Milfontes, bis zum Finale in Sagres, und danach durch Staffel 2 und 3.')}</div>
         <div class="kicker" style="margin-bottom:.3rem">${T('Was du bekommst')}</div>
-        <div class="mono" style="font-size:.75rem; line-height:1.7; color:var(--ink); margin-bottom:1rem">${T('alle Lektionen: Woche 3 und 4, Staffel 2 (A2), Staffel 3 (B1)')}<br>${T('Audio zu jedem Satz, in europäischem Portugiesisch')}<br>${T('Spiele, Arbeitsblätter und alle Descobrir-Artikel')}</div>
+        <div class="mono" style="font-size:.75rem; line-height:1.7; color:var(--ink); margin-bottom:1rem">${SPRACHE === 'en' ? T('@paywall.liste1') : T('alle Lektionen: Woche 3 und 4, Staffel 2 (A2), Staffel 3 (B1)')}<br>${T('Audio zu jedem Satz, in europäischem Portugiesisch')}<br>${SPRACHE === 'en' ? T('@paywall.liste3') : T('Spiele, Arbeitsblätter und alle Descobrir-Artikel')}</div>
         <div style="display:flex; gap:.5rem; margin-bottom:.5rem">
-          <button id="pw-abo" class="mixbtn" style="margin:0; transform:none; flex:1; padding-left:.4rem; padding-right:.4rem" onclick="kaufen('abo')">${T('{0} / Monat', PREISE.abo)}</button>
-          <button id="pw-jahr" class="mixbtn" style="margin:0; transform:none; flex:1; padding-left:.4rem; padding-right:.4rem; display:none" onclick="kaufen('jahr')">${T('{0} / Jahr', PREISE.jahr)}</button>
+          <button id="pw-abo" class="mixbtn" style="margin:0; transform:none; flex:1; padding-left:.4rem; padding-right:.4rem" onclick="kaufen('abo')">${T('{0} / Monat', preisText(PREISE.abo))}</button>
+          <button id="pw-jahr" class="mixbtn" style="margin:0; transform:none; flex:1; padding-left:.4rem; padding-right:.4rem; display:none" onclick="kaufen('jahr')">${T('{0} / Jahr', preisText(PREISE.jahr))}</button>
         </div>
-        <button id="pw-einmal" class="mixbtn" style="margin:0 0 .5rem; transform:none; background:var(--lav-deep)" onclick="kaufen('einmal')">${T('{0} einmalig, für immer', PREISE.einmal)}</button>
-        <div class="mono" style="font-size:.75rem; color:var(--ink-soft); text-align:center; margin-bottom:1rem">${T('Abo: <span id="pw-dauer">1 Monat</span>, verlängert sich automatisch, jederzeit kündbar in den Einstellungen deines Stores')}<br>${T('Mit Konto gilt Premium auf allen deinen Geräten')}<br>${T('Mit dem Kauf gelten die <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener" style="color:var(--lav-text)">Nutzungsbedingungen</a> und die <a href="datenschutz.html" style="color:var(--lav-text)">Datenschutzerklärung</a>')}</div>
+        <button id="pw-einmal" class="mixbtn" style="margin:0 0 .5rem; transform:none; background:var(--lav-deep)" onclick="kaufen('einmal')">${T('{0} einmalig, für immer', preisText(PREISE.einmal))}</button>
+        <div class="mono" style="font-size:.75rem; color:var(--ink-soft); text-align:center; margin-bottom:1rem">${T('Abo: <span id="pw-dauer">1 Monat</span>, verlängert sich automatisch, jederzeit kündbar in den Einstellungen deines Stores')}<br>${OHNE_KONTO ? '' : T('Mit Konto gilt Premium auf allen deinen Geräten') + '<br>'}${T('Mit dem Kauf gelten die <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener" style="color:var(--lav-text)">Nutzungsbedingungen</a> und die <a href="datenschutz.html" style="color:var(--lav-text)">Datenschutzerklärung</a>')}</div>
         <div id="pw-code-zeile" style="display:flex; gap:.5rem">
           <input id="pw-code" class="exin" placeholder="${T('Code einlösen …')}" value="${paywallCodeMerken.replace(/"/g, '')}" autocapitalize="characters" autocorrect="off" spellcheck="false"
             onkeydown="if (event.key === 'Enter') codeEinloesen()">
           <button onclick="codeEinloesen()" style="border:none; border-radius:10px; padding:0 1rem; background:var(--lav-pale); color:var(--lav-ink); font-family:inherit; font-weight:600; font-size:.85rem; cursor:pointer; min-height:44px">${T('Einlösen')}</button>
         </div>
-        <button onclick="schliessePaywall(); zeigeKonto()" class="mono" style="display:block; margin:.6rem auto 0; border:none; background:none; cursor:pointer; min-height:44px; padding:0 1rem; font-size:.8rem; color:var(--lav-text); text-decoration:underline; text-underline-offset:3px">${T('Schon gekauft? Anmelden')}</button>
+        <button onclick="schliessePaywall(); zeigeKonto()" class="mono" style="display:${OHNE_KONTO ? 'none' : 'block'}; margin:.6rem auto 0; border:none; background:none; cursor:pointer; min-height:44px; padding:0 1rem; font-size:.8rem; color:var(--lav-text); text-decoration:underline; text-underline-offset:3px">${T('Schon gekauft? Anmelden')}</button>
         <button id="pw-restore" onclick="kaufWiederherstellenKlick()" class="mono" style="display:none; margin:0 auto; border:none; background:none; cursor:pointer; min-height:44px; padding:0 1rem; font-size:.8rem; color:var(--lav-text); text-decoration:underline; text-underline-offset:3px">${T('Käufe wiederherstellen')}</button>
         <button onclick="schliessePaywall()" class="kicker" style="display:block; margin:1rem auto 0; border:none; background:none; cursor:pointer; min-height:44px; padding:0 1rem">${T('Später')}</button>
       </div>`;
@@ -3838,7 +3841,7 @@ function zeigePaywall() {
   if (pc && paywallCodeMerken) { pc.value = paywallCodeMerken; paywallCodeMerken = ''; }
   const rs = document.getElementById('pw-restore'); if (rs) rs.style.display = (playBillingDa() || appleKasseDa()) ? 'block' : 'none';
   // iPhone-App: Apple erlaubt keine Freischaltung außerhalb des App Stores (Richtlinie 3.1.1) – Code-Feld ausblenden
-  const cz = document.getElementById('pw-code-zeile'); if (cz) cz.style.display = appleKasseDa() ? 'none' : 'flex';
+  const cz = document.getElementById('pw-code-zeile'); if (cz) cz.style.display = (appleKasseDa() || OHNE_KONTO) ? 'none' : 'flex';   // Englisch ohne Konto: keine Codes
   paywallKnoepfe(); appleProdukteLaden();
   dialogOeffnen(el, 'paywall-titel');
 }
@@ -3889,7 +3892,7 @@ function kaufen(art) {
     return;
   }
   // Im Browser gibt es keine Kasse – gekauft wird in der Android-App (Play Store) oder der iPhone-App (App Store).
-  meldung(T('Der Kauf geht in der Android-App aus dem Play Store oder in der iPhone-App aus dem App Store. Hier: Code eingeben (unten) oder Tag 15 gratis ausprobieren.'));
+  meldung(SPRACHE === 'en' ? T('@kauf.browser') : T('Der Kauf geht in der Android-App aus dem Play Store oder in der iPhone-App aus dem App Store. Hier: Code eingeben (unten) oder Tag 15 gratis ausprobieren.'));
 }
 /* ---------- Play Billing (nur in der Android-App; im Browser ist getDigitalGoodsService undefiniert) ---------- */
 const PLAY_SKU = { abo: 'premium_monatlich', jahr: 'premium_jaehrlich', einmal: 'premium_einmal' };
@@ -3978,7 +3981,7 @@ const JAHRESABO_FREI = true;    // seit 26.11.2026: Apple hat das Jahresabo frei
 let appleProdukte = null;       // { premium_monatlich: '6,99 €', … } aus StoreKit, einmal pro App-Start
 function paywallKnoepfe() {
   const p = appleProdukte || {};
-  const preis = art => p[APPLE_SKU[art]] || PREISE[art];
+  const preis = art => p[APPLE_SKU[art]] || preisText(PREISE[art]);
   const jahrDa = appleKasseDa() ? !!p[APPLE_SKU.jahr] : JAHRESABO_FREI;
   const setz = (id, t) => { const b = document.getElementById(id); if (b) b.textContent = t; };
   setz('pw-abo', T('{0} / Monat', preis('abo')));
@@ -4016,7 +4019,7 @@ async function appleKauf(art) {
   }
   appleGeraetPremium(r);
   schliessePaywall();
-  meldung(kontoUser ? T('Premium ist aktiv. Die Zuordnung zu deinem Konto holen wir beim nächsten Abgleich nach.') : T('Premium ist aktiv und an deine Apple-ID gebunden. Mit einem Konto (Mehr → Konto) gilt es auch auf anderen Geräten.'));
+  meldung(kontoUser ? T('Premium ist aktiv. Die Zuordnung zu deinem Konto holen wir beim nächsten Abgleich nach.') : OHNE_KONTO ? T('@kauf.apple') : T('Premium ist aktiv und an deine Apple-ID gebunden. Mit einem Konto (Mehr → Konto) gilt es auch auf anderen Geräten.'));
   goTab('kurs');
 }
 /* Premium auf dem Gerät aus einem von StoreKit geprüften Beleg (ohne Konto oder bis die Bindung ans Konto klappt) */

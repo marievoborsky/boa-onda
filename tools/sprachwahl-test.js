@@ -5,6 +5,7 @@
 const puppeteer = require('../../03_STORE/tools/node_modules/puppeteer-core');
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const BASE = process.env.BASE || 'http://localhost:8130/';
+const EN_LEKTIONEN = 57;   // englisch: Part 1 (28 + Bonus Sagres) und Part 2 (28); mit Part 3: 85
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let fehler = 0;
 const ok = (b, text) => { console.log((b ? 'ok      ' : 'FEHLER  ') + text); if (!b) fehler++; };
@@ -40,7 +41,7 @@ const ok = (b, text) => { console.log((b ? 'ok      ' : 'FEHLER  ') + text); if 
   await p.evaluate(() => { goTab('mais'); zeigeSprache(); }); await sleep(400);
   ok(await tippe(p, 'English'), 'Mehr → Sprache → „English“ angetippt');
   await p.waitForNavigation({ waitUntil: 'networkidle0', timeout: 8000 }).catch(() => {}); await sleep(600); i = await info(p);
-  ok(i.sprache === 'en' && i.lang === 'en' && i.lektionen === 29 && /Learn European Portuguese/.test(i.titel) && i.tab === 'Today', `Englisch: Oberfläche englisch, 29 Lektionen, Tab „${i.tab}“, Titel „${i.titel}“`);
+  ok(i.sprache === 'en' && i.lang === 'en' && i.lektionen === EN_LEKTIONEN && /Learn European Portuguese/.test(i.titel) && i.tab === 'Today', `Englisch: Oberfläche englisch, ${EN_LEKTIONEN} Lektionen, Tab „${i.tab}“, Titel „${i.titel}“`);
   // 3) zurück auf Deutsch
   await p.evaluate(() => { goTab('mais'); zeigeSprache(); }); await sleep(400);
   ok(await tippe(p, 'Deutsch'), 'Mehr → Language → „Deutsch“ angetippt');
@@ -53,7 +54,7 @@ const ok = (b, text) => { console.log((b ? 'ok      ' : 'FEHLER  ') + text); if 
   await p.goto(BASE, { waitUntil: 'networkidle0' }); await sleep(500);
   ok(await tippe(p, 'English'), 'Erststart: „English“ angetippt');
   await p.waitForNavigation({ waitUntil: 'networkidle0', timeout: 8000 }).catch(() => {}); await sleep(600); i = await info(p);
-  ok(!i.wahl && i.sprache === 'en' && i.lektionen === 29 && i.gespeichert === 'en', 'Englisch gewählt: Oberfläche englisch, Wahl gespeichert');
+  ok(!i.wahl && i.sprache === 'en' && i.lektionen === EN_LEKTIONEN && i.gespeichert === 'en', 'Englisch gewählt: Oberfläche englisch, Wahl gespeichert');
   const fehlt = await p.evaluate(() => window.I18N_FEHLT || []);
   ok(fehlt.length === 0, 'keine fehlenden Übersetzungen in der Hoje-Ansicht ' + JSON.stringify(fehlt.slice(0, 3)));
   await p.browserContext().close();

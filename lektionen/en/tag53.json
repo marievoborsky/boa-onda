@@ -1,0 +1,364 @@
+{
+ "id": "tag53",
+ "title": "A competição do Tomás",
+ "subtitle": "Part 2 · Week 8 · Day 53 · Competition · “If … then”: se fizer, quando chegares · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 52)",
+   "items": [
+    {
+     "q": "Help! → ___!",
+     "a": "Socorro"
+    },
+    {
+     "q": "Don’t move (informal): Não te ___.",
+     "a": "mexas"
+    },
+    {
+     "q": "“Tinha visto” means:",
+     "opts": [
+      "had seen",
+      "have seen"
+     ],
+     "a": "had seen – past perfect"
+    },
+    {
+     "q": "It was just a scare: Foi só um ___.",
+     "a": "susto"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: A competição (14)",
+   "items": [
+    {
+     "pt": "a competição",
+     "de": "competition",
+     "ipa": "[kõpɨtiˈsɐ̃w̃]",
+     "audio": "v5301"
+    },
+    {
+     "pt": "participar (em)",
+     "de": "to take part (in)",
+     "ipa": "[pɐɾtisiˈpaɾ]",
+     "audio": "v5302"
+    },
+    {
+     "pt": "ganhar",
+     "de": "to win",
+     "ipa": "[gɐˈɲaɾ]",
+     "audio": "v5303"
+    },
+    {
+     "pt": "o júri",
+     "de": "jury, judges",
+     "ipa": "[ˈʒuɾi]",
+     "audio": "v5304"
+    },
+    {
+     "pt": "a pontuação",
+     "de": "score",
+     "ipa": "[põtuɐˈsɐ̃w̃]",
+     "audio": "v5305"
+    },
+    {
+     "pt": "o prémio",
+     "de": "prize, award",
+     "ipa": "[ˈpɾɛmju]",
+     "audio": "v5306"
+    },
+    {
+     "pt": "torcer por",
+     "de": "to keep your fingers crossed for, to cheer on",
+     "ipa": "[tuɾˈseɾ puɾ]",
+     "audio": "v5307"
+    },
+    {
+     "pt": "o adversário / a adversária",
+     "de": "opponent (m / f)",
+     "ipa": "[ɐdvɨɾˈsaɾju]",
+     "audio": "v5308"
+    },
+    {
+     "pt": "a final",
+     "de": "final (of a competition)",
+     "ipa": "[fiˈnaɫ]",
+     "audio": "v5309"
+    },
+    {
+     "pt": "orgulhoso / orgulhosa",
+     "de": "proud",
+     "ipa": "[ɔɾguˈʎozu / ɔɾguˈʎɔzɐ]",
+     "audio": "v5310"
+    },
+    {
+     "pt": "Parabéns!",
+     "de": "Congratulations!",
+     "ipa": "[pɐɾɐˈbɐ̃j̃ʃ]",
+     "audio": "v5311"
+    },
+    {
+     "pt": "a manobra",
+     "de": "maneuver, trick",
+     "ipa": "[mɐˈnɔbɾɐ]",
+     "audio": "v5312"
+    },
+    {
+     "pt": "o resultado",
+     "de": "result",
+     "ipa": "[ʁɨzuɫˈtadu]",
+     "audio": "v5313"
+    },
+    {
+     "pt": "justo / justa",
+     "de": "fair, just",
+     "ipa": "[ˈʒuʃtu / ˈʒuʃtɐ]",
+     "audio": "v5314"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: if the weather is good",
+   "html": "<i>(On the morning of the competition, megaphone in hand)</i> You’ve read sentences like <i>Se pagarem hoje…</i>, <i>Quando chegares a Sagres…</i> or <i>Se a carrinha chegar…</i> in the stories. That’s the last new verb form in Part 2, and you only need to <b>understand</b> it, not build it: the <b>futuro do conjuntivo</b> (future subjunctive).<br><br>Portuguese uses it after <b>se</b> (if) and <b>quando</b> (when, as soon as) when you’re talking about the <b>future</b>:<br><i><b>Se fizer</b> bom tempo, vamos à praia.</i> – If the weather is good …<br><i><b>Quando chegares</b>, manda uma foto.</i> – When you arrive …<br><i><b>Se puderes</b>, vem.</i> – If you can …<br><i><b>Quando for</b> grande, quero ser instrutor.</i> – When I’m big …<br><br><b>How to recognize it:</b> With regular verbs it looks like the infinitive, with endings for the person: <i>chegar → se eu chegar, tu chegar<b>es</b>, ele chegar, nós chegar<b>mos</b>, eles chegar<b>em</b></i>. The irregular ones come from the simple past: <i>fazer → fizer · ser/ir → for · ter → tiver · estar → estiver · poder → puder · vir → vier · querer → quiser</i>.<br><br><b>Rule of thumb:</b> “se + something that looks like an infinitive” = if, in the future. In English you just use the present: “if he wins,” “when you arrive.” And today: <i>Se o Tomás ganhar, pago eu o jantar.</i> Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<b>Parabéns!</b> is the word for every kind of congratulations: birthday, exam, competition, baby. Always plural, always with a nasal ending: “puh-ruh-BAYNSH” (the “bayn” trick, plus sh). To keep your fingers crossed for someone, say <b>Estou a torcer por ti!</b> Literally: “I’m twisting for you.” And if the person you’re cheering for loses, <b>Foi justo</b> (“it was fair”) is the most gracious way to accept it. People in Portugal say it more often than you’d think."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Se o Tomás ganhar",
+   "hint": "Work it out: a categoria = the category · sub-14 = under 14 · a bateria = the heat (in a surf competition!) · a nota = the score, the mark · Se ele ganhar / Se perder / Quando acabar = today’s forms · o segundo lugar = second place · Estou a torcer = I’m keeping my fingers crossed. Ana is on the beach, so here it’s João who talks with Marie and Vasco.",
+   "lines": [
+    {
+     "who": "João",
+     "pt": "Categoria sub-14. Doze miúdos. O Tomás é o único que não é de Sagres.",
+     "audio": "d5301"
+    },
+    {
+     "who": "Marie",
+     "pt": "E o único que trouxe um martelo de plástico para a praia.",
+     "audio": "d5302"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Duas baterias de quinze minutos. O júri dá nota às duas melhores ondas. Se ele apanhar duas ondas limpas, passa à final.",
+     "audio": "d5303"
+    },
+    {
+     "who": "Marie",
+     "pt": "E se ele perder?",
+     "audio": "d5304"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Se perder, come um gelado e volta para o ano. É assim que se aprende.",
+     "audio": "d5305"
+    },
+    {
+     "who": "João",
+     "pt": "A Ana está a filmar tudo. Se ele ganhar, a avó vai ver o vídeo cem vezes.",
+     "audio": "d5306"
+    },
+    {
+     "who": "Marie",
+     "pt": "Está a torcer por ele com o martelo na mão. Vasco, ele tem hipóteses?",
+     "audio": "d5307"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Tem. Surfa melhor do que muitos adultos. O problema é a cabeça. Quando estiver nervoso, esquece-se de tudo.",
+     "audio": "d5308"
+    },
+    {
+     "who": "João",
+     "pt": "Como eu no exame de condução.",
+     "audio": "d5309"
+    },
+    {
+     "who": "Vasco",
+     "pt": "Tu passaste à quarta vez.",
+     "audio": "d5310"
+    },
+    {
+     "who": "João",
+     "pt": "Passei. Quando acabar a competição, conto-lhe isso. Para ele saber que se pode falhar três vezes.",
+     "audio": "d5311"
+    },
+    {
+     "who": "Marie",
+     "pt": "Olhem! Onda. É a dele. É a dele!",
+     "audio": "d5312"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Understanding: se, quando + future (tap)",
+   "items": [
+    {
+     "q": "“Se fizer bom tempo, vamos à praia.” means:",
+     "opts": [
+      "If the weather is good, we’ll go to the beach.",
+      "Because the weather was good, we went to the beach."
+     ],
+     "a": "If the weather is good, we’ll go to the beach. – se + futuro do conjuntivo (future subjunctive)"
+    },
+    {
+     "q": "“Quando chegares, manda uma foto.” means:",
+     "opts": [
+      "When you arrive, send a photo.",
+      "When you arrived, you sent a photo."
+     ],
+     "a": "When you arrive, send a photo. – when/as soon as you arrive"
+    },
+    {
+     "q": "“Se puderes, vem.” means:",
+     "opts": [
+      "If you can, come.",
+      "You were able to come."
+     ],
+     "a": "If you can, come. – puder = from poder"
+    },
+    {
+     "q": "“Quando for grande…” means:",
+     "opts": [
+      "When I’m big …",
+      "When I was big …"
+     ],
+     "a": "When I’m big … – for = from ser (future)"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Which infinitive is hiding in there?",
+   "items": [
+    {
+     "q": "fizer → ___",
+     "a": "fazer"
+    },
+    {
+     "q": "for → ___",
+     "a": "ser / ir"
+    },
+    {
+     "q": "tiver → ___",
+     "a": "ter"
+    },
+    {
+     "q": "estiver → ___",
+     "a": "estar"
+    },
+    {
+     "q": "puder → ___",
+     "a": "poder"
+    },
+    {
+     "q": "quiser → ___",
+     "a": "querer"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Competition sentences",
+   "items": [
+    {
+     "q": "I’m keeping my fingers crossed for you (informal): Estou a ___ por ti.",
+     "a": "torcer"
+    },
+    {
+     "q": "Congratulations! → ___!",
+     "a": "Parabéns"
+    },
+    {
+     "q": "It was fair: Foi ___.",
+     "a": "justo"
+    },
+    {
+     "q": "He won: Ele ___.",
+     "a": "ganhou"
+    },
+    {
+     "q": "He’s through to the final: Passa à ___.",
+     "a": "final"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "O júri dá nota a todas as ondas.",
+     "a": "False – only the two best per heat."
+    },
+    {
+     "q": "Segundo o Vasco, o problema do Tomás é a técnica.",
+     "a": "False – it’s his head: “Quando estiver nervoso, esquece-se de tudo.”"
+    },
+    {
+     "q": "O João passou no exame de condução à primeira.",
+     "a": "False – on the fourth try. He wants to tell Tomás: you’re allowed to fail three times."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Build the sentence",
+   "items": [
+    {
+     "q": "If he wins, I’ll pay for dinner.",
+     "satz": "Se ele ganhar, pago eu o jantar.",
+     "a": "Se ele ganhar, pago eu o jantar."
+    },
+    {
+     "q": "When the competition is over, I’ll tell him.",
+     "satz": "Quando acabar a competição, conto-lhe.",
+     "a": "Quando acabar a competição, conto-lhe."
+    },
+    {
+     "q": "I’m keeping my fingers crossed for you. (informal)",
+     "satz": "Estou a torcer por ti.",
+     "a": "Estou a torcer por ti."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Se ganhares…",
+   "html": "Six sentences with “if” or “when” about the future, just to practice understanding. Read them out loud: <i>Se fizer sol, vou à praia. Quando chegares, liga-me. Se puderes, vem. Se tiver tempo, escrevo. Quando for velha, vivo em Sagres. Se o Tomás ganhar, pago eu.</i><br><br>Then the cheering, hammer in hand: <i>Estou a torcer por ti! Parabéns!</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A onda do Tomás",
+   "audio": "s53",
+   "text": "Na primeira bateria o Tomás apanhou uma onda boa e uma má. Na segunda, duas boas. Passou à final com a terceira melhor pontuação. Na areia, a Ana gritou como se fosse a final do campeonato do mundo, e o João filmou a Ana a gritar, porque a Ana a gritar era melhor do que o surf.<br>Na final eram seis. Cinco de Sagres, um do Porto.<br>Nos primeiros dez minutos o Tomás não apanhou nada. Estava nervoso. Olhava para a areia, para a Ana, para o Vasco, para toda a gente menos para o mar. O Vasco não fez um gesto. Só disse, baixinho, para a Marie:<br>— Agora esquece-se de tudo.<br>— O que é que fazemos?<br>— Nada. É dele.<br>Faltavam três minutos. O Tomás estava sentado na prancha, longe, pequeno. E então fez uma coisa que ninguém esperava: virou as costas à praia. Deixou de olhar para as pessoas. Olhou só para o mar.<br>A onda veio. Não era a maior, mas era limpa. O Tomás remou, levantou-se num só movimento, fez uma curva para a esquerda, outra para a direita, e chegou à espuma de pé, com os braços abertos.<br>Terceiro lugar. Atrás de dois miúdos de Sagres que surfam desde os cinco anos.<br>— Terceiro! — gritou a Ana. — TERCEIRO!<br>O Tomás saiu da água, recebeu o prémio (um boné e um vale para gelados), e a primeira coisa que disse não foi «ganhei» nem «perdi». Foi:<br>— Deixei de olhar para vocês. Foi por isso.<br>— Eu sei — disse o Vasco. — Vi.<br>— Foi justo?<br>— Foi justo. Os dois primeiros foram melhores. Para o ano, não.<br>À noite, o Tomás dormiu com o boné na cabeça e o martelo na mão. A Ana mandou o vídeo à avó. A avó viu-o, segundo a Ana, cento e doze vezes.",
+   "gloss": "Work it out: como se fosse = as if it were (a more advanced form, just recognize it) · o campeonato do mundo = the world championship · filmar = to film · menos = except · Faltavam três minutos = there were three minutes left · virar as costas a = to turn your back on · deixar de = to stop (doing something) · limpo = clean (of a wave) · o boné = the cap · o vale = the voucher · Foi por isso = that’s why · segundo a Ana = according to Ana",
+   "questions": [
+    {
+     "q": "O Tomás passou à final com a melhor pontuação.",
+     "a": "False – with the third-best score."
+    },
+    {
+     "q": "Na final, o Tomás apanhou a onda depois de deixar de olhar para a praia.",
+     "a": "True – he turned his back on everyone and looked only at the sea."
+    },
+    {
+     "q": "O Tomás ficou em primeiro lugar.",
+     "a": "False – third. “Foi justo. Para o ano, não.”"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now recognize the form for “if,” “when” and “as soon as” in the future (<b>se fizer, quando chegares</b>), and you know the competition words. Tomás came third and slept with his cap on. Tomorrow Vasco finally tells his own story: why he stayed in Sagres. Just listen."
+  }
+ ]
+}

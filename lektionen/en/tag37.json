@@ -1,0 +1,361 @@
+{
+ "id": "tag37",
+ "title": "Procura-se quarto",
+ "subtitle": "Part 2 · Week 6 · Day 37 · Looking for a place · The polite conditional · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 36)",
+   "items": [
+    {
+     "q": "The tower that has a bell: a torre ___ tem um sino",
+     "a": "que"
+    },
+    {
+     "q": "The city where I live: a cidade ___ vivo",
+     "a": "onde"
+    },
+    {
+     "q": "The person I spoke with: a pessoa com ___ falei",
+     "a": "quem"
+    },
+    {
+     "q": "I don’t know what he’s saying: Não sei ___ ele diz.",
+     "opts": [
+      "o que",
+      "que",
+      "onde"
+     ],
+     "a": "o que – “what” with no noun before it"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Procurar casa (14)",
+   "items": [
+    {
+     "pt": "o anúncio",
+     "de": "ad, listing",
+     "ipa": "[ɐˈnũsju]",
+     "audio": "v3701"
+    },
+    {
+     "pt": "a renda",
+     "de": "rent",
+     "ipa": "[ˈʁẽdɐ]",
+     "audio": "v3702"
+    },
+    {
+     "pt": "o senhorio / a senhoria",
+     "de": "landlord / landlady",
+     "ipa": "[sɨɲuˈɾiu / sɨɲuˈɾiɐ]",
+     "audio": "v3703"
+    },
+    {
+     "pt": "visitar",
+     "de": "to view (a place), to visit",
+     "ipa": "[viziˈtaɾ]",
+     "audio": "v3704"
+    },
+    {
+     "pt": "mobilado / mobilada",
+     "de": "furnished",
+     "ipa": "[mubiˈladu / mubiˈladɐ]",
+     "audio": "v3705"
+    },
+    {
+     "pt": "as despesas",
+     "de": "utilities (UK: bills), running costs",
+     "ipa": "[dɨʃˈpezɐʃ]",
+     "audio": "v3706"
+    },
+    {
+     "pt": "o contrato",
+     "de": "contract",
+     "ipa": "[kõˈtɾatu]",
+     "audio": "v3707"
+    },
+    {
+     "pt": "assinar",
+     "de": "to sign",
+     "ipa": "[ɐsiˈnaɾ]",
+     "audio": "v3708"
+    },
+    {
+     "pt": "a caução",
+     "de": "deposit",
+     "ipa": "[kawˈsɐ̃w̃]",
+     "audio": "v3709"
+    },
+    {
+     "pt": "a chave",
+     "de": "key",
+     "ipa": "[ˈʃavɨ]",
+     "audio": "v3710"
+    },
+    {
+     "pt": "disponível",
+     "de": "available, free",
+     "ipa": "[diʃpuˈnivɛɫ]",
+     "audio": "v3711"
+    },
+    {
+     "pt": "o colega de casa / a colega de casa",
+     "de": "roommate (UK: flatmate, housemate)",
+     "ipa": "[kuˈlɛgɐ dɨ ˈkazɐ]",
+     "audio": "v3712"
+    },
+    {
+     "pt": "o rés do chão",
+     "de": "ground floor (Portugal!)",
+     "ipa": "[ˈʁɛʒ du ˈʃɐ̃w̃]",
+     "audio": "v3713"
+    },
+    {
+     "pt": "luminoso / luminosa",
+     "de": "bright, full of light (room)",
+     "ipa": "[lumiˈnozu / lumiˈnɔzɐ]",
+     "audio": "v3714"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: I’d like, it would be, could you",
+   "html": "<i>(Voice message:)</i> You’ve known <i>Queria um café</i> since Week 2: the polite form of <i>quero</i>. Strictly speaking, it’s the imperfect, a past tense that softens a wish (Day 31). Today you go one step further: the <b>conditional</b>, the “would” form. It turns every wish into a request.<br><br><b>The form:</b> infinitive + <b>-ia, -ias, -ia, -íamos, -iam</b>. These are the same endings as in the imperfect of -er/-ir verbs, only attached to the <b>whole infinitive</b>:<br><i>gostar → <b>gostaria</b> · ser → <b>seria</b> · ter → <b>teria</b> · poder → <b>poderia</b></i><br>Three are shortened: <i>fazer → <b>faria</b> · dizer → <b>diria</b> · trazer → <b>traria</b></i>.<br><br><b>The sentences you need:</b><br><i><b>Gostaria de</b> ver o quarto.</i> – I’d like to see the room.<br><i><b>Seria</b> possível visitar amanhã?</i> – Would it be possible …?<br><i><b>Poderia</b> / <b>Podia</b> repetir?</i> – Could you repeat that? (In Portugal people like to use the imperfect <i>podia</i> here: it sounds just as polite and it’s shorter.)<br><i><b>Teria</b> um quarto mais barato?</i> – Would you have …?<br><br><b>Rule of thumb:</b> <i>quero</i> = I want (how a child says it) · <i>queria</i> = I’d like (at the café) · <i>gostaria de</i> = I would like to (to a landlord, a boss, an official). Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "House hunting in Portuguese comes with its own vocabulary, and you won’t find it in any dictionary: <b>T1, T2, T3</b> = the number of bedrooms (T2 = two bedrooms plus a living room). <b>Rés do chão</b> is the ground floor, <b>1.º andar</b> the first floor (counted like in the UK, so it’s the second floor in the US). And <b>despesas incluídas</b> means water, electricity and internet are included. Always ask, because in Portugal that’s not a given. Pronunciation: <i>gostaria</i> = “goosh-tuh-REE-uh,” with the stress on the i. And <i>rés do chão</i> sounds like <b>“REZH doo SHOUN,”</b> with the ow of “now,” through the nose."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: A visita",
+   "hint": "Work it out: o Senhor Manuel = the landlord (o senhor / a senhora = the polite way to address someone) · com vista para = with a view of · incluídas = included · a cama = the bed.",
+   "lines": [
+    {
+     "who": "Ana",
+     "pt": "Bom dia! Vimos o anúncio. Gostaríamos de ver o quarto.",
+     "audio": "d3701"
+    },
+    {
+     "who": "Senhorio",
+     "pt": "Com certeza. Entrem. É o quarto do fundo, com vista para o rio.",
+     "audio": "d3702"
+    },
+    {
+     "who": "Marie",
+     "pt": "É luminoso. E mobilado.",
+     "audio": "d3703"
+    },
+    {
+     "who": "Senhorio",
+     "pt": "Mobilado, sim: cama, mesa, armário. Trezentos e cinquenta euros por mês.",
+     "audio": "d3704"
+    },
+    {
+     "who": "Ana",
+     "pt": "As despesas estão incluídas?",
+     "audio": "d3705"
+    },
+    {
+     "who": "Senhorio",
+     "pt": "A água sim. A luz e a internet não.",
+     "audio": "d3706"
+    },
+    {
+     "who": "Ana",
+     "pt": "E seria possível pagar a caução em setembro?",
+     "audio": "d3707"
+    },
+    {
+     "who": "Senhorio",
+     "pt": "A caução paga-se quando se assina o contrato, menina.",
+     "audio": "d3708"
+    },
+    {
+     "who": "Marie",
+     "pt": "Desculpe, o senhor teria um quarto mais barato?",
+     "audio": "d3709"
+    },
+    {
+     "who": "Senhorio",
+     "pt": "Tenho. No rés do chão. Sem vista, sem sol, duzentos e cinquenta.",
+     "audio": "d3710"
+    },
+    {
+     "who": "Ana",
+     "pt": "Podíamos pensar e responder amanhã?",
+     "audio": "d3711"
+    },
+    {
+     "who": "Senhorio",
+     "pt": "Podem. Mas o quarto com vista tem mais três pessoas interessadas. Coimbra é assim.",
+     "audio": "d3712"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Building the conditional",
+   "items": [
+    {
+     "q": "Eu ___ (gostar) de ver o quarto.",
+     "a": "gostaria"
+    },
+    {
+     "q": "___ (ser) possível visitar amanhã?",
+     "a": "Seria"
+    },
+    {
+     "q": "A senhora ___ (ter) um quarto mais barato?",
+     "a": "teria"
+    },
+    {
+     "q": "Nós ___ (poder) pensar até amanhã?",
+     "a": "poderíamos"
+    },
+    {
+     "q": "Tu ___ (fazer) o mesmo?",
+     "a": "farias"
+    },
+    {
+     "q": "Eles ___ (pagar) a caução em setembro.",
+     "a": "pagariam"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · How polite? (tap)",
+   "items": [
+    {
+     "q": "To a landlord you don’t know: ",
+     "opts": [
+      "Gostaria de ver o quarto.",
+      "Quero ver o quarto."
+     ],
+     "a": "Gostaria de ver o quarto. – conditional for strangers and officials"
+    },
+    {
+     "q": "At the café, to the waiter: ",
+     "opts": [
+      "Queria um galão.",
+      "Gostaria de um galão."
+     ],
+     "a": "Queria um galão. – at a café the imperfect is enough; gostaria would sound way too formal here"
+    },
+    {
+     "q": "To your best friend: ",
+     "opts": [
+      "Quero um café. Vens?",
+      "Gostaria de um café. Viria?"
+     ],
+     "a": "Quero um café. Vens? – between friends, be direct"
+    },
+    {
+     "q": "Could you repeat that? (to a stranger)",
+     "opts": [
+      "Podia repetir?",
+      "Podes repetir?"
+     ],
+     "a": "Podia repetir? – polite; “podes” is the informal you and only works between friends"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "We’d like to see the room.",
+     "satz": "Gostaríamos de ver o quarto.",
+     "a": "Gostaríamos de ver o quarto."
+    },
+    {
+     "q": "Are the utilities included?",
+     "satz": "As despesas estão incluídas?",
+     "a": "As despesas estão incluídas?"
+    },
+    {
+     "q": "Would you have a cheaper room? (formal)",
+     "satz": "Teria um quarto mais barato?",
+     "a": "Teria um quarto mais barato?"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "O quarto com vista custa trezentos e cinquenta euros com todas as despesas.",
+     "a": "False – only water is included, not electricity or internet."
+    },
+    {
+     "q": "A caução pode ser paga em setembro.",
+     "a": "False – when you sign the contract. “Coimbra é assim.”"
+    },
+    {
+     "q": "O quarto no rés do chão é mais barato, mas não tem vista.",
+     "a": "True – 250 euros, no view, no sun."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "I’d like to see the apartment (UK: flat). → ___",
+     "a": "Gostaria de ver o apartamento."
+    },
+    {
+     "q": "Would it be possible to come tomorrow? → ___",
+     "a": "Seria possível vir amanhã?"
+    },
+    {
+     "q": "How much is the rent? → ___",
+     "a": "Quanto é a renda? / Quanto custa a renda?"
+    },
+    {
+     "q": "Is the room still available? → ___",
+     "a": "O quarto ainda está disponível?"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Ao telefone com o senhorio",
+   "html": "Act out a phone call to a landlord, out loud. Six sentences, all of them polite: <i>Bom dia, vi o anúncio… Gostaria de… Seria possível…? O quarto é mobilado? As despesas estão incluídas? Quanto é a caução?</i><br><br>Then the comparison in three steps, out loud: <i>Quero. Queria. Gostaria de.</i> Listen to how your voice gets softer with each step."
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: O quarto do Tiago",
+   "audio": "s37",
+   "text": "À noite, a Ana faz contas na mesa da Inês. Trezentos e cinquenta mais a luz mais a internet mais a caução. O papel fica cheio de números e a Ana fica cheia de dúvidas.<br>— Com a bolsa não chega — diz.<br>— Chega para o rés do chão — diz a Inês.<br>— Eu não quero viver sem sol, Inês. Sou do Porto. Já tenho chuva suficiente na alma.<br>O telemóvel da Marie toca. É o Tiago.<br>— Diz à Ana que temos um quarto livre na república. A partir de setembro. A Joana acabou o curso.<br>— Quanto é a renda?<br>— Cento e vinte. Com tudo. Mas há regras: cozinha-se à vez, canta-se à sexta, e ninguém pode dizer mal do Sporting.<br>A Marie repete tudo em voz alta. A Ana deixa cair a caneta.<br>— Cento e vinte?! Com tudo?!<br>— Com tudo. E com onze colegas de casa.<br>— Onze?<br>— Onze — diz a Inês. — E um deles é o Tiago. Que canta. Todos os dias.<br>A Ana pensa durante três segundos.<br>— Diz-lhe que gostaria de ver o quarto. Amanhã. Podia ser às dez?<br>— Podia — diz o Tiago, que ouviu tudo. — E Ana? Bem-vinda aos Kágados. Agora venham ao rio, para festejar. A água do Mondego em julho está quente.<br>Não está. Mas vão na mesma.",
+   "gloss": "Work it out: fazer contas = to crunch the numbers · a dúvida = the doubt · a bolsa = the scholarship, the grant · não chega = isn’t enough · suficiente = enough · a Joana = a roommate · acabou o curso = has finished her degree · a regra = the rule · à vez = taking turns · dizer mal de = to speak badly of, to badmouth · o Sporting = a soccer (UK: football) club from Lisbon · a caneta = the pen · em voz alta = out loud · a alma = the soul · festejar = to celebrate · na mesma = anyway",
+   "questions": [
+    {
+     "q": "A Ana quer viver no rés do chão.",
+     "a": "False – she doesn’t want to live without sun: “Já tenho chuva suficiente na alma.”"
+    },
+    {
+     "q": "O quarto na república custa cento e vinte euros com tudo.",
+     "a": "True – with rules: taking turns cooking, singing on Fridays, and no badmouthing Sporting."
+    },
+    {
+     "q": "A Ana vai ver o quarto amanhã às dez.",
+     "a": "True – and Tiago heard every word: “Bem-vinda aos Kágados.”"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now ask for things, say what you’d like and negotiate, all politely (<b>gostaria de, seria, teria, podia</b>), and you can understand a rental ad. Tomorrow it’s all about the body: Marie has a sore throat, and Inês is a doctor. <b>Dói-me a garganta.</b>"
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "id": "tag46",
+ "title": "Na oficina",
+ "subtitle": "Part 2 · Week 7 · Day 46 · At the garage · Passive with se · Numbers up to 1,000 · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 45)",
+   "items": [
+    {
+     "q": "I didn’t manage it: Não ___.",
+     "a": "consegui"
+    },
+    {
+     "q": "We had to stop: ___ parar.",
+     "a": "Tivemos de"
+    },
+    {
+     "q": "The engine overheated: O motor ___.",
+     "a": "aqueceu"
+    },
+    {
+     "q": "to have to (in Portugal!): ",
+     "opts": [
+      "ter de",
+      "ter que"
+     ],
+     "a": "ter de – you’ll hear “ter que” too, but in Portugal it counts as more casual"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Na oficina (14)",
+   "items": [
+    {
+     "pt": "a peça",
+     "de": "spare part",
+     "ipa": "[ˈpɛsɐ]",
+     "audio": "v4601"
+    },
+    {
+     "pt": "o orçamento",
+     "de": "estimate, quote; budget",
+     "ipa": "[ɔɾsɐˈmẽtu]",
+     "audio": "v4602"
+    },
+    {
+     "pt": "a mão de obra",
+     "de": "labor (the cost of the work)",
+     "ipa": "[ˈmɐ̃w̃ dɨ ˈɔbɾɐ]",
+     "audio": "v4603"
+    },
+    {
+     "pt": "a correia",
+     "de": "belt (in an engine)",
+     "ipa": "[kuˈʁɐjɐ]",
+     "audio": "v4604"
+    },
+    {
+     "pt": "a bomba de água",
+     "de": "water pump",
+     "ipa": "[ˈbõbɐ dɨ ˈagwɐ]",
+     "audio": "v4605"
+    },
+    {
+     "pt": "pronto / pronta",
+     "de": "ready, done",
+     "ipa": "[ˈpɾõtu / ˈpɾõtɐ]",
+     "audio": "v4606"
+    },
+    {
+     "pt": "a fatura",
+     "de": "invoice, receipt",
+     "ipa": "[fɐˈtuɾɐ]",
+     "audio": "v4607"
+    },
+    {
+     "pt": "em dinheiro",
+     "de": "in cash",
+     "ipa": "[ɐ̃j̃ diˈɲɐjɾu]",
+     "audio": "v4608"
+    },
+    {
+     "pt": "o multibanco",
+     "de": "debit card / ATM (Portugal!)",
+     "ipa": "[muɫtiˈbɐ̃ku]",
+     "audio": "v4609"
+    },
+    {
+     "pt": "o desconto",
+     "de": "discount",
+     "ipa": "[dɨʃˈkõtu]",
+     "audio": "v4610"
+    },
+    {
+     "pt": "a garantia",
+     "de": "warranty, guarantee",
+     "ipa": "[gɐɾɐ̃ˈtiɐ]",
+     "audio": "v4611"
+    },
+    {
+     "pt": "quinhentos / quinhentas",
+     "de": "five hundred",
+     "ipa": "[kiˈɲẽtuʃ / kiˈɲẽtɐʃ]",
+     "audio": "v4612"
+    },
+    {
+     "pt": "mil",
+     "de": "one thousand",
+     "ipa": "[miɫ]",
+     "audio": "v4613"
+    },
+    {
+     "pt": "o preço",
+     "de": "price",
+     "ipa": "[ˈpɾesu]",
+     "audio": "v4614"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: everything gets fixed here",
+   "html": "<i>(Voice message:)</i> Every garage in Portugal has a sign: <b>Arranja-se tudo.</b> That little <b>se</b> is today’s topic. It turns “someone fixes it” into “it gets fixed”:<br><br><i><b>Fala-se</b> português.</i> – Portuguese spoken. · <i><b>Aluga-se</b> quarto.</i> – Room for rent. · <i><b>Vende-se</b>.</i> – For sale. · <i>Aqui não <b>se fuma</b>.</i> – No smoking here.<br>If the thing is plural, the verb goes plural too: <i><b>Arranjam-se</b> carrinhas. · Não <b>se vendem</b> pneus.</i> After <i>não</i>, <i>se</i> jumps to the front, like all the little words.<br><br><b>The hundreds:</b> <i>cem (100) · <b>duzentos</b> · <b>trezentos</b> · <b>quatrocentos</b> · <b>quinhentos</b> · <b>seiscentos</b> · <b>setecentos</b> · <b>oitocentos</b> · <b>novecentos</b> · <b>mil</b></i><br>The numbers in between take <b>e</b>: <i>duzentos <b>e</b> oitenta · trezentos <b>e</b> sessenta e cinco</i>. And the hundreds agree with the noun: <i>duzent<b>as</b> pessoas · quinhent<b>as</b> palavras</i>. From a thousand up: <i>mil e duzentos</i> (1,200, which Portugal writes as 1.200).<br><br><b>When you pay:</b> <i>Aceita multibanco? · Pago em dinheiro. · Faz desconto? · Dá-me a fatura, se faz favor.</i> Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "In Portugal, <b>multibanco</b> is both things: the ATM on every corner and the bank card itself. <i>Aceita multibanco?</i> means “Can I pay by card?” and the answer is almost always yes. Paying cash is <i>em dinheiro</i>, never “em cash.” And <b>orçamento</b> has two meanings: the mechanic’s estimate, and the budget you no longer have afterwards. Pronunciation: <i>quinhentos</i> = “kee-NYEN-toosh,” and <i>mil</i> = “meel,” with a dark l, as in “feel.”"
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Arranja-se tudo",
+   "hint": "Work it out: partiu = snapped, broke (partir) · foi-se = is gone, is done for (ir-se) · a questão = the question, the issue · vale = is worth (valer) · Beja = a city in the Alentejo · Se pagarem = if you (all) pay (a form for Week 8) · o cheque · a promessa = the promise · dividir por = to divide by · cada = each, per person · está feito = it’s a deal.",
+   "lines": [
+    {
+     "who": "Mecânico",
+     "pt": "Já vi. A correia partiu e a bomba de água foi-se. Por isso aqueceu.",
+     "audio": "d4601"
+    },
+    {
+     "who": "João",
+     "pt": "E arranja-se?",
+     "audio": "d4602"
+    },
+    {
+     "who": "Mecânico",
+     "pt": "Arranja-se tudo. A questão é o preço. A peça custa duzentos e oitenta. Mais a mão de obra, cento e vinte. Quatrocentos.",
+     "audio": "d4603"
+    },
+    {
+     "who": "Ana",
+     "pt": "Quatrocentos euros?! A carrinha não vale quatrocentos euros.",
+     "audio": "d4604"
+    },
+    {
+     "who": "Mecânico",
+     "pt": "A carrinha não. Mas a viagem vale. Aqui não se vendem carrinhas, arranjam-se.",
+     "audio": "d4605"
+    },
+    {
+     "who": "Marie",
+     "pt": "E quanto tempo demora?",
+     "audio": "d4606"
+    },
+    {
+     "who": "Mecânico",
+     "pt": "A peça vem de Beja amanhã de manhã. Fica pronta amanhã à tarde. Se pagarem hoje, faço desconto: trezentos e sessenta.",
+     "audio": "d4607"
+    },
+    {
+     "who": "João",
+     "pt": "Aceita multibanco?",
+     "audio": "d4608"
+    },
+    {
+     "who": "Mecânico",
+     "pt": "Aceita-se tudo menos cheques e promessas.",
+     "audio": "d4609"
+    },
+    {
+     "who": "Marie",
+     "pt": "Dividimos por três. Cento e vinte cada.",
+     "audio": "d4610"
+    },
+    {
+     "who": "Ana",
+     "pt": "Por quatro. O Tomás também paga. Com o dinheiro da avó.",
+     "audio": "d4611"
+    },
+    {
+     "who": "Mecânico",
+     "pt": "Então está feito. Amanhã às cinco. E deixem o miúdo longe da minha oficina, ele quer conduzir o reboque.",
+     "audio": "d4612"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · The passive with se",
+   "items": [
+    {
+     "q": "Portuguese is spoken here: Aqui ___ português.",
+     "a": "fala-se"
+    },
+    {
+     "q": "Room for rent: ___ quarto.",
+     "a": "Aluga-se"
+    },
+    {
+     "q": "Everything gets fixed here: ___ tudo.",
+     "a": "Arranja-se"
+    },
+    {
+     "q": "No vans are sold here: Aqui não ___ carrinhas.",
+     "a": "se vendem"
+    },
+    {
+     "q": "Cards accepted: ___ multibanco.",
+     "a": "Aceita-se"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Numbers up to a thousand",
+   "items": [
+    {
+     "q": "280 = ___",
+     "a": "duzentos e oitenta"
+    },
+    {
+     "q": "400 = ___",
+     "a": "quatrocentos"
+    },
+    {
+     "q": "360 = ___",
+     "a": "trezentos e sessenta"
+    },
+    {
+     "q": "500 = ___",
+     "a": "quinhentos"
+    },
+    {
+     "q": "750 = ___",
+     "a": "setecentos e cinquenta"
+    },
+    {
+     "q": "1000 = ___",
+     "a": "mil"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · The hundreds agree (tap)",
+   "items": [
+    {
+     "q": "200 people → ___ pessoas",
+     "opts": [
+      "duzentas",
+      "duzentos"
+     ],
+     "a": "duzentas – pessoas is feminine"
+    },
+    {
+     "q": "500 euros → ___ euros",
+     "opts": [
+      "quinhentos",
+      "quinhentas"
+     ],
+     "a": "quinhentos – euro is masculine"
+    },
+    {
+     "q": "365 days → trezentos e sessenta e cinco ___",
+     "opts": [
+      "dias",
+      "dia"
+     ],
+     "a": "dias – plural"
+    },
+    {
+     "q": "1.200 → ",
+     "opts": [
+      "mil e duzentos",
+      "mil duzentos"
+     ],
+     "a": "mil e duzentos – with e (in Portugal, 1.200 means 1,200)"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "A correia partiu e a bomba de água avariou.",
+     "a": "True – that’s why the engine overheated."
+    },
+    {
+     "q": "Com desconto, a reparação custa quatrocentos euros.",
+     "a": "False – 360 if they pay today. Without the discount it would be 400."
+    },
+    {
+     "q": "Dividem o preço por três.",
+     "a": "False – by four. Tomás pays his share too, with money from Avó."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Build the sentence",
+   "items": [
+    {
+     "q": "Can I pay by card?",
+     "satz": "Aceita multibanco?",
+     "a": "Aceita multibanco?"
+    },
+    {
+     "q": "The part is coming from Beja tomorrow morning.",
+     "satz": "A peça vem de Beja amanhã de manhã.",
+     "a": "A peça vem de Beja amanhã de manhã."
+    },
+    {
+     "q": "Everything gets fixed here.",
+     "satz": "Aqui arranja-se tudo.",
+     "a": "Aqui arranja-se tudo."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: O orçamento",
+   "html": "You’re the mechanic. In six sentences, explain what’s broken and what it costs, with numbers in the hundreds: <i>A correia partiu. A peça custa… Mais a mão de obra… Fica pronta… Se pagar hoje, faço desconto: …</i><br><br>Then the signs you see all over Portugal, out loud: <i>Vende-se. Aluga-se. Fala-se inglês. Arranja-se tudo.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: Uma noite em Odemira",
+   "audio": "s46",
+   "text": "Odemira é uma vila pequena e branca em cima de um rio verde. À noite, numa praia a dez minutos de Odemira, onde o mecânico disse que se podia acampar, a Ana faz contas outra vez. Faz sempre contas quando está nervosa.<br>— Trezentos e sessenta pela reparação. Vinte de gasóleo até Sagres. E o reboque?<br>— O reboque não cobrou nada — diz o João. — O homem disse que era um favor ao Vasco.<br>— O Vasco tem favores em Odemira?<br>— O Vasco tem favores em todo o Alentejo. É a pessoa mais conhecida do sul de Portugal.<br>A Marie olha para a estrada. Antes de saírem de Odemira, o Tomás ficou meia hora sentado à porta da oficina a falar com o mecânico. Não se ouve o que dizem, mas o Tomás faz gestos de motor, de correia, de bomba de água. O mecânico ri. Depois dá-lhe uma coisa: uma peça velha, preta, redonda.<br>— O que é que o mecânico lhe deu? — pergunta a Ana.<br>— A bomba de água — diz a Marie. — A velha. Acho que o Tomás vai levá-la para o Porto.<br>— Para quê?<br>— Para mostrar à avó. E para pôr ao lado do martelo.<br>A Ana fecha o caderno das contas.<br>— Trezentos e sessenta euros por uma bomba de água velha e um dia em Odemira. É caríssimo.<br>— É — diz o João. — Mas amanhã à tarde está pronta. E amanhã à noite estamos em Sagres.<br>— Se a carrinha chegar.<br>— Chega. Agora chega.<br>Ninguém acredita. Mas todos querem acreditar, e às vezes é a mesma coisa.",
+   "gloss": "Work it out: a vila = the small town · acampar = to camp · fazer contas = to crunch the numbers · cobrar = to charge · o favor = the favor · conhecido = well-known · o gesto = the gesture · redondo = round · Para quê? = What for? · Se a carrinha chegar = if the van gets there (Week 8) · acreditar = to believe",
+   "questions": [
+    {
+     "q": "O reboque custou cem euros.",
+     "a": "False – nothing. It was a favor to Vasco, who has “favores em todo o Alentejo.”"
+    },
+    {
+     "q": "O mecânico dá ao Tomás a bomba de água velha.",
+     "a": "True – to show Avó, and to go next to the hammer."
+    },
+    {
+     "q": "A Ana tem a certeza de que a carrinha chega a Sagres.",
+     "a": "False – “Se a carrinha chegar.” Nobody believes it, but everyone wants to."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now read and make signs (<b>vende-se, arranja-se</b>), count to a thousand and haggle over a bill. The carrinha will be ready tomorrow. Tonight there’s a campfire on the beach, and João finally tells everyone why he’s always tired."
+  }
+ ]
+}
