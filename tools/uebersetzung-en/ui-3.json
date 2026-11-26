@@ -131,9 +131,6 @@
   "alle Lektionen: Woche 3 und 4, Staffel 2 (A2), Staffel 3 (B1)": "All lessons: Weeks 3 and 4, Part 2 (A2), Part 3 (B1)",
   "Audio zu jedem Satz, in europäischem Portugiesisch": "Audio for every sentence, in European Portuguese",
   "Spiele, Arbeitsblätter und alle Descobrir-Artikel": "Games, worksheets and all Descobrir articles",
-  "5,99 € / Monat": "€5.99 / month",
-  "29,99 € einmal": "€29.99 one-time",
-  "Abo: 1 Monat, verlängert sich automatisch, jederzeit kündbar in den Einstellungen deines Stores · Einmalkauf ist der Launch-Preis": "Subscription: 1 month, renews automatically, cancelable at any time in your store’s settings · The one-time purchase is the launch price",
   "Mit Konto gilt Premium auf allen deinen Geräten": "With an account, Premium works on all your devices",
   "Mit dem Kauf gelten die <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--lav-text)\">Nutzungsbedingungen</a> und die <a href=\"datenschutz.html\" style=\"color:var(--lav-text)\">Datenschutzerklärung</a>": "With your purchase, the <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--lav-text)\">Terms of Use</a> and the <a href=\"datenschutz.html\" style=\"color:var(--lav-text)\">Privacy Policy</a> apply",
   "Code einlösen …": "Redeem code …",
@@ -238,5 +235,11 @@
   "{0} von {1} beim ersten Mal, {2} wiederholt. Die Wackler kommen automatisch wieder.": "{0} of {1} on the first try, {2} repeated. Your tricky words will come back automatically.",
   "Quiz beendet": "Quiz complete",
   "{0} von {1} richtig.": "{0} of {1} correct.",
-  " Wörter aus deinen Lektionen sind jetzt im Heft.": " words from your lessons are now in your Notebook."
+  " Wörter aus deinen Lektionen sind jetzt im Heft.": " words from your lessons are now in your Notebook.",
+  "{0} / Monat": "{0} / month",
+  "{0} / Jahr": "{0} / year",
+  "{0} einmalig, für immer": "{0} one-time, for life",
+  "Abo: <span id=\"pw-dauer\">1 Monat</span>, verlängert sich automatisch, jederzeit kündbar in den Einstellungen deines Stores": "Subscription: <span id=\"pw-dauer\">1 month</span>, renews automatically, cancel anytime in your store settings",
+  "1 Monat": "1 month",
+  "1 Monat oder 1 Jahr": "1 month or 1 year"
 }
