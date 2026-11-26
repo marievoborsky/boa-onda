@@ -3974,7 +3974,7 @@ function appleKasse() { return window.Capacitor.Plugins.AppleKasse; }
    Das Jahresabo erscheint dort erst, wenn Apple es ausliefert (in der Prüfung über die Sandbox schon vorher).
    Im Browser und in der Android-App gelten die deutschen Preise, das Jahresabo erst mit JAHRESABO_FREI. */
 const PREISE = { abo: '6,99 €', jahr: '39,99 €', einmal: '99,99 €' };
-const JAHRESABO_FREI = false;   // nach Apples Freigabe des Jahresabos auf true (dann auch die Website anpassen)
+const JAHRESABO_FREI = true;    // seit 26.11.2026: Apple hat das Jahresabo freigegeben, die Website zeigt es auch
 let appleProdukte = null;       // { premium_monatlich: '6,99 €', … } aus StoreKit, einmal pro App-Start
 function paywallKnoepfe() {
   const p = appleProdukte || {};
