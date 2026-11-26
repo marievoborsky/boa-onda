@@ -1,0 +1,173 @@
+[
+ {
+  "lektion": "tag50",
+  "pfad": "sections.11.gloss",
+  "vorher": "com os braços abertos = with open arms",
+  "nachher": "com os braços abertos = with arms wide open",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„with open arms“ ist im Englischen die Redewendung für einen herzlichen Empfang; in der Geschichte steht Martim wörtlich mit ausgebreiteten Armen auf dem Brett."
+ },
+ {
+  "lektion": "tag51",
+  "pfad": "sections.2.html",
+  "vorher": "You talk to customers differently than to friends.",
+  "nachher": "You don’t talk to customers the way you talk to friends.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„differently than“ ist US-Umgangssprache und gilt im Britischen als falsch; die neue Fassung ist auf beiden Seiten natürlich."
+ },
+ {
+  "lektion": "tag51",
+  "pfad": "sections.3.html",
+  "vorher": "And the saying <b>De Espanha, nem bom vento nem bom casamento</b> (“from Spain, neither a good wind nor a good marriage”) is a proverb, not meant seriously.",
+  "nachher": "And the proverb <b>De Espanha, nem bom vento nem bom casamento</b> (“from Spain, neither a good wind nor a good marriage”) isn’t meant seriously.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„the saying … is a proverb“ sagt dasselbe zweimal, „not meant seriously“ hängt grammatisch in der Luft."
+ },
+ {
+  "lektion": "tag51",
+  "pfad": "sections.12.html",
+  "vorher": "Plus a new tense, just for understanding.",
+  "nachher": "Plus a new tense you only need to understand.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„just for understanding“ ist kein natürliches Englisch; jetzt wie in der Dica von Tag 52 („a tense you only need to understand“)."
+ },
+ {
+  "lektion": "tag52",
+  "pfad": "subtitle",
+  "vorher": "Past perfect, just to understand",
+  "nachher": "Understanding the past perfect",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„Past perfect, just to understand“ klingt abgehackt; „Understanding the past perfect“ passt zum Titel von 5b."
+ },
+ {
+  "lektion": "tag52",
+  "pfad": "sections.3.html",
+  "vorher": "Let’s hope you never need it.",
+  "nachher": "Hopefully you’ll never need it.",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Stilblatt 1.2: kein „we/let’s“ im Sinn von „du und ich“; gleich warm, ohne Wir."
+ },
+ {
+  "lektion": "tag53",
+  "pfad": "sections.2.html",
+  "vorher": "In the stories you’ve read sentences like <i>Se pagarem hoje…</i>, <i>Quando chegares a Sagres…</i>, <i>Se a carrinha chegar…</i>. That’s the last verb form in Part 2,",
+  "nachher": "You’ve read sentences like <i>Se pagarem hoje…</i>, <i>Quando chegares a Sagres…</i> or <i>Se a carrinha chegar…</i> in the stories. That’s the last new verb form in Part 2,",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Auslassungspunkte plus Punkt („…</i>.“) und die Aufzählung ohne „or“ lesen sich holprig; „new“ macht klar, dass Tag 54 und 55 nur noch wiederholen („No new form“)."
+ },
+ {
+  "lektion": "tag53",
+  "pfad": "sections.11.questions.0.a",
+  "vorher": "False – with the third best.",
+  "nachher": "False – with the third-best score.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„the third best“ ohne Nomen ist unvollständig."
+ },
+ {
+  "lektion": "tag53",
+  "pfad": "sections.12.html",
+  "vorher": "Tomás came third and sleeps with his cap on.",
+  "nachher": "Tomás came third and slept with his cap on.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Zeitenmix (came / sleeps); die Geschichte erzählt es in der Vergangenheit („dormiu com o boné“)."
+ },
+ {
+  "lektion": "tag54",
+  "pfad": "sections.11.gloss",
+  "vorher": "na trigésima primeira = on the thirty-first time",
+  "nachher": "na trigésima primeira = on the thirty-first try",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "„on the thirty-first time“ ist nicht idiomatisch; Tag 51 glossiert „à sétima tentativa = on the seventh try“."
+ },
+ {
+  "lektion": "tag55",
+  "pfad": "sections.2.html",
+  "vorher": "(futuro do conjuntivo, just recognize it)",
+  "nachher": "(future subjunctive, just recognize it)",
+  "art": "konsistenz",
+  "schwere": 2,
+  "grund": "In der Übersicht stehen alle anderen Zeiten mit englischem Namen; Entscheidung Teil 2: futuro do conjuntivo = future subjunctive (Tag 53 führt den Namen ein)."
+ },
+ {
+  "lektion": "tag55",
+  "pfad": "sections.5.items.0.q",
+  "vorher": "I’m staying in Sagres: ___ em Sagres.",
+  "nachher": "I’m staying in Sagres (present): ___ em Sagres.",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Englisch „I’m staying“ ist Verlaufsform; ohne Hinweis tippt man leicht „Estou a ficar“ (steht in derselben Dica) und wird falsch gewertet. „(present)“ ist das Etikett, das die Dica für „Fico“ benutzt."
+ },
+ {
+  "lektion": "tag55",
+  "pfad": "sections.8.items.2.a",
+  "vorher": "For the second one, she wants to think until this evening.",
+  "nachher": "For the second, she wants to think it over until this evening.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„to think until this evening“ fehlt das Objekt; „think it over“ ist die natürliche Wendung."
+ },
+ {
+  "lektion": "tag55",
+  "pfad": "sections.10.html",
+  "vorher": "Then Ana’s line, strict and loving:",
+  "nachher": "Then Ana’s line, firm but loving:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„firm but loving“ ist die idiomatische Verbindung; „strict and loving“ klingt nach einer Beschreibung von Eltern."
+ },
+ {
+  "lektion": "tag56",
+  "pfad": "sections.0.html",
+  "vorher": "The final test of Part 2, in the format",
+  "nachher": "This is the final test of Part 2, in the format",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Der lange Einstieg ohne Verb (zwei Appositionen und ein Doppelpunkt) liest sich holprig."
+ },
+ {
+  "lektion": "tag56",
+  "pfad": "sections.2.items.3.q",
+  "vorher": "with a cold (f, in Portugal!)",
+  "nachher": "having a cold (fem., in Portugal!)",
+  "art": "konsistenz",
+  "schwere": 2,
+  "grund": "Entscheidung Teil 2: Geschlecht „(fem.)“, in Fragen „(in Portugal!)“ wie in Teil 1 und im selben Test (Hello? …); „having a cold“ wie in der Vokabelglosse von Tag 38 und im Test von Tag 42."
+ },
+ {
+  "lektion": "tag56",
+  "pfad": "sections.2.items.8.q",
+  "vorher": "proud (f)",
+  "nachher": "proud (fem.)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Entscheidung Teil 2: Geschlechtsmarker „(masc.)“ / „(fem.)“."
+ },
+ {
+  "lektion": "tag56",
+  "pfad": "sections.10.html",
+  "vorher": "The next part is not available in English yet. Marie, though, comes back to Sagres in June. <b>Boa onda.</b>",
+  "nachher": "The next part is not available in English yet. But Marie does come back to Sagres in June, and you can read about it in the bonus story below. <b>Boa onda.</b>",
+  "art": "versprechen",
+  "schwere": 2,
+  "grund": "Der Satz ist vom Deutschen gedeckt („aber Marie kommt im Juni nach Sagres zurück“), las sich direkt nach „not available in English yet“ aber wie ein Erscheinungstermin („in June“), und „though“ klang steif. Der Verweis auf die Bonusgeschichte „Junho“ direkt darunter zeigt, dass die Geschichte gemeint ist. „und wer weiß … Bis dahin“ entfällt bewusst, weil es auf Englisch nach einem Versprechen klänge."
+ },
+ {
+  "lektion": "lessons-sub-tag50",
+  "pfad": "tag55",
+  "vorher": "Tense overview · offers",
+  "nachher": "Tense overview · two offers",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„offers“ allein liest sich in der Kursliste wie „Sonderangebote“; gemeint sind Vascos zwei propostas. Von Hand angewendet (en-anwenden.py würde lessons-sub als Lektion neu bauen wollen); wirksam nach tools/i18n-bauen.py."
+ }
+]

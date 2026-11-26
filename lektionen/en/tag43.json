@@ -1,0 +1,360 @@
+{
+ "id": "tag43",
+ "title": "A carrinha",
+ "subtitle": "Part 2 · Week 7 · Day 43 · Departure · comigo, contigo, para mim · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Days 41 & 42)",
+   "items": [
+    {
+     "q": "Don’t worry (informal): Não te ___.",
+     "a": "preocupes"
+    },
+    {
+     "q": "Don’t say anything! (informal) → Não ___ nada!",
+     "a": "digas"
+    },
+    {
+     "q": "I’d like to … (polite, conditional): ",
+     "opts": [
+      "Gostaria de…",
+      "Quero…"
+     ],
+     "a": "Gostaria de… – polite"
+    },
+    {
+     "q": "My head hurts: ___ a cabeça.",
+     "a": "Dói-me"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Na estrada (14)",
+   "items": [
+    {
+     "pt": "a bagagem",
+     "de": "luggage",
+     "ipa": "[bɐˈgaʒɐ̃j̃]",
+     "audio": "v4301"
+    },
+    {
+     "pt": "a bagageira",
+     "de": "trunk (UK: boot) (Portugal!)",
+     "ipa": "[bɐgɐˈʒɐjɾɐ]",
+     "audio": "v4302"
+    },
+    {
+     "pt": "o depósito",
+     "de": "fuel tank",
+     "ipa": "[dɨˈpɔzitu]",
+     "audio": "v4303"
+    },
+    {
+     "pt": "o gasóleo",
+     "de": "diesel",
+     "ipa": "[gɐˈzɔlju]",
+     "audio": "v4304"
+    },
+    {
+     "pt": "a gasolina",
+     "de": "gasoline (UK: petrol)",
+     "ipa": "[gɐzuˈlinɐ]",
+     "audio": "v4305"
+    },
+    {
+     "pt": "encher",
+     "de": "to fill, to fill up (encher o depósito)",
+     "ipa": "[ẽˈʃeɾ]",
+     "audio": "v4306"
+    },
+    {
+     "pt": "a autoestrada",
+     "de": "highway (UK: motorway)",
+     "ipa": "[awtɔɨʃˈtɾadɐ]",
+     "audio": "v4307"
+    },
+    {
+     "pt": "a portagem",
+     "de": "toll",
+     "ipa": "[puɾˈtaʒɐ̃j̃]",
+     "audio": "v4308"
+    },
+    {
+     "pt": "conduzir",
+     "de": "to drive (a vehicle)",
+     "ipa": "[kõduˈziɾ]",
+     "audio": "v4309"
+    },
+    {
+     "pt": "a carta de condução",
+     "de": "driver’s license",
+     "ipa": "[ˈkaɾtɐ dɨ kõduˈsɐ̃w̃]",
+     "audio": "v4310"
+    },
+    {
+     "pt": "o cinto (de segurança)",
+     "de": "seat belt",
+     "ipa": "[ˈsĩtu]",
+     "audio": "v4311"
+    },
+    {
+     "pt": "à frente / atrás",
+     "de": "in front / in the back",
+     "ipa": "[a ˈfɾẽtɨ / ɐˈtɾaʃ]",
+     "audio": "v4312"
+    },
+    {
+     "pt": "a velocidade",
+     "de": "speed",
+     "ipa": "[vɨlusiˈdadɨ]",
+     "audio": "v4313"
+    },
+    {
+     "pt": "o mapa",
+     "de": "map",
+     "ipa": "[ˈmapɐ]",
+     "audio": "v4314"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: with me, with you, for us",
+   "html": "<i>(Voice message:)</i> In Part 1 you heard <i>Vens connosco?</i> and <i>Para mim, uma dose de peixe</i>, and I never explained them. Today you get the whole system, the forms that come after a <b>preposition</b>:<br><br><b>After para, de, sem, a, por, em:</b> <i>mim · ti · ele / ela · nós · vocês · eles / elas</i><br><i>Isto é <b>para mim</b>. · Gosto <b>de ti</b>. · Não vou <b>sem ti</b>. · Falam <b>de nós</b>.</i><br>Only <b>mim</b> and <b>ti</b> are special. The rest are the normal pronouns.<br><br><b>After com, they melt into one word:</b> <i><b>comigo</b> · <b>contigo</b> · com ele / com ela · <b>connosco</b> · <b>convosco</b> · com eles / com elas</i><br><i>Vens <b>comigo</b>? · Vou <b>contigo</b>. · Ele vai <b>connosco</b>. · Falo <b>convosco</b> depois.</i><br>(<i>connosco</i> with two n’s is European Portuguese. Brazil writes <i>conosco</i>.)<br><br><b>Rule of thumb:</b> “with” melts into one word, and every other preposition takes <i>mim / ti</i>. And never say <i>para eu</i> or <i>com tu</i>. That hurts Portuguese ears.<br><br>Drive carefully. I know that carrinha. Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "On Portuguese roads, three things surprise most visitors. First, almost all highways are <b>toll roads</b>, and you pay at the exit or with a <b>Via Verde</b> transponder. Second, diesel is called <b>gasóleo</b>, not <i>diesel</i>, and if you fill a diesel car with <i>gasolina</i>, you’ve got a problem. Third: Portuguese drivers like to go fast and brake late. The word João says twelve times today: <b>Cintos!</b> That’s “Buckle up!” Pronunciation: <i>comigo</i> = “koo-MEE-goo,” <i>connosco</i> = “koo-NOHSH-koo,” with a short oh and rounded lips."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Quem vem comigo?",
+   "hint": "Work it out: pronto, pronta = ready · a carta = short for carta de condução · a coisa mais alemã = the most German thing · Falta alguma coisa? = Is anything missing? · vazio = empty · vem ter connosco = comes to meet us · A esta velocidade = at this speed. Tomás is already in the back, fast asleep.",
+   "lines": [
+    {
+     "who": "João",
+     "pt": "Bom dia, malta! A carrinha está pronta. Quem vem comigo à frente?",
+     "audio": "d4301"
+    },
+    {
+     "who": "Ana",
+     "pt": "Eu não. Eu vou atrás com o Tomás. Ele dorme melhor comigo.",
+     "audio": "d4302"
+    },
+    {
+     "who": "Marie",
+     "pt": "Então vou eu contigo. Mas conduzes tu. Eu não tenho carta.",
+     "audio": "d4303"
+    },
+    {
+     "who": "João",
+     "pt": "Não tens carta de condução?",
+     "audio": "d4304"
+    },
+    {
+     "who": "Marie",
+     "pt": "Em Hamburgo não preciso. Tenho bicicleta e tenho metro.",
+     "audio": "d4305"
+    },
+    {
+     "who": "Ana",
+     "pt": "Isso é a coisa mais alemã que já ouvi.",
+     "audio": "d4306"
+    },
+    {
+     "who": "João",
+     "pt": "Cintos! A bagagem está toda na bagageira? Falta alguma coisa?",
+     "audio": "d4307"
+    },
+    {
+     "who": "Ana",
+     "pt": "Falta gasolina. O depósito está quase vazio.",
+     "audio": "d4308"
+    },
+    {
+     "who": "João",
+     "pt": "É gasóleo. E enchemos na autoestrada.",
+     "audio": "d4309"
+    },
+    {
+     "who": "Marie",
+     "pt": "A portagem pagamos nós, João. Tu já trazes a carrinha e conduzes.",
+     "audio": "d4310"
+    },
+    {
+     "who": "João",
+     "pt": "Combinado. Para mim o café, para vocês as portagens. Vamos. Sagres não vem ter connosco.",
+     "audio": "d4311"
+    },
+    {
+     "who": "Ana",
+     "pt": "A esta velocidade, Sagres vem primeiro.",
+     "audio": "d4312"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · mim, ti, comigo, contigo …",
+   "items": [
+    {
+     "q": "Are you coming with me? (informal) → Vens ___?",
+     "a": "comigo"
+    },
+    {
+     "q": "I’m going with you. (informal) → Vou ___.",
+     "a": "contigo"
+    },
+    {
+     "q": "He’s going with us. → Ele vai ___.",
+     "a": "connosco"
+    },
+    {
+     "q": "I’m not going without you. (informal) → Não vou sem ___.",
+     "a": "ti"
+    },
+    {
+     "q": "This is for me. → Isto é para ___.",
+     "a": "mim"
+    },
+    {
+     "q": "They’re talking about him. → Falam ___. (de + ele)",
+     "a": "dele"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Which form? (tap)",
+   "items": [
+    {
+     "q": "Are you coming with me? (informal) →",
+     "opts": [
+      "Vens comigo?",
+      "Vens com mim?"
+     ],
+     "a": "Vens comigo? – com + mim = comigo"
+    },
+    {
+     "q": "This is for you. (informal) →",
+     "opts": [
+      "Isto é para ti.",
+      "Isto é para tu."
+     ],
+     "a": "Isto é para ti. – after para: ti"
+    },
+    {
+     "q": "He’s going with us. →",
+     "opts": [
+      "Ele vai connosco.",
+      "Ele vai com nós."
+     ],
+     "a": "Ele vai connosco. – com + nós = connosco"
+    },
+    {
+     "q": "Without me! →",
+     "opts": [
+      "Sem mim!",
+      "Sem eu!"
+     ],
+     "a": "Sem mim! – after sem: mim"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "I don’t have a driver’s license.",
+     "satz": "Não tenho carta de condução.",
+     "a": "Não tenho carta de condução."
+    },
+    {
+     "q": "Who’s coming up front with me?",
+     "satz": "Quem vem comigo à frente?",
+     "a": "Quem vem comigo à frente?"
+    },
+    {
+     "q": "The tank is almost empty.",
+     "satz": "O depósito está quase vazio.",
+     "a": "O depósito está quase vazio."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "A Marie vai conduzir.",
+     "a": "False – she doesn’t have a driver’s license. In Hamburg, a bike and the metro are all she needs."
+    },
+    {
+     "q": "A carrinha anda a gasolina.",
+     "a": "False – diesel (“É gasóleo”). They’ll fill up on the highway."
+    },
+    {
+     "q": "A Marie e a Ana pagam as portagens.",
+     "a": "True – João brings the van and drives. He gets the coffee."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "Buckle up! → ___",
+     "a": "Cintos!"
+    },
+    {
+     "q": "We fill up the tank on the highway. → ___",
+     "a": "Enchemos o depósito na autoestrada."
+    },
+    {
+     "q": "Are you driving? (informal) → ___",
+     "a": "Conduzes tu?"
+    },
+    {
+     "q": "The luggage is in the trunk. → ___",
+     "a": "A bagagem está na bagageira."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Uma viagem de carro",
+   "html": "Plan a road trip with friends out loud, in six sentences with a preposition + pronoun: <i>Vens comigo? … vai connosco. Para mim… Sem ti não vou. Falamos de… A bagagem é para…</i><br><br>Then João’s command, short and loud: <i>Cintos!</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: Quilómetro zero",
+   "audio": "s43",
+   "text": "Oito da manhã, Lisboa. A carrinha branca com a porta azul está em frente da casa do João, carregada até ao teto: uma tenda, quatro sacos-cama, duas pranchas emprestadas, uma caixa de pastéis de nata (o João não aprende) e o Tomás, que chegou ontem de comboio do Porto com uma mochila e o martelo de plástico.<br>— O martelo vem connosco? — pergunta a Marie.<br>— O martelo vai a todo o lado — diz a Ana. — Já tentei escondê-lo. Ele encontra-o sempre.<br>O João dá a volta à chave. A carrinha tosse, pensa, e pega.<br>— Ouviram? À primeira!<br>Ninguém responde. Todos estão à espera do segundo barulho, o estranho. Não vem. A carrinha sai da rua a trinta à hora, com a Marie à frente, o mapa no colo, e a Ana atrás, com o Tomás já a dormir no ombro dela.<br>Passam a ponte Vasco da Gama. O Tejo é largo e brilhante e a Marie pensa que há um ano estava do outro lado, num quarto pequeno, sem saber dizer «autoestrada».<br>— Quantos quilómetros até Sagres? — pergunta o João.<br>— Trezentos e vinte.<br>— A esta velocidade?<br>— A esta velocidade, chegamos na quinta-feira.<br>A Ana ri atrás. O Tomás acorda, olha pela janela, vê o rio e diz, ainda meio a dormir:<br>— Já é o mar?<br>— Ainda não.<br>— Avisem-me quando for.<br>E volta a dormir. O João mete a terceira. A carrinha protesta, mas aceita. Quilómetro zero.",
+   "gloss": "Work it out: carregado = loaded · até ao teto = up to the roof · a tenda = the tent · o saco-cama = the sleeping bag · emprestado = borrowed · não aprende = never learns · a mochila = the backpack · esconder = to hide · dar a volta à chave = to turn the key · pegar = to start (an engine) · o colo = the lap · o ombro = the shoulder · largo = wide · brilhante = shining · quando for = when the time comes (Week 8) · meter a terceira = to put it into third gear · protestar = to protest",
+   "questions": [
+    {
+     "q": "O Tomás veio de comboio do Porto.",
+     "a": "True – with a backpack and the plastic hammer that Ana has tried (and failed) to hide."
+    },
+    {
+     "q": "A carrinha não pega à primeira.",
+     "a": "False – it starts on the first try. Even so, everyone waits for the strange noise."
+    },
+    {
+     "q": "A Marie vai à frente com o mapa.",
+     "a": "True – Ana sits in the back, with Tomás asleep on her shoulder."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now say <b>with me, with you, for us, without you</b> (<b>comigo, contigo, para nós, sem ti</b>) and name everything to do with the car. 320 kilometers at thirty kilometers an hour. Tomorrow, the Alentejo: <b>o sítio mais bonito e mais quente de Portugal</b>, the superlative."
+  }
+ ]
+}

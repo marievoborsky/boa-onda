@@ -1,0 +1,360 @@
+{
+ "id": "tag36",
+ "title": "A universidade",
+ "subtitle": "Part 2 · Week 6 · Day 36 · Coimbra · Relative clauses: que, onde, quem · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Days 34 & 35)",
+   "items": [
+    {
+     "q": "I’m moving in September: ___ em setembro. (mudar-se)",
+     "a": "Mudo-me"
+    },
+    {
+     "q": "Maybe (spoken, in Portugal!): ",
+     "opts": [
+      "se calhar",
+      "talvez"
+     ],
+     "a": "se calhar – in conversation; talvez needs a different verb form after it"
+    },
+    {
+     "q": "Lisbon is bigger than Porto: Lisboa é ___ do que o Porto.",
+     "a": "maior"
+    },
+    {
+     "q": "We’re going to show Ana the university: ___ mostrar a universidade à Ana.",
+     "a": "Vamos"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: A universidade (14)",
+   "items": [
+    {
+     "pt": "a faculdade",
+     "de": "faculty, school (of a university)",
+     "ipa": "[fɐkuɫˈdadɨ]",
+     "audio": "v3601"
+    },
+    {
+     "pt": "o curso",
+     "de": "degree program, course",
+     "ipa": "[ˈkuɾsu]",
+     "audio": "v3602"
+    },
+    {
+     "pt": "a matrícula",
+     "de": "enrollment, registration",
+     "ipa": "[mɐˈtɾikulɐ]",
+     "audio": "v3603"
+    },
+    {
+     "pt": "inscrever-se (em)",
+     "de": "to enroll (in), to sign up (for)",
+     "ipa": "[ĩʃkɾɨˈveɾsɨ]",
+     "audio": "v3604"
+    },
+    {
+     "pt": "o semestre",
+     "de": "semester",
+     "ipa": "[sɨˈmɛʃtɾɨ]",
+     "audio": "v3605"
+    },
+    {
+     "pt": "a biblioteca",
+     "de": "library",
+     "ipa": "[bibliuˈtɛkɐ]",
+     "audio": "v3606"
+    },
+    {
+     "pt": "o edifício",
+     "de": "building",
+     "ipa": "[idiˈfisju]",
+     "audio": "v3607"
+    },
+    {
+     "pt": "antigo / antiga",
+     "de": "old (things), former",
+     "ipa": "[ɐ̃ˈtigu / ɐ̃ˈtigɐ]",
+     "audio": "v3608"
+    },
+    {
+     "pt": "a torre",
+     "de": "tower",
+     "ipa": "[ˈtoʁɨ]",
+     "audio": "v3609"
+    },
+    {
+     "pt": "o sino",
+     "de": "bell",
+     "ipa": "[ˈsinu]",
+     "audio": "v3610"
+    },
+    {
+     "pt": "a tradição",
+     "de": "tradition",
+     "ipa": "[tɾɐdiˈsɐ̃w̃]",
+     "audio": "v3611"
+    },
+    {
+     "pt": "a capa",
+     "de": "cape, cloak (in Coimbra: the black student cape)",
+     "ipa": "[ˈkapɐ]",
+     "audio": "v3612"
+    },
+    {
+     "pt": "a república",
+     "de": "shared student house (a Coimbra tradition; also: republic)",
+     "ipa": "[ʁɛˈpublikɐ]",
+     "audio": "v3613"
+    },
+    {
+     "pt": "o colega / a colega",
+     "de": "fellow student, classmate, colleague",
+     "ipa": "[kuˈlɛgɐ]",
+     "audio": "v3614"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: relative clauses (who, which, that)",
+   "html": "<i>(Voice message, with seagulls in the background:)</i> In Coimbra you’ll be describing things all the time: <i>the university <b>that</b> was founded in 1290 · the tower <b>where</b> the bell hangs · the girl <b>with whom</b> I spoke</i>. In Portuguese, all you need for that is three little words:<br><br><b>que</b> = who / which / that, for people AND things, and it never changes:<br><i>O rapaz <b>que</b> canta. · A cidade <b>que</b> eu adoro. · Os livros <b>que</b> comprei.</i><br><br><b>onde</b> = where (place):<br><i>A universidade <b>onde</b> a Inês trabalha. · O café <b>onde</b> nos conhecemos.</i><br><br><b>quem</b> = whom, after a preposition, for people only:<br><i>A pessoa <b>com quem</b> falei. · O amigo <b>de quem</b> te falei. · A Inês, <b>a quem</b> devo tudo.</i><br><br><b>o que</b> = what (when there’s no noun before it): <i>Não percebi <b>o que</b> ele disse.</i><br><br>Important: in Portuguese you can <b>never drop</b> <i>que</i>, the way English drops “that” in “the city I love.” <i>A cidade que eu adoro</i>, not “a cidade eu adoro.” Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "Coimbra is Portugal’s oldest university (1290), and it works like a country of its own. The students wear the <b>capa negra</b> for celebrations, live in <b>repúblicas</b> (self-run shared houses with names and hundred-year-old rules), and have a tower with a bell called <b>Cabra</b>, “the goat,” because it used to bleat everyone out of bed every morning. And when someone tells you they’re <i>de Coimbra</i>, they often don’t mean the city but the university. Pronunciation: <i>que</i> is a very short <b>“k(uh),”</b> almost swallowed: <i>o rapaz que canta</i> = “oo ruh-PAHSH k(uh) KUN-tuh.”"
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: O dia dos alunos novos",
+   "hint": "Work it out: o aluno = student, pupil · o Tiago = a student who shows the new students around (a new side character) · fundada = founded · as escadas = the stairs, the steps · de que ninguém gosta = that nobody likes (gostar de + que) · Cabra = the goat (the bell’s name) · acordar = to wake (someone) up, to wake up · a Sé Velha = the Old Cathedral · esta semana = this week.",
+   "lines": [
+    {
+     "who": "Tiago",
+     "pt": "Bem-vindos! Eu sou o Tiago, sou do terceiro ano. Esta é a faculdade onde vocês vão ter aulas.",
+     "audio": "d3601"
+    },
+    {
+     "who": "Ana",
+     "pt": "É o edifício mais antigo que já vi.",
+     "audio": "d3602"
+    },
+    {
+     "who": "Tiago",
+     "pt": "A universidade foi fundada em 1290. Aquela torre que vês ali tem um sino que se chama Cabra.",
+     "audio": "d3603"
+    },
+    {
+     "who": "Marie",
+     "pt": "Cabra? Uma cabra?",
+     "audio": "d3604"
+    },
+    {
+     "who": "Tiago",
+     "pt": "Porque acordava os estudantes todas as manhãs. Uma tradição de que ninguém gosta.",
+     "audio": "d3605"
+    },
+    {
+     "who": "Ana",
+     "pt": "E a capa? Todos os estudantes usam capa?",
+     "audio": "d3606"
+    },
+    {
+     "who": "Tiago",
+     "pt": "Nas festas, sim. É a capa que vês nos fados de Coimbra. Eu canto num grupo.",
+     "audio": "d3607"
+    },
+    {
+     "who": "Marie",
+     "pt": "Tu cantas fado?",
+     "audio": "d3608"
+    },
+    {
+     "who": "Tiago",
+     "pt": "Todos os estudantes com quem eu vivo cantam. A nossa república chama-se «Os Kágados».",
+     "audio": "d3609"
+    },
+    {
+     "who": "Ana",
+     "pt": "Kágados? Isso é uma palavra?",
+     "audio": "d3610"
+    },
+    {
+     "who": "Tiago",
+     "pt": "É uma tradição. As repúblicas têm nomes estranhos. Esta semana cantamos nas escadas da Sé Velha. Venham.",
+     "audio": "d3611"
+    },
+    {
+     "who": "Marie",
+     "pt": "A Ana vem de certeza. Ela já está a olhar para a capa.",
+     "audio": "d3612"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · que, onde or quem?",
+   "items": [
+    {
+     "q": "A universidade ___ a Inês trabalha é antiga.",
+     "a": "onde"
+    },
+    {
+     "q": "O rapaz ___ canta chama-se Tiago.",
+     "a": "que"
+    },
+    {
+     "q": "A pessoa com ___ falei é do terceiro ano.",
+     "a": "quem"
+    },
+    {
+     "q": "Os livros ___ comprei são caros.",
+     "a": "que"
+    },
+    {
+     "q": "O café ___ nos conhecemos fica na Ribeira.",
+     "a": "onde"
+    },
+    {
+     "q": "Não percebi ___ ele disse.",
+     "a": "o que"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Two sentences into one (tap)",
+   "items": [
+    {
+     "q": "Aquela é a torre. A torre tem um sino. →",
+     "opts": [
+      "Aquela é a torre que tem um sino.",
+      "Aquela é a torre onde tem um sino."
+     ],
+     "a": "Aquela é a torre que tem um sino. – the tower is the subject (the tower has …) → que"
+    },
+    {
+     "q": "Esta é a cidade. Eu vivo nesta cidade. →",
+     "opts": [
+      "Esta é a cidade onde eu vivo.",
+      "Esta é a cidade que eu vivo."
+     ],
+     "a": "Esta é a cidade onde eu vivo. – place → onde"
+    },
+    {
+     "q": "O Tiago é o rapaz. Falei com o rapaz. →",
+     "opts": [
+      "O Tiago é o rapaz com quem falei.",
+      "O Tiago é o rapaz que falei."
+     ],
+     "a": "O Tiago é o rapaz com quem falei. – preposition + person → com quem"
+    },
+    {
+     "q": "Perdi as chaves. Comprei as chaves ontem. →",
+     "opts": [
+      "Perdi as chaves que comprei ontem.",
+      "Perdi as chaves quem comprei ontem."
+     ],
+     "a": "Perdi as chaves que comprei ontem. – thing → que"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "This is the building where we have classes.",
+     "satz": "Este é o edifício onde temos aulas.",
+     "a": "Este é o edifício onde temos aulas."
+    },
+    {
+     "q": "The boy who sings is called Tiago.",
+     "satz": "O rapaz que canta chama-se Tiago.",
+     "a": "O rapaz que canta chama-se Tiago."
+    },
+    {
+     "q": "The friend (fem.) I live with is from Porto.",
+     "satz": "A amiga com quem vivo é do Porto.",
+     "a": "A amiga com quem vivo é do Porto."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "A universidade de Coimbra foi fundada em 1290.",
+     "a": "True – the oldest in the country."
+    },
+    {
+     "q": "O sino chama-se Cabra porque é muito grande.",
+     "a": "False – because it woke the students every morning. A tradition “de que ninguém gosta.”"
+    },
+    {
+     "q": "O Tiago vive numa república que se chama «Os Kágados».",
+     "a": "True – the student houses in Coimbra have strange names."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "The city I love. → ___",
+     "a": "A cidade que eu adoro. / A cidade que adoro."
+    },
+    {
+     "q": "The house where I live. → ___",
+     "a": "A casa onde vivo. / A casa onde eu vivo. / A casa onde moro."
+    },
+    {
+     "q": "The friend (masc.) I told you about. (informal) → ___",
+     "a": "O amigo de quem te falei."
+    },
+    {
+     "q": "I don’t know what he wants. → ___",
+     "a": "Não sei o que ele quer."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: A cidade onde vivo",
+   "html": "Describe your city or town in six sentences, each one with a relative word: <i>A cidade onde vivo… A rua que… O café onde… A pessoa com quem… O bairro que… Do que eu mais gosto é…</i><br><br>Then repeat Tiago’s introduction, with the short “k(uh)”: <i>Esta é a faculdade onde vocês vão ter aulas.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A casa da Inês",
+   "audio": "s36",
+   "text": "A Inês vive num terceiro andar sem elevador, numa rua que sobe tanto que os carros parecem cansados. A casa é pequena, cheia de livros de medicina, com uma varanda de onde se vê o rio Mondego.<br>— Vocês dormem na sala — diz a Inês, que fala mais depressa do que o João e nunca parece cansada. — Eu saio às sete, volto às oito da noite. Há café na cozinha. Não toquem no meu esqueleto.<br>Há um esqueleto de plástico ao lado do sofá. Chama-se Alberto.<br>— É para estudar — diz a Inês. — E para assustar visitas.<br>À noite, depois do dia na universidade, a Ana está estranhamente calada.<br>— Estás com medo? — pergunta a Marie.<br>— Não. Sim. Um bocadinho. É tudo tão antigo. Tão sério. As pessoas com quem falei hoje sabem coisas que eu não sei.<br>— Há um ano eu não sabia dizer «olá».<br>— Isso é diferente.<br>— Não é. É exatamente igual. Tu vais aprender o que eles sabem. E daqui a um ano vais ser a rapariga que explica tudo aos novos.<br>A Ana olha para o Alberto. O Alberto olha para a Ana.<br>— O esqueleto concorda — diz a Marie.<br>Lá fora, a Cabra toca. São dez da noite, e ninguém em Coimbra precisa de acordar. Mas ela toca na mesma. É a tradição.",
+   "gloss": "Work it out: sobe tanto que = climbs so steeply that · parecer = to seem, to look · a medicina = medicine · de onde = from where · Não toquem em = Don’t touch … (you all) · o esqueleto = the skeleton · assustar = to scare · a visita = the visit, the visitor · estranhamente = strangely · um bocadinho = a little bit (Portugal!) · sério = serious · daqui a um ano = a year from now · toca = rings · na mesma = anyway",
+   "questions": [
+    {
+     "q": "A Inês vive no primeiro andar, com elevador.",
+     "a": "False – on the third floor with no elevator, on a steep street."
+    },
+    {
+     "q": "O esqueleto de plástico chama-se Alberto.",
+     "a": "True – for studying and for scaring visitors."
+    },
+    {
+     "q": "A Ana tem um bocadinho de medo da universidade.",
+     "a": "True – everything is so old and so serious. Marie’s reminder: a year ago, she herself couldn’t say “olá.”"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now describe things and people (<b>que, onde, com quem, o que</b>). That makes your sentences twice as long and twice as Portuguese. Tomorrow Ana goes looking for a place to live, and you’ll learn the most polite form in the language: <b>Gostaria de ver o quarto.</b>"
+  }
+ ]
+}

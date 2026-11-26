@@ -1,0 +1,333 @@
+{
+ "id": "tag56",
+ "title": "Exame final A2",
+ "subtitle": "Part 2 · Week 8 · Day 56 · Final test · 60 points · about 50 min",
+ "sections": [
+  {
+   "type": "note",
+   "title": "How it works",
+   "html": "This is the final test of Part 2, in the format of the Portuguese A2 exam, the <b>CIPLE</b>: reading, listening, writing, speaking. In the exam, grammar is tested inside the texts; here you practice it separately. Solve everything yourself first, then check and count your points. This isn’t about a grade: if you get 40 points, you can rent a room in Portugal, go to the doctor, have an argument, make up, and talk about your life. Write down your points for each part."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "One last tip before the test: say the answers <b>out loud</b>, the fill-in-the-blank ones too. Portuguese is a language you learn with your mouth, not with your eyes. And afterwards: <i>Vai à praia.</i> Whatever the beach. Whatever the country. There’s always a wave."
+  },
+  {
+   "type": "exercise",
+   "title": "A · Vocabulary from Part 2 (10 pts)",
+   "items": [
+    {
+     "q": "to miss (someone, somewhere)",
+     "a": "ter saudades (de)"
+    },
+    {
+     "q": "in the old days",
+     "a": "antigamente"
+    },
+    {
+     "q": "the rent",
+     "a": "a renda"
+    },
+    {
+     "q": "having a cold (fem., in Portugal!)",
+     "a": "constipada"
+    },
+    {
+     "q": "Hello? (on the phone, in Portugal!)",
+     "a": "Está?"
+    },
+    {
+     "q": "to make up (after a fight)",
+     "a": "fazer as pazes"
+    },
+    {
+     "q": "the breakdown (of a car)",
+     "a": "a avaria"
+    },
+    {
+     "q": "hopefully",
+     "a": "oxalá"
+    },
+    {
+     "q": "proud (fem.)",
+     "a": "orgulhosa"
+    },
+    {
+     "q": "to regret",
+     "a": "arrepender-se (de)"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "B · Simple past and imperfect (10 pts)",
+   "items": [
+    {
+     "q": "Quando eu ___ pequena, vivia no Porto. (ser)",
+     "a": "era"
+    },
+    {
+     "q": "Ontem ___ uma onda grande. (apanhar, eu)",
+     "a": "apanhei"
+    },
+    {
+     "q": "Nós ___ na rua todos os dias. (brincar)",
+     "a": "brincávamos"
+    },
+    {
+     "q": "Ele ___ dezassete anos. (ter – age)",
+     "a": "tinha"
+    },
+    {
+     "q": "De repente a carrinha ___. (parar)",
+     "a": "parou"
+    },
+    {
+     "q": "Não ___ renovar o seguro. (conseguir, eu)",
+     "a": "consegui"
+    },
+    {
+     "q": "Nós ___ de esperar duas horas. (ter de)",
+     "a": "tivemos"
+    },
+    {
+     "q": "Enquanto ele ___, eu já sabia. (falar)",
+     "opts": [
+      "falava",
+      "falou"
+     ],
+     "a": "falava"
+    },
+    {
+     "q": "Nunca ___ nada tão estúpido. (before that: fazer, eu)",
+     "opts": [
+      "tinha feito",
+      "fiz"
+     ],
+     "a": "tinha feito – past perfect"
+    },
+    {
+     "q": "Eu ___ de avião. (vir)",
+     "a": "vim"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "C · Pronouns (6 pts)",
+   "items": [
+    {
+     "q": "Vejo o Tomás. → Vejo-___.",
+     "a": "o"
+    },
+    {
+     "q": "Não vejo a Ana. → Não ___ vejo.",
+     "a": "a"
+    },
+    {
+     "q": "Bring me the menu (formal): Traga-___ a ementa.",
+     "a": "me"
+    },
+    {
+     "q": "Are you coming with me? (informal) → Vens ___?",
+     "a": "comigo"
+    },
+    {
+     "q": "This is for you (informal): Isto é para ___.",
+     "a": "ti"
+    },
+    {
+     "q": "My back hurts: ___ as costas.",
+     "a": "Doem-me"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "D · Conditional, subjunctive, imperative (10 pts)",
+   "items": [
+    {
+     "q": "I’d like to see the room: ___ de ver o quarto.",
+     "a": "Gostaria"
+    },
+    {
+     "q": "Would it be possible? → ___ possível?",
+     "a": "Seria"
+    },
+    {
+     "q": "I hope you come (informal): Espero que ___. (vir)",
+     "a": "venhas"
+    },
+    {
+     "q": "Maybe it’ll rain (talvez): Talvez ___. (chover)",
+     "a": "chova"
+    },
+    {
+     "q": "Hopefully it’ll be sunny: Oxalá ___ sol. (fazer)",
+     "a": "faça"
+    },
+    {
+     "q": "Paddle! (you all) → ___!",
+     "a": "Remem"
+    },
+    {
+     "q": "Stand up! (formal) → ___!",
+     "a": "Levante-se"
+    },
+    {
+     "q": "Don’t do that! (informal) → Não ___ isso!",
+     "a": "faças"
+    },
+    {
+     "q": "Don’t worry (informal): Não te ___.",
+     "a": "preocupes"
+    },
+    {
+     "q": "If it’s sunny, we’ll go (future): ",
+     "opts": [
+      "Se fizer sol, vamos.",
+      "Se faz sol, vamos."
+     ],
+     "a": "Se fizer sol, vamos. – futuro do conjuntivo (future subjunctive)"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "E · Comparisons, superlatives, numbers (6 pts)",
+   "items": [
+    {
+     "q": "Lisbon is bigger than Porto: Lisboa é ___ do que o Porto.",
+     "a": "maior"
+    },
+    {
+     "q": "as nice as: ___ simpático ___",
+     "a": "tão / como"
+    },
+    {
+     "q": "the most beautiful place: o sítio ___ ___",
+     "a": "mais bonito"
+    },
+    {
+     "q": "very hot: ___ (quente)",
+     "a": "quentíssimo"
+    },
+    {
+     "q": "360 = ___",
+     "a": "trezentos e sessenta"
+    },
+    {
+     "q": "Everything gets fixed here: ___ tudo.",
+     "a": "Arranja-se"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "F · Reading: A carta da Marie (8 pts)",
+   "audio": "r56",
+   "text": "Sagres, 30 de agosto<br><br>Querida avó Carolina,<br>escrevo-lhe em português, como a avó pediu. Se houver erros, a culpa é da Ana, que não está aqui para corrigir.<br>O verão foi o mais rápido da minha vida. Cheguei há dez dias com uma carrinha que não devia chegar, e desde então dou aulas todas as manhãs a pessoas que caem tanto como eu caía no ano passado. Na primeira semana, um alemão de Munique ficou de pé pela primeira vez e gritou tanto que o Vasco pensou que se tinha magoado.<br>O Tomás ficou em terceiro na competição. Foi justo: os dois primeiros são de Sagres e surfam desde bebés. Ele dormiu com o boné. Acho que ainda dorme com o boné.<br>A Ana já está em Coimbra, na república com o Tiago e onze colegas. Diz que canta às sextas. Não acredito, mas espero que seja verdade.<br>E eu decidi: fico. No inverno faço um curso em Lisboa, no sofá do João, que é mau. No verão volto para aqui, de vez. Sei que a avó queria que eu voltasse para o Porto. Mas o Porto fica a três horas de comboio, e o São João é em junho, e eu tenho um manjerico na sua varanda que precisa de mim.<br>Obrigada pelo martelo de 1968. Não o levei, como combinámos. Mas levei a história.<br>Um beijinho grande,<br>Marie<br><br>P.S.: A carrinha chegou. Diga à Inês.",
+   "gloss": "Read first, then listen. Work it out: Se houver = if there are (future) · desde então = since then · desde bebés = since they were babies · queria que eu voltasse = wanted me to come back (a more advanced form, just recognize it) · Diga = tell (formal). True or false:",
+   "questions": [
+    {
+     "q": "A Marie escreve a carta em alemão.",
+     "a": "False – in Portuguese, as promised in Porto. Any mistakes are Ana’s fault."
+    },
+    {
+     "q": "A Marie chegou a Sagres há dez dias.",
+     "a": "True – in a van that really shouldn’t have made it."
+    },
+    {
+     "q": "O alemão de Munique magoou-se.",
+     "a": "False – he stood up for the first time and shouted so loudly that Vasco thought he was hurt."
+    },
+    {
+     "q": "O Tomás ganhou a competição.",
+     "a": "False – third, and that was fair."
+    },
+    {
+     "q": "A Ana vive em Coimbra com onze colegas.",
+     "a": "True – in the república with Tiago."
+    },
+    {
+     "q": "No inverno, a Marie vai fazer um curso em Lisboa.",
+     "a": "True – on João’s bad sofa."
+    },
+    {
+     "q": "A avó queria que a Marie voltasse para Hamburgo.",
+     "a": "False – to Porto."
+    },
+    {
+     "q": "A Marie levou o martelo de 1968 para Sagres.",
+     "a": "False – just the story, as agreed."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "G · Listening: A última noite (6 pts)",
+   "audio": "s56h",
+   "listen": true,
+   "text": "Na última noite de agosto, o grupo que ainda está em Sagres sobe ao Cabo de São Vicente: o Vasco, o João, o Tomás, a Marie. E o Martim, o rapaz de Lisboa que tinha medo de tudo, que ficou mais uma semana e agora só tem medo de algumas coisas.<br>O sol desce devagar. O vento é forte. O farol ainda está apagado.<br>— No ano passado estávamos aqui — diz o João. — Com a Ana. E a mãe dela.<br>— E eu escrevi «eu volto» — diz a Marie.<br>— E voltaste.<br>— Voltei. E vou voltar outra vez. E outra.<br>O Tomás está sentado na pedra mais alta, com o boné e a bomba de água. Olha para o mar como quem já sabe o que quer. Tem treze anos. Sabe.<br>— Vasco — diz. — Para o ano quero ser ajudante. Como a Marie.<br>— Para o ano tens catorze.<br>— A Marie tinha dezoito no primeiro dia e não sabia dizer nada. Eu já sei dizer tudo.<br>O Vasco olha para a Marie. A Marie olha para o Tomás. E diz-lhe a frase que lhe disseram a ela, neste sítio, há um ano e uma vida:<br>— Aqui é o fim do mundo, Tomás. Mas para ti foi só o começo.<br>O farol acende-se. Ninguém diz mais nada. Não é preciso.",
+   "gloss": "Listen first, then the questions (1 point per question), then read. Work it out: apagado = off (a light) · descer = to sink, to go down · como quem = like someone who · uma vida = a life, a lifetime",
+   "questions": [
+    {
+     "q": "O Martim foi para Lisboa depois do acidente.",
+     "a": "False – he stayed one more week, and now he’s only afraid of some things."
+    },
+    {
+     "q": "A Ana está no Cabo com o grupo.",
+     "a": "False – she’s already in Coimbra. João remembers last year, when she was with them."
+    },
+    {
+     "q": "A Marie escreveu «eu volto» no ano passado.",
+     "a": "True – and she came back."
+    },
+    {
+     "q": "O Tomás quer ser ajudante para o ano.",
+     "a": "True – at fourteen. “Eu já sei dizer tudo.”"
+    },
+    {
+     "q": "O Vasco diz ao Tomás a frase do começo.",
+     "a": "False – Marie says it: “Para ti foi só o começo.”"
+    },
+    {
+     "q": "No fim, o farol está apagado.",
+     "a": "False – it comes on. And nobody says anything more."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "H · Writing: Uma carta (4 pts)",
+   "html": "Write a short letter to someone in Portugal, five sentences, 1 point per correct sentence:<br><br>1. How you’re doing (present) · 2. What you did this summer (simple past) · 3. How things used to be (imperfect) · 4. What you’re planning (ir + infinitive) · 5. A wish with <i>espero que</i><br><br>Model: <i>Estou bem. Este verão aprendi a surfar. Antigamente tinha medo do mar. Para o ano vou voltar. Espero que estejas bem.</i>"
+  },
+  {
+   "type": "note",
+   "title": "Scoring (60 points)",
+   "html": "<b>52–60:</b> Parabéns! That’s A2 with room to spare. You can take care of everything daily life in Portugal asks of you, and you can tell stories. If you want to make it official: the <b>CIPLE</b> is offered in many places, outside Portugal too. You’re ready.<br><b>40–51:</b> Muito bem! Look at part D: the subjunctive and the imperative are the forms that need the most review. A tip: say three sentences with <i>espero que</i> every day.<br><b>below 40:</b> Part 2 was a big step. Repeat the weekly tests (Days 35, 42, 49) and then take this test again. The second round is always better.<br><br><b>And now?</b> Your words stay in the Notebook tab, your tricky words in the Today tab, the stories in the Texts tab. The next part is not available in English yet. But Marie does come back to Sagres in June, and you can read about it in the bonus story below. <b>Boa onda.</b>"
+  },
+  {
+   "type": "story",
+   "title": "Bonus · Short story: Junho",
+   "audio": "s56",
+   "text": "Junho, um ano depois. Praia da Mareta, seis da manhã. O mar está liso, o sol ainda está atrás das falésias, e à porta da escola de surf estão duas pessoas com café na mão.<br>Uma tem trinta e dois anos, cabelo com sal e uma cicatriz no nariz. A outra tem vinte anos, sotaque de Hamburgo e um contrato de instrutora assinado ontem à noite.<br>— Vinte alunos hoje — diz o Vasco. — Dez principiantes de manhã. São teus.<br>— Já sei.<br>— Um deles é alemão. Diz que fala português.<br>— Já sei o que isso quer dizer.<br>Às oito chegam os dez. Entre eles, um miúdo de catorze anos com um boné velho e uma prancha grande demais, que não é aluno: é ajudante. Chegou ontem do Porto, de comboio, com uma mochila, uma bomba de água e um martelo de plástico.<br>— Tomás — diz a Marie. — Deita, rema, de pé. Sabes o que fazer?<br>— Sei.<br>— Então mostra-lhes. Em português.<br>O Tomás deita-se na prancha, na areia, e dez adultos de cinco países deitam-se ao lado dele. A Marie olha para o mar. Depois para o Vasco, que faz o gesto do polegar sem dizer nada. Depois para o telemóvel, onde há uma mensagem da Ana, de Coimbra, das cinco e meia da manhã, porque a Ana canta às sextas e depois não dorme:<br>«Primeiro dia? Não te esqueças: no Porto é melhor. Mas aí também não é mau. Boa onda.»<br>A Marie guarda o telemóvel. Respira fundo. E diz, alto, com o sotaque que nunca vai perder:<br>— Bom dia. Eu sou a Marie. Hoje vamos aprender a cair.<br><br>Fim.",
+   "gloss": "A reward, no points. Work it out: um ano depois = a year later · a cicatriz = the scar · assinado = signed · o que isso quer dizer = what that means · entre eles = among them · Não te esqueças = don’t forget (informal) · aí = there (where you are)",
+   "questions": [
+    {
+     "q": "Um ano depois, a Marie é instrutora com contrato.",
+     "a": "True – signed last night."
+    },
+    {
+     "q": "O Tomás vem a Sagres como aluno.",
+     "a": "False – as a helper, at fourteen, with his cap, the water pump and the hammer."
+    },
+    {
+     "q": "A primeira frase da Marie mudou.",
+     "a": "False – “Bom dia. Eu sou a Marie. Hoje vamos aprender a cair.” Just like on the first day."
+    }
+   ]
+  }
+ ]
+}

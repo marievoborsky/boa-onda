@@ -1,0 +1,344 @@
+{
+ "id": "tag33",
+ "title": "No Porto é melhor",
+ "subtitle": "Part 2 · Week 5 · Day 33 · Comparing · mais … do que, tão … como · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 32)",
+   "items": [
+    {
+     "q": "I see him: Vejo-___.",
+     "a": "o"
+    },
+    {
+     "q": "I don’t see them (the sardines): Não ___ vejo.",
+     "a": "as"
+    },
+    {
+     "q": "I’m going to buy it (the basil): Vou ___.",
+     "a": "comprá-lo"
+    },
+    {
+     "q": "Midnight: a ___",
+     "a": "meia-noite"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Comparar (14)",
+   "items": [
+    {
+     "pt": "melhor",
+     "de": "better",
+     "ipa": "[mɨˈʎɔɾ]",
+     "audio": "v3301"
+    },
+    {
+     "pt": "pior",
+     "de": "worse",
+     "ipa": "[piˈɔɾ]",
+     "audio": "v3302"
+    },
+    {
+     "pt": "maior",
+     "de": "bigger",
+     "ipa": "[mɐˈjɔɾ]",
+     "audio": "v3303"
+    },
+    {
+     "pt": "mais pequeno / mais pequena",
+     "de": "smaller (Portugal!)",
+     "ipa": "[majʃ pɨˈkenu / pɨˈkenɐ]",
+     "audio": "v3304"
+    },
+    {
+     "pt": "mais … do que",
+     "de": "more … than",
+     "ipa": "[majʃ … du kɨ]",
+     "audio": "v3305"
+    },
+    {
+     "pt": "menos … do que",
+     "de": "less … than",
+     "ipa": "[ˈmenuʃ … du kɨ]",
+     "audio": "v3306"
+    },
+    {
+     "pt": "tão … como",
+     "de": "as … as",
+     "ipa": "[tɐ̃w̃ … ˈkomu]",
+     "audio": "v3307"
+    },
+    {
+     "pt": "a opinião",
+     "de": "opinion",
+     "ipa": "[ɔpiˈnjɐ̃w̃]",
+     "audio": "v3308"
+    },
+    {
+     "pt": "concordar (com)",
+     "de": "to agree (with)",
+     "ipa": "[kõkuɾˈdaɾ]",
+     "audio": "v3309"
+    },
+    {
+     "pt": "discordar (de)",
+     "de": "to disagree (with)",
+     "ipa": "[diʃkuɾˈdaɾ]",
+     "audio": "v3310"
+    },
+    {
+     "pt": "a francesinha",
+     "de": "Porto’s sandwich with meat, cheese and sauce",
+     "ipa": "[fɾɐ̃sɨˈziɲɐ]",
+     "audio": "v3311"
+    },
+    {
+     "pt": "o bacalhau",
+     "de": "salt cod",
+     "ipa": "[bɐkɐˈʎaw]",
+     "audio": "v3312"
+    },
+    {
+     "pt": "a discussão",
+     "de": "discussion, argument",
+     "ipa": "[diʃkuˈsɐ̃w̃]",
+     "audio": "v3313"
+    },
+    {
+     "pt": "barulhento / barulhenta",
+     "de": "noisy, loud",
+     "ipa": "[bɐɾuˈʎẽtu / bɐɾuˈʎẽtɐ]",
+     "audio": "v3314"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: comparing",
+   "html": "<i>(Voice message:)</i> If you’re sitting at a table in Portugal with people from Porto and Lisbon, there’s only one thing you need today: <b>comparing</b>.<br><br><b>more / less … than:</b> <i>mais … <b>do que</b></i> · <i>menos … <b>do que</b></i><br><i>Lisboa é <b>mais</b> grande <b>do que</b> o Porto? – No, there’s a word for that: <b>maior</b>.</i><br><br><b>Four comparisons have words of their own</b> (just as English says “better,” not “gooder”):<br><i>bom → <b>melhor</b> · mau → <b>pior</b> · grande → <b>maior</b> · pequeno → <b>mais pequeno</b></i><br>Yes, “mais pequeno”: that’s how people say it in Portugal. <i>menor</i> exists too, but it’s used more for amounts and abstract things.<br><br><b>as … as:</b> <i><b>tão</b> simpático <b>como</b></i> – <i>As pessoas do Porto são <b>tão</b> simpáticas <b>como</b> as de Lisboa.</i><br>With nouns: <i><b>tanto</b> peixe <b>como</b> carne</i>.<br><br><b>Giving your opinion:</b> <i><b>Acho que</b>… · <b>Na minha opinião</b>… · <b>Concordo</b> com a Ana. · <b>Discordo</b>. · <b>Tens razão</b>.</i><br><br>And when things get serious: <i>Eu prefiro Sagres.</i> Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "The Porto–Lisbon rivalry is serious and, at the same time, a joke both sides keep alive. People from Porto are called <b>tripeiros</b> (after the tripe they supposedly eat), people from Lisbon <b>alfacinhas</b> (“little lettuces”). You know my line: <i>No Porto é melhor!</i> People from Lisbon answer with a tired smile. And the <b>francesinha</b>? A sandwich with steak, sausage and ham, covered in melted cheese, with a beer sauce. You eat it once and talk about it for a year. <b>do que</b> is pronounced “doo k(uh),” very short."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Ao almoço",
+   "hint": "Work it out: o bacalhau à Brás = salt cod with egg and crispy matchstick potatoes (a Lisbon classic) · o país = the country · eu sou suspeito = I’m biased · achar = to find, to think · Diz. = Say it. · pensava = I thought · Isso é verdade = that’s true · tens de = you have to · preferir = to prefer (eu prefiro) · o / a diplomata.",
+   "lines": [
+    {
+     "who": "João",
+     "pt": "A francesinha é boa. Mas o bacalhau à Brás de Lisboa é melhor.",
+     "audio": "d3301"
+    },
+    {
+     "who": "Ana",
+     "pt": "Melhor?! A francesinha é o melhor prato do país.",
+     "audio": "d3302"
+    },
+    {
+     "who": "Pai",
+     "pt": "Concordo com a Ana. Mas eu sou suspeito.",
+     "audio": "d3303"
+    },
+    {
+     "who": "Marie",
+     "pt": "Eu acho as duas cidades bonitas. Lisboa é maior, o Porto é mais…",
+     "audio": "d3304"
+    },
+    {
+     "who": "Ana",
+     "pt": "Mais bonito. Diz. Mais bonito.",
+     "audio": "d3305"
+    },
+    {
+     "who": "Marie",
+     "pt": "Mais pequeno. E mais barulhento do que eu pensava.",
+     "audio": "d3306"
+    },
+    {
+     "who": "João",
+     "pt": "E mais frio. E chove mais do que em Lisboa.",
+     "audio": "d3307"
+    },
+    {
+     "who": "Pai",
+     "pt": "Mas as pessoas são mais simpáticas.",
+     "audio": "d3308"
+    },
+    {
+     "who": "João",
+     "pt": "Isso é verdade. Tão simpáticas como as de Lisboa. Quase.",
+     "audio": "d3309"
+    },
+    {
+     "who": "Ana",
+     "pt": "Marie, tu tens de decidir. Porto ou Lisboa?",
+     "audio": "d3310"
+    },
+    {
+     "who": "Marie",
+     "pt": "Eu? Eu prefiro Sagres.",
+     "audio": "d3311"
+    },
+    {
+     "who": "Pai",
+     "pt": "Resposta de diplomata. Come mais bacalhau.",
+     "audio": "d3312"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · mais / menos … do que",
+   "items": [
+    {
+     "q": "O Porto é ___ pequeno ___ Lisboa.",
+     "a": "mais / do que"
+    },
+    {
+     "q": "Lisboa é ___ (bigger) ___ o Porto.",
+     "a": "maior / do que"
+    },
+    {
+     "q": "No Porto chove ___ (more) ___ em Lisboa.",
+     "a": "mais / do que"
+    },
+    {
+     "q": "Em Sagres há ___ (fewer) pessoas ___ no Porto.",
+     "a": "menos / do que"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · tão … como",
+   "items": [
+    {
+     "q": "As pessoas do Porto são ___ simpáticas ___ as de Lisboa.",
+     "a": "tão / como"
+    },
+    {
+     "q": "O João é ___ alto ___ o Vasco.",
+     "a": "tão / como"
+    },
+    {
+     "q": "A Marie fala ___ bem ___ a Ana? Quase.",
+     "a": "tão / como"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Which word? (tap)",
+   "items": [
+    {
+     "q": "Este café é ___ do que aquele. (better)",
+     "opts": [
+      "melhor",
+      "mais bom"
+     ],
+     "a": "melhor – there’s no such thing as “mais bom”"
+    },
+    {
+     "q": "Hamburgo é ___ do que o Porto. (bigger)",
+     "opts": [
+      "maior",
+      "mais grande"
+     ],
+     "a": "maior – a word of its own"
+    },
+    {
+     "q": "O Tomás é ___ do que a Ana. (smaller)",
+     "opts": [
+      "mais pequeno",
+      "menos grande"
+     ],
+     "a": "mais pequeno – the usual form in Portugal (“menor” works too, more for amounts)"
+    },
+    {
+     "q": "O tempo hoje está ___ do que ontem. (worse)",
+     "opts": [
+      "pior",
+      "mais mau"
+     ],
+     "a": "pior – a word of its own"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "O pai da Ana concorda com o João.",
+     "a": "False – he agrees with Ana (and admits he’s biased)."
+    },
+    {
+     "q": "Segundo o João, no Porto chove mais do que em Lisboa.",
+     "a": "True – and it’s colder."
+    },
+    {
+     "q": "A Marie decide: Porto.",
+     "a": "False – “Eu prefiro Sagres.” A diplomat’s answer."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Build the sentence",
+   "items": [
+    {
+     "q": "I agree with Ana.",
+     "satz": "Concordo com a Ana.",
+     "a": "Concordo com a Ana."
+    },
+    {
+     "q": "Lisbon is bigger than Porto.",
+     "satz": "Lisboa é maior do que o Porto.",
+     "a": "Lisboa é maior do que o Porto."
+    },
+    {
+     "q": "I prefer Sagres.",
+     "satz": "Eu prefiro Sagres.",
+     "a": "Eu prefiro Sagres."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: A tua cidade e o Porto",
+   "html": "Compare your town with Porto in six sentences: <i>A minha cidade é maior / mais pequena do que o Porto. É tão bonita como… Chove mais / menos… As pessoas são…</i><br><br>Then your opinion, out loud and with conviction: <i>Na minha opinião, … Concordo. Discordo. Tens razão.</i> And to finish, Ana’s line, with all her pride: <i>No Porto é melhor!</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A ponte",
+   "audio": "s33",
+   "text": "Depois do almoço, a discussão continua na rua. O João defende Lisboa, a Ana defende o Porto, o pai defende o bacalhau, e o Tomás defende Sagres, porque o Vasco vive lá.<br>— Sagres não é uma cidade — diz a Ana.<br>— Por isso é melhor — diz o Tomás.<br>Sobem até à Ponte D. Luís. Do tabuleiro de cima vê-se tudo: o rio, os barcos, as casas de Gaia, as pessoas pequenas lá em baixo. O vento é forte. A Marie segura o cabelo com as duas mãos.<br>— Em Hamburgo há mais pontes do que em Veneza — diz.<br>— Isso é verdade? — pergunta o João.<br>— Dizem que sim. Nunca contei.<br>— Mas nenhuma é tão bonita como esta — diz a Ana, sem olhar para a ponte. Olha para o telemóvel. Está calada há dez minutos, o que não é normal.<br>— Estás bem? — pergunta a Marie, baixinho.<br>— Estou. Estou à espera de uma resposta.<br>— De quem?<br>— Amanhã conto. Se a resposta for boa.<br>O João, que ouviu tudo, não diz nada. O Tomás, que não ouviu nada, aponta para o rio:<br>— Ali! Um surfista!<br>Não é um surfista. É um homem num barco pequeno, a pescar. Mas ninguém o corrige. É um dia demasiado bonito para isso.",
+   "gloss": "Work it out: defender = to defend · o tabuleiro de cima = the upper deck (of the bridge) · Gaia = Vila Nova de Gaia, the city across the river · segurar = to hold on to · Veneza = Venice · Dizem que sim = so they say · nenhuma = none · calado, calada = quiet, silent · Se a resposta for boa = if the answer is good (a more advanced form, just recognize it) · apontar = to point at · pescar = to fish · corrigir = to correct · demasiado = too (much)",
+   "questions": [
+    {
+     "q": "O Tomás defende Sagres porque o Vasco vive lá.",
+     "a": "True – and since Sagres isn’t a city, that’s exactly why (“por isso”) it’s better."
+    },
+    {
+     "q": "A Ana está muito faladora na ponte.",
+     "a": "False – she’s been quiet for ten minutes, waiting for an answer. That’s not normal."
+    },
+    {
+     "q": "O Tomás vê um surfista no rio.",
+     "a": "False – a man fishing in a small boat. But nobody corrects him."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now compare (<b>mais … do que, tão … como, melhor, maior, mais pequeno</b>) and give your opinion. Ana is waiting for an answer, Marie is keeping a secret, and tomorrow both come out: <b>O plano</b>, and how to talk about the future."
+  }
+ ]
+}

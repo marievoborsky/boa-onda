@@ -1,0 +1,364 @@
+{
+ "id": "tag31",
+ "title": "A avó conta",
+ "subtitle": "Part 2 · Week 5 · Day 31 · Simple past or imperfect? · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 30)",
+   "items": [
+    {
+     "q": "When I was little: Quando ___ pequena",
+     "a": "era"
+    },
+    {
+     "q": "We used to live in Porto: ___ no Porto. (viver)",
+     "a": "Vivíamos"
+    },
+    {
+     "q": "There were no cars: Não ___ carros.",
+     "a": "havia"
+    },
+    {
+     "q": "She was eight: ___ oito anos.",
+     "a": "Tinha"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Uma história (14)",
+   "items": [
+    {
+     "pt": "enquanto",
+     "de": "while",
+     "ipa": "[ẽˈkwɐ̃tu]",
+     "audio": "v3101"
+    },
+    {
+     "pt": "de repente",
+     "de": "suddenly",
+     "ipa": "[dɨ ʁɨˈpẽtɨ]",
+     "audio": "v3102"
+    },
+    {
+     "pt": "naquela altura",
+     "de": "back then, at that time",
+     "ipa": "[nɐˈkɛlɐ aɫˈtuɾɐ]",
+     "audio": "v3103"
+    },
+    {
+     "pt": "conhecer",
+     "de": "to meet (for the first time), to know (people, places)",
+     "ipa": "[kuɲɨˈseɾ]",
+     "audio": "v3104"
+    },
+    {
+     "pt": "apaixonar-se (por)",
+     "de": "to fall in love (with)",
+     "ipa": "[ɐpajʃuˈnaɾsɨ]",
+     "audio": "v3105"
+    },
+    {
+     "pt": "casar-se (com)",
+     "de": "to get married (to)",
+     "ipa": "[kɐˈzaɾsɨ]",
+     "audio": "v3106"
+    },
+    {
+     "pt": "o namorado / a namorada",
+     "de": "boyfriend / girlfriend",
+     "ipa": "[nɐmuˈɾadu / nɐmuˈɾadɐ]",
+     "audio": "v3107"
+    },
+    {
+     "pt": "a festa",
+     "de": "party, festival",
+     "ipa": "[ˈfɛʃtɐ]",
+     "audio": "v3108"
+    },
+    {
+     "pt": "acontecer",
+     "de": "to happen",
+     "ipa": "[ɐkõtɨˈseɾ]",
+     "audio": "v3109"
+    },
+    {
+     "pt": "contar",
+     "de": "to tell (also: to count)",
+     "ipa": "[kõˈtaɾ]",
+     "audio": "v3110"
+    },
+    {
+     "pt": "a história",
+     "de": "story (also: history)",
+     "ipa": "[iʃˈtɔɾjɐ]",
+     "audio": "v3111"
+    },
+    {
+     "pt": "o baile",
+     "de": "a dance (the evening event)",
+     "ipa": "[ˈbajlɨ]",
+     "audio": "v3112"
+    },
+    {
+     "pt": "nervoso / nervosa",
+     "de": "nervous",
+     "ipa": "[nɨɾˈvozu / nɨɾˈvɔzɐ]",
+     "audio": "v3113"
+    },
+    {
+     "pt": "o coração",
+     "de": "heart",
+     "ipa": "[kuɾɐˈsɐ̃w̃]",
+     "audio": "v3114"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: photo or film?",
+   "html": "<i>(Voice message:)</i> Now you have two past tenses, and every day the question is the same: <b>which one?</b> My trick:<br><br><b>Simple past = photo.</b> One event, one moment, “and then … happened”: <i>Um rapaz <b>deu</b>-me com um martelo. Ele <b>pediu</b> desculpa. <b>Casámos</b>.</i><br><b>Imperfect = the film running in the background.</b> How things were while something happened (states, age, weather, habits): <i><b>Chovia</b>. <b>Tinha</b> dezassete anos. <b>Estávamos</b> na Ribeira.</i><br><br><b>Together in one sentence:</b> <i><b>Estava</b> a chover quando <b>cheguei</b>.</i> – “It was raining (film) when I arrived (photo).”<br><i><b>Enquanto</b> ele <b>falava</b>, eu já <b>sabia</b>.</i> – after enquanto (while): imperfect.<br><br><b>Signal words:</b> <i>de repente, ontem, uma vez, depois</i> → simple past · <i>enquanto, antigamente, sempre, todos os dias, naquela altura</i> → imperfect.<br><br><b>Three verbs change their meaning:</b><br><i>conhecer</i>: <b>conheci</b> = I met (for the first time) · <b>conhecia</b> = I knew (someone, a place)<br><i>saber</i>: <b>soube</b> = I found out · <b>sabia</b> = I knew (a fact)<br><i>querer</i>: <b>quis</b> = I wanted to (and did it) · <b>queria</b> = I wanted (a state, a wish)<br>Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<b>Era uma vez…</b> (“Once upon a time…”): every Portuguese fairy tale starts in the imperfect. In everyday life it also softens what you say: you’ve known <i>Queria um café</i> (not <i>quero</i>) for ages, and <i>Estava a pensar…</i> (“I was thinking…”) is the polite way to make a suggestion. And when you’re listening: <i>-ava</i> sounds like <b>“AH-vuh”</b> with a clear a, <i>-ia</i> like <b>“EE-uh”</b>: <i>vivia</i> = “vee-VEE-uh.” When you hear that short “EE-uh” at the end, it’s the imperfect."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Como conheceu o avô?",
+   "hint": "Work it out: o São João = St. John’s festival in Porto (June 23–24) · insistir = to insist · o vestido = the dress · a Ribeira = Porto’s riverside quarter · o fogo de artifício = the fireworks · dar com um martelo na cabeça = to bop someone on the head with a (plastic) hammer, a São João tradition! · furioso, furiosa = furious · pediu desculpa = apologized · à quarta vez = the fourth time · Come! = Eat!",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "Avó, como é que conheceu o avô?",
+     "audio": "d3101"
+    },
+    {
+     "who": "Avó",
+     "pt": "Foi em 1968, no São João. Eu tinha dezassete anos e não queria ir à festa.",
+     "audio": "d3102"
+    },
+    {
+     "who": "Marie",
+     "pt": "Porquê?",
+     "audio": "d3103"
+    },
+    {
+     "who": "Avó",
+     "pt": "Porque chovia! Chovia e eu tinha um vestido novo. Mas a minha irmã insistiu.",
+     "audio": "d3104"
+    },
+    {
+     "who": "João",
+     "pt": "E depois?",
+     "audio": "d3105"
+    },
+    {
+     "who": "Avó",
+     "pt": "Estávamos na Ribeira, a ver o fogo de artifício, e de repente um rapaz deu-me com um martelo de plástico na cabeça.",
+     "audio": "d3106"
+    },
+    {
+     "who": "Marie",
+     "pt": "O avô?",
+     "audio": "d3107"
+    },
+    {
+     "who": "Avó",
+     "pt": "O avô, sim. Eu fiquei furiosa. Ele pediu desculpa três vezes. À quarta vez, já não estava furiosa.",
+     "audio": "d3108"
+    },
+    {
+     "who": "João",
+     "pt": "E casaram-se?",
+     "audio": "d3109"
+    },
+    {
+     "who": "Avó",
+     "pt": "Dois anos depois. Enquanto ele falava, eu já sabia.",
+     "audio": "d3110"
+    },
+    {
+     "who": "João",
+     "pt": "A avó do Porto é melhor do que a minha.",
+     "audio": "d3111"
+    },
+    {
+     "who": "Avó",
+     "pt": "Todas as avós do Porto são melhores. Come, João.",
+     "audio": "d3112"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Simple past or imperfect? (tap)",
+   "items": [
+    {
+     "q": "Eu ___ dezassete anos. (ter)",
+     "opts": [
+      "tinha",
+      "tive"
+     ],
+     "a": "tinha – age is a state → imperfect"
+    },
+    {
+     "q": "De repente um rapaz ___-me na cabeça. (dar)",
+     "opts": [
+      "deu",
+      "dava"
+     ],
+     "a": "deu – sudden event → simple past"
+    },
+    {
+     "q": "___ e eu não queria ir. (chover)",
+     "opts": [
+      "Chovia",
+      "Choveu"
+     ],
+     "a": "Chovia – background, weather → imperfect"
+    },
+    {
+     "q": "A minha irmã ___. (insistir)",
+     "opts": [
+      "insistiu",
+      "insistia"
+     ],
+     "a": "insistiu – a one-time action → simple past"
+    },
+    {
+     "q": "Enquanto ele ___, eu já sabia. (falar)",
+     "opts": [
+      "falava",
+      "falou"
+     ],
+     "a": "falava – after enquanto (at the same time) → imperfect"
+    },
+    {
+     "q": "Dois anos depois ___-se. (casar)",
+     "opts": [
+      "casaram",
+      "casavam"
+     ],
+     "a": "casaram – event → simple past"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · conhecer, saber, querer: the meaning changes",
+   "items": [
+    {
+     "q": "Eu ___ (conhecer) o avô no São João. (= to meet)",
+     "a": "conheci"
+    },
+    {
+     "q": "Naquela altura eu não ___ (conhecer) o Porto. (= to know)",
+     "a": "conhecia"
+    },
+    {
+     "q": "Eu não ___ (querer) ir à festa. (a wish, a state)",
+     "a": "queria"
+    },
+    {
+     "q": "Eu ___ (saber) logo que era ele. (= to find out, to suddenly know)",
+     "a": "soube"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "It was raining and I had a new dress.",
+     "satz": "Chovia e eu tinha um vestido novo.",
+     "a": "Chovia e eu tinha um vestido novo."
+    },
+    {
+     "q": "Suddenly I saw Grandpa.",
+     "satz": "De repente vi o avô.",
+     "a": "De repente vi o avô."
+    },
+    {
+     "q": "While he was talking, I already knew.",
+     "satz": "Enquanto ele falava, eu já sabia.",
+     "a": "Enquanto ele falava, eu já sabia."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "A avó queria muito ir à festa.",
+     "a": "False – she didn’t want to, because it was raining. Her sister insisted."
+    },
+    {
+     "q": "O avô deu-lhe com um martelo de plástico na cabeça.",
+     "a": "True – that’s how people meet at São João."
+    },
+    {
+     "q": "Casaram-se no mesmo ano.",
+     "a": "False – two years later."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "I was seventeen. → ___",
+     "a": "Tinha dezassete anos."
+    },
+    {
+     "q": "It was raining. → ___",
+     "a": "Chovia. / Estava a chover."
+    },
+    {
+     "q": "They got married two years later. → ___",
+     "a": "Casaram-se dois anos depois."
+    },
+    {
+     "q": "How did you meet Vasco? (informal) → ___",
+     "a": "Como é que conheceste o Vasco?"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Como é que conheceste…?",
+   "html": "Tell the story of how you met someone: a friend, your partner, your favorite colleague. The trick: first the film, then the photo. <i>Naquela altura eu tinha… anos. Estava… Chovia / Fazia sol… E de repente…</i> At least six sentences, three in the imperfect, three in the simple past.<br><br>To finish, the sentence Avó said, slowly and with feeling: <i>Enquanto ele falava, eu já sabia.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: O caderno novo",
+   "audio": "s31",
+   "text": "A Marie comprou um caderno novo no Porto. O velho acabou em Sagres, na última página, com duas palavras. Este começa com a história da avó.<br>Escreve à noite, na cama, com o gato ao lado:<br>«Em 1968 a avó tinha dezassete anos. Chovia. Ela tinha um vestido novo e não queria ir à festa, mas foi. Estava na Ribeira quando um rapaz lhe deu com um martelo na cabeça. Ficou furiosa. Ele pediu desculpa três vezes. Casaram-se dois anos depois.»<br>Lê o texto duas vezes. Está certo? Perfeito para as coisas que aconteceram, imperfeito para como era. Acha que sim. Não tem a certeza. Amanhã pergunta à Ana.<br>Depois escreve mais uma linha:<br>«Há um ano eu não percebia a avó. Hoje a avó contou-me a história do avô e eu percebi tudo. Enquanto ela falava, eu não pensava em alemão. Nem uma vez.»<br>Fecha o caderno. No corredor, ouve a Ana ao telefone, baixinho:<br>— Sim… sim, eu sei que é longe… Não, ainda não disse a ninguém.<br>A Marie fica quieta. A Ana também tem um segredo. Esta casa está cheia deles.",
+   "gloss": "Work it out: acabou = ended · lhe deu = gave her (the hammer bop) · certo = right, correct · ter a certeza = to be sure · nem uma vez = not even once · o corredor = the hallway · quieto, quieta = still, quiet · cheio de = full of",
+   "questions": [
+    {
+     "q": "A Marie escreve a história da avó no caderno velho.",
+     "a": "False – in a new notebook. The old one ended in Sagres with “eu volto.”"
+    },
+    {
+     "q": "Enquanto a avó falava, a Marie pensava em alemão.",
+     "a": "False – “Nem uma vez.” Not even once."
+    },
+    {
+     "q": "A Ana também tem um segredo.",
+     "a": "True – a phone call in the hallway: “ainda não disse a ninguém.”"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now decide: <b>photo or film</b>, simple past or imperfect. And you know the three verbs that change their meaning with the tense. Tomorrow is June 23: <b>São João</b>, the longest night in Porto, with plastic hammers, basil and the little words <i>o, a, os, as</i>."
+  }
+ ]
+}

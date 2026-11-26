@@ -1,0 +1,360 @@
+{
+ "id": "tag41",
+ "title": "Não te preocupes",
+ "subtitle": "Part 2 · Week 6 · Day 41 · Arguing and making up · Negative commands · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 40)",
+   "items": [
+    {
+     "q": "He said that he was tired: Ele disse ___ estava cansado.",
+     "a": "que"
+    },
+    {
+     "q": "She asked if I was coming: Ela perguntou ___ eu vinha.",
+     "a": "se"
+    },
+    {
+     "q": "Hello? (on the phone) → ___?",
+     "a": "Está"
+    },
+    {
+     "q": "«Vou a Sagres.» → Disse que ___ a Sagres.",
+     "opts": [
+      "ia",
+      "vai"
+     ],
+     "a": "ia"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Amizade (14)",
+   "items": [
+    {
+     "pt": "zangar-se (com)",
+     "de": "to get angry, to argue (with)",
+     "ipa": "[zɐ̃ˈgaɾsɨ]",
+     "audio": "v4101"
+    },
+    {
+     "pt": "pedir desculpa",
+     "de": "to apologize",
+     "ipa": "[pɨˈdiɾ dɨʃˈkuɫpɐ]",
+     "audio": "v4102"
+    },
+    {
+     "pt": "a culpa",
+     "de": "fault, blame",
+     "ipa": "[ˈkuɫpɐ]",
+     "audio": "v4103"
+    },
+    {
+     "pt": "preocupar-se (com)",
+     "de": "to worry (about)",
+     "ipa": "[pɾiɔkuˈpaɾsɨ]",
+     "audio": "v4104"
+    },
+    {
+     "pt": "confiar (em)",
+     "de": "to trust",
+     "ipa": "[kõfiˈaɾ]",
+     "audio": "v4105"
+    },
+    {
+     "pt": "a amizade",
+     "de": "friendship",
+     "ipa": "[ɐmiˈzadɨ]",
+     "audio": "v4106"
+    },
+    {
+     "pt": "sincero / sincera",
+     "de": "honest, sincere",
+     "ipa": "[sĩˈsɛɾu / sĩˈsɛɾɐ]",
+     "audio": "v4107"
+    },
+    {
+     "pt": "magoar",
+     "de": "to hurt (feelings)",
+     "ipa": "[mɐguˈaɾ]",
+     "audio": "v4108"
+    },
+    {
+     "pt": "fazer as pazes",
+     "de": "to make up (after a fight)",
+     "ipa": "[fɐˈzeɾ ɐʃ ˈpazɨʃ]",
+     "audio": "v4109"
+    },
+    {
+     "pt": "o abraço",
+     "de": "hug",
+     "ipa": "[ɐˈbɾasu]",
+     "audio": "v4110"
+    },
+    {
+     "pt": "Deixa lá!",
+     "de": "Never mind! Forget it!",
+     "ipa": "[ˈdɐjʃɐ la]",
+     "audio": "v4111"
+    },
+    {
+     "pt": "calar-se",
+     "de": "to be quiet, to keep quiet",
+     "ipa": "[kɐˈlaɾsɨ]",
+     "audio": "v4112"
+    },
+    {
+     "pt": "juntos / juntas",
+     "de": "together",
+     "ipa": "[ˈʒũtuʃ / ˈʒũtɐʃ]",
+     "audio": "v4113"
+    },
+    {
+     "pt": "a decisão",
+     "de": "decision",
+     "ipa": "[dɨsiˈzɐ̃w̃]",
+     "audio": "v4114"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: don’t do that!",
+   "html": "<i>(Voice message:)</i> You’ve known the command between friends since Week 4: <i>Olha! Vira! Fala!</i> – the ele/ela form of the present. Today, the other half: <b>DON’T do that!</b> And it comes with a surprise.<br><br><b>The negative command (informal)</b> does <b>not</b> use the present form. It uses the form you know from the formal command, plus an <b>-s</b>:<br><i>falar → Não fal<b>es</b>! · comer → Não com<b>as</b>! · abrir → Não abr<b>as</b>!</i><br>Memory trick: formal command (<i>Fale! Coma!</i>) + s = informal “don’t” (<i>Não fales! Não comas!</i>).<br><br><b>The irregular ones you’ll hear every day:</b><br><i>fazer → Não <b>faças</b> isso! · ir → Não <b>vás</b>! · dizer → Não <b>digas</b> nada! · ser → Não <b>sejas</b> parvo! · estar → Não <b>estejas</b> triste! · dar → Não <b>dês</b>!</i><br><br><b>With a pronoun</b>, the pronoun jumps in front (after <i>não</i>, as always): <i>Não <b>te</b> preocupes! · Não <b>te</b> vás embora! · Não <b>me</b> digas!</i><br><br><b>And for “you all” or the formal “you”?</b> Just like the formal command, only with não: <i>Não falem! · Não se preocupem!</i><br><br>The three sentences that save any friendship: <i>Não te preocupes. · Deixa lá. · Desculpa.</i> Boa onda."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<b>Não te preocupes</b> is the most common comforting phrase in Portugal: “don’t worry.” It sounds like <b>“now t(uh) pree-aw-KOOPSH”</b> (the “now” through the nose), with the final e swallowed. <b>Deixa lá</b> (literally “leave it there”) means “never mind, forget it,” and it ends any small argument. And <b>Não me digas!</b> isn’t a command at all: it’s surprise, like “You don’t say!” Portuguese-style arguments are loud and over fast. Holding a grudge just isn’t Portuguese."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: A discussão",
+   "hint": "Work it out: a cara = the face, the expression · outra vez = again · sem avisar = without telling anyone · comigo = with me (Day 43) · o mesmo = the same thing · a verdade = the truth.",
+   "lines": [
+    {
+     "who": "Ana",
+     "pt": "Então? Já decidiste? Quinze de julho?",
+     "audio": "d4101"
+    },
+    {
+     "who": "Marie",
+     "pt": "Ainda não. Ana, não faças essa cara.",
+     "audio": "d4102"
+    },
+    {
+     "who": "Ana",
+     "pt": "Que cara? Eu não tenho cara nenhuma. Tu é que decides tudo sozinha, outra vez.",
+     "audio": "d4103"
+    },
+    {
+     "who": "Marie",
+     "pt": "Eu não decidi nada! Estou a pensar!",
+     "audio": "d4104"
+    },
+    {
+     "who": "Ana",
+     "pt": "Estás a pensar sozinha. Como no ano passado, quando compraste o bilhete para Hamburgo sem avisar.",
+     "audio": "d4105"
+    },
+    {
+     "who": "Marie",
+     "pt": "E tu? Tu decidiste Coimbra sozinha! Não me disseste nada durante semanas!",
+     "audio": "d4106"
+    },
+    {
+     "who": "Ana",
+     "pt": "Isso é diferente!",
+     "audio": "d4107"
+    },
+    {
+     "who": "Marie",
+     "pt": "Não é. É exatamente igual. Nós as duas fazemos o mesmo.",
+     "audio": "d4108"
+    },
+    {
+     "who": "Ana",
+     "pt": "Não digas isso.",
+     "audio": "d4109"
+    },
+    {
+     "who": "Marie",
+     "pt": "Digo. Porque é verdade. Não te zangues comigo por uma coisa que tu também fazes.",
+     "audio": "d4110"
+    },
+    {
+     "who": "Ana",
+     "pt": "Não estou zangada. Estou… com medo. De ficar aqui sozinha enquanto vocês vão todos para o sul.",
+     "audio": "d4111"
+    },
+    {
+     "who": "Marie",
+     "pt": "Ana. Não sejas parva. Ninguém vai sem ti. Nem eu. Nem a quinze de julho, nem nunca.",
+     "audio": "d4112"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Building the negative command (informal)",
+   "items": [
+    {
+     "q": "Don’t talk so loud! (informal) → Não ___ tão alto! (falar)",
+     "a": "fales"
+    },
+    {
+     "q": "Don’t eat that! (informal) → Não ___ isso! (comer)",
+     "a": "comas"
+    },
+    {
+     "q": "Don’t do that! (informal) → Não ___ isso! (fazer)",
+     "a": "faças"
+    },
+    {
+     "q": "Don’t go! (informal) → Não ___! (ir)",
+     "a": "vás"
+    },
+    {
+     "q": "Don’t say anything! (informal) → Não ___ nada! (dizer)",
+     "a": "digas"
+    },
+    {
+     "q": "Don’t be silly! (informal) → Não ___ parvo! (ser)",
+     "a": "sejas"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Do or don’t? (tap)",
+   "items": [
+    {
+     "q": "Look! (informal) →",
+     "opts": [
+      "Olha!",
+      "Não olhes!"
+     ],
+     "a": "Olha! – command = ele/ela form"
+    },
+    {
+     "q": "Don’t look! (informal) →",
+     "opts": [
+      "Não olhes!",
+      "Não olha!"
+     ],
+     "a": "Não olhes! – “don’t” = formal form + s"
+    },
+    {
+     "q": "Don’t worry! (informal) →",
+     "opts": [
+      "Não te preocupes!",
+      "Não preocupa-te!"
+     ],
+     "a": "Não te preocupes! – after não, the pronoun jumps in front"
+    },
+    {
+     "q": "Don’t be afraid! (informal, ter) →",
+     "opts": [
+      "Não tenhas medo!",
+      "Não tens medo!"
+     ],
+     "a": "Não tenhas medo! – ter → tenhas"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "Don’t worry. (informal)",
+     "satz": "Não te preocupes.",
+     "a": "Não te preocupes."
+    },
+    {
+     "q": "Don’t be angry with me. (informal)",
+     "satz": "Não te zangues comigo.",
+     "a": "Não te zangues comigo."
+    },
+    {
+     "q": "Nobody is going without you. (informal)",
+     "satz": "Ninguém vai sem ti.",
+     "a": "Ninguém vai sem ti."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "A Ana diz que a Marie decide tudo sozinha.",
+     "a": "True – “outra vez,” like last year with the ticket to Hamburg."
+    },
+    {
+     "q": "A Marie diz que a Ana fez o mesmo com Coimbra.",
+     "a": "True – she said nothing for weeks. “Nós as duas fazemos o mesmo.”"
+    },
+    {
+     "q": "A Ana está zangada.",
+     "a": "False – she’s afraid of staying in Coimbra alone while everyone else goes south."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "Never mind. (informal) → ___",
+     "a": "Deixa lá."
+    },
+    {
+     "q": "Don’t tell me what to do. (informal) → ___",
+     "a": "Não me digas o que devo fazer. / Não me digas o que fazer."
+    },
+    {
+     "q": "Trust me. (informal) → ___",
+     "a": "Confia em mim."
+    },
+    {
+     "q": "We made up. → ___",
+     "a": "Fizemos as pazes."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Fazer as pazes",
+   "html": "Play both roles out loud: first the accusation (<i>Tu é que… outra vez!</i>), then the defense (<i>Eu não… Não digas isso!</i>), then making up, in three sentences: <i>Desculpa. Não te preocupes. Deixa lá.</i><br><br>To finish, Marie’s line, calm and firm: <i>Ninguém vai sem ti.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A resposta",
+   "audio": "s41",
+   "text": "Sexta-feira de manhã. A Marie está na varanda da Inês com o telemóvel na mão e o Mondego lá em baixo. Tem de avisar o Vasco. Prometeu.<br>Atrás dela, a Ana faz café e finge que não está a ouvir.<br>— Está? Vasco? Sou eu.<br>— Marie! Então? Quinze de julho?<br>— Não. Agosto. Como combinámos.<br>Silêncio na linha. Depois a voz do Vasco, calma como sempre:<br>— Tens a certeza? Perdes duas semanas de trabalho.<br>— Tenho. Não vou sozinha. Vou com os meus amigos, na carrinha velha do João, pelo Alentejo. Se calhar chegamos com uma semana de atraso porque a carrinha não anda. Mas chegamos juntos.<br>— E a pessoa que desistiu?<br>— Arranjas outra. Tu arranjas sempre.<br>O Vasco ri.<br>— Sabes o que é que eu te disse no ano passado, no Cabo?<br>— Que para mim era só o começo.<br>— Isso. Boa resposta, Marie. Outra vez. Agosto, então. Traz a Ana. Traz o João. Traz o Tomás, que me manda mensagens todos os dias.<br>A Marie desliga. Vira-se. A Ana está à porta da varanda com duas chávenas e a cara de quem ouviu tudo e não vai admitir.<br>— Eu não estava a ouvir.<br>— Eu sei.<br>— Mas obrigada.<br>— Deixa lá.<br>A Ana dá-lhe o café. Depois dá-lhe um abraço, um abraço do Porto, forte e curto, e diz baixinho:<br>— Não voltes a decidir sozinha.<br>— Tu também não.<br>— Combinado.",
+   "gloss": "Work it out: fingir = to pretend · a linha = the (phone) line · com uma semana de atraso = a week late · arranjar = to find, to get hold of · virar-se = to turn around · admitir = to admit · forte e curto = firm and short · Não voltes a… = Don’t … again · Combinado. = Deal.",
+   "questions": [
+    {
+     "q": "A Marie diz ao Vasco que vai a quinze de julho.",
+     "a": "False – in August, as agreed, with her friends in the old van."
+    },
+    {
+     "q": "O Vasco fica zangado com a resposta.",
+     "a": "False – he laughs: “Boa resposta, Marie. Outra vez.”"
+    },
+    {
+     "q": "A Ana admite que ouviu a chamada.",
+     "a": "False – “Eu não estava a ouvir.” But she thanks Marie and hugs her: “Não voltes a decidir sozinha.”"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now tell someone not to do something, calm them down and make up: <b>Não faças isso! Não te preocupes. Deixa lá.</b> Marie and Ana have a pact: no more deciding alone. Tomorrow is the weekly test, and after that someone shows up in a very old car."
+  }
+ ]
+}

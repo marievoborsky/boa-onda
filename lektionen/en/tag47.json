@@ -1,0 +1,364 @@
+{
+ "id": "tag47",
+ "title": "À volta da fogueira",
+ "subtitle": "Part 2 · Week 7 · Day 47 · Telling a story · Switching between simple past and imperfect · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 46)",
+   "items": [
+    {
+     "q": "Everything gets fixed here: ___ tudo.",
+     "a": "Arranja-se"
+    },
+    {
+     "q": "360 = ___",
+     "a": "trezentos e sessenta"
+    },
+    {
+     "q": "Can I pay by card? → Aceita ___?",
+     "a": "multibanco"
+    },
+    {
+     "q": "500 people: ",
+     "opts": [
+      "quinhentas pessoas",
+      "quinhentos pessoas"
+     ],
+     "a": "quinhentas pessoas – feminine"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: A noite (14)",
+   "items": [
+    {
+     "pt": "a fogueira",
+     "de": "campfire",
+     "ipa": "[fuˈgɐjɾɐ]",
+     "audio": "v4701"
+    },
+    {
+     "pt": "a estrela",
+     "de": "star",
+     "ipa": "[ɨʃˈtɾelɐ]",
+     "audio": "v4702"
+    },
+    {
+     "pt": "a lua",
+     "de": "moon",
+     "ipa": "[ˈluɐ]",
+     "audio": "v4703"
+    },
+    {
+     "pt": "a tenda",
+     "de": "tent",
+     "ipa": "[ˈtẽdɐ]",
+     "audio": "v4704"
+    },
+    {
+     "pt": "o saco-cama",
+     "de": "sleeping bag",
+     "ipa": "[ˈsaku ˈkɐmɐ]",
+     "audio": "v4705"
+    },
+    {
+     "pt": "a lenda",
+     "de": "legend",
+     "ipa": "[ˈlẽdɐ]",
+     "audio": "v4706"
+    },
+    {
+     "pt": "primeiro",
+     "de": "first, at first",
+     "ipa": "[pɾiˈmɐjɾu]",
+     "audio": "v4707"
+    },
+    {
+     "pt": "entretanto",
+     "de": "in the meantime, meanwhile",
+     "ipa": "[ẽtɾɨˈtɐ̃tu]",
+     "audio": "v4708"
+    },
+    {
+     "pt": "no fim",
+     "de": "in the end, finally",
+     "ipa": "[nu ˈfĩ]",
+     "audio": "v4709"
+    },
+    {
+     "pt": "o turno",
+     "de": "shift (at work)",
+     "ipa": "[ˈtuɾnu]",
+     "audio": "v4710"
+    },
+    {
+     "pt": "a padaria",
+     "de": "bakery",
+     "ipa": "[pɐdɐˈɾiɐ]",
+     "audio": "v4711"
+    },
+    {
+     "pt": "a razão",
+     "de": "reason",
+     "ipa": "[ʁɐˈzɐ̃w̃]",
+     "audio": "v4712"
+    },
+    {
+     "pt": "a madrugada",
+     "de": "the early hours (before dawn)",
+     "ipa": "[mɐdɾuˈgadɐ]",
+     "audio": "v4713"
+    },
+    {
+     "pt": "adormecer",
+     "de": "to fall asleep",
+     "ipa": "[ɐduɾmɨˈseɾ]",
+     "audio": "v4714"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: telling a story",
+   "html": "<i>(Voice message, with wind in the background:)</i> Tomorrow you’ll be here, and then I want to hear the whole story: the breakdown, the tow truck, Odemira. So today: <b>how to tell a story</b>, with everything you know.<br><br><b>The framework:</b> simple past for the events (the photo), imperfect for the background and how things were (the film). You know this already. What’s new are the <b>signposts</b> that hold a story together:<br><i><b>Primeiro</b>…</i> – first · <i><b>Depois</b>…</i> – then · <i><b>Entretanto</b>…</i> – in the meantime · <i><b>De repente</b>…</i> – suddenly · <i><b>Enquanto</b>…</i> – while · <i><b>No fim</b>…</i> – in the end<br><br><b>A quick example:</b> <i><b>Fazia</b> quarenta graus (film). <b>Primeiro</b> a carrinha <b>fez</b> um barulho (photo), <b>depois</b> <b>parou</b> (photo). <b>Enquanto</b> <b>esperávamos</b> (film), a Marie <b>ligou</b> ao Vasco (photo). <b>No fim</b> <b>chegou</b> um camião amarelo.</i><br><br><b>And the time expressions:</b> <i>há duas horas · durante duas horas · desde as quatro · às seis e meia</i>, all from Week 5. Now you can talk about anything that happened. Use it. Boa onda."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "People in Portugal tell stories with their hands, with pauses, and with a word you can’t translate: <b>pá</b>. It goes at the end of a sentence and means nothing and everything: “hey,” “man,” “you know.” <i>Foi incrível, pá.</i> You only say it among friends. Second thing: <b>entretanto</b> seems to mean “meanwhile,” as in “at the same time,” but people often use it for “in the meantime” or “by now”: <i>Entretanto o Tomás adormeceu.</i> Pronunciation: “en-tr(uh)-TUN-too.” And when you’ve finished telling a story, you say: <i>E pronto.</i> – “And that’s it.”"
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Porque é que estás sempre cansado?",
+   "hint": "Work it out: toda a gente = everybody · Foi assim que… = That’s how I … · mais ninguém = nobody else · onde posso = wherever I can · a única coisa = the only thing · perceber de = to know about, to be good at. Tomás is already asleep, with the hammer in his hand.",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "João, posso fazer-te uma pergunta que toda a gente quer fazer há um ano?",
+     "audio": "d4701"
+    },
+    {
+     "who": "João",
+     "pt": "Porque é que estou sempre cansado.",
+     "audio": "d4702"
+    },
+    {
+     "who": "Marie",
+     "pt": "Sim.",
+     "audio": "d4703"
+    },
+    {
+     "who": "João",
+     "pt": "Trabalho numa padaria. A do meu tio. Das quatro da manhã às nove. Desde os dezassete anos.",
+     "audio": "d4704"
+    },
+    {
+     "who": "Ana",
+     "pt": "O QUÊ? Todos os dias?",
+     "audio": "d4705"
+    },
+    {
+     "who": "João",
+     "pt": "Seis dias por semana. Primeiro só ao sábado, depois quase todos os dias. Foi assim que paguei a universidade. E os catorze pastéis de nata.",
+     "audio": "d4706"
+    },
+    {
+     "who": "Marie",
+     "pt": "E nunca disseste nada?",
+     "audio": "d4707"
+    },
+    {
+     "who": "João",
+     "pt": "A Inês sabia. Mais ninguém. Não é interessante. Acordo às três e meia, faço pão, vou às aulas, durmo onde posso.",
+     "audio": "d4708"
+    },
+    {
+     "who": "Ana",
+     "pt": "Não é interessante?! É a coisa mais interessante que já disseste!",
+     "audio": "d4709"
+    },
+    {
+     "who": "João",
+     "pt": "Então agora sabem. Entretanto o Tomás adormeceu com o martelo na mão outra vez.",
+     "audio": "d4710"
+    },
+    {
+     "who": "Marie",
+     "pt": "João. O pão que compraste em Lagos, no ano passado. Ainda me lembro.",
+     "audio": "d4711"
+    },
+    {
+     "who": "João",
+     "pt": "Era bom, não era? Eu percebo de pão. É a única coisa de que percebo.",
+     "audio": "d4712"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Fill in the signposts",
+   "items": [
+    {
+     "q": "___ (first) a carrinha fez um barulho.",
+     "a": "Primeiro"
+    },
+    {
+     "q": "___ (then) parou.",
+     "a": "Depois"
+    },
+    {
+     "q": "___ (while) esperávamos, a Marie ligou ao Vasco.",
+     "a": "Enquanto"
+    },
+    {
+     "q": "___ (in the meantime) o Tomás adormeceu.",
+     "a": "Entretanto"
+    },
+    {
+     "q": "___ (in the end) chegou um camião amarelo.",
+     "a": "No fim"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Photo or film? (tap)",
+   "items": [
+    {
+     "q": "___ quarenta graus. (fazer)",
+     "opts": [
+      "Fazia",
+      "Fez"
+     ],
+     "a": "Fazia – background → imperfect"
+    },
+    {
+     "q": "De repente a carrinha ___. (parar)",
+     "opts": [
+      "parou",
+      "parava"
+     ],
+     "a": "parou – event → simple past"
+    },
+    {
+     "q": "Enquanto ___, a Marie ligou ao Vasco. (esperar, nós)",
+     "opts": [
+      "esperávamos",
+      "esperámos"
+     ],
+     "a": "esperávamos – after enquanto → imperfect"
+    },
+    {
+     "q": "No fim ___ um camião. (chegar)",
+     "opts": [
+      "chegou",
+      "chegava"
+     ],
+     "a": "chegou – event"
+    },
+    {
+     "q": "O João ___ numa padaria desde os dezassete anos. (trabalhar – still true today)",
+     "opts": [
+      "trabalha",
+      "trabalhou"
+     ],
+     "a": "trabalha – still true today → present with desde (where English says “has been working”)"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "First we drove, then we stopped.",
+     "satz": "Primeiro andámos, depois parámos.",
+     "a": "Primeiro andámos, depois parámos."
+    },
+    {
+     "q": "I’ve been working in a bakery since I was seventeen.",
+     "satz": "Trabalho numa padaria desde os dezassete anos.",
+     "a": "Trabalho numa padaria desde os dezassete anos."
+    },
+    {
+     "q": "In the meantime, Tomás has fallen asleep.",
+     "satz": "Entretanto o Tomás adormeceu.",
+     "a": "Entretanto o Tomás adormeceu."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "O João trabalha numa padaria desde os dezassete anos.",
+     "a": "True – from four to nine in the morning, six days a week."
+    },
+    {
+     "q": "Toda a gente sabia do trabalho do João.",
+     "a": "False – only Inês. “Mais ninguém.”"
+    },
+    {
+     "q": "Segundo o João, ele percebe de muitas coisas.",
+     "a": "False – only about bread. “É a única coisa de que percebo.”"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "That’s how I paid for university. → ___",
+     "a": "Foi assim que paguei a universidade."
+    },
+    {
+     "q": "I sleep wherever I can. → ___",
+     "a": "Durmo onde posso."
+    },
+    {
+     "q": "I still remember. → ___",
+     "a": "Ainda me lembro."
+    },
+    {
+     "q": "It was good, wasn’t it? → ___",
+     "a": "Era bom, não era?"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: A história da avaria",
+   "html": "Tell the breakdown from Day 45 as a story, out loud, in at least eight sentences, using the signposts: <i>Fazia quarenta graus. Primeiro… Depois… Enquanto… De repente… Entretanto… No fim… E pronto.</i><br><br>Then João’s confession, tired and honest: <i>Trabalho numa padaria. Desde os dezassete anos.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A lenda da praia",
+   "audio": "s47",
+   "text": "A praia fica a dez minutos de Odemira, numa baía pequena com pedras escuras. O mecânico disse que se podia acampar «se ninguém visse». Ninguém viu.<br>Fizeram a fogueira com madeira que o mar tinha trazido. A Ana montou a tenda em sete minutos, porque a Ana faz tudo em sete minutos quando está contente. O João fez o jantar: pão, queijo, e as últimas sardinhas de lata. O Tomás comeu por dois e adormeceu por três.<br>Depois, com o fogo baixo e o céu cheio de estrelas, a Ana contou uma lenda.<br>— Nesta praia vivia um pescador que não sabia nadar. Todos os dias ia ao mar e todos os dias voltava, porque tinha medo de cair e por isso nunca caía. Um dia, uma tempestade. O barco virou. O pescador caiu à água… e descobriu que sabia nadar. Sempre soube. Só nunca tinha tentado.<br>Silêncio.<br>— E depois? — perguntou a Marie.<br>— Depois nadou até à praia, vendeu o barco e abriu um café. Fim.<br>— Isso não é uma lenda. Inventaste isso agora.<br>— Claro que inventei. Mas é verdade na mesma.<br>A Marie olhou para o fogo. Pensou em Hamburgo, no primeiro «olá», no comboio das seis, na onda número catorze. No pescador que sempre soube nadar.<br>— Vou dormir — disse o João. — Acordo às três e meia. Hábito.<br>— João, estás de férias.<br>— O corpo não sabe.<br>Às quatro da madrugada a Marie acordou com o cheiro a café. O João estava sentado junto ao fogo quase apagado, com a cafeteira, a olhar para o mar que ainda não se via.<br>— Não conseguias dormir?<br>— Consigo. Só não quero. Isto é melhor do que dormir.<br>Ficaram os dois a ver o dia nascer. Não disseram mais nada. Não era preciso.",
+   "gloss": "Work it out: a baía = the bay · acampar = to camp · se ninguém visse = if nobody saw (a more advanced form, just recognize it) · a madeira = the wood · tinha trazido = had brought (here: washed up) · montar = to put up · de lata = canned (UK: tinned) · o pescador = the fisherman · a tempestade = the storm · virar = to capsize · sempre soube = he always knew (saber) · tinha tentado = had tried · inventar = to make up, to invent · na mesma = anyway, all the same · o hábito = the habit · o cheiro = the smell · a cafeteira = the coffeepot · apagado = gone out (a fire) · Não era preciso = there was no need",
+   "questions": [
+    {
+     "q": "A Ana montou a tenda em sete minutos.",
+     "a": "True – she does everything in seven minutes when she’s happy."
+    },
+    {
+     "q": "A lenda da Ana é uma lenda antiga da praia.",
+     "a": "False – she just made it up. “Mas é verdade na mesma.”"
+    },
+    {
+     "q": "O João acordou às três e meia porque não conseguia dormir.",
+     "a": "False – habit. “Consigo. Só não quero. Isto é melhor do que dormir.”"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now tell a whole story, with photo and film and the signposts <b>primeiro, depois, entretanto, no fim</b>. João has revealed his secret, and Ana has made up a legend. Tomorrow Inês calls, and you’ll learn the form for hopes: <b>Espero que cheguem bem.</b>"
+  }
+ ]
+}

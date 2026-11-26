@@ -1,0 +1,128 @@
+[
+ {
+  "lektion": "tag29",
+  "pfad": "sections.0.html",
+  "vorher": "telling how things used to be",
+  "nachher": "talking about how things used to be",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„telling how …“ ohne Objekt klingt steif; „talking about how …“ ist die natürliche Wendung für „erzählen, wie es früher war“."
+ },
+ {
+  "lektion": "tag29",
+  "pfad": "sections.4.html",
+  "vorher": "It’s pronounced <b>“sow-DAH-d(uh)sh”</b>",
+  "nachher": "The plural is pronounced <b>“sow-DAH-d(uh)sh”</b>",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "„It“ bezieht sich auf das fett gesetzte Saudade (Singular). Die Näherung mit „sh“ gilt aber für saudades (Plural, End-s); so ist klar, woher das „sh“ kommt."
+ },
+ {
+  "lektion": "tag29",
+  "pfad": "sections.9.items.1.a",
+  "vorher": "it was good. The man in the next seat just talked about the weather in Hamburg for three hours.",
+  "nachher": "it was good, except that the man in the next seat talked about the weather in Hamburg for three hours.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„just talked“ kann man als „had just talked“ oder „only talked“ lesen. Gemeint ist das deutsche „nur“: der einzige Haken am Flug."
+ },
+ {
+  "lektion": "tag30",
+  "pfad": "sections.2.html",
+  "vorher": "Age and clock time in the past",
+  "nachher": "Age and time of day in the past",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„clock time“ ist ungewöhnlich; für „Uhrzeit“ sagt man „time of day“."
+ },
+ {
+  "lektion": "tag30",
+  "pfad": "sections.12.html",
+  "vorher": "You can now tell how things",
+  "nachher": "You can now talk about how things",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„tell how things used to be“ ohne Objekt klingt steif; „talk about how“ ist natürlich (wie in Tag 29)."
+ },
+ {
+  "lektion": "tag30",
+  "pfad": "sections.12.html",
+  "vorher": "Avó tells how she met Avô.",
+  "nachher": "Avó tells the story of how she met Avô.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„tells how she met“ ohne Objekt klingt literarisch; „tells the story of how“ ist Alltagssprache."
+ },
+ {
+  "lektion": "tag31",
+  "pfad": "sections.0.items.1.q",
+  "vorher": "We lived in Porto:",
+  "nachher": "We used to live in Porto:",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "„We lived in Porto“ passt im Englischen auch zum simple past (Vivemos), die Lösung ist aber das Imperfekt Vivíamos. „used to“ macht die Aufgabe eindeutig, wie „I used to live in Hamburg“ an Tag 30."
+ },
+ {
+  "lektion": "tag31",
+  "pfad": "sections.1.items.11.de",
+  "vorher": "dance (the party)",
+  "nachher": "a dance (the evening event)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„dance (the party)“ ist holprig. o baile = Tanzabend, also die Veranstaltung, nicht das Tanzen; der Artikel gehört hier zur Bedeutung."
+ },
+ {
+  "lektion": "tag31",
+  "pfad": "sections.10.html",
+  "vorher": "Tell how you met someone:",
+  "nachher": "Tell the story of how you met someone:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„Tell how you met someone“ ohne Objekt klingt steif; „Tell the story of how …“ passt auch zum Foto-Film-Erzählen."
+ },
+ {
+  "lektion": "tag32",
+  "pfad": "sections.6.items.0.a",
+  "vorher": "the pronoun hangs on at the end",
+  "nachher": "the pronoun goes after the verb",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„hangs on at the end“ ist wörtlich aus „hängt hinten“. Vascos Dica sagt „after the verb, with a hyphen“; dieselben Worte machen die Regel wiedererkennbar."
+ },
+ {
+  "lektion": "tag33",
+  "pfad": "sections.11.gloss",
+  "vorher": "(a form for later!)",
+  "nachher": "(a more advanced form, just recognize it)",
+  "art": "konsistenz",
+  "schwere": 2,
+  "grund": "Entscheidung 2 für Part 2: Hinweise auf später gelehrte Formen einheitlich wie Part 1, Tag 18."
+ },
+ {
+  "lektion": "tag34",
+  "pfad": "sections.2.html",
+  "vorher": "talk about the future the way you already can:",
+  "nachher": "talk about the future in a way you already know:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„the way you already can“ ist elliptisch und holprig; „in a way you already know“ liest sich natürlich."
+ },
+ {
+  "lektion": "tag35",
+  "pfad": "sections.0.html",
+  "vorher": "(out loud or in your notebook)",
+  "nachher": "(out loud or on paper)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "„notebook“ kann man mit dem Notebook-Tab der App verwechseln; die Wochentests in Part 1 (Tag 14, 21, 28) sagen „on paper“."
+ },
+ {
+  "lektion": "tag35",
+  "pfad": "sections.11.gloss",
+  "vorher": "(no need to learn this form, just the meaning)",
+  "nachher": "(a more advanced form, just recognize it)",
+  "art": "konsistenz",
+  "schwere": 2,
+  "grund": "Entscheidung 2 für Part 2: Hinweise auf später gelehrte Formen einheitlich wie Part 1, Tag 18."
+ }
+]

@@ -1,0 +1,340 @@
+{
+ "id": "tag30",
+ "title": "Quando era pequena",
+ "subtitle": "Part 2 · Week 5 · Day 30 · How things used to be · the imperfect · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 29)",
+   "items": [
+    {
+     "q": "I arrived a year ago: Cheguei ___ um ano.",
+     "a": "há"
+    },
+    {
+     "q": "Since March: ___ março",
+     "a": "desde"
+    },
+    {
+     "q": "I missed you all: Tive ___ vossas.",
+     "a": "saudades"
+    },
+    {
+     "q": "We came by car: ___ de carro. (vir)",
+     "a": "Viemos"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Antigamente (14)",
+   "items": [
+    {
+     "pt": "antigamente",
+     "de": "in the past, in the old days",
+     "ipa": "[ɐ̃tigɐˈmẽtɨ]",
+     "audio": "v3001"
+    },
+    {
+     "pt": "a infância",
+     "de": "childhood",
+     "ipa": "[ĩˈfɐ̃sjɐ]",
+     "audio": "v3002"
+    },
+    {
+     "pt": "brincar",
+     "de": "to play (as children do)",
+     "ipa": "[bɾĩˈkaɾ]",
+     "audio": "v3003"
+    },
+    {
+     "pt": "a escola",
+     "de": "school",
+     "ipa": "[ɨʃˈkɔlɐ]",
+     "audio": "v3004"
+    },
+    {
+     "pt": "o bairro",
+     "de": "neighborhood",
+     "ipa": "[ˈbajʁu]",
+     "audio": "v3005"
+    },
+    {
+     "pt": "viver",
+     "de": "to live",
+     "ipa": "[viˈveɾ]",
+     "audio": "v3006"
+    },
+    {
+     "pt": "lembrar-se de",
+     "de": "to remember",
+     "ipa": "[lẽˈbɾaɾsɨ dɨ]",
+     "audio": "v3007"
+    },
+    {
+     "pt": "costumar",
+     "de": "to usually do, to be in the habit of",
+     "ipa": "[kuʃtuˈmaɾ]",
+     "audio": "v3008"
+    },
+    {
+     "pt": "diferente",
+     "de": "different",
+     "ipa": "[difɨˈɾẽtɨ]",
+     "audio": "v3009"
+    },
+    {
+     "pt": "igual",
+     "de": "the same, equal",
+     "ipa": "[iˈgwaɫ]",
+     "audio": "v3010"
+    },
+    {
+     "pt": "o quintal",
+     "de": "backyard (UK: back garden)",
+     "ipa": "[kĩˈtaɫ]",
+     "audio": "v3011"
+    },
+    {
+     "pt": "o vizinho / a vizinha",
+     "de": "neighbor (m / f)",
+     "ipa": "[viˈziɲu / viˈziɲɐ]",
+     "audio": "v3012"
+    },
+    {
+     "pt": "sonhar (com)",
+     "de": "to dream (of, about)",
+     "ipa": "[suˈɲaɾ]",
+     "audio": "v3013"
+    },
+    {
+     "pt": "naquele tempo",
+     "de": "back then, in those days",
+     "ipa": "[nɐˈkelɨ ˈtẽpu]",
+     "audio": "v3014"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: the imperfect, how things were",
+   "html": "<i>(Voice message:)</i> You know the simple past: <i>Cheguei. Comi. Fui.</i> What happened, end of story. Today comes the second past tense, the <b>imperfect</b> (<i>pretérito imperfeito</i>): how something <b>was</b>, what you <b>always used to</b> do, the <b>background</b>. In English it often comes out as “used to …” or “was …ing.”<br><br><b>-ar</b> (brincar): <i>brinc<b>ava</b> · brinc<b>avas</b> · brinc<b>ava</b> · brinc<b>ávamos</b> · brinc<b>avam</b></i><br><b>-er / -ir</b> (viver, ir): <i>viv<b>ia</b> · viv<b>ias</b> · viv<b>ia</b> · viv<b>íamos</b> · viv<b>iam</b></i>, and <i>ir</i> works the same way: <i>ia, ias, ia, íamos, iam</i>.<br><br><b>Only three irregular verbs</b> you really need:<br><b>ser</b>: <i>era · eras · era · éramos · eram</i> – <i>Eu <b>era</b> pequena.</i><br><b>ter</b>: <i>tinha · tinhas · tinha · tínhamos · tinham</i> – <i><b>Tinha</b> oito anos.</i><br><b>haver</b>: <i><b>havia</b></i> = there was, there were – <i>Não <b>havia</b> carros.</i><br><br><b>When do you use the imperfect?</b><br>1. In the old days, usually, always: <i>Antigamente <b>vivíamos</b> aqui.</i><br>2. States, descriptions: <i>A rua <b>era</b> diferente. <b>Tinha</b> medo do mar.</i><br>3. Age and time of day in the past: <i><b>Tinha</b> dez anos. <b>Eram</b> oito horas.</i><br><br><b>costumar + infinitive</b> = used to: <i><b>Costumávamos</b> ir à praia.</i> – “We always used to go to the beach.” Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "The nós forms of the imperfect have an <b>accent mark</b>, and it’s not there for decoration: <i>brinc<b>á</b>vamos</i> [bɾĩˈkavɐmuʃ], <i>viv<b>í</b>amos</i>, <i><b>é</b>ramos</i>. The stress falls on the third-to-last syllable, and everything after it gets swallowed: “breen-KAH-vuh-moosh.” And the sentence every family story in Portugal starts with: <b>Quando eu era pequeno…</b> / <b>pequena…</b> – “When I was little.” After that, you can keep talking for an hour. Avó is about to prove it."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: As fotografias antigas",
+   "hint": "Avó = Ana’s grandmother, Dona Carolina. Work it out: Esta sou eu = this is me · havia = there was, there were (haver) · uns com os outros = with each other · por mensagem = by text message · a senhora = you (formal, to an older woman) · Tu é que… = YOU were the one who… · a frase mais portuguesa que já ouvi = the most Portuguese sentence I’ve ever heard.",
+   "lines": [
+    {
+     "who": "Avó",
+     "pt": "Olha, Marie. Esta sou eu. Tinha oito anos.",
+     "audio": "d3001"
+    },
+    {
+     "who": "Marie",
+     "pt": "Não acredito! Era tão pequena!",
+     "audio": "d3002"
+    },
+    {
+     "who": "Avó",
+     "pt": "Antigamente vivíamos aqui, neste bairro. Mas a rua era diferente. Não havia carros.",
+     "audio": "d3003"
+    },
+    {
+     "who": "Marie",
+     "pt": "E o que é que fazia, quando era pequena?",
+     "audio": "d3004"
+    },
+    {
+     "who": "Avó",
+     "pt": "Brincava na rua o dia todo. Ia à escola de manhã e à tarde ajudava a minha mãe.",
+     "audio": "d3005"
+    },
+    {
+     "who": "João",
+     "pt": "A minha avó diz o mesmo. Acho que todas as avós brincavam na rua.",
+     "audio": "d3006"
+    },
+    {
+     "who": "Avó",
+     "pt": "E não tínhamos telemóveis, João. Falávamos uns com os outros.",
+     "audio": "d3007"
+    },
+    {
+     "who": "João",
+     "pt": "Eu falo. Por mensagem.",
+     "audio": "d3008"
+    },
+    {
+     "who": "Avó",
+     "pt": "Lembras-te, Marie, do ano passado? Não percebias nada do que eu dizia.",
+     "audio": "d3009"
+    },
+    {
+     "who": "Marie",
+     "pt": "Lembro-me. A senhora falava muito rápido.",
+     "audio": "d3010"
+    },
+    {
+     "who": "Avó",
+     "pt": "Eu falava normal. Tu é que ouvias devagar.",
+     "audio": "d3011"
+    },
+    {
+     "who": "João",
+     "pt": "Isso é a frase mais portuguesa que já ouvi.",
+     "audio": "d3012"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Forming the imperfect",
+   "items": [
+    {
+     "q": "Eu ___ (brincar) na rua.",
+     "a": "brincava"
+    },
+    {
+     "q": "Tu ___ (viver) no Porto?",
+     "a": "vivias"
+    },
+    {
+     "q": "Nós ___ (ir) à escola a pé.",
+     "a": "íamos"
+    },
+    {
+     "q": "Eles ___ (ter) medo do mar.",
+     "a": "tinham"
+    },
+    {
+     "q": "A rua ___ (ser) diferente.",
+     "a": "era"
+    },
+    {
+     "q": "Vocês ___ (falar) muito.",
+     "a": "falavam"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · era, tinha, havia",
+   "items": [
+    {
+     "q": "Quando eu ___ pequena, ___ medo do mar.",
+     "a": "era / tinha"
+    },
+    {
+     "q": "Antigamente não ___ carros na rua.",
+     "a": "havia"
+    },
+    {
+     "q": "___ oito horas da noite.",
+     "a": "Eram"
+    },
+    {
+     "q": "A avó ___ dez anos na fotografia.",
+     "a": "tinha"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "When I was little, I used to play in the street.",
+     "satz": "Quando era pequena, brincava na rua.",
+     "a": "Quando era pequena, brincava na rua."
+    },
+    {
+     "q": "In the old days there were no cell phones.",
+     "satz": "Antigamente não havia telemóveis.",
+     "a": "Antigamente não havia telemóveis."
+    },
+    {
+     "q": "Do you remember last year? (informal)",
+     "satz": "Lembras-te do ano passado?",
+     "a": "Lembras-te do ano passado?"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "Na fotografia, a avó tinha dez anos.",
+     "a": "False – eight."
+    },
+    {
+     "q": "Antigamente havia muitos carros na rua.",
+     "a": "False – none. The children played in the street all day."
+    },
+    {
+     "q": "A avó diz que falava muito rápido.",
+     "a": "False – “Eu falava normal. Tu é que ouvias devagar.”"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "I used to live in Hamburg. → ___",
+     "a": "Vivia em Hamburgo. / Morava em Hamburgo."
+    },
+    {
+     "q": "We went to school every day. → ___",
+     "a": "Íamos à escola todos os dias."
+    },
+    {
+     "q": "She was eight (years old). → ___",
+     "a": "Tinha oito anos."
+    },
+    {
+     "q": "The street was different. → ___",
+     "a": "A rua era diferente."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: A tua infância",
+   "html": "Your childhood in six sentences, all in the imperfect: <i>Quando era pequena, vivia em… Brincava… Ia à escola… Tinha medo de… Costumava… Sonhava com…</i><br><br>Then the accent drill, three times out loud: <i>brincávamos, vivíamos, éramos</i>. Stress up front, swallow the rest."
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: O quintal",
+   "audio": "s30",
+   "text": "À noite, no quintal da avó, a Marie conta a sua infância. Em português. Devagar, mas conta.<br>— Quando era pequena, vivia perto do rio. Não era o mar, mas eu achava que era. Todos os domingos íamos ao porto ver os navios grandes. Eu tinha medo dos navios e adorava os navios ao mesmo tempo.<br>— Isso é normal — diz o João. — Eu tinha medo do elétrico e ia de elétrico todos os dias.<br>— Vi o mar pela primeira vez aos sete anos. Na Dinamarca. Estava frio, chovia, e eu entrei na água com a roupa toda. A minha mãe gritou durante dez minutos.<br>A Ana ri.<br>— E o surf?<br>— O surf veio muito mais tarde. Há um ano. Aqui.<br>A mãe da Ana traz chá e senta-se com eles.<br>— E este verão, Marie? Que planos tens?<br>Silêncio. A Marie olha para o chão.<br>— Tenho um plano — diz. — Mas ainda não é um plano oficial.<br>— Um plano que não é oficial é um segredo — diz o João.<br>— Então é um segredo.<br>O Tomás, que estava a dormir no sofá com o telemóvel na mão, abre um olho.<br>— Eu sei qual é.<br>Não sabe. Mas todos olham para ele, e ele fecha o olho outra vez, muito satisfeito.",
+   "gloss": "Work it out: o navio = the (big) ship · ao mesmo tempo = at the same time · a Dinamarca = Denmark · com a roupa toda = with all her clothes on · gritar = to shout · mais tarde = later · trazer = to bring · o chão = the floor · oficial = official · satisfeito = pleased",
+   "questions": [
+    {
+     "q": "Quando era pequena, a Marie vivia perto do mar.",
+     "a": "False – near the river. But she thought it was the sea."
+    },
+    {
+     "q": "A Marie viu o mar pela primeira vez na Dinamarca.",
+     "a": "True – at seven, in the rain, into the water fully dressed."
+    },
+    {
+     "q": "A Marie conta o seu plano à mãe da Ana.",
+     "a": "False – “ainda não é um plano oficial.” So it’s a secret."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now talk about how things <b>used to be</b>: <b>era, tinha, havia</b> and the regular forms in <b>-ava / -ia</b>. Tomorrow comes the moment when both past tenses work together: Avó tells the story of how she met Avô. <b>Simple past or imperfect?</b>"
+  }
+ ]
+}

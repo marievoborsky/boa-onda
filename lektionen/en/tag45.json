@@ -1,0 +1,360 @@
+{
+ "id": "tag45",
+ "title": "Avaria",
+ "subtitle": "Part 2 · Week 7 · Day 45 · Car breakdown · poder, conseguir, ter de in the simple past · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 44)",
+   "items": [
+    {
+     "q": "the most beautiful place: o sítio ___ ___",
+     "a": "mais bonito"
+    },
+    {
+     "q": "very hot: ___ (quente)",
+     "a": "quentíssimo"
+    },
+    {
+     "q": "the best cake: o ___ bolo",
+     "a": "melhor"
+    },
+    {
+     "q": "the worst road: ",
+     "opts": [
+      "a pior estrada",
+      "a mais má estrada"
+     ],
+     "a": "a pior estrada"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: A avaria (14)",
+   "items": [
+    {
+     "pt": "avariar",
+     "de": "to break down (vehicle, machine)",
+     "ipa": "[ɐvɐɾiˈaɾ]",
+     "audio": "v4501"
+    },
+    {
+     "pt": "a avaria",
+     "de": "breakdown",
+     "ipa": "[ɐvɐˈɾiɐ]",
+     "audio": "v4502"
+    },
+    {
+     "pt": "o pneu",
+     "de": "tire (UK: tyre)",
+     "ipa": "[pɨˈnew]",
+     "audio": "v4503"
+    },
+    {
+     "pt": "furar",
+     "de": "to puncture, to get a flat (furou um pneu)",
+     "ipa": "[fuˈɾaɾ]",
+     "audio": "v4504"
+    },
+    {
+     "pt": "pegar",
+     "de": "to start (engine); to grab",
+     "ipa": "[pɨˈgaɾ]",
+     "audio": "v4505"
+    },
+    {
+     "pt": "aquecer",
+     "de": "to heat up, to overheat",
+     "ipa": "[ɐkɨˈseɾ]",
+     "audio": "v4506"
+    },
+    {
+     "pt": "o reboque",
+     "de": "tow truck",
+     "ipa": "[ʁɨˈbɔkɨ]",
+     "audio": "v4507"
+    },
+    {
+     "pt": "a oficina",
+     "de": "garage, repair shop",
+     "ipa": "[ɔfiˈsinɐ]",
+     "audio": "v4508"
+    },
+    {
+     "pt": "o mecânico",
+     "de": "mechanic",
+     "ipa": "[mɨˈkɐniku]",
+     "audio": "v4509"
+    },
+    {
+     "pt": "o seguro",
+     "de": "insurance",
+     "ipa": "[sɨˈguɾu]",
+     "audio": "v4510"
+    },
+    {
+     "pt": "a berma",
+     "de": "side of the road, shoulder",
+     "ipa": "[ˈbɛɾmɐ]",
+     "audio": "v4511"
+    },
+    {
+     "pt": "o colete",
+     "de": "reflective safety vest",
+     "ipa": "[kuˈletɨ]",
+     "audio": "v4512"
+    },
+    {
+     "pt": "o triângulo",
+     "de": "warning triangle",
+     "ipa": "[tɾiˈɐ̃gulu]",
+     "audio": "v4513"
+    },
+    {
+     "pt": "ter de",
+     "de": "to have to, must",
+     "ipa": "[teɾ dɨ]",
+     "audio": "v4514"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: could, managed, had to",
+   "html": "<i>(Voice message, laughing:)</i> João’s uncle’s carrinha? I know it. It broke down right here in Sagres in 2019. So today: the verbs you need when you break down, in the <b>simple past</b>.<br><br><b>poder</b> (to be able to, to be allowed to): <i><b>pude</b> · <b>pudeste</b> · <b>pôde</b> · <b>pudemos</b> · <b>puderam</b></i> – <i>Não <b>pude</b> fazer nada.</i><br><b>conseguir</b> (to manage): regular! <i><b>consegui</b> · conseguiste · conseguiu · conseguimos · conseguiram</i> – <i>Não <b>consegui</b> renovar o seguro.</i><br><b>ter de</b> (to have to): <i><b>tive de</b> · tiveste de · teve de · tivemos de · tiveram de</i> – <i><b>Tivemos de</b> parar.</i><br><br><b>The difference</b>: <i>pude</i> = I could, I was able to (it was possible or allowed) · <i>consegui</i> = I managed (it was hard) · <i>tive de</i> = I had to. <b>ter de</b> is the standard form in European Portuguese. You’ll hear <i>ter que</i> too, but it counts as more casual.<br><br><b>What can go wrong:</b> <i>A carrinha não <b>pega</b>. · O motor <b>aqueceu</b>. · <b>Furou</b> um pneu. · Ficámos <b>sem gasóleo</b>. · O motor está a <b>deitar fumo</b>.</i><br><br><b>And then:</b> <i>Ligar à assistência em viagem. Pôr o colete. Pôr o triângulo. Esperar na berma.</i> Boa onda – e boa sorte."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "In Portugal the <b>safety vest</b> is mandatory, and it has to be somewhere you can put it on before you get out, so not in the trunk (UK: boot). The warning triangle goes 30 meters behind the car. If you break down, you call your insurance: almost every policy includes <b>assistência em viagem</b>, roadside assistance. If you didn’t renew it, you call a <b>reboque</b> and pay. Pronunciation: <i>pneu</i> = “p(uh)-NAY-oo”: a tiny, barely-there “(uh)” slips in between the p and the n, and “nay-oo” is said as one syllable. And <i>avaria</i> = “uh-vuh-REE-uh,” the word you never want to say."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Não pega",
+   "hint": "Work it out: à primeira = on the first try · Saiam! = Get out (all of you)! · tentar = to try · o miúdo = the kid, the boy (Portugal!) · renovar = to renew · a assistência em viagem = roadside assistance (from your insurance) · deu-mo = gave it to me (deu + me + o = mo, just so you recognize it) · em segurança = safe · Puseram? = Did you (all) set it up? (pôr). The towing company is one man from Odemira.",
+   "lines": [
+    {
+     "who": "João",
+     "pt": "Não pega. Não pega! Ontem pegou à primeira.",
+     "audio": "d4501"
+    },
+    {
+     "who": "Ana",
+     "pt": "Ontem também estava a fazer um barulho estranho. Eu disse-te.",
+     "audio": "d4502"
+    },
+    {
+     "who": "Marie",
+     "pt": "O motor está a deitar fumo. Saiam todos. Já!",
+     "audio": "d4503"
+    },
+    {
+     "who": "João",
+     "pt": "Calma. Aqueceu. Só aqueceu. Esperamos dez minutos e tentamos outra vez.",
+     "audio": "d4504"
+    },
+    {
+     "who": "Ana",
+     "pt": "Estamos na berma de uma estrada no Alentejo, a quarenta graus, com um miúdo de treze anos. Não vamos esperar. Liga à assistência.",
+     "audio": "d4505"
+    },
+    {
+     "who": "João",
+     "pt": "… Não consegui renovar a assistência em viagem. Tentei, mas o site não funcionava.",
+     "audio": "d4506"
+    },
+    {
+     "who": "Marie",
+     "pt": "João!",
+     "audio": "d4507"
+    },
+    {
+     "who": "João",
+     "pt": "Mas tenho o número de um reboque. O meu tio deu-mo.",
+     "audio": "d4508"
+    },
+    {
+     "who": "Operador",
+     "pt": "Reboques Odemira, boa tarde.",
+     "audio": "d4509"
+    },
+    {
+     "who": "João",
+     "pt": "Boa tarde. Tivemos uma avaria na estrada de Milfontes para a Zambujeira. O motor aqueceu e agora não pega.",
+     "audio": "d4510"
+    },
+    {
+     "who": "Operador",
+     "pt": "Estão em segurança? Puseram o triângulo?",
+     "audio": "d4511"
+    },
+    {
+     "who": "João",
+     "pt": "Sim. Colete, triângulo, e três pessoas zangadas comigo. Podem vir?",
+     "audio": "d4512"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · poder, conseguir, ter de in the simple past",
+   "items": [
+    {
+     "q": "Eu não ___ (conseguir) renovar a assistência.",
+     "a": "consegui"
+    },
+    {
+     "q": "Nós ___ (ter de) parar.",
+     "a": "tivemos de"
+    },
+    {
+     "q": "Tu ___ (poder) ligar? (simple past)",
+     "a": "pudeste"
+    },
+    {
+     "q": "Ele não ___ (poder) fazer nada.",
+     "a": "pôde"
+    },
+    {
+     "q": "Eles ___ (conseguir) chegar a Sagres.",
+     "a": "conseguiram"
+    },
+    {
+     "q": "Eu ___ (ter de) esperar na berma.",
+     "a": "tive de"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · What happened? (tap)",
+   "items": [
+    {
+     "q": "The engine overheated. →",
+     "opts": [
+      "O motor aqueceu.",
+      "O motor arrefeceu."
+     ],
+     "a": "O motor aqueceu. – arrefecer would mean to cool down"
+    },
+    {
+     "q": "We got a flat tire. →",
+     "opts": [
+      "Furou um pneu.",
+      "Furou um motor."
+     ],
+     "a": "Furou um pneu."
+    },
+    {
+     "q": "The van won’t start. →",
+     "opts": [
+      "A carrinha não pega.",
+      "A carrinha não pergunta."
+     ],
+     "a": "A carrinha não pega."
+    },
+    {
+     "q": "We’re out of diesel. →",
+     "opts": [
+      "Ficámos sem gasóleo.",
+      "Ficámos com gasóleo."
+     ],
+     "a": "Ficámos sem gasóleo. – ficar sem = to run out of"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "We broke down on the road to Zambujeira.",
+     "satz": "Tivemos uma avaria na estrada para a Zambujeira.",
+     "a": "Tivemos uma avaria na estrada para a Zambujeira."
+    },
+    {
+     "q": "I didn’t manage to renew the roadside assistance.",
+     "satz": "Não consegui renovar a assistência em viagem.",
+     "a": "Não consegui renovar a assistência em viagem."
+    },
+    {
+     "q": "Did you all put out the warning triangle?",
+     "satz": "Puseram o triângulo?",
+     "a": "Puseram o triângulo?"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "A carrinha pegou à primeira hoje.",
+     "a": "False – yesterday it did, today it didn’t. The engine overheated."
+    },
+    {
+     "q": "O João renovou a assistência em viagem antes da viagem.",
+     "a": "False – he tried, but the website wasn’t working. He does have the number of a towing company, though."
+    },
+    {
+     "q": "O grupo pôs o colete e o triângulo.",
+     "a": "True – “Colete, triângulo, e três pessoas zangadas comigo.”"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "The car won’t start. → ___",
+     "a": "A carrinha não pega. / O carro não pega."
+    },
+    {
+     "q": "We had to stop. → ___",
+     "a": "Tivemos de parar."
+    },
+    {
+     "q": "I didn’t manage it. → ___",
+     "a": "Não consegui."
+    },
+    {
+     "q": "Will you call a tow truck? (formal) → ___",
+     "a": "Chama um reboque? / Pode chamar um reboque?"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Ligar ao seguro",
+   "html": "You’re standing at the side of the road, making the call. Six sentences: <i>Boa tarde, tivemos uma avaria… Estamos na estrada de… O motor… Não pega. Pusemos o triângulo. Podem vir?</i><br><br>Then the three verbs, looking back, out loud: <i>Não pude. Não consegui. Tive de esperar.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: Quarenta graus",
+   "audio": "s45",
+   "text": "O reboque demorou duas horas. Duas horas na berma, a quarenta graus, com uma garrafa de cinco litros de água que a Inês tinha posto no banco de trás «para o motor, não para vocês». Beberam-na toda. O motor não bebeu nada.<br>O Tomás encontrou o único sobreiro com sombra num raio de um quilómetro e sentou-se debaixo dele com o martelo, como um rei pequeno. A Ana sentou-se ao lado dele e não disse nada durante uma hora, o que para o João foi pior do que qualquer discussão.<br>A Marie ligou ao Vasco.<br>— A carrinha do tio do João? — O Vasco riu tanto que a Marie afastou o telemóvel da orelha. — Já a conheço. Avariou aqui em Sagres em 2019. Na mesma curva onde avaria toda a gente.<br>— Não estamos em Sagres. Estamos no meio do nada.<br>— O meio do nada é o Alentejo inteiro. Onde exatamente?<br>A Marie disse. O Vasco ficou calado dois segundos.<br>— Conheço o homem do reboque. Vou ligar-lhe.<br>Às seis e meia da tarde chegou um camião amarelo, velho como a carrinha, com um homem grande e calmo ao volante.<br>— Vocês são os de Lisboa? O Vasco ligou-me. Disse que eram os amigos dele e que eu não devia rir. — Olhou para a carrinha. — Vou tentar.<br>Riu-se na mesma. Depois prendeu a carrinha ao camião, abriu a porta de trás e disse:<br>— Cabem quatro. O miúdo vai à frente comigo.<br>O Tomás nunca foi tão feliz.",
+   "gloss": "Work it out: tinha posto = had put · beberam-na = they drank it · num raio de = within a radius of · o rei = the king · afastar = to move away, to hold away · a orelha = the ear · toda a gente = everybody · no meio do nada = in the middle of nowhere · o camião = the truck (UK: lorry) · ao volante = at the wheel · não devia rir = shouldn’t laugh · prender = to fasten, to hook up · Cabem quatro = four fit in",
+   "questions": [
+    {
+     "q": "O reboque chegou em dez minutos.",
+     "a": "False – after two hours, at forty degrees."
+    },
+    {
+     "q": "O Vasco conhece a carrinha.",
+     "a": "True – it broke down in Sagres in 2019, “na mesma curva onde avaria toda a gente.”"
+    },
+    {
+     "q": "O Tomás vai à frente no camião do reboque.",
+     "a": "True – “O Tomás nunca foi tão feliz.”"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now describe a breakdown (<b>não pega, aqueceu, furou</b>) and say in the simple past what you could do, managed to do and had to do (<b>pude, consegui, tive de</b>). The tow truck is heading for Odemira. Tomorrow at the garage: <b>Arranja-se tudo. A questão é o preço.</b> And numbers up to a thousand."
+  }
+ ]
+}

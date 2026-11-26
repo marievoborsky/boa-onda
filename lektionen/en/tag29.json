@@ -1,0 +1,371 @@
+{
+ "id": "tag29",
+ "title": "Outra vez Portugal",
+ "subtitle": "Part 2 · Week 5 · Day 29 · Reunion · há, desde, durante · about 30 min",
+ "sections": [
+  {
+   "type": "note",
+   "title": "Bem-vinda de volta: how Part 2 works",
+   "html": "A year has gone by. Marie is coming back for a whole summer, with a plan she hasn’t told anyone about yet. From now on you’re learning <b>A2</b>: talking about how things used to be, comparing, solving problems, making plans. The lessons are a little longer (14 words, longer stories), and there are new types of exercises: <b>answer buttons</b> (for example “Simple past or imperfect?”) and <b>build the sentence</b> (tap the words in the right order). Everything from Part 1 stays in your Notebook (caderno), and the A2 words get their own row."
+  },
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Part 1)",
+   "items": [
+    {
+     "q": "What did you do yesterday? (informal) → O que é que ___ ontem?",
+     "a": "fizeste"
+    },
+    {
+     "q": "I was scared, but I managed it: ___ medo, mas ___.",
+     "a": "Tive / consegui"
+    },
+    {
+     "q": "We went to Sagres: ___ a Sagres.",
+     "a": "Fomos"
+    },
+    {
+     "q": "It was incredible: ___ incrível.",
+     "a": "Foi"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: A chegada (14)",
+   "items": [
+    {
+     "pt": "o aeroporto",
+     "de": "airport",
+     "ipa": "[aɛɾuˈpoɾtu]",
+     "audio": "v2901"
+    },
+    {
+     "pt": "o voo",
+     "de": "flight",
+     "ipa": "[ˈvou]",
+     "audio": "v2902"
+    },
+    {
+     "pt": "a chegada",
+     "de": "arrival",
+     "ipa": "[ʃɨˈgadɐ]",
+     "audio": "v2903"
+    },
+    {
+     "pt": "a mala",
+     "de": "suitcase, bag",
+     "ipa": "[ˈmalɐ]",
+     "audio": "v2904"
+    },
+    {
+     "pt": "ter saudades (de)",
+     "de": "to miss, to long (for)",
+     "ipa": "[teɾ sɐwˈdadɨʃ]",
+     "audio": "v2905"
+    },
+    {
+     "pt": "abraçar",
+     "de": "to hug",
+     "ipa": "[ɐbɾɐˈsaɾ]",
+     "audio": "v2906"
+    },
+    {
+     "pt": "há + Zeit",
+     "de": "ago (with the past) / for (with the present)",
+     "ipa": "[a]",
+     "audio": "v2907"
+    },
+    {
+     "pt": "desde",
+     "de": "since (a point in time)",
+     "ipa": "[ˈdeʒdɨ]",
+     "audio": "v2908"
+    },
+    {
+     "pt": "durante",
+     "de": "during, for (a length of time)",
+     "ipa": "[duˈɾɐ̃tɨ]",
+     "audio": "v2909"
+    },
+    {
+     "pt": "o ano",
+     "de": "year",
+     "ipa": "[ˈɐnu]",
+     "audio": "v2910"
+    },
+    {
+     "pt": "mudar",
+     "de": "to change",
+     "ipa": "[muˈdaɾ]",
+     "audio": "v2911"
+    },
+    {
+     "pt": "crescer",
+     "de": "to grow",
+     "ipa": "[kɾɨʃˈseɾ]",
+     "audio": "v2912"
+    },
+    {
+     "pt": "a novidade",
+     "de": "(a piece of) news",
+     "ipa": "[nuviˈdadɨ]",
+     "audio": "v2913"
+    },
+    {
+     "pt": "inteiro / inteira",
+     "de": "whole (o verão inteiro = the whole summer)",
+     "ipa": "[ĩˈtɐjɾu / ĩˈtɐjɾɐ]",
+     "audio": "v2914"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: ago, since, during",
+   "html": "<i>(Voice message from Sagres:)</i> Bem-vinda de volta, Marie! Before you all eat bacalhau up north, here are three little words for talking about time:<br><br><b>há + a period of time</b> = <b>ago</b>: <i>Cheguei <b>há</b> um ano.</i> – “I arrived a year ago.”<br>With the <b>present</b>, the same há means <b>for</b> (up to now): <i>Estou aqui <b>há</b> dois dias.</i> – “I’ve been here for two days.” English says “I’ve been,” Portuguese just says “I am.”<br><b>desde + a point in time</b> = <b>since</b> (from when): <i><b>Desde</b> março. · <b>Desde</b> ontem. · <b>Desde</b> quando?</i><br><b>durante + a length of time</b> = <b>during, for</b> (a stretch of time): <i>Falámos <b>durante</b> três horas.</i><br><br><b>And the simple past</b> you already know. Here are three irregular verbs you’ll need this week:<br><b>vir</b> (to come): <i>vim · vieste · veio · viemos · vieram</i><br><b>ver</b> (to see): <i>vi · viste · viu · vimos · viram</i><br><b>dizer</b> (to say): <i>disse · disseste · disse · dissemos · disseram</i><br><br>And now: give Avó a hug from me. Boa onda!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<b>Saudade</b> is the word Portuguese people consider untranslatable: longing, missing someone and a little melancholy, all in one. In Portugal you almost always say it in the <b>plural</b>: <i>Tenho saudades tuas</i> (I miss you), <i>tenho saudades vossas</i> (I miss you all), <i>tenho saudades do mar</i>. The plural is pronounced <b>“sow-DAH-d(uh)sh”</b> (with the ow of “now”). The final s is the European Portuguese “sh” again. And the line people greet each other with after a long time: <b>Há quanto tempo!</b> – literally “for how much time!” It means “Long time no see!”"
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: No aeroporto do Porto",
+   "hint": "Work it out: Há quanto tempo! = Long time no see! · tantas = so many · vossas = of you all (your, plural) · o centímetro · Vês? = See? (ver) · o senhor ao meu lado = the gentleman next to me · Bem-vinda = Welcome (to a woman) · estou com ele = I’ve got it (right now) · Sabe, sabe. = Oh, he knows. · fez = made (fazer).",
+   "lines": [
+    {
+     "who": "Ana",
+     "pt": "MARIE! Há quanto tempo!",
+     "audio": "d2901"
+    },
+    {
+     "who": "Marie",
+     "pt": "Um ano. Um ano inteiro! Tive tantas saudades vossas.",
+     "audio": "d2902"
+    },
+    {
+     "who": "Tomás",
+     "pt": "Eu cresci dez centímetros. Vês?",
+     "audio": "d2903"
+    },
+    {
+     "who": "Marie",
+     "pt": "Vejo. E surfas melhor do que eu, já sei.",
+     "audio": "d2904"
+    },
+    {
+     "who": "Tomás",
+     "pt": "Muito melhor.",
+     "audio": "d2905"
+    },
+    {
+     "who": "Ana",
+     "pt": "Como foi o voo?",
+     "audio": "d2906"
+    },
+    {
+     "who": "Marie",
+     "pt": "Foi bom, mas durante três horas o senhor ao meu lado falou do tempo em Hamburgo.",
+     "audio": "d2907"
+    },
+    {
+     "who": "Ana",
+     "pt": "Bem-vinda a Portugal. Aqui também falamos do tempo.",
+     "audio": "d2908"
+    },
+    {
+     "who": "Marie",
+     "pt": "Desde quando é que tens carro?",
+     "audio": "d2909"
+    },
+    {
+     "who": "Ana",
+     "pt": "Desde março. É do meu pai. Ele não sabe que estou com ele.",
+     "audio": "d2910"
+    },
+    {
+     "who": "Tomás",
+     "pt": "Sabe, sabe.",
+     "audio": "d2911"
+    },
+    {
+     "who": "Ana",
+     "pt": "Vamos. A avó fez almoço para vinte pessoas. Somos cinco.",
+     "audio": "d2912"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Simple past review",
+   "items": [
+    {
+     "q": "Eu ___ (chegar) ontem.",
+     "a": "cheguei"
+    },
+    {
+     "q": "Tu ___ (ver) o Tomás?",
+     "a": "viste"
+    },
+    {
+     "q": "A avó ___ (fazer) almoço.",
+     "a": "fez"
+    },
+    {
+     "q": "Nós ___ (vir) de carro.",
+     "a": "viemos"
+    },
+    {
+     "q": "Eles ___ (ter) saudades.",
+     "a": "tiveram"
+    },
+    {
+     "q": "Ela ___ (dizer) olá.",
+     "a": "disse"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · há, desde or durante?",
+   "items": [
+    {
+     "q": "Cheguei ___ um ano.",
+     "a": "há"
+    },
+    {
+     "q": "Estou em Portugal ___ ontem.",
+     "a": "desde"
+    },
+    {
+     "q": "Falámos ___ três horas. (for three hours)",
+     "a": "durante"
+    },
+    {
+     "q": "___ quando é que tens carro?",
+     "a": "Desde"
+    },
+    {
+     "q": "Não vejo a Ana ___ um ano.",
+     "a": "há"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Starting point, duration or time ago? (tap)",
+   "intro": "New type of exercise: tap the right answer.",
+   "items": [
+    {
+     "q": "Vivo em Lisboa ___ 2025.",
+     "opts": [
+      "desde",
+      "há",
+      "durante"
+     ],
+     "a": "desde – a point in time from which something is true"
+    },
+    {
+     "q": "Esperei ___ duas horas. (for two hours)",
+     "opts": [
+      "durante",
+      "desde",
+      "há"
+     ],
+     "a": "durante – a length of time"
+    },
+    {
+     "q": "Conheci o João ___ um ano.",
+     "opts": [
+      "há",
+      "desde",
+      "durante"
+     ],
+     "a": "há – a distance back in time: a year ago"
+    },
+    {
+     "q": "Estou aqui ___ dois dias.",
+     "opts": [
+      "há",
+      "desde",
+      "durante"
+     ],
+     "a": "há – with the present: for two days (a stretch of time up to now)"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "O Tomás cresceu dez centímetros.",
+     "a": "True – and now he surfs “muito melhor.”"
+    },
+    {
+     "q": "O voo foi mau.",
+     "a": "False – it was good, except that the man in the next seat talked about the weather in Hamburg for three hours."
+    },
+    {
+     "q": "O carro é da Ana.",
+     "a": "False – it’s her father’s, and he supposedly doesn’t know."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Build the sentence",
+   "intro": "New type of exercise: tap the words in the right order, then “Check.”",
+   "items": [
+    {
+     "q": "I missed you all so much.",
+     "satz": "Tive tantas saudades vossas.",
+     "a": "Tive tantas saudades vossas."
+    },
+    {
+     "q": "Since when have you had a car? (informal)",
+     "satz": "Desde quando é que tens carro?",
+     "a": "Desde quando é que tens carro?"
+    },
+    {
+     "q": "I arrived a year ago.",
+     "satz": "Cheguei há um ano.",
+     "a": "Cheguei há um ano."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Há quanto tempo!",
+   "html": "Imagine you’re meeting Ana after a year. Tell her in six sentences what has happened since then, in the simple past, with <i>há</i>, <i>desde</i> and <i>durante</i>: <i>Há um ano voltei para Hamburgo. Desde setembro trabalho em… Durante o inverno estudei português todos os dias…</i><br><br>And to warm up your feelings, out loud and with all the “sh” sounds: <i>Tive tantas saudades vossas!</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A casa cheia",
+   "audio": "s29",
+   "text": "A casa da avó cheira a bacalhau e a pão quente. Está tudo igual: a mesa grande, as fotografias na parede, o gato no sofá. Só a Marie mudou.<br>— Estás mais magra — diz a avó, e põe-lhe mais comida no prato.<br>— Estou igual, avó.<br>— Mais magra. Come.<br>A avó fala mais devagar do que há um ano. Ou a Marie percebe mais depressa. Provavelmente as duas coisas.<br>Às cinco da tarde chega o João, de comboio, com uma mala pequena e o mesmo cabelo de sempre.<br>— Vieste de Lisboa só para o jantar? — pergunta a Marie.<br>— Vim para o São João. O jantar é um bónus.<br>Durante o jantar, todos falam ao mesmo tempo. O Tomás conta que apanhou uma onda de dois metros. A Ana diz que foi um metro. O pai diz que o Porto vai ganhar o campeonato. A avó diz que ninguém come.<br>A Marie ouve tudo, percebe quase tudo, e não diz nada sobre o seu plano. Ainda não.<br>À noite, no quarto pequeno com a janela para o rio, o telemóvel apita. É uma mensagem do Vasco para o grupo:<br>«Alguém sabe se a alemã volta este ano? A prancha grande está à espera.»<br>A Marie sorri e não responde. Amanhã. Ou depois de amanhã.",
+   "gloss": "Work it out: cheirar a = to smell of · a parede = the wall · o gato = the cat · magro, magra = thin · põe-lhe mais comida no prato = puts more food on her plate (pôr) · depressa = fast · o bónus (European Portuguese spelling!) = the bonus · ganhar o campeonato = to win the championship · provavelmente = probably · ninguém = nobody · ainda não = not yet · a alemã = the German (woman) · à espera = waiting",
+   "questions": [
+    {
+     "q": "A avó fala mais depressa do que há um ano.",
+     "a": "False – more slowly. Or Marie understands faster. Probably both."
+    },
+    {
+     "q": "O João veio ao Porto só para o jantar.",
+     "a": "False – for the São João festival. Dinner is “a bonus.”"
+    },
+    {
+     "q": "A Marie responde logo à mensagem do Vasco.",
+     "a": "False – she smiles and doesn’t answer. “Amanhã. Ou depois de amanhã.”"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now say since when, for how long and how long ago something happened (<b>há, desde, durante</b>), and you’ve got the simple past back under control, including <i>vim, vi, disse</i>. Marie has a plan, and Vasco has a question. Tomorrow Avó brings out the old photos: <b>Quando eu era pequena…</b> That’s the imperfect."
+  }
+ ]
+}

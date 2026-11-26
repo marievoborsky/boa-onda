@@ -43,6 +43,7 @@ ERLAUBT = ERLAUBT | _lade_erlaubt()
 UK_SCHREIBUNG = re.compile(r'\b(colour|favourite|honour|neighbour|behaviour|centre|theatre|programme|practise|travelling|travelled|'
                            r'organise|realise|recognise|specialise|grey|metre|litre|licence|catalogue|dialogue-?box|whilst|learnt|spelt)\b', re.I)
 BANNED = re.compile(r'\b(real (voices|people|speakers)|native (speakers?|recordings?)|recorded by)\b', re.I)
+DE_GLEICH = {'sei'}   # deutsche Wörter, die wie portugiesische aussehen („Sei nicht …“, „es sei“): fehlen sie im Englischen, nur Warnung
 
 
 IDENTISCH = '--identisch' in sys.argv
@@ -132,7 +133,8 @@ def vergleiche_text(b, pfad, de, en, art, *, streng_pt=True):
     pt_de, pt_en = pt_token(de), pt_token(en)
     fehlend = [w for w in set(pt_de) if pt_de.count(w) > pt_en.count(w)]
     if fehlend:
-        (b.f if (streng_pt and art == 'mix' and len(plain(de)) < 160) else b.w)(pfad, f'portugiesische Wörter aus der deutschen Fassung fehlen: {sorted(fehlend)[:8]}')
+        nur_gleich = all(w in DE_GLEICH for w in fehlend)
+        (b.f if (streng_pt and art == 'mix' and len(plain(de)) < 160 and not nur_gleich) else b.w)(pfad, f'portugiesische Wörter aus der deutschen Fassung fehlen: {sorted(fehlend)[:8]}')
 
 
 def vergleiche_tags(b, pfad, de, en):

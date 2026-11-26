@@ -1,0 +1,364 @@
+{
+ "id": "tag32",
+ "title": "São João",
+ "subtitle": "Part 2 · Week 5 · Day 32 · The festival · o, a, os, as · about 30 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 31)",
+   "items": [
+    {
+     "q": "Ontem ___ na Ribeira. (estar, background)",
+     "opts": [
+      "estávamos",
+      "estivemos"
+     ],
+     "a": "estávamos – how things were, background → imperfect"
+    },
+    {
+     "q": "De repente ___ o fogo de artifício. (começar)",
+     "opts": [
+      "começou",
+      "começava"
+     ],
+     "a": "começou – sudden event → simple past"
+    },
+    {
+     "q": "I met him in 1968: ___ (conhecer) em 1968.",
+     "a": "Conheci-o / Conheci"
+    },
+    {
+     "q": "While he was talking: ___ ele falava",
+     "a": "Enquanto"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: A festa (14)",
+   "items": [
+    {
+     "pt": "o São João",
+     "de": "St. John’s festival (Porto, June 23–24)",
+     "ipa": "[u sɐ̃w̃ ʒuˈɐ̃w̃]",
+     "audio": "v3201"
+    },
+    {
+     "pt": "o martelo",
+     "de": "hammer",
+     "ipa": "[mɐɾˈtɛlu]",
+     "audio": "v3202"
+    },
+    {
+     "pt": "o manjerico",
+     "de": "pot of basil (a São João gift)",
+     "ipa": "[mɐ̃ʒɨˈɾiku]",
+     "audio": "v3203"
+    },
+    {
+     "pt": "o balão",
+     "de": "balloon",
+     "ipa": "[bɐˈlɐ̃w̃]",
+     "audio": "v3204"
+    },
+    {
+     "pt": "a sardinha",
+     "de": "sardine",
+     "ipa": "[sɐɾˈdiɲɐ]",
+     "audio": "v3205"
+    },
+    {
+     "pt": "o fogo de artifício",
+     "de": "fireworks",
+     "ipa": "[ˈfogu dɨ ɐɾtɨˈfisju]",
+     "audio": "v3206"
+    },
+    {
+     "pt": "a multidão",
+     "de": "crowd",
+     "ipa": "[muɫtiˈdɐ̃w̃]",
+     "audio": "v3207"
+    },
+    {
+     "pt": "dançar",
+     "de": "to dance",
+     "ipa": "[dɐ̃ˈsaɾ]",
+     "audio": "v3208"
+    },
+    {
+     "pt": "a meia-noite",
+     "de": "midnight",
+     "ipa": "[ɐ ˈmɐjɐ ˈnojtɨ]",
+     "audio": "v3209"
+    },
+    {
+     "pt": "lançar",
+     "de": "to throw, to send up",
+     "ipa": "[lɐ̃ˈsaɾ]",
+     "audio": "v3210"
+    },
+    {
+     "pt": "o fumo",
+     "de": "smoke",
+     "ipa": "[ˈfumu]",
+     "audio": "v3211"
+    },
+    {
+     "pt": "cheio / cheia",
+     "de": "full",
+     "ipa": "[ˈʃɐju / ˈʃɐjɐ]",
+     "audio": "v3212"
+    },
+    {
+     "pt": "perder",
+     "de": "to lose, to miss",
+     "ipa": "[pɨɾˈdeɾ]",
+     "audio": "v3213"
+    },
+    {
+     "pt": "encontrar",
+     "de": "to find, to meet",
+     "ipa": "[ẽkõˈtɾaɾ]",
+     "audio": "v3214"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do Vasco: o, a, os, as (him, her, it, them)",
+   "html": "<i>(Voice message, with fireworks in the background. Vasco is listening:)</i> You know <i>me, te, lhe, nos</i> from Day 25 (to me, to you, to him). Today: the words for <b>him / her / it / them</b>, meaning the person or thing you see, buy or find:<br><br><b>o</b> = him, it (masc.) · <b>a</b> = her, it (fem.) · <b>os</b> = them (masc. pl.) · <b>as</b> = them (fem. pl.)<br><i>Vejo o Tomás. → Vejo<b>-o</b>.</i> · <i>Compro a sardinha. → Compro<b>-a</b>.</i> · <i>Encontrei os amigos. → Encontrei<b>-os</b>.</i> For things, “it” follows the noun: masculine o, feminine a.<br><br><b>They go in the same place</b> as <i>me</i>: after the verb, with a hyphen. After <b>não</b>, question words and <b>que</b>, they jump to the front: <i>Não <b>o</b> vejo. · Onde é que <b>os</b> encontraste?</i><br><br><b>One special case after the infinitive:</b> if the verb ends in <b>-r</b>, the r drops, the pronoun becomes <b>-lo / -la</b>, and the vowel before it gets an accent mark (-ar → á, -er → ê, -ir gets none): <i>Vou comprar o manjerico → Vou compr<b>á-lo</b>. · Queres ver a Ana? → Queres v<b>ê-la</b>? · Vou ouvir o fado → Vou ouv<b>i-lo</b>.</i> It sounds complicated, but it’s only about pronunciation: “comprá-lo” rolls off the tongue more easily than “comprar-o.”<br><br><b>me / te / nos work this way too</b>, as plain “me / you / us”: <i>Ela viu<b>-me</b>. · Não <b>te</b> vi na Ribeira.</i> Boa festa!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "São João is the biggest night of the year in Porto, and the rules are simple: you bop strangers on the head with a <b>plastic hammer</b> (in a friendly way!), you give someone a <b>manjerico</b> with a little four-line poem tucked inside, you eat grilled <b>sardines</b>, and at midnight there are fireworks over the Ponte D. Luís. After that, people dance until sunrise. The greeting that goes with it: <b>Bom São João!</b> São and João are both nasal: “soun zhoo-OUN,” with the ow of “now,” through your nose. And the answer to every hammer attack is a smile. Anyone who complains hasn’t understood the festival."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Onde está o Tomás?",
+   "hint": "Work it out: há um minuto = a minute ago · Foi comprar = he went to buy · dela = her (de + ela, after gostar de) · óbvio = obvious · Por isso = that’s why · Anda cá! = Come here! · Toma. = Here, take it. · morrer = to die · Deixa-o = Leave it · a varanda = the balcony. Ana passes on what Tomás says: he’s too busy with his hammer.",
+   "lines": [
+    {
+     "who": "Ana",
+     "pt": "Marie! Onde está o Tomás? Não o vejo.",
+     "audio": "d3201"
+    },
+    {
+     "who": "Marie",
+     "pt": "Estava aqui há um minuto. Tinha o martelo na mão.",
+     "audio": "d3202"
+    },
+    {
+     "who": "João",
+     "pt": "Eu vi-o. Foi comprar um manjerico para a Marie.",
+     "audio": "d3203"
+    },
+    {
+     "who": "Ana",
+     "pt": "Para a Marie?",
+     "audio": "d3204"
+    },
+    {
+     "who": "João",
+     "pt": "Ele gosta dela. É óbvio.",
+     "audio": "d3205"
+    },
+    {
+     "who": "Marie",
+     "pt": "Ele tem treze anos!",
+     "audio": "d3206"
+    },
+    {
+     "who": "João",
+     "pt": "Por isso é óbvio.",
+     "audio": "d3207"
+    },
+    {
+     "who": "Ana",
+     "pt": "Ali está ele! Tomás! Anda cá! Onde é que compraste isso?",
+     "audio": "d3208"
+    },
+    {
+     "who": "Ana",
+     "pt": "Ele diz que o comprou na Ribeira. Para ti. Toma.",
+     "audio": "d3209"
+    },
+    {
+     "who": "Marie",
+     "pt": "Um manjerico! Obrigada, Tomás! Vou levá-lo para Hamburgo.",
+     "audio": "d3210"
+    },
+    {
+     "who": "João",
+     "pt": "Não vais. Os manjericos morrem em Hamburgo. Deixa-o na varanda da avó.",
+     "audio": "d3211"
+    },
+    {
+     "who": "Ana",
+     "pt": "Meia-noite! O fogo de artifício! Vamos, vamos, vamos!",
+     "audio": "d3212"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Fill in o, a, os, as",
+   "items": [
+    {
+     "q": "Vejo o Tomás. → Vejo-___.",
+     "a": "o"
+    },
+    {
+     "q": "Compro a sardinha. → Compro-___.",
+     "a": "a"
+    },
+    {
+     "q": "Encontrei os amigos. → Encontrei-___.",
+     "a": "os"
+    },
+    {
+     "q": "Não vejo os balões. → Não ___ vejo.",
+     "a": "os"
+    },
+    {
+     "q": "Onde compraste o manjerico? → Onde é que ___ compraste?",
+     "a": "o"
+    },
+    {
+     "q": "Perdi as chaves. → Perdi-___.",
+     "a": "as"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Where does the pronoun go? (tap)",
+   "items": [
+    {
+     "q": "Vejo o Tomás. →",
+     "opts": [
+      "Vejo-o.",
+      "O vejo."
+     ],
+     "a": "Vejo-o. – in a normal sentence, the pronoun goes after the verb"
+    },
+    {
+     "q": "Não vejo o Tomás. →",
+     "opts": [
+      "Não o vejo.",
+      "Não vejo-o."
+     ],
+     "a": "Não o vejo. – after não, it jumps to the front"
+    },
+    {
+     "q": "Vou comprar o manjerico. →",
+     "opts": [
+      "Vou comprá-lo.",
+      "Vou comprar-o."
+     ],
+     "a": "Vou comprá-lo. – after -r, the r drops, and you get -lo plus an accent mark"
+    },
+    {
+     "q": "Onde encontraste os amigos? →",
+     "opts": [
+      "Onde é que os encontraste?",
+      "Onde é que encontraste-os?"
+     ],
+     "a": "Onde é que os encontraste? – after the question word, it jumps to the front"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "I don’t see him.",
+     "satz": "Não o vejo.",
+     "a": "Não o vejo."
+    },
+    {
+     "q": "Where did you buy that? (informal)",
+     "satz": "Onde é que compraste isso?",
+     "a": "Onde é que compraste isso?"
+    },
+    {
+     "q": "Leave it on the balcony. (informal)",
+     "satz": "Deixa-o na varanda.",
+     "a": "Deixa-o na varanda."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "O Tomás foi comprar sardinhas.",
+     "a": "False – a manjerico, for Marie."
+    },
+    {
+     "q": "Segundo o João, o Tomás gosta da Marie.",
+     "a": "True – “É óbvio.” He’s thirteen, so it’s obvious."
+    },
+    {
+     "q": "A Marie vai levar o manjerico para Hamburgo.",
+     "a": "False – João says basil plants die in Hamburg. It stays on the balcony, with Avó."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "I ate them (the sardines). → ___",
+     "a": "Comi-as."
+    },
+    {
+     "q": "I saw him. → ___",
+     "a": "Vi-o."
+    },
+    {
+     "q": "I’ve known her (Ana) for a year. → ___",
+     "a": "Conheço-a há um ano."
+    },
+    {
+     "q": "I don’t see them (the balloons). → ___",
+     "a": "Não os vejo."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Não o vejo!",
+   "html": "Take five things on your table and say out loud what you do with them, using pronouns: <i>O telemóvel? Vejo-o. A chávena? Lavo-a. Os livros? Não os leio. As chaves? Perdi-as!</i><br><br>Then the fireworks night in four sentences: <i>Comprei um manjerico. Dei-o à… Vi o fogo de artifício. Dançámos até…</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A noite mais longa do ano",
+   "audio": "s32",
+   "text": "À meia-noite, o céu sobre a Ponte D. Luís explode em vermelho e ouro. A multidão grita. O rio fica cheio de luz. A Marie não fotografa: olha. Este ano quer guardá-lo na cabeça, não no telemóvel.<br>Depois do fogo, a cidade não vai para casa. Vai dançar. Nas ruas da Ribeira há música em cada esquina, fumo de sardinhas, milhares de martelos de plástico. A Marie recebe doze marteladas na cabeça em dez minutos e dá quinze. Perde o João na multidão e encontra-o meia hora depois, a dormir num banco, com o martelo ainda na mão.<br>— Ele dorme em todo o lado — diz a Ana. — É um talento.<br>O Tomás não dorme. O Tomás lança um balão com o pai e fica a vê-lo subir até desaparecer no escuro.<br>— Para onde é que vai? — pergunta à Marie.<br>— Para Sagres, se calhar.<br>— Não. Para Hamburgo. Para te esperar.<br>Às quatro da manhã, com o sol quase a nascer, o grupo sobe a rua devagar. A Ana leva o João pelo braço. A Marie leva o manjerico. O quintal da avó cheira a noite e a manjerico.<br>No papel do manjerico está escrito um verso, em letra de criança:<br>«Manjerico verde, manjerico sem par – a alemã do Norte voltou para ficar.»<br>A Marie lê-o duas vezes. Não sabe se é verdade. Mas gosta muito de o ler.",
+   "gloss": "Work it out: se calhar = maybe (more on Day 34) · explodir = to explode · o ouro = gold · a luz = the light · guardar = to keep · a esquina = the street corner · milhares = thousands · a martelada = a hammer bop · o banco = the bench · em todo o lado = everywhere · subir = to go up · desaparecer = to disappear · nascer (o sol) = to rise (the sun) · pelo braço = by the arm · o verso = the verse · sem par = without equal · voltou para ficar = came back to stay",
+   "questions": [
+    {
+     "q": "A Marie fotografa o fogo de artifício.",
+     "a": "False – this year she just watches. She wants to keep it in her head, not on her phone."
+    },
+    {
+     "q": "O João dorme num banco com o martelo na mão.",
+     "a": "True – “Ele dorme em todo o lado. É um talento.”"
+    },
+    {
+     "q": "O verso no manjerico diz que a alemã voltou para ficar.",
+     "a": "True – in a child’s handwriting. Marie doesn’t know if it’s true, but she loves reading it."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now say “him, her, it, them” (<b>o, a, os, as</b>), you know where they jump, and you know <b>comprá-lo</b>. Four in the morning in Porto. Tomorrow at lunch the table talk goes on, with an argument: <b>Porto or Lisbon?</b> Time to learn how to compare."
+  }
+ ]
+}
