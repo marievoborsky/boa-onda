@@ -1,0 +1,411 @@
+{
+ "id": "tag61",
+ "title": "Há greve",
+ "subtitle": "Part 3 · Week 9 · Day 61 · A strike, the metro and a walk across Lisbon · Using the futuro do conjuntivo: se houver, quando chegares · about 35 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 60)",
+   "items": [
+    {
+     "q": "A professora Teresa quer que nós ___ mais devagar. (falar)",
+     "opts": [
+      "falemos",
+      "falamos"
+     ],
+     "a": "falemos – querer que + conjuntivo"
+    },
+    {
+     "q": "Não acho que ___ fácil. (ser)",
+     "a": "seja"
+    },
+    {
+     "q": "Acho que a Noor ___ razão. (ter)",
+     "opts": [
+      "tem",
+      "tenha"
+     ],
+     "a": "tem – a positive acho que → indicative; only não acho que calls for the conjuntivo"
+    },
+    {
+     "q": "It’s better if you take a jacket (informal): É melhor ___ um casaco. (levar, infinitivo pessoal, tu)",
+     "a": "levares"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Pela cidade (16)",
+   "items": [
+    {
+     "pt": "a greve",
+     "de": "strike",
+     "ipa": "[ˈgɾɛvɨ]",
+     "audio": "v6101"
+    },
+    {
+     "pt": "o passe",
+     "de": "monthly (transit) pass (in Lisbon: passe Navegante)",
+     "ipa": "[ˈpasɨ]",
+     "audio": "v6102"
+    },
+    {
+     "pt": "carregar o passe",
+     "de": "to reload the monthly pass (UK: to top up)",
+     "ipa": "[kɐʁɨˈgaɾ u ˈpasɨ]",
+     "audio": "v6103"
+    },
+    {
+     "pt": "a linha",
+     "de": "line (metro, bus)",
+     "ipa": "[ˈliɲɐ]",
+     "audio": "v6104"
+    },
+    {
+     "pt": "a estação de metro",
+     "de": "metro station",
+     "ipa": "[ɨʃtɐˈsɐ̃w̃ dɨ ˈmɛtɾu]",
+     "audio": "v6105"
+    },
+    {
+     "pt": "o elétrico",
+     "de": "streetcar (UK: tram)",
+     "ipa": "[iˈlɛtɾiku]",
+     "audio": "v6106"
+    },
+    {
+     "pt": "a colina",
+     "de": "hill",
+     "ipa": "[kuˈlinɐ]",
+     "audio": "v6107"
+    },
+    {
+     "pt": "o miradouro",
+     "de": "viewpoint",
+     "ipa": "[miɾɐˈdoɾu]",
+     "audio": "v6108"
+    },
+    {
+     "pt": "a subida",
+     "de": "climb, uphill stretch",
+     "ipa": "[suˈbidɐ]",
+     "audio": "v6109"
+    },
+    {
+     "pt": "a descida",
+     "de": "descent, downhill stretch",
+     "ipa": "[dɨʃˈsidɐ]",
+     "audio": "v6110"
+    },
+    {
+     "pt": "o atalho",
+     "de": "shortcut",
+     "ipa": "[ɐˈtaʎu]",
+     "audio": "v6111"
+    },
+    {
+     "pt": "a calçada",
+     "de": "cobblestone paving (calçada portuguesa); also: a steep cobbled street",
+     "ipa": "[kaɫˈsadɐ]",
+     "audio": "v6112"
+    },
+    {
+     "pt": "escorregar",
+     "de": "to slip; to be slippery",
+     "ipa": "[ɨʃkuʁɨˈgaɾ]",
+     "audio": "v6113"
+    },
+    {
+     "pt": "o engarrafamento",
+     "de": "traffic jam",
+     "ipa": "[ẽgɐʁɐfɐˈmẽtu]",
+     "audio": "v6114"
+    },
+    {
+     "pt": "o passeio",
+     "de": "sidewalk (UK: pavement); walk, stroll",
+     "ipa": "[pɐˈsɐju]",
+     "audio": "v6115"
+    },
+    {
+     "pt": "perder-se",
+     "de": "to get lost",
+     "ipa": "[pɨɾˈdeɾsɨ]",
+     "audio": "v6116"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do João: futuro do conjuntivo, now build it yourself",
+   "html": "<i>(At eleven, in his pajamas, with the first galão of the day)</i> Greve do metro. Bem-vinda a Lisboa. Today you need exactly one verb form: the one Vasco showed you over the summer, only so you could recognize it. From now on you build it yourself: the <b>futuro do conjuntivo</b> (future subjunctive).<br><br><b>When?</b> After <b>se</b> (if), <b>quando</b> (when), <b>assim que / logo que</b> (as soon as), <b>enquanto</b> (as long as) and <b>sempre que</b> (whenever), but only when the sentence points to the <b>future</b>.<br><br><b>How to build it:</b> take the eles form of the simple past (pretérito perfeito) and cross out <b>-am</b>: <i>eles fizer<b>am</b> → fizer</i>. Then add the endings –, <b>-es</b>, –, <b>-mos</b>, <b>-em</b>:<br><i>eu fizer · tu fizer<b>es</b> · ele fizer · nós fizer<b>mos</b> · eles fizer<b>em</b></i><br>With regular verbs it looks like the infinitive, and like the infinitivo pessoal from Day 59: <i>chegaram → chegar, chegares, chegar, chegarmos, chegarem</i>. You only see the difference with the irregular ones:<br><i>ser / ir → <b>for</b> · estar → <b>estiver</b> · ter → <b>tiver</b> · haver → <b>houver</b> · poder → <b>puder</b> · querer → <b>quiser</b> · vir → <b>vier</b> · ver → <b>vir</b> (!) · dizer → <b>disser</b> · saber → <b>souber</b></i><br><br><i><b>Se houver</b> greve amanhã, vou a pé.</i> – If there’s a strike tomorrow …<br><i><b>Quando chegares</b> à Graça, liga-me.</i> – When you get to Graça …<br><i><b>Assim que puder</b>, carrego o passe.</i> – As soon as I can …<br><i><b>Enquanto estiver</b> a chover, ficamos aqui.</i> – As long as it’s raining …<br><i><b>Sempre que quiseres</b>, mostro-te a cidade.</i> – Whenever you want …<br><br><b>The typical mistake:</b> English just uses the present, “when I arrive.” Portuguese doesn’t. Wrong: <i>quando chego, ligo-te</i>. Right: <i>quando <b>chegar</b>, ligo-te.</i> The indicative stays only for habits and for the past: <i>Quando <b>há</b> greve, vou sempre a pé. · Quando <b>era</b> pequeno, ia de elétrico.</i> And after <i>se</i> meaning “whether,” it’s the indicative anyway: <i>Não sei se ele <b>vem</b>.</i> Pronto. Vou dormir mais um bocadinho."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<i>(Message from Coimbra)</i> On strike days you hear <b>serviços mínimos</b> everywhere: the minimum service that’s supposed to keep running anyway. Don’t count on it. The <b>calçada portuguesa</b> is gorgeous, and in the rain it’s as slippery as soap. That’s how you spot people from Lisbon: they take tiny steps going downhill. And before you ask: <i>No Porto o metro é melhor.</i> Pronunciation: <i>greve</i> = “GREH-v(uh),” <i>houver</i> = “oh-VAIR,” <i>elétrico</i> = “ee-LEH-tree-koo.”"
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Seis quilómetros",
+   "hint": "Work it out: fechado = closed · o quilómetro = the kilometer · de olhos fechados = with my eyes closed · preso = stuck · Confia em mim = Trust me · é sempre a descer = it’s downhill all the way · quando vires = when you see (from ver, not from vir!) · agarrar-se a = to hold on to · lá em cima = up there. Marie and Martim are standing at the entrance to the Cidade Universitária metro station. The gate is down.",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "O metro está fechado. Fechado! E eu carreguei o passe ontem. Martim, como é que eu chego à Graça?",
+     "audio": "d6101"
+    },
+    {
+     "who": "Martim",
+     "pt": "Há greve até à meia-noite. Se quiseres, vou contigo a pé. Conheço o caminho de olhos fechados.",
+     "audio": "d6102"
+    },
+    {
+     "who": "Marie",
+     "pt": "A pé? Da Cidade Universitária até à Graça? Isso são quantos quilómetros?",
+     "audio": "d6103"
+    },
+    {
+     "who": "Martim",
+     "pt": "Seis, mais ou menos. Uma hora e meia, se não pararmos em todos os miradouros.",
+     "audio": "d6104"
+    },
+    {
+     "who": "Marie",
+     "pt": "E os autocarros?",
+     "audio": "d6105"
+    },
+    {
+     "who": "Martim",
+     "pt": "Hoje estão cheios e presos no engarrafamento. Enquanto houver greve, a pé é mais rápido. Confia em mim.",
+     "audio": "d6106"
+    },
+    {
+     "who": "Marie",
+     "pt": "Em Sagres eras tu que tinhas medo de tudo.",
+     "audio": "d6107"
+    },
+    {
+     "who": "Martim",
+     "pt": "Em Sagres havia mar. Aqui há passeios. Assim que chegarmos ao Saldanha, é sempre a descer até ao Rossio.",
+     "audio": "d6108"
+    },
+    {
+     "who": "Marie",
+     "pt": "E depois do Rossio?",
+     "audio": "d6109"
+    },
+    {
+     "who": "Martim",
+     "pt": "Depois é a subida. Quando vires a calçada da Mouraria, não digas nada. Sobe e não olhes para cima.",
+     "audio": "d6110"
+    },
+    {
+     "who": "Marie",
+     "pt": "E se chover? A calçada escorrega, não é?",
+     "audio": "d6111"
+    },
+    {
+     "who": "Martim",
+     "pt": "Escorrega. Se escorregares, agarras-te a mim. Se eu escorregar, caímos os dois.",
+     "audio": "d6112"
+    },
+    {
+     "who": "Marie",
+     "pt": "Está bem. Mas se eu me perder, a culpa é tua.",
+     "audio": "d6113"
+    },
+    {
+     "who": "Martim",
+     "pt": "Não te perdes. Eu conheço um atalho. Quando estivermos lá em cima, no miradouro, vais perceber a cidade toda.",
+     "audio": "d6114"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Building the forms: futuro do conjuntivo",
+   "items": [
+    {
+     "q": "eles fizeram → se eu ___ (fazer)",
+     "a": "fizer"
+    },
+    {
+     "q": "Quando (tu) ___ à Graça, liga-me. (chegar)",
+     "a": "chegares"
+    },
+    {
+     "q": "Se (nós) ___ tempo, vamos a pé. (ter)",
+     "a": "tivermos"
+    },
+    {
+     "q": "Assim que (eu) ___, mando-te uma mensagem. (poder)",
+     "a": "puder"
+    },
+    {
+     "q": "Enquanto ___ greve, não há metro. (haver)",
+     "a": "houver"
+    },
+    {
+     "q": "Se eles ___ connosco, somos quatro. (vir)",
+     "a": "vierem"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Indicative or futuro do conjuntivo? (tap)",
+   "items": [
+    {
+     "q": "Quando ___ a casa, ligo-te. (this evening)",
+     "opts": [
+      "chegar",
+      "chego"
+     ],
+     "a": "chegar – future → futuro do conjuntivo; “quando chego” is the typical English speaker’s mistake"
+    },
+    {
+     "q": "Quando ___ greve, vou sempre a pé. (a habit)",
+     "opts": [
+      "há",
+      "houver"
+     ],
+     "a": "há – a habit, not the future → indicative"
+    },
+    {
+     "q": "Se ___ amanhã, fico em casa.",
+     "opts": [
+      "chover",
+      "chove"
+     ],
+     "a": "chover – se + future"
+    },
+    {
+     "q": "Quando ___ pequena, morava em Hamburgo.",
+     "opts": [
+      "era",
+      "for"
+     ],
+     "a": "era – the past → imperfect"
+    },
+    {
+     "q": "Assim que (nós) ___ o Rossio, viramos à esquerda.",
+     "opts": [
+      "virmos",
+      "vemos"
+     ],
+     "a": "virmos – from ver: viram → vir, vires, vir, virmos, virem"
+    },
+    {
+     "q": "Quando ___ pronta, diz-me.",
+     "opts": [
+      "estiveres",
+      "estás"
+     ],
+     "a": "estiveres – when you’re ready (later, in the future)"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "If you can, come on foot. (informal)",
+     "satz": "Se puderes, vem a pé.",
+     "a": "Se puderes, vem a pé."
+    },
+    {
+     "q": "As soon as we arrive, I’ll call you. (informal)",
+     "satz": "Assim que chegarmos, ligo-te.",
+     "a": "Assim que chegarmos, ligo-te."
+    },
+    {
+     "q": "As long as there’s a strike, the metro won’t run.",
+     "satz": "Enquanto houver greve, o metro não anda.",
+     "a": "Enquanto houver greve, o metro não anda."
+    },
+    {
+     "q": "If I get lost, it’s your fault. (informal)",
+     "satz": "Se eu me perder, a culpa é tua.",
+     "a": "Se eu me perder, a culpa é tua."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "O Martim propõe ir de autocarro.",
+     "a": "False – the buses are stuck in traffic. “Enquanto houver greve, a pé é mais rápido.”"
+    },
+    {
+     "q": "Do Saldanha ao Rossio é sempre a subir.",
+     "a": "False – a descer. The subida only comes after Rossio, through the Mouraria."
+    },
+    {
+     "q": "O Martim conhece um atalho para a Graça.",
+     "a": "True – and up at the miradouro, Marie is going to understand the whole city."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "If it rains, I’ll stay home. → ___",
+     "a": "Se chover, fico em casa. / Quando chover, fico em casa."
+    },
+    {
+     "q": "When I’m in Lisbon, I’ll visit you. (informal) → ___",
+     "a": "Quando estiver em Lisboa, visito-te. / Quando estiver em Lisboa, vou visitar-te."
+    },
+    {
+     "q": "As soon as I have time, I’ll reload my monthly pass. → ___",
+     "a": "Assim que tiver tempo, carrego o passe. / Logo que tiver tempo, carrego o passe."
+    },
+    {
+     "q": "If you want, I’ll go with you. (informal) → ___",
+     "a": "Se quiseres, vou contigo."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Se houver greve amanhã",
+   "html": "There’s another strike tomorrow. Plan your day out loud in six sentences. Each one starts with a different conjunction, and each one points to the future: <i>Se houver greve amanhã, … · Quando sair de casa, … · Assim que chegar à faculdade, … · Enquanto estiver a chover, … · Logo que puder, … · Sempre que me perder, …</i><br><br>Record yourself and listen back: is it really never the present after <i>se</i> and <i>quando</i>? Then describe a route you know well, in two sentences: <i>Primeiro é sempre a descer até … Depois vem a subida.</i><br><br>To finish, Martim’s line, calm and sure: <i>Quando estivermos lá em cima, vais perceber a cidade toda.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: Sete colinas",
+   "audio": "s61",
+   "text": "Saíram da Cidade Universitária às três da tarde, com o metro fechado e a cidade inteira na rua. No Campo Grande havia filas enormes para cada autocarro. Em Entrecampos já ninguém esperava: toda a gente andava, de fato, de saltos altos, como numa manifestação sem cartazes.<br>— Quando houver greve outra vez, já sabes o caminho — disse o Martim.<br>— Quando houver greve outra vez, fico na cama.<br>A Avenida da República era larga e plana. No Saldanha, o Martim apontou para baixo.<br>— Agora é sempre a descer. O Marquês, a Avenida, os Restauradores, o Rossio. Conheces os nomes todos do mapa do metro. O metro vai por baixo, nós vamos por cima.<br>No Marquês de Pombal, a Marie parou. Até àquele dia, Lisboa era para ela dois buracos: entrava num no Martim Moniz e saía de outro na Cidade Universitária. Entre os dois só havia nomes num mapa. Agora os nomes tinham árvores e uma estátua com um leão.<br>— Saldanha, Marquês, Avenida — disse ela, devagar. — São sítios.<br>— Eram sítios antes de serem estações.<br>Desceram a Avenida da Liberdade. No Rossio começou a chover, uma chuva fina, e a calçada ficou a brilhar como sabão.<br>— Se escorregares… — começou o Martim.<br>— Agarro-me a ti. Eu sei.<br>Escorregou ele. Duas vezes. Em Sagres tinha caído vinte vezes na água sem dizer nada; na Mouraria queixou-se das duas.<br>Depois veio a subida. Escadas, uma calçada estreita, roupa nas janelas, um gato, mais escadas. A Marie deixou de falar. O Martim falava pelos dois: aqui nasceu o fado, ali há um atalho, cuidado com o degrau.<br>Chegaram ao Miradouro da Graça às cinco menos um quarto. Lá em baixo estava tudo: o castelo à esquerda, a Baixa, o rio, a ponte e, muito ao fundo, à direita, uns prédios pequenos e cinzentos.<br>— Vês aqueles prédios? Viemos de lá.<br>Pela primeira vez, a cidade era uma coisa só, com princípio e fim, e ela tinha-a atravessado inteira.<br>— Quando voltar a andar de metro, vou saber o que está por cima — disse ela.<br>— Dizem que Lisboa tem sete colinas — disse o Martim. — Esta é a mais alta. E tu, moras onde?<br>— Ali. — A Marie apontou para um prédio cor-de-rosa. — Quarto andar. Sem elevador.<br>O Martim olhou para o prédio, depois para ela.<br>— Então são oito.",
+   "gloss": "Work it out: a fila = the line (UK: queue) · de saltos altos = in high heels · a manifestação sem cartazes = a protest march without signs · plano = flat · apontar = to point · o buraco = the hole · o sítio = the place · o sabão = the soap · queixar-se = to complain · o degrau = the step · o prédio = the apartment building · com princípio e fim = with a beginning and an end",
+   "questions": [
+    {
+     "q": "Até àquele dia, a Marie só conhecia os nomes das estações do mapa do metro.",
+     "a": "True – for her, Lisbon was “dois buracos”: Martim Moniz and Cidade Universitária. Now the names have trees and a statue with a lion."
+    },
+    {
+     "q": "Na Mouraria, foi a Marie que escorregou duas vezes.",
+     "a": "False – Martim did. In Sagres he fell twenty times without saying a word. Here he complains about both."
+    },
+    {
+     "q": "Do miradouro, a Marie viu de onde tinham vindo.",
+     "a": "True – the small gray buildings far off on the right. For the first time, the city is “uma coisa só.”"
+    },
+    {
+     "q": "Para o Martim, o quarto andar sem elevador é a oitava colina.",
+     "a": "True – “Então são oito.”"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now build the <b>futuro do conjuntivo</b> yourself (<i>fizeram → fizer, fizeres, fizermos</i>) and talk about the future after <b>se, quando, assim que, enquanto, logo que, sempre que</b>, without slipping into the English present. You can also describe a route through the city, with subida, descida and atalho. The day after tomorrow is Sunday: rain on the roof in Graça, and Marie calls Vasco: <b>Saudades de Sagres</b>, with listening practice."
+  }
+ ]
+}

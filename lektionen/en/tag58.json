@@ -1,0 +1,395 @@
+{
+ "id": "tag58",
+ "title": "Senha B 247",
+ "subtitle": "Part 3 · Week 9 · Day 58 · Loja do Cidadão · é preciso que + conjuntivo · about 35 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 57)",
+   "items": [
+    {
+     "q": "I’ve been sleeping badly lately: Ultimamente ___ mal. (dormir)",
+     "a": "tenho dormido"
+    },
+    {
+     "q": "“I worked a lot yesterday.” in Portuguese:",
+     "opts": [
+      "Ontem trabalhei muito.",
+      "Ontem tenho trabalhado muito."
+     ],
+     "a": "Ontem trabalhei muito. – ontem: once, finished → simples"
+    },
+    {
+     "q": "Participle of fazer: ___",
+     "a": "feito"
+    },
+    {
+     "q": "The neighbor keeps complaining: A vizinha ___ queixado do barulho. (ter + se)",
+     "a": "tem-se"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Na Loja do Cidadão (16)",
+   "items": [
+    {
+     "pt": "a senha",
+     "de": "numbered ticket (for waiting your turn); also: password (more common: a palavra-passe)",
+     "ipa": "[ˈsɐɲɐ]",
+     "audio": "v5801"
+    },
+    {
+     "pt": "o balcão",
+     "de": "counter (at an office, in a café)",
+     "ipa": "[baɫˈkɐ̃w̃]",
+     "audio": "v5802"
+    },
+    {
+     "pt": "a fila",
+     "de": "line (UK: queue), row",
+     "ipa": "[ˈfilɐ]",
+     "audio": "v5803"
+    },
+    {
+     "pt": "o formulário",
+     "de": "form",
+     "ipa": "[fuɾmuˈlaɾju]",
+     "audio": "v5804"
+    },
+    {
+     "pt": "preencher",
+     "de": "to fill out (UK: to fill in)",
+     "ipa": "[pɾiẽˈʃeɾ]",
+     "audio": "v5805"
+    },
+    {
+     "pt": "o documento",
+     "de": "document",
+     "ipa": "[dukuˈmẽtu]",
+     "audio": "v5806"
+    },
+    {
+     "pt": "a morada",
+     "de": "address",
+     "ipa": "[muˈɾadɐ]",
+     "audio": "v5807"
+    },
+    {
+     "pt": "o comprovativo de morada",
+     "de": "proof of address",
+     "ipa": "[kõpɾuvɐˈtivu dɨ muˈɾadɐ]",
+     "audio": "v5808"
+    },
+    {
+     "pt": "o atestado de residência",
+     "de": "certificate of residence",
+     "ipa": "[ɐtɨʃˈtadu dɨ ʁɨziˈdẽsjɐ]",
+     "audio": "v5809"
+    },
+    {
+     "pt": "a Junta de Freguesia",
+     "de": "parish council (the local office of your neighborhood)",
+     "ipa": "[ˈʒũtɐ dɨ fɾɛgɨˈziɐ]",
+     "audio": "v5810"
+    },
+    {
+     "pt": "o NIF (número de contribuinte)",
+     "de": "tax number (taxpayer ID)",
+     "ipa": "[ˈnif]",
+     "audio": "v5811"
+    },
+    {
+     "pt": "a cópia",
+     "de": "copy",
+     "ipa": "[ˈkɔpjɐ]",
+     "audio": "v5812"
+    },
+    {
+     "pt": "a testemunha",
+     "de": "witness",
+     "ipa": "[tɨʃtɨˈmuɲɐ]",
+     "audio": "v5813"
+    },
+    {
+     "pt": "faltar",
+     "de": "to be missing",
+     "ipa": "[faɫˈtaɾ]",
+     "audio": "v5814"
+    },
+    {
+     "pt": "entregar",
+     "de": "to hand in, to submit",
+     "ipa": "[ẽtɾɨˈgaɾ]",
+     "audio": "v5815"
+    },
+    {
+     "pt": "o dia útil",
+     "de": "business day, working day",
+     "ipa": "[ˈdiɐ ˈutiɫ]",
+     "audio": "v5816"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do João: É preciso que tragas tudo",
+   "html": "<i>(João, awake at nine for once)</i> Now that the semester has started, I’m no longer in my uncle’s bakery at four in the morning. Portuguese government offices are the only thing that still gets me out of bed before eleven. And they speak almost entirely in the <b>subjunctive</b>. You know it from <i>espero que</i> and <i>talvez</i>. Today you get the whole system.<br><br><b>How to build it:</b> take the eu form of the present, drop the <i>-o</i>, add the “opposite” vowel:<br><b>-ar → e:</b> <i>falar → falo → fal<b>e</b>, fal<b>es</b>, fal<b>e</b>, fal<b>emos</b>, fal<b>em</b></i><br><b>-er / -ir → a:</b> <i>comer → com<b>a</b>, com<b>as</b>, com<b>a</b>, com<b>amos</b>, com<b>am</b></i> · <i>abrir → abr<b>a</b>, abr<b>as</b> …</i><br><br>Because the eu form is the base, its quirks come along:<br><i>tenho → <b>tenha</b> · faço → <b>faça</b> · trago → <b>traga</b> · digo → <b>diga</b> · venho → <b>venha</b> · posso → <b>possa</b> · vejo → <b>veja</b> · peço → <b>peça</b></i><br>You only really have to learn seven by heart:<br><i>ser → <b>seja</b> · estar → <b>esteja</b> · ir → <b>vá</b> · dar → <b>dê</b> · saber → <b>saiba</b> · querer → <b>queira</b> · haver → <b>haja</b></i><br>And the spelling changes so the sound stays the same: <i>ficar → fi<b>qu</b>e · chegar → che<b>gu</b>e · começar → come<b>c</b>e</i>.<br><br><b>Today’s triggers:</b> impersonal phrases for “it’s necessary” or “it’s a good idea”:<br><i><b>É preciso que</b> preencha este formulário.</i> – You need to fill out this form.<br><i><b>É necessário que</b> traga o passaporte.</i> – It’s necessary for you to bring your passport.<br><i><b>Convém que</b> vás cedo.</i> – It’s a good idea for you to go early.<br><i><b>É melhor que</b> tenhas uma cópia.</i> – It’s better if you have a copy.<br><i>É preciso que <b>sejamos</b> pacientes.</i> – We need to be patient.<br><br>With no particular person, the infinitive is enough: <i>É preciso <b>tirar</b> uma senha.</i> (Everyone has to.) But: <i>É preciso <b>que a Marie tire</b> uma senha.</i><br><br><b>The typical mistake:</b> just using the present after <i>que</i>: <i>é preciso que traz</i>. Correct: <i>é preciso que <b>traga</b></i>. Everyday English doesn’t mark this with a special form, so it’s easy to forget. The office never forgets.<br><br><b>Asking politely:</b> at the counter, no imperative. Instead:<br><i><b>Podia dizer-me</b> onde é o balcão nove?</i> – Could you tell me …?<br><i><b>Importa-se de</b> repetir?</i> – Would you mind repeating that? (<i>importar-se de</i> + infinitive)<br><i><b>Queria</b> pedir o NIF, se faz favor.</i> – I’d like to …"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<i>(Message from Coimbra)</i> Three things nobody tells you. First, in Portugal <b>tira-se a senha</b> everywhere: at government offices, at the pharmacy, at the butcher’s. If you line up without a number, you’re not in the <i>fila</i>, you’re in the way. Second, the polite answer to <b>Importa-se de repetir?</b> is <i>Não, claro</i> or <i>Com certeza</i>. That <i>não</i> means “I don’t mind,” so it’s a yes. Third, at the counter you never say <i>você</i>. Leave out the pronoun (<i>Podia dizer-me …?</i>) or say <i>a senhora / o senhor</i>. Pronunciation: <i>senha</i> = “SUN-yuh,” <i>freguesia</i> = “freh-g(uh)-ZEE-uh.”"
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Balcão nove",
+   "hint": "Work it out: o cartão de cidadão = the national ID card · em baixo = at the bottom · o contrato = the contract · a freguesia = the parish (the smallest unit of local government) · uns dez = about ten · a maneira = the way · na mesma = anyway · com certeza = of course · a paciência = patience. October 1, 11:40 a.m., Loja do Cidadão. Marie has been waiting since nine.",
+   "lines": [
+    {
+     "who": "Funcionária",
+     "pt": "Senha B duzentos e quarenta e sete. Balcão nove.",
+     "audio": "d5801"
+    },
+    {
+     "who": "Marie",
+     "pt": "Bom dia. Sou eu. Podia dizer-me o que é preciso para pedir o NIF?",
+     "audio": "d5802"
+    },
+    {
+     "who": "Funcionária",
+     "pt": "Bom dia. Tem o passaporte ou o cartão de cidadão do seu país?",
+     "audio": "d5803"
+    },
+    {
+     "who": "Marie",
+     "pt": "Tenho o passaporte. Aqui está.",
+     "audio": "d5804"
+    },
+    {
+     "who": "Funcionária",
+     "pt": "Muito bem. É preciso que preencha este formulário e que assine aqui em baixo. E é necessário que traga um comprovativo de morada em Portugal.",
+     "audio": "d5805"
+    },
+    {
+     "who": "Marie",
+     "pt": "Moro em casa de um amigo, na Graça. Não tenho contrato.",
+     "audio": "d5806"
+    },
+    {
+     "who": "Funcionária",
+     "pt": "Então convém que vá à Junta de Freguesia pedir um atestado de residência. Sem esse documento não posso pôr a morada portuguesa.",
+     "audio": "d5807"
+    },
+    {
+     "who": "Marie",
+     "pt": "Desculpe, importa-se de repetir mais devagar? Um atestado de…?",
+     "audio": "d5808"
+    },
+    {
+     "who": "Funcionária",
+     "pt": "De residência. É um papel que diz que a senhora mora na freguesia. É necessário que leve duas testemunhas de lá. Demora uns dez dias úteis.",
+     "audio": "d5809"
+    },
+    {
+     "who": "Marie",
+     "pt": "Dez dias! Mas eu preciso do NIF para a bolsa da universidade. Não há outra maneira?",
+     "audio": "d5810"
+    },
+    {
+     "who": "Funcionária",
+     "pt": "Posso fazer o NIF hoje, com a morada da Alemanha. Mas para a bolsa vão pedir-lhe o atestado na mesma.",
+     "audio": "d5811"
+    },
+    {
+     "who": "Marie",
+     "pt": "Então faça o NIF hoje, por favor. E podia escrever-me a morada da Junta?",
+     "audio": "d5812"
+    },
+    {
+     "who": "Funcionária",
+     "pt": "Com certeza. É melhor que vá ainda hoje: a Junta fecha às quatro. E convém que tenha paciência.",
+     "audio": "d5813"
+    },
+    {
+     "who": "Marie",
+     "pt": "Tenho tido muita, ultimamente. Obrigada.",
+     "audio": "d5814"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Build the subjunctive",
+   "items": [
+    {
+     "q": "É preciso que ___ o formulário. (a senhora, preencher)",
+     "a": "preencha"
+    },
+    {
+     "q": "É necessário que ___ aqui em baixo. (o senhor, assinar)",
+     "a": "assine"
+    },
+    {
+     "q": "Convém que ___ cedo. (tu, chegar – watch the spelling!)",
+     "a": "chegues"
+    },
+    {
+     "q": "É melhor que ___ à Junta ainda hoje. (tu, ir)",
+     "a": "vás"
+    },
+    {
+     "q": "É preciso que ___ o passaporte. (a senhora, trazer)",
+     "a": "traga"
+    },
+    {
+     "q": "É necessário que ___ paciência. (nós, ter)",
+     "a": "tenhamos"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Conjuntivo, indicativo ou infinitivo? (tap)",
+   "items": [
+    {
+     "q": "É necessário que a Marie ___ duas testemunhas.",
+     "opts": [
+      "leve",
+      "leva"
+     ],
+     "a": "leve – é necessário que → subjunctive (levar → leve)"
+    },
+    {
+     "q": "Na Loja do Cidadão é preciso ___ uma senha. (in general: everyone has to)",
+     "opts": [
+      "tirar",
+      "tire"
+     ],
+     "a": "tirar – no que and no particular person → infinitive"
+    },
+    {
+     "q": "Convém que o documento ___ válido. (válido = valid)",
+     "opts": [
+      "seja",
+      "é"
+     ],
+     "a": "seja – convém que → subjunctive of ser"
+    },
+    {
+     "q": "Sei que a Junta ___ às quatro.",
+     "opts": [
+      "fecha",
+      "feche"
+     ],
+     "a": "fecha – sei que = a fact → indicative"
+    },
+    {
+     "q": "Polite, at the counter:",
+     "opts": [
+      "Podia dizer-me onde é o balcão nove?",
+      "Diz-me onde é o balcão nove!"
+     ],
+     "a": "Podia dizer-me onde é o balcão nove? – strangers get the formal form, and you ask with podia"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "You need to fill out this form. (formal)",
+     "satz": "É preciso que preencha este formulário.",
+     "a": "É preciso que preencha este formulário."
+    },
+    {
+     "q": "It’s better if you go today. (informal)",
+     "satz": "É melhor que vás ainda hoje.",
+     "a": "É melhor que vás ainda hoje."
+    },
+    {
+     "q": "Could you write down the address of the Junta for me? (formal)",
+     "satz": "Podia escrever-me a morada da Junta?",
+     "a": "Podia escrever-me a morada da Junta?"
+    },
+    {
+     "q": "Would you mind repeating that more slowly? (formal)",
+     "satz": "Importa-se de repetir mais devagar?",
+     "a": "Importa-se de repetir mais devagar?"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "A Marie tem um comprovativo de morada em Portugal.",
+     "a": "False – she’s staying at a friend’s place in Graça and has no rental contract."
+    },
+    {
+     "q": "A funcionária pode fazer o NIF hoje, com a morada da Alemanha.",
+     "a": "True – but for the scholarship, they’ll ask for the atestado anyway."
+    },
+    {
+     "q": "O atestado de residência demora dois dias.",
+     "a": "False – “uns dez dias úteis,” about ten business days."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "A document is missing. → ___",
+     "a": "Falta um documento."
+    },
+    {
+     "q": "It’s necessary for you to bring a copy. (formal) → ___",
+     "a": "É necessário que traga uma cópia. / É preciso que traga uma cópia."
+    },
+    {
+     "q": "Could you tell me where the Junta de Freguesia is? (formal) → ___",
+     "a": "Podia dizer-me onde é a Junta de Freguesia? / Podia dizer-me onde fica a Junta de Freguesia?"
+    },
+    {
+     "q": "It’s a good idea for you to be patient. (informal) → ___",
+     "a": "Convém que tenhas paciência."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: No balcão",
+   "html": "You’re at the counter and you want a monthly transit pass, a bank account or a tax number. Pick one. Speak out loud, six to eight sentences, all in the polite form without a pronoun: say hello, ask, ask again, say thank you. <i>Bom dia. Podia dizer-me o que é preciso para…? · Importa-se de repetir? · É necessário que eu traga…? · Podia escrever-me…?</i><br><br>Then switch roles and give a friend who’s moving to Lisbon next week three pieces of advice: <i>É preciso que tragas… · Convém que vás… · É melhor que tenhas…</i> Record yourself and pay attention to the endings.<br><br>To finish, the line from the funcionária, tired and correct: <i>Convém que tenha paciência.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: Falta um papel",
+   "audio": "s58",
+   "text": "A Junta de Freguesia fica numa rua a descer, o que na Graça quer dizer que a volta é a subir. A Marie chegou às três e dez, com o NIF novo num papel dobrado, o passaporte e a morada escrita pela funcionária da Loja do Cidadão, numa letra cansada mas correta.<br>O senhor da Junta era simpático. Isso não ajudou.<br>— Para o atestado de residência é preciso que traga duas testemunhas — disse. — Duas pessoas da freguesia. É necessário que venham cá, com o cartão de cidadão, e que assinem.<br>— Agora?<br>— Fechamos às quatro.<br>A Marie ligou ao João. O João atendeu ao sétimo toque, com a voz de quem estava a dormir.<br>— Preciso de ti na Junta. Com o cartão de cidadão. E de mais uma pessoa da freguesia.<br>— Que pessoa?<br>A Marie pensou. Conhecia exatamente duas pessoas na Graça. Uma estava ao telefone.<br>— A Dona Lurdes.<br>— A Dona Lurdes odeia-me.<br>— Odeia o teu barulho. É diferente. Bate-lhe à porta. Por favor.<br>Às quatro menos dez entraram os dois: o João com o casaco por cima da camisola do pijama, a Dona Lurdes de bata às flores e cartão de cidadão na mão, como quem vai votar.<br>— Conhece esta menina? — perguntou o senhor.<br>— Desde ontem. Mora no quarto andar, tem uma mala muito pesada e diz boa tarde nas escadas. Ele não diz.<br>— Eu digo!<br>— Dizes às três da manhã.<br>Assinaram os dois. O senhor pôs um carimbo no papel e disse:<br>— Dez dias úteis.<br>Na subida, a Marie ligou para a universidade. Uma voz simpática explicou que, sem o atestado, não podiam pagar a bolsa em outubro. Talvez em novembro. Convém que tenha paciência, disse a voz.<br>A Marie fez as contas nas escadas, entre o segundo e o terceiro andar: a renda, o passe, a comida. Dez dias úteis são catorze dias a sério.<br>— João — disse, lá em cima. — Liga ao teu tio. Diz-lhe que sim.<br>O João ligou. A conversa durou nove segundos.<br>— Então?<br>— Disse «está bem». Para o meu tio, isso é um discurso. E disse «amanhã às quatro».<br>— Da tarde?<br>O João olhou para ela com pena verdadeira.<br>— Marie. É uma padaria.",
+   "gloss": "Work it out: a descer / a subir = downhill / uphill · dobrado = folded · a letra = the handwriting · atender = to answer (the phone) · o toque = the ring · odiar = to hate · bater à porta = to knock on the door · votar = to vote · o carimbo = the (rubber) stamp · fazer as contas = to do the math (UK: maths) · o passe = the monthly (transit) pass · o discurso = the speech · com pena = with pity",
+   "questions": [
+    {
+     "q": "Para o atestado, a Marie precisa de duas testemunhas da freguesia.",
+     "a": "True – they have to come with their ID cards and sign. Marie knows exactly two people in Graça."
+    },
+    {
+     "q": "A Dona Lurdes não quis ir à Junta.",
+     "a": "False – she came in her housecoat, ID card in hand, “como quem vai votar.”"
+    },
+    {
+     "q": "A universidade vai pagar a bolsa em outubro.",
+     "a": "False – not without the atestado. Maybe in November. That’s why Marie says yes to João’s uncle: tomorrow at four. In the morning."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now build the <i>presente do conjuntivo</i> (present subjunctive) for any verb and use it after <i>é preciso que, é necessário que, convém que, é melhor que</i>. You can ask politely at a counter, and ask again: <i>Podia dizer-me…? Importa-se de repetir?</i> Marie has her NIF, but one piece of paper is missing, and without it, no scholarship. Tomorrow the alarm goes off at 3:40 a.m.: <b>A padaria às quatro.</b>"
+  }
+ ]
+}

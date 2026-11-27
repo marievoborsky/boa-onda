@@ -1,0 +1,173 @@
+[
+ {
+  "lektion": "tag57",
+  "pfad": "sections.2.html",
+  "vorher": "I’ll keep it short, I’m tired.",
+  "nachher": "I’ll keep it short. I’m tired.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Zwei Hauptsätze nur mit Komma (comma splice) wirken im geschriebenen Englisch wie ein Fehler. Zwei kurze Sätze passen zu Joãos müdem Ton und zum Stilblatt (eine Idee pro Satz)."
+ },
+ {
+  "lektion": "tag58",
+  "pfad": "sections.2.html",
+  "vorher": "Since the semester started, I’m no longer in my uncle’s bakery at four in the morning.",
+  "nachher": "Now that the semester has started, I’m no longer in my uncle’s bakery at four in the morning.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„Since …“ verlangt im Englischen das present perfect im Hauptsatz; „Since the semester started, I’m no longer …“ ist schief. „Now that …“ gibt „Seit Semesterbeginn … nicht mehr“ natürlich wieder."
+ },
+ {
+  "lektion": "tag58",
+  "pfad": "sections.2.html",
+  "vorher": "uma senha.</i> (everyone has to) But:",
+  "nachher": "uma senha.</i> (Everyone has to.) But:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Die Klammer steht nach dem Satzende und vor einem neuen Satz („But:“); klein und ohne Punkt liest sie sich wie ein abgerissener Rest. Als eigener kurzer Satz ist sie klar."
+ },
+ {
+  "lektion": "tag58",
+  "pfad": "sections.12.html",
+  "vorher": "but one paper is missing, and without that paper, no scholarship.",
+  "nachher": "but one piece of paper is missing, and without it, no scholarship.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„a paper“ heißt im Englischen eher Aufsatz oder Zeitung; „Papier“ im Amtssinn ist „a piece of paper“ (oder „document“). „piece of paper“ behält den Witz von „Falta um papel“."
+ },
+ {
+  "lektion": "tag59",
+  "pfad": "sections.2.html",
+  "vorher": "It’s the most comfortable form in the whole language.",
+  "nachher": "It’s the most convenient form in the whole language.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„bequem“ meint hier praktisch, mit wenig Aufwand (die kurze Form gewinnt im Alltag). „comfortable“ sagt man im Englischen nicht von einer Verbform; „convenient“ trifft es."
+ },
+ {
+  "lektion": "tag59",
+  "pfad": "sections.2.html",
+  "vorher": "On Day 58 it was:",
+  "nachher": "On Day 58 you would have said:",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "Der Satz „É preciso que chegues às quatro“ steht so nicht in Tag 58, dort steht nur die Regel (chegues kommt nach convém que vor). „you would have said“ stimmt und klingt natürlicher. Die Ungenauigkeit steht auch im Deutschen („Bei Tag 58 hieß es“), siehe Meldung."
+ },
+ {
+  "lektion": "tag59",
+  "pfad": "sections.10.html",
+  "vorher": "Speak slowly and listen to the ending",
+  "nachher": "Speak slowly and pay attention to the ending",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„achte auf die Endung“ beim eigenen Sprechen ist „pay attention to“; „listen to“ passt nicht, wenn man selbst spricht (eine Sprachnachricht aufnimmt)."
+ },
+ {
+  "lektion": "tag60",
+  "pfad": "sections.10.html",
+  "vorher": "It’s the round of introductions, and Professora Teresa is looking at you.",
+  "nachher": "Everyone is introducing themselves, and now Professora Teresa is looking at you.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„It’s the round of introductions“ klingt nach übersetzter „Vorstellungsrunde“. So ist die Szene natürlich beschrieben, und „now“ macht klar, dass du dran bist."
+ },
+ {
+  "lektion": "tag61",
+  "pfad": "sections.3.html",
+  "vorher": "<i>houver</i> = “oh-VAY-r,”",
+  "nachher": "<i>houver</i> = “oh-VAIR,”",
+  "art": "aussprache",
+  "schwere": 2,
+  "grund": "houver hat wie alle Formen des futuro do conjuntivo aus starken Perfektstämmen ein offenes e [ɛ] (houveram, fizer, tiver, quiser: [oˈvɛɾ]). „VAY-r“ steht für geschlossenes e [e] (so wie „-DAY-r-s(uh)“ für arrepender-se an Tag 54). Für offenes e + r gilt die Regel aus dem Stilblatt 5.2: quer = „kair“, also „oh-VAIR“. Das deutsche „owér“ unterscheidet offen/geschlossen nicht (vgl. „gräw(ö)“ für greve)."
+ },
+ {
+  "lektion": "tag62",
+  "pfad": "sections.4.hint",
+  "vorher": "precisava de = I really need to … (softer, more polite than preciso de)",
+  "nachher": "precisava de = I need to … (the imperfect makes it softer than preciso de)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„I really need to“ ist stärker, nicht höflicher; das widerspricht der Klammer. Gemeint ist das deutsche „ich müsste mal … (höflich)“: das Imperfekt macht die Bitte weicher. So erkennt man auch die Form wieder."
+ },
+ {
+  "lektion": "tag62",
+  "pfad": "sections.2.html",
+  "vorher": "(for the present and the future: the presente)",
+  "nachher": "(for the present and the future, the presente do conjuntivo)",
+  "art": "sachlich",
+  "schwere": 1,
+  "grund": "„the presente“ allein kann man als Indikativ Präsens lesen, gerade in einer Lektion, in der mas mit Indikativ gegen embora mit conjuntivo steht. Der volle Name ist eindeutig (wie im Selbstcheck von Tag 58)."
+ },
+ {
+  "lektion": "tag63",
+  "pfad": "sections.0.html",
+  "vorher": "Week 9 was the week of arriving:",
+  "nachher": "Week 9 was all about arriving:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„the week of arriving“ ist eine wörtliche Nachbildung von „die Woche des Ankommens“. „was all about arriving“ ist die natürliche Wendung."
+ },
+ {
+  "lektion": "tag63",
+  "pfad": "sections.0.html",
+  "vorher": "a bad sofa and the <i>perfeito composto</i>,",
+  "nachher": "a bad sofa and the <i>perfeito composto</i> (what’s been happening lately),",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Entscheidung 2: perfeito composto beim ersten Vorkommen in einer Lektion mit kurzer Beschreibung. Hier ist die erste Nennung in Tag 63."
+ },
+ {
+  "lektion": "tag63",
+  "pfad": "sections.2.items.2.q",
+  "vorher": "to fill in, to fill out (a form)",
+  "nachher": "to fill out (UK: fill in) a form",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "UK/US-Regel: US-Form zuerst, die britische einmal in Klammern, wie bei preencher an Tag 58 („to fill out (UK: to fill in)“)."
+ },
+ {
+  "lektion": "tag63",
+  "pfad": "sections.10.html",
+  "vorher": "Look at where the points went missing:",
+  "nachher": "Look at where you lost points:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„where the points went missing“ klingt umständlich; „where you lost points“ ist die übliche Wendung (so auch im Wochentest Tag 70)."
+ },
+ {
+  "lektion": "tag63",
+  "pfad": "sections.11.gloss",
+  "vorher": "the bills (UK: banknotes)",
+  "nachher": "the bills (UK: notes)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Einheitliche Entscheidung für Teil 3: bill (UK: note) für Geldscheine. „banknotes“ ist im britischen Alltag selten."
+ },
+ {
+  "lektion": "tag63",
+  "pfad": "sections.11.questions.0.a",
+  "vorher": "",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "Fehler im deutschen Original, EN weicht schon bewusst ab: „Dazu genau zwei Wörter: „O teu ordenado.““ Das sind drei Wörter. Die englische Antwort sagt richtig „exactly three words“. Vorschlag Deutsch: „genau drei Wörter“."
+ },
+ {
+  "lektion": "tag59",
+  "pfad": "sections.2.html",
+  "vorher": "",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "Ungenau im deutschen Original: „Bei Tag 58 hieß es: É preciso que chegues às quatro.“ Der Satz steht nicht in Tag 58, nur die Regel (chegues kommt dort nach convém que vor). EN jetzt: „On Day 58 you would have said:“. Vorschlag Deutsch: „Nach Tag 58 hieße es:“."
+ },
+ {
+  "lektion": "tag61",
+  "pfad": "sections.6.items.5.a",
+  "vorher": "",
+  "nachher": "",
+  "art": "melden",
+  "schwere": 1,
+  "grund": "Kleinigkeit im deutschen Original: Die Erklärung zu „Quando ___ pronta, diz-me.“ sagt „sobald du (in Zukunft) fertig bist“; im Satz steht quando (wenn), nicht assim que (sobald). EN folgt dem Satz: „when you’re ready (later, in the future)“."
+ }
+]

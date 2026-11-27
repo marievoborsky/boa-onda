@@ -1,0 +1,394 @@
+{
+ "id": "tag59",
+ "title": "A padaria às quatro",
+ "subtitle": "Part 3 · Week 9 · Day 59 · First shift at the bakery · infinitivo pessoal · about 35 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 58)",
+   "items": [
+    {
+     "q": "É preciso que tu ___ o formulário. (trazer)",
+     "a": "tragas"
+    },
+    {
+     "q": "Convém que a Marie ___ cedo. (chegar)",
+     "opts": [
+      "chegue",
+      "chega"
+     ],
+     "a": "chegue – convém que takes the subjunctive; before e, g becomes gu"
+    },
+    {
+     "q": "I’ve been sleeping badly lately: Ultimamente ___ dormido mal.",
+     "a": "tenho"
+    },
+    {
+     "q": "“Tenho trabalhado muito.” means:",
+     "opts": [
+      "I’ve been working a lot lately.",
+      "I worked a lot yesterday."
+     ],
+     "a": "I’ve been working a lot lately. – again and again, right up to today, not one finished action"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Na padaria (16)",
+   "items": [
+    {
+     "pt": "a massa",
+     "de": "dough",
+     "ipa": "[ˈmasɐ]",
+     "audio": "v5901"
+    },
+    {
+     "pt": "a farinha",
+     "de": "flour",
+     "ipa": "[fɐˈɾiɲɐ]",
+     "audio": "v5902"
+    },
+    {
+     "pt": "o fermento",
+     "de": "yeast",
+     "ipa": "[fɨɾˈmẽtu]",
+     "audio": "v5903"
+    },
+    {
+     "pt": "amassar",
+     "de": "to knead",
+     "ipa": "[ɐmɐˈsaɾ]",
+     "audio": "v5904"
+    },
+    {
+     "pt": "o forno",
+     "de": "oven",
+     "ipa": "[ˈfoɾnu]",
+     "audio": "v5905"
+    },
+    {
+     "pt": "a fornada",
+     "de": "batch (one ovenful)",
+     "ipa": "[fuɾˈnadɐ]",
+     "audio": "v5906"
+    },
+    {
+     "pt": "o tabuleiro",
+     "de": "baking sheet (UK: baking tray); tray",
+     "ipa": "[tɐbuˈlɐjɾu]",
+     "audio": "v5907"
+    },
+    {
+     "pt": "a balança",
+     "de": "scale (UK: scales)",
+     "ipa": "[bɐˈlɐ̃sɐ]",
+     "audio": "v5908"
+    },
+    {
+     "pt": "o avental",
+     "de": "apron",
+     "ipa": "[ɐvẽˈtaɫ]",
+     "audio": "v5909"
+    },
+    {
+     "pt": "o padeiro / a padeira",
+     "de": "baker (m / f)",
+     "ipa": "[paˈdɐjɾu / paˈdɐjɾɐ]",
+     "audio": "v5910"
+    },
+    {
+     "pt": "a carcaça",
+     "de": "bread roll (in Lisbon)",
+     "ipa": "[kɐɾˈkasɐ]",
+     "audio": "v5911"
+    },
+    {
+     "pt": "o pão de Mafra",
+     "de": "Mafra bread (a rustic wheat loaf with lots of crust)",
+     "ipa": "[ˈpɐ̃w̃ dɨ ˈmafɾɐ]",
+     "audio": "v5912"
+    },
+    {
+     "pt": "a broa",
+     "de": "corn bread (a dense, rustic loaf)",
+     "ipa": "[ˈbɾoɐ]",
+     "audio": "v5913"
+    },
+    {
+     "pt": "a côdea",
+     "de": "crust (of bread)",
+     "ipa": "[ˈkodjɐ]",
+     "audio": "v5914"
+    },
+    {
+     "pt": "o freguês / a freguesa",
+     "de": "regular customer (m / f)",
+     "ipa": "[fɾɛˈgeʃ / fɾɛˈgezɐ]",
+     "audio": "v5915"
+    },
+    {
+     "pt": "estaladiço",
+     "de": "crispy, crusty",
+     "ipa": "[ɨʃtɐlɐˈdisu]",
+     "audio": "v5916"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica do João: the infinitive with an ending",
+   "html": "<i>(João, just after eleven, in his pajamas, with a milky coffee)</i> My uncle doesn’t talk much, but when he does, he uses a form that almost only Portuguese has: the <b>infinitivo pessoal</b> (personal infinitive), an infinitive with a personal ending. It’s the most convenient form in the whole language. That’s why I like it.<br><br><b>How to build it:</b> the whole infinitive + an ending. Always regular, even with <i>ser, ir, ter, fazer</i>.<br>eu <b>chegar</b> · tu <b>chegares</b> · ele / ela / o senhor <b>chegar</b> · nós <b>chegarmos</b> · eles / vocês <b>chegarem</b><br>the same way: <i>fazer – fazeres – fazermos – fazerem</i> · <i>ir – ires – irmos – irem</i> · <i>sair – saíres – sairmos – saírem</i><br><br><b>When?</b> When a verb with <b>its own subject</b> comes after a <b>preposition</b> or an impersonal phrase:<br><b>para:</b> <i>Acordo cedo para <b>fazermos</b> o pão juntos.</i> (so that we …)<br><b>antes de:</b> <i>Apaga a luz antes de <b>saíres</b>.</i><br><b>depois de:</b> <i>Depois de os fregueses <b>chegarem</b>, não há tempo para nada.</i><br><b>sem:</b> <i>Saíste sem me <b>dizeres</b> nada.</i><br><b>até · ao:</b> <i>Fica aqui até eu <b>voltar</b>.</i> · <i>Ao <b>entrares</b>, lava as mãos.</i> (= as soon as you come in)<br><b>é melhor · é difícil:</b> <i>É melhor <b>levares</b> um casaco.</i> · <i>É difícil <b>acordarmos</b> às quatro.</i><br><br><b>And é preciso?</b> On Day 58 you would have said: <i>É preciso <b>que chegues</b> às quatro.</i> Same thing, shorter: <i>É preciso <b>chegares</b> às quatro.</i> With <i>que</i> → subjunctive, without <i>que</i> → infinitivo pessoal. Both are correct. In everyday speech the short one almost always wins.<br><br><b>The typical mistake:</b> translating “before you leave” word for word: <i>antes de tu sais</i>. Wrong. After a preposition, there’s never a present-tense form. Correct: <i>antes de <b>saíres</b></i>. In the eu and ele/ela forms, it looks just like the normal infinitive, so the pronoun helps: <i>até <b>eu</b> voltar</i>. And if the subject stays the same, the plain infinitive is enough: <i>Bebo um café antes de sair.</i>"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<i>(Message from Coimbra)</i> Watch what you call out across the counter. In Lisbon, the little white bread roll is a <b>carcaça</b> or a <b>papo-seco</b>. In Porto it’s a <b>molete</b>. Order <i>um molete</i> in Lisbon and people look at you like a tourist. I know, because I did it on purpose for a whole year. <i>No Porto é melhor</i>, of course. Pronunciation: <i>carcaça</i> = “kuh-r-KAH-suh,” <i>freguês</i> = “freh-GAYSH,” <i>estaladiço</i> = “shtuh-luh-DEE-soo.”"
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: A primeira fornada",
+   "hint": "Work it out: pesar = to weigh · juntar = to add · é comigo = that’s my job · com força = hard, with force · liso / lisa = smooth · crescer = to grow; here: to rise (dough) · de quem trabalha = for whoever does the work. Four in the morning in Campo de Ourique. Tio Tó uses tu with Marie. She says “tio Tó” and “o senhor,” with the he/she form.",
+   "lines": [
+    {
+     "who": "Tio Tó",
+     "pt": "Lava as mãos antes de começares. O avental está ali.",
+     "audio": "d5901"
+    },
+    {
+     "who": "Marie",
+     "pt": "Já está. O que é que eu faço primeiro, tio Tó?",
+     "audio": "d5902"
+    },
+    {
+     "who": "Tio Tó",
+     "pt": "Pesas a farinha. Dez quilos. A balança é aquela.",
+     "audio": "d5903"
+    },
+    {
+     "who": "Marie",
+     "pt": "Dez quilos… E depois de pesar a farinha, junto o fermento?",
+     "audio": "d5904"
+    },
+    {
+     "who": "Tio Tó",
+     "pt": "Primeiro a água. O fermento é comigo, até aprenderes.",
+     "audio": "d5905"
+    },
+    {
+     "who": "Marie",
+     "pt": "Está bem. É melhor o senhor mostrar-me como se amassa. Nunca fiz pão na vida.",
+     "audio": "d5906"
+    },
+    {
+     "who": "Tio Tó",
+     "pt": "Assim. Com força. A massa tem de ficar lisa.",
+     "audio": "d5907"
+    },
+    {
+     "who": "Marie",
+     "pt": "A que horas é que abrimos a loja?",
+     "audio": "d5908"
+    },
+    {
+     "who": "Tio Tó",
+     "pt": "Às seis. Para os fregueses levarem pão quente, a primeira fornada tem de sair às cinco e meia.",
+     "audio": "d5909"
+    },
+    {
+     "who": "Marie",
+     "pt": "Às cinco e meia? Mas a massa ainda tem de crescer!",
+     "audio": "d5910"
+    },
+    {
+     "who": "Tio Tó",
+     "pt": "Então não pares. O pão não espera por ninguém.",
+     "audio": "d5911"
+    },
+    {
+     "who": "Marie",
+     "pt": "Não paro. Mas, tio Tó… é possível eu comer uma carcaça antes de os fregueses chegarem? Ainda não tomei o pequeno-almoço.",
+     "audio": "d5912"
+    },
+    {
+     "who": "Tio Tó",
+     "pt": "A primeira é sempre de quem trabalha. Come.",
+     "audio": "d5913"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Infinitivo pessoal: a forma certa",
+   "items": [
+    {
+     "q": "Lava as mãos antes de ___. (começar, tu)",
+     "a": "começares"
+    },
+    {
+     "q": "Acordo às três e quarenta para ___ o pão juntos. (fazer, nós)",
+     "a": "fazermos"
+    },
+    {
+     "q": "A fornada tem de sair antes de os fregueses ___. (chegar)",
+     "a": "chegarem"
+    },
+    {
+     "q": "É melhor ___ um casaco, Marie. (levar, tu)",
+     "a": "levares"
+    },
+    {
+     "q": "Não saias sem ___ o forno. (desligar, tu)",
+     "a": "desligares"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Com «que» ou sem «que»? (tap)",
+   "items": [
+    {
+     "q": "É preciso ___ às quatro. (tu)",
+     "opts": [
+      "chegares",
+      "chegues"
+     ],
+     "a": "chegares – without que → infinitivo pessoal"
+    },
+    {
+     "q": "É preciso que ___ às quatro. (tu)",
+     "opts": [
+      "chegares",
+      "chegues"
+     ],
+     "a": "chegues – with que → subjunctive"
+    },
+    {
+     "q": "Before you leave, turn off the light. (informal)",
+     "opts": [
+      "Antes de tu sais, apaga a luz.",
+      "Antes de saíres, apaga a luz."
+     ],
+     "a": "Antes de saíres, apaga a luz. – after a preposition, never a present-tense form"
+    },
+    {
+     "q": "Depois de ___ o pão, abrimos a loja. (nós)",
+     "opts": [
+      "fazermos",
+      "fazemos"
+     ],
+     "a": "fazermos – depois de + infinitivo pessoal"
+    },
+    {
+     "q": "Bebo um café antes de ___. (I’m the one leaving)",
+     "opts": [
+      "saíres",
+      "sair"
+     ],
+     "a": "sair – same subject (eu): no ending"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "Wash your hands before you start. (informal)",
+     "satz": "Lava as mãos antes de começares.",
+     "a": "Lava as mãos antes de começares."
+    },
+    {
+     "q": "It’s better if you put on the apron. (informal)",
+     "satz": "É melhor pores o avental.",
+     "a": "É melhor pores o avental."
+    },
+    {
+     "q": "Bread waits for no one.",
+     "satz": "O pão não espera por ninguém.",
+     "a": "O pão não espera por ninguém."
+    },
+    {
+     "q": "Stay here until we get back. (informal)",
+     "satz": "Fica aqui até voltarmos.",
+     "a": "Fica aqui até voltarmos."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "A Marie tem de pesar dez quilos de farinha.",
+     "a": "True – “Pesas a farinha. Dez quilos.”"
+    },
+    {
+     "q": "O tio Tó deixa a Marie juntar o fermento sozinha.",
+     "a": "False – “O fermento é comigo, até aprenderes.” For now, the yeast is his job."
+    },
+    {
+     "q": "A padaria abre às cinco e meia.",
+     "a": "False – it opens at six. The first fornada has to come out of the oven at half past five."
+    },
+    {
+     "q": "A Marie já tinha feito pão em Hamburgo.",
+     "a": "False – “Nunca fiz pão na vida.”"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "the dough and the oven → ___",
+     "a": "a massa e o forno"
+    },
+    {
+     "q": "The bread is crispy. → ___",
+     "a": "O pão está estaladiço. / O pão é estaladiço."
+    },
+    {
+     "q": "It’s better if we start early. → ___",
+     "a": "É melhor começarmos cedo. / É melhor que comecemos cedo."
+    },
+    {
+     "q": "Call me before you leave. (informal) → ___",
+     "a": "Liga-me antes de saíres. / Telefona-me antes de saíres. / Liga-me antes de ires embora."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Instruções para o João",
+   "html": "It’s ten to four, you’re heading off to work, and João will sleep until eleven. Leave him a voice message: six instructions for the day, each one with an infinitivo pessoal. Speak slowly and pay attention to the ending <i>-es</i>, which in Lisbon is barely more than a “sh.”<br><br>Starters: <i>Antes de saíres, … · Depois de tomares o pequeno-almoço, … · É melhor levares … · Não saias sem … · Para jantarmos juntos, é preciso … · Liga-me ao …</i><br><br>Then Tio Tó’s line, dry and without an exclamation mark: <i>O pão não espera por ninguém.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: O pão não espera",
+   "audio": "s59",
+   "text": "No dia dois de outubro, o despertador tocou às três e quarenta. A Marie tinha dormido quatro horas no sofá, que continuava mau. Vestiu-se às escuras para não acordar o João, o que era desnecessário: desde que deixou a padaria, o João não acorda com nada antes das onze.<br>O tio Tó tinha combinado tudo com o sobrinho, não com ela: «Às dez para as quatro, à porta.» Às dez para as quatro, a carrinha branca estava à porta, com o motor ligado.<br>— Bom dia, tio Tó.<br>— Dia.<br>Foi a conversa toda até Campo de Ourique. Ele assobiava um fado, baixinho, sempre o mesmo. Lisboa estava vazia e amarela, com os semáforos a mudar de cor para ninguém.<br>Na padaria, ela pesou a farinha e amassou. A massa colava-se às mãos. Ao fim de dez minutos doíam-lhe os braços. Ao fim de vinte, doíam-lhe sítios que ela não conhecia. O tio Tó fazia quatro pães enquanto ela fazia um. Às vezes parava de assobiar, mudava-lhe a posição dos dedos sem dizer nada e voltava ao fado. Quando ela parou para olhar para o relógio, ele disse a frase mais comprida da manhã:<br>— O pão não espera por ninguém.<br>Às cinco e meia saiu a primeira fornada: trinta pães dourados, todos iguais. E um, no canto do tabuleiro, torto, alto de um lado e baixo do outro, com cara de quem tinha caído pelas escadas.<br>— Esse é o meu — disse a Marie.<br>— Vê-se — disse o tio Tó.<br>Às seis abriram a porta. A primeira freguesa pediu seis carcaças e olhou para a Marie por cima dos óculos.<br>— É nova?<br>— É alemã — disse o tio Tó, como quem explica tudo.<br>Às dez, a Marie tirou o avental. O tio Tó deu-lhe um saco de papel. Lá dentro estava o pão torto.<br>— Ninguém o quis?<br>— Não o pus à venda. O primeiro leva-se para casa.<br>Ela voltou no elétrico vinte e oito, de Campo de Ourique à Graça, e adormeceu duas vezes de pé. O João apareceu na cozinha às onze e dez e olhou para o pão.<br>— Está torto.<br>— Eu sei.<br>Cortou uma fatia, pôs-lhe manteiga e provou.<br>— Está torto — repetiu, de boca cheia —, mas é pão.<br>A Marie não respondeu. Já estava a dormir no sofá, que pela primeira vez não lhe pareceu mau.",
+   "gloss": "Work it out: o despertador = the alarm clock · às escuras = in the dark · o sobrinho = the nephew · assobiar = to whistle · o semáforo = the traffic light · colar-se = to stick · torto = crooked, lopsided · pôr à venda = to put up for sale · a fatia = the slice · de boca cheia = with his mouth full",
+   "questions": [
+    {
+     "q": "O tio Tó e a Marie conversaram muito na carrinha.",
+     "a": "False – “Bom dia, tio Tó.” – “Dia.” That was the whole conversation all the way to Campo de Ourique. He whistled a fado."
+    },
+    {
+     "q": "O pão da Marie saiu do forno igual aos outros.",
+     "a": "False – it was lopsided, high on one side and low on the other. “Vê-se,” said Tio Tó."
+    },
+    {
+     "q": "O tio Tó não pôs o pão torto à venda.",
+     "a": "True – “O primeiro leva-se para casa.” João ate it at ten past eleven, with butter."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now keep sentences short with the <b>infinitivo pessoal</b> (<i>antes de saíres, para fazermos, é melhor levares</i>), and you know when <i>que</i> + subjunctive comes instead. You know the words for dough, oven and crust, and in Lisbon you order a <i>carcaça</i>, not a <i>molete</i>. Tomorrow Marie is in class at the Faculdade de Letras for the first time. Professora Teresa corrects every nasal sound, and suddenly Marie isn’t the best anymore: <b>Primeiro dia de aulas.</b>"
+  }
+ ]
+}

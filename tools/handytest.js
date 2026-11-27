@@ -15,7 +15,7 @@
      ~/.local/node/bin/node tools/handytest.js tag07 tag14  # nur diese Lektionen (ohne Texte/Tabs)
      NUR_TEXTE=1 …                                          # nur Lesetexte, Tabs, Wiederholung
      AB=tag21 / BIS=tag25 …                                 # Teilstrecke der Lektionen
-     SPRACHE=en …                                           # englische Fassung: Lektionen tag01–tag28 und sagres, Knopftexte auf Englisch
+     SPRACHE=en …                                           # englische Fassung: alle englischen Lektionen (seit Part 3: tag01–tag84 und sagres), Knopftexte auf Englisch
      GEGENPROBE=1 … tag07                                   # baut den alten Meldungs-Fehler wieder ein:
                                                             # der Test muss dann „verdeckt“ melden
    Ergebnis in OUT (Standard: Temp-Ordner): befunde.json, Bildschirmfotos zu Befunden. */
@@ -26,7 +26,7 @@ const BASE = process.env.BASE || 'http://localhost:8124/';
 const OUT = process.env.OUT || path.join(os.tmpdir(), 'boa-onda-handytest');
 const NUR = process.argv.slice(2);
 const AB = process.env.AB || '';
-const SPRACHE = process.env.SPRACHE === 'en' ? 'en' : 'de';   // SPRACHE=en spielt die englische Fassung (Part 1) durch; ohne Angabe Deutsch   // erst ab dieser Lektion (z. B. AB=tag21), sonst wie der volle Lauf
+const SPRACHE = process.env.SPRACHE === 'en' ? 'en' : 'de';   // SPRACHE=en spielt die englische Fassung durch; ohne Angabe Deutsch   // erst ab dieser Lektion (z. B. AB=tag21), sonst wie der volle Lauf
 let bereit = false;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 fs.mkdirSync(OUT, { recursive: true });

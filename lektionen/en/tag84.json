@@ -1,0 +1,360 @@
+{
+ "id": "tag84",
+ "title": "Exame final B1",
+ "subtitle": "Part 3 · Week 12 · Day 84 · Final test · 60 points · about 50 min",
+ "sections": [
+  {
+   "type": "note",
+   "title": "How it works",
+   "html": "This is the final test of Part 3, in the format of the Portuguese B1 exam, the <b>DEPLE</b>: reading, writing, listening and speaking. In the exam, grammar is tested inside the texts; here you practice it separately, in five parts that cover all eight months in Lisbon. Solve everything yourself first, then check and count your points. This isn’t about a grade: if you get 40 points, you can apply for a job in Portugal, read a contract, defend an opinion and talk about what might have been. Write down your points for each part."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<i>(Message from Coimbra, exam week, five in the morning)</i> My last tip before the Exame final, and it’s the same as a year ago: say the answers <b>out loud</b>, the fill-in-the-blank ones too, the subjunctives too. If you get stuck on <i>se tivesse</i>, think of the sofa. If you get stuck on <i>quando chegares</i>, think of the bus to Sagres. Everything you learned this year has a staircase, an oven or a train behind it. <i>Que corra bem.</i> E depois: vai à praia. Desta vez sei qual."
+  },
+  {
+   "type": "exercise",
+   "title": "A · Vocabulary from Part 3 (8 pts)",
+   "items": [
+    {
+     "q": "the batch, one ovenful (in a bakery)",
+     "a": "a fornada"
+    },
+    {
+     "q": "the accent (when speaking)",
+     "a": "o sotaque"
+    },
+    {
+     "q": "however, nevertheless",
+     "a": "no entanto"
+    },
+    {
+     "q": "the delay",
+     "a": "o atraso"
+    },
+    {
+     "q": "the accommodation",
+     "a": "o alojamento"
+    },
+    {
+     "q": "the draft",
+     "a": "o rascunho"
+    },
+    {
+     "q": "the fine print (UK: small print)",
+     "a": "a letra pequena"
+    },
+    {
+     "q": "to leave, to go away",
+     "a": "ir-se embora"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "B · Subjunctive: presente and futuro (8 pts)",
+   "items": [
+    {
+     "q": "Quero que (tu) ___ o contrato antes de assinar. (ler)",
+     "a": "leias"
+    },
+    {
+     "q": "É preciso que a Marie ___ o formulário ainda hoje. (entregar)",
+     "a": "entregue"
+    },
+    {
+     "q": "Embora ___ cansada, vou à aula. (estar)",
+     "a": "esteja"
+    },
+    {
+     "q": "Se ___ greve amanhã, vamos a pé. (haver)",
+     "a": "houver"
+    },
+    {
+     "q": "Quando ___ a Sagres, liga-me. (chegar, tu)",
+     "a": "chegares"
+    },
+    {
+     "q": "O senhor Duarte procura alguém que ___ alemão. (falar)",
+     "opts": [
+      "fale",
+      "fala"
+     ],
+     "a": "fale – the person is still unknown → subjunctive in the relative clause (Day 79); conheço alguém que fala = known → indicative"
+    },
+    {
+     "q": "Assim que ___ o contrato, assino. (receber, eu)",
+     "opts": [
+      "receber",
+      "receba",
+      "recebo"
+     ],
+     "a": "receber – assim que, looking ahead → futuro do conjuntivo (Day 61); receba would be the presente do conjuntivo"
+    },
+    {
+     "q": "I hope the train arrives on time.",
+     "satz": "Espero que o comboio chegue a horas.",
+     "a": "Espero que o comboio chegue a horas."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "C · Subjunctive: imperfeito (8 pts)",
+   "items": [
+    {
+     "q": "Se eu ___ mais tempo, ficava em Lisboa. (ter)",
+     "a": "tivesse"
+    },
+    {
+     "q": "Gostaria que a Noor ___ comigo para Sagres. (vir)",
+     "a": "viesse"
+    },
+    {
+     "q": "O João fala de ondas como se ___ de Sagres. (ser)",
+     "a": "fosse"
+    },
+    {
+     "q": "Quem me dera que o verão ___ mais devagar. (passar)",
+     "a": "passasse"
+    },
+    {
+     "q": "Oxalá o tio Tó ___ a Sagres. (He never leaves Lisbon.)",
+     "opts": [
+      "venha",
+      "viesse"
+     ],
+     "a": "viesse – it can’t come true, he isn’t going → imperfeito do conjuntivo (Day 76); venha only if it could still happen"
+    },
+    {
+     "q": "Embora ___ frio, a Marie foi para a padaria às quatro.",
+     "opts": [
+      "esteja",
+      "estivesse"
+     ],
+     "a": "estivesse – main clause in the past (foi) → imperfeito do conjuntivo (Day 75)"
+    },
+    {
+     "q": "Se ___ eu, já tinha respondido. (João, Day 79)",
+     "opts": [
+      "fosse",
+      "for",
+      "seja"
+     ],
+     "a": "fosse – an unreal supposition (he isn’t Marie) → imperfeito do conjuntivo; for would be the futuro, seja the presente"
+    },
+    {
+     "q": "If I were you, I’d answer right away. (informal)",
+     "satz": "Se eu fosse tu, respondia já.",
+     "a": "Se eu fosse tu, respondia já."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "D · Tenses and forms (8 pts)",
+   "items": [
+    {
+     "q": "Ultimamente ___ muito. (trabalhar, eu – perfeito composto)",
+     "a": "tenho trabalhado"
+    },
+    {
+     "q": "É melhor (nós) ___ cedo. (sair – infinitivo pessoal)",
+     "a": "sairmos"
+    },
+    {
+     "q": "Quando cheguei a casa, o João já ___. (sair – mais-que-perfeito)",
+     "a": "tinha saído"
+    },
+    {
+     "q": "O Vasco disse: «Preciso de alguém em junho.» → O Vasco disse que ___ de alguém em junho.",
+     "a": "precisava"
+    },
+    {
+     "q": "O contrato ___ enviado pelo senhor Duarte na sexta-feira.",
+     "opts": [
+      "foi",
+      "está"
+     ],
+     "a": "foi – a process (someone sent it) → passive with ser (Day 82)"
+    },
+    {
+     "q": "O contrato ___ assinado desde ontem à noite.",
+     "opts": [
+      "está",
+      "foi"
+     ],
+     "a": "está – a state (it’s lying there, signed) → estar + participle (Day 82)"
+    },
+    {
+     "q": "Antes de ___, deixa a chave na caixa do correio. (tu)",
+     "opts": [
+      "saíres",
+      "sair",
+      "saias"
+     ],
+     "a": "saíres – after antes de comes the infinitivo pessoal with its own subject (Day 59); saias would go after antes que"
+    },
+    {
+     "q": "The construction work was postponed until the summer.",
+     "satz": "As obras foram adiadas para o verão.",
+     "a": "As obras foram adiadas para o verão."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "E · Register and text types (8 pts)",
+   "items": [
+    {
+     "q": "Greeting in a formal letter to a man you don’t know: ___ Senhor,",
+     "a": "Exmo."
+    },
+    {
+     "q": "I enclose my résumé (UK: CV): ___ envio o meu currículo.",
+     "a": "Junto"
+    },
+    {
+     "q": "Formal sign-off: Com os melhores ___,",
+     "a": "cumprimentos"
+    },
+    {
+     "q": "Marie speaks to the owner of the surf school, whom she has never seen:",
+     "opts": [
+      "O senhor pode confirmar a data?",
+      "Você pode confirmar a data?",
+      "Tu podes confirmar a data?"
+     ],
+     "a": "O senhor pode confirmar a data? – the polite form in Portugal; between strangers, você often sounds too blunt, and tu is only for friends (Day 80)"
+    },
+    {
+     "q": "on the one hand … on the other hand: por um lado … ___",
+     "a": "por outro lado"
+    },
+    {
+     "q": "At the counter, spoken: a little coffee, nice and hot → um ___ ___",
+     "a": "cafezinho quentinho"
+    },
+    {
+     "q": "Which line is the headline?",
+     "opts": [
+      "Obras na linha adiadas para setembro",
+      "As obras na linha foram adiadas para setembro, anunciou a empresa."
+     ],
+     "a": "Obras na linha adiadas para setembro – a headline: no article, no auxiliary verb, the noun-heavy style (Day 66)"
+    },
+    {
+     "q": "Contract language: as of June 1 → ___ 1 de junho",
+     "a": "a partir de"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "F · Reading: A mensagem da professora Teresa (8 pts)",
+   "audio": "r84",
+   "text": "Assunto: Certificado B1 (PDF)<br><br>Cara Marie,<br>junto envio o certificado em PDF, com o carimbo da Faculdade, para que o possa mostrar ao senhor Duarte antes que ele mude de ideias. O que escrevi à mão no certificado da Marie, hoje ao meio-dia, não está no PDF: «com sotaque». Não é uma crítica. Quer dizer que, depois de oito meses, a Marie fala português como uma pessoa que vive cá e não como um manual. As nasais ainda fogem às vezes. Deixe-as fugir.<br>Lembro-me do primeiro dia, em outubro: a Noor respondia a tudo antes de eu acabar a pergunta e a Marie esperava até ter a certeza. Hoje fala sem esperar, e a Noor espera um bocadinho mais. Em dezembro fez o trabalho de casa inteiro, dez frases no imperfeito do conjuntivo, embora não houvesse aquecimento na Graça. Em abril escreveu uma carta de apresentação que ficou formal depois de corrigirmos três fórmulas e um «tu». E na segunda-feira passada, no exame, não cometeu nenhum erro que eu já não lhe tivesse corrigido. É o melhor que uma professora pode pedir.<br>Um conselho para Sagres, só um: nas aulas, fale português com os alemães. Eles vão querer falar alemão com a Marie. Não deixe. Quem aprende a cair numa língua aprende-a mais depressa.<br>Se voltar a Lisboa, a porta da sala está aberta. Dê notícias.<br>Com os melhores cumprimentos,<br>T.",
+   "gloss": "Read first, then listen. Friday, May 30, in the evening: the email with the official certificate, after the last class (Day 83). Work it out: o carimbo = the stamp · mudar de ideias = to change your mind · à mão = by hand · fugir = to slip away, to run away · cometer um erro = to make a mistake · o conselho = the advice · deixar = to let, to allow. True or false:",
+   "questions": [
+    {
+     "q": "O PDF é igual ao certificado que a Marie recebeu ao meio-dia.",
+     "a": "False – the handwritten “com sotaque” isn’t in the PDF; instead, it has the stamp of the Faculdade, for Senhor Duarte."
+    },
+    {
+     "q": "«Com sotaque» é uma crítica da professora.",
+     "a": "False – it’s praise: Marie speaks like someone who lives here, not like a textbook."
+    },
+    {
+     "q": "Em outubro, a Noor respondia antes de a professora acabar a pergunta.",
+     "a": "True – and Marie waited until she was sure. Today it’s almost the other way around."
+    },
+    {
+     "q": "A Marie fez o trabalho de casa de dezembro inteiro, embora não houvesse aquecimento.",
+     "a": "True – ten sentences in the imperfeito do conjuntivo (Day 73), at fourteen degrees indoors."
+    },
+    {
+     "q": "No exame, a Marie cometeu muitos erros novos.",
+     "a": "False – not a single one that Teresa hadn’t already corrected. “É o melhor que uma professora pode pedir.”"
+    },
+    {
+     "q": "A professora aconselha a Marie a falar alemão com os alunos alemães.",
+     "a": "False – quite the opposite: Portuguese, even if the Germans want German."
+    },
+    {
+     "q": "Se a Marie voltar a Lisboa, a porta da sala está aberta.",
+     "a": "True – “Se voltar a Lisboa, a porta da sala está aberta.” And, as always, in the third person: the professora doesn’t use tu."
+    },
+    {
+     "q": "A professora assina a mensagem com o nome completo.",
+     "a": "False – only “T.,” just like the note with Marie’s grade for the presentation (Day 70)."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "G · Listening: O telefonema do Vasco (6 pts)",
+   "audio": "s84h",
+   "listen": true,
+   "text": "Sábado, trinta e um de maio, oito e meia da manhã. A Marie está no patamar do terceiro andar, com a mala numa mão e o pão do tio Tó na outra. O João vem atrás, com a chave da carrinha e os olhos meio fechados. O telemóvel toca.<br>— Está? Marie? Já estás a caminho?<br>— Ainda estou nas escadas. Quarto andar sem elevador, lembras-te?<br>— Lembro-me. Ouve bem: o comboio da manhã para Lagos sai do Oriente. Mudas em Tunes, não adormeças. Em Lagos apanhas o autocarro da tarde para Sagres. Eu vou buscar-te à paragem, ao pé da escola.<br>— Com a carrinha?<br>— Com a carrinha, que agora tem pneus novos. Traz o contrato. Assinamos à noite, na Mareta. O senhor Duarte quer ver tudo assinado antes do primeiro dia.<br>— E o tempo?<br>— Sol até quinta, ondas pequenas, perfeitas para principiantes. Outra coisa: o Tomás. A mãe dele queria que ele viesse só para a semana, depois das aulas. Ele disse que não. Chega hoje à noite, no último autocarro.<br>— Vasco, o João diz que vamos perder o comboio.<br>— Então vai. Até logo, Marie. Boa onda.",
+   "gloss": "Listen first, then the questions (1 point per question), then read. Saturday, May 31, 8:30 a.m., the stairwell in Graça, half an hour before leaving for Gare do Oriente. Work it out: a caminho = on the way · o pneu = the tire (UK: tyre) · o principiante = the beginner · para a semana = next week · o último autocarro = the last bus",
+   "questions": [
+    {
+     "q": "Quando o Vasco liga, a Marie já está no comboio.",
+     "a": "False – she’s still on the stairs: fourth floor, no elevator (UK: lift)."
+    },
+    {
+     "q": "A Marie tem de mudar de comboio em Tunes.",
+     "a": "True – “Mudas em Tunes, não adormeças.”"
+    },
+    {
+     "q": "O Vasco vai buscar a Marie a Lagos.",
+     "a": "False – in Sagres, at the bus stop by the school, with the carrinha."
+    },
+    {
+     "q": "O contrato vai ser assinado à noite, na Mareta.",
+     "a": "True – Senhor Duarte wants to see everything signed before the first day of work."
+    },
+    {
+     "q": "Vai chover toda a semana.",
+     "a": "False – sun until Thursday, small waves for beginners."
+    },
+    {
+     "q": "O Tomás chega hoje à noite, com o último autocarro.",
+     "a": "True – his mother didn’t want to send him until next week; he said no."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "H · Writing: Carta de despedida (6 pts)",
+   "html": "At the end of Part 3, Marie writes three farewell letters: to Tio Tó, to Professora Teresa and to João. Write one yourself, to a character from Part 3, in six sentences, 1 point per correct sentence. Choose the register (tu for João, Noor or Martim · o senhor for Tio Tó · formal for the professora):<br><br>1. Greeting and thanks (<i>Caro/Cara … · Obrigada por …</i>) · 2. What you’ve been doing lately (perfeito composto: <i>Ultimamente tenho …</i>) · 3. A wish or a regret with the presente do conjuntivo (<i>Espero que … · É pena que …</i>) · 4. An unreal sentence with the imperfeito do conjuntivo (<i>Se pudesse, … · Gostava que …</i>) · 5. A promise with the futuro do conjuntivo (<i>Quando voltar, … · Se houver …</i>) · 6. A sign-off in the right register (<i>Um abraço · Um beijinho · Com os melhores cumprimentos</i>)<br><br>Model: <i>Caro tio Tó, obrigada por tudo. Ultimamente tenho feito pão direito. É pena que o senhor nunca saia de Lisboa. Se pudesse, levava o forno comigo. Quando voltar, trago-lhe um pão de Sagres. Um abraço, Marie.</i>"
+  },
+  {
+   "type": "note",
+   "title": "Scoring (60 points)",
+   "html": "<b>52–60:</b> Parabéns! That’s B1 with room to spare. In Portugal, you can write a job application, read a contract, stand up for an opinion, pass on what other people said, and talk about what-ifs. If you want to make it official: the <b>DEPLE</b> (Diploma Elementar de Português Língua Estrangeira, level B1) is offered in Portugal and in many places outside Portugal. You’re ready.<br><b>40–51:</b> Muito bem! Look at where the points went missing: part B → Days 58, 60, 61 and 79 (<i>é preciso que, quero que</i> + presente; <i>se houver, quando chegares</i> = futuro; a relative clause with the subjunctive when the person is unknown) · part C → Days 71, 73, 74 and 76 (<i>eles tiveram → tivesse</i>; <i>gostaria que, como se, quem me dera</i> always with the imperfeito; <i>oxalá</i> + presente if it can still happen) · part D → Days 57, 59, 66, 72 and 82 (<i>tenho trabalhado</i> ≠ “I have worked”; <i>antes de saíres</i>; <i>foi adiado</i> = process, <i>está assinado</i> = state; reported speech goes one step back) · part E → Days 67, 69 and 80 (<i>por um lado … por outro lado</i>; <i>-inho</i> at the counter; <i>Exmo. Senhor</i> and <i>o senhor</i> in a letter). For your weakest part, say ten sentences of your own out loud.<br><b>below 40:</b> Part 3 was eight months of Lisbon, and the subjunctive is the thread running through it. Repeat the weekly tests (Days 63, 70, 77) in that order, then Day 83 (the three subjunctives of a goodbye), and then take this test again. The second round is always better. <i>O pão não espera por ninguém, mas o exame espera por ti.</i><br><br><b>And now?</b> Part 3 ends here. On May 31, Marie gets on the train to Lagos (bonus below), and the story carries on where Part 2 left off: in <b>“Junho” (Day 56)</b>, six in the morning, Praia da Mareta, twenty students, Tomás as the helper, “Hoje vamos aprender a cair.” B1 means you can work in Portugal, apply for jobs, sign a contract and tell the story of how it all came about. Your words stay in your caderno, the Notebook tab, and the stories in the Texts tab. <b>Boa onda.</b>"
+  },
+  {
+   "type": "story",
+   "title": "Bonus · Short story: Comboio para Lagos",
+   "audio": "s84",
+   "text": "Sábado, trinta e um de maio. O João acordou às oito, o que não lhe acontecia desde o verão passado, e levou-a à Gare do Oriente na carrinha do tio, com a mala e o pão de sexta-feira embrulhado num jornal. Na plataforma não disse quase nada. Depois disse:<br>— O sofá fica livre. Se voltares, é teu.<br>— O sofá é mau.<br>— Pois é. Mas é teu.<br>O comboio saiu a horas, o que não era normal. Lisboa ficou para trás em dez minutos: a ponte, o rio, os prédios que já não lhe pareciam estranhos. Em Tunes mudou de comboio, como o Vasco tinha dito, e não adormeceu. Ao chegar a Lagos, o cheiro era outro: sal, pinheiros, gasóleo de autocarro. Conhecia-o de dois verões.<br>O autocarro para Sagres demorou cerca de uma hora. No autocarro abriu o envelope do tio Tó. Lá dentro, a lápis: «Às seis.» Mais nada. Na paragem, ao pé da escola, estava a carrinha com os pneus novos.<br>— Vinte alunos amanhã — disse o Vasco, em vez de olá.<br>— Já sei.<br>Ao fim da tarde desceram à Mareta. O mar estava liso. À porta da escola havia uma mesa de plástico, duas canetas e o senhor Duarte, que apertou a mão à Marie, fez que sim com a cabeça, sem dizer uma palavra, e foi jantar. Quando a Marie pegou na caneta, a luz da escola apagou-se. Toda. A da rua também.<br>— Isto acontece — disse o Vasco. — Sagres é o fim do mundo. Às vezes a eletricidade esquece-se de vir.<br>Foi buscar uma vela à cozinha. A Marie leu o contrato pela última vez à luz da vela e assinou por baixo da assinatura do senhor Duarte. A dela ficou um bocadinho torta, como o primeiro pão. Não fazia mal: a segunda edição ia sair direita.<br>— Pronto — disse o Vasco. — Agora és instrutora. Amanhã às seis.<br>— Às seis?<br>— Em junho não há horas. Há marés.<br>A luz voltou às nove e meia. Ninguém reparou. Às dez chegou o último autocarro de Lagos, e dele desceu um miúdo de catorze anos com um boné velho, uma mochila, uma bomba de água e um martelo de plástico. Mas isso já é a história de amanhã, às seis da manhã, na Praia da Mareta: «Bom dia. Eu sou a Marie. Hoje vamos aprender a cair.»",
+   "gloss": "A reward, no points, and a bridge to “Junho” (Day 56). Work it out: a plataforma = the platform · a ponte = the bridge · o pinheiro = the pine tree · o gasóleo = diesel · a lápis = in pencil · em vez de = instead of · apertar a mão = to shake hands · apagar-se = to go out (a light) · a vela = the candle · a maré = the tide · reparar (em) = to notice",
+   "questions": [
+    {
+     "q": "O João leva a Marie à estação na carrinha do tio Tó.",
+     "a": "True – and awake at eight, for the first time since last summer. “Se voltares, o sofá é teu.”"
+    },
+    {
+     "q": "A Marie assina o contrato à luz de uma vela porque a escola não tem eletricidade.",
+     "a": "True – a power outage in Sagres, “às vezes a eletricidade esquece-se de vir.” The signature is a little crooked, like the first loaf."
+    },
+    {
+     "q": "O Tomás só chega na semana seguinte.",
+     "a": "False – on the last bus from Lagos, at ten, with his cap, the water pump and the plastic hammer. Tomorrow at six, it carries on: Day 56, “Junho.”"
+    }
+   ]
+  }
+ ]
+}

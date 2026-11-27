@@ -1,0 +1,200 @@
+[
+ {
+  "lektion": "tag64",
+  "pfad": "sections.7.items.0.q",
+  "vorher": "It’s a pity that there’s no elevator.",
+  "nachher": "It’s a pity that there’s no elevator (UK: lift).",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "UK/US-Regel (Stil-Blatt 11 und 12): erstes Vorkommen von „elevator“ in der Lektion, die britische Form einmal in Klammern (wie Tag 57, 71, 73)."
+ },
+ {
+  "lektion": "tag64",
+  "pfad": "sections.10.html",
+  "vorher": "Give your opinion out loud in six sentences, and take a stand, don’t just list facts.",
+  "nachher": "Give your opinion out loud in six sentences, and take a stand instead of just listing facts.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Doppelte Anweisung mit Komma dazwischen („…, and take a stand, don’t just list …“) liest sich holprig; „instead of just listing facts“ ist die glatte Form von „mit einer Haltung, nicht nur mit Fakten“."
+ },
+ {
+  "lektion": "tag65",
+  "pfad": "sections.2.html",
+  "vorher": "never <i>quem</i>, even where English says “who”: <i>a rapariga",
+  "nachher": "never <i>quem</i>, even where English says “who” or “whom”: <i>a rapariga",
+  "art": "sachlich",
+  "schwere": 2,
+  "grund": "Zwei Sätze vorher wird quem mit englischem „whom“ verglichen. Englisch sagt aber auch ohne Präposition „the girl whom I met“; ohne den Zusatz überträgt ein englischer Lerner genau das auf „a rapariga quem conheci“, den Fehler, vor dem die Dica warnt."
+ },
+ {
+  "lektion": "tag65",
+  "pfad": "sections.7.items.1.q",
+  "vorher": "The house whose elevator doesn’t exist is pink.",
+  "nachher": "The house whose elevator (UK: lift) doesn’t exist is pink.",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "UK/US-Regel: erste echte Verwendung von „elevator“ in der Lektion (in der Dica steht das Wort nur in der absichtlich falschen Form „whose the elevator“, dort wäre eine Klammer störend)."
+ },
+ {
+  "lektion": "tag65",
+  "pfad": "sections.8.items.2.a",
+  "vorher": "o elétrico 28, the tram, for thirty years.",
+  "nachher": "o elétrico 28, the streetcar (UK: tram), for thirty years.",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Vereinbarung: o elétrico = streetcar (UK: tram) beim ersten Vorkommen, nur der Name „Tram 28“ bleibt. Hier wird das Wort elétrico erklärt (gegen autocarro in der Frage), also gilt die Regel."
+ },
+ {
+  "lektion": "tag66",
+  "pfad": "sections.1.items.9.de",
+  "vorher": "construction work, building site",
+  "nachher": "construction work, construction site",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "„building site“ ist britisch; „construction site“ ist die US-Form und wird auch in Großbritannien verstanden (US zuerst, Stil-Blatt 1.1)."
+ },
+ {
+  "lektion": "tag66",
+  "pfad": "sections.2.html",
+  "vorher": "<b>2 · The irregular participles</b> you know from the pretérito perfeito composto. In the passive you need them again, and now with endings:",
+  "nachher": "<b>2 · The irregular participles</b> you know from the pretérito perfeito composto come back in the passive, and this time with endings:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Der erste Satz war ein Satzfragment ohne Verb („The irregular participles you know from …“). Jetzt ein ganzer Satz mit demselben Inhalt wie „kennen Sie vom … – im Passiv brauchen Sie sie wieder, und jetzt mit Endung“."
+ },
+ {
+  "lektion": "tag66",
+  "pfad": "sections.9.items.1.q",
+  "vorher": "the price of the transit pass approved",
+  "nachher": "the price of the monthly pass approved",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "o passe heißt an Tag 58 „the monthly (transit) pass“ und an Tag 61 „the monthly pass“; „transit pass“ ist eher amerikanisch, „monthly pass“ neutral und einheitlich."
+ },
+ {
+  "lektion": "tag67",
+  "pfad": "sections.2.html",
+  "vorher": "computer on his lap",
+  "nachher": "laptop on his knees",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Vereinbarung 4: „laptop“ ist im Prüfskript jetzt erlaubt, die Umschreibung „computer on his lap“ war nur ein Ausweichen vor dem Fehlalarm. „on his knees“ entspricht genau „den Laptop auf den Knien“."
+ },
+ {
+  "lektion": "tag67",
+  "pfad": "sections.4.hint",
+  "vorher": "o bolo do caco = flatbread from Madeira",
+  "nachher": "o bolo do caco = a flatbread from Madeira",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Parallel zum Eintrag davor („o pão alentejano = a big wheat loaf …“): ein bestimmtes Brot, also mit Artikel."
+ },
+ {
+  "lektion": "tag68",
+  "pfad": "sections.2.html",
+  "vorher": "– I’m sure broa is made from corn.",
+  "nachher": "– I’m sure broa is made from corn (UK: maize).",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "UK/US-Regel: erstes Vorkommen von „corn“ in der Lektion. Tag 67 glossiert schon „corn (UK: maize)“; im britischen Englisch kann „corn“ auch Getreide allgemein heißen, und genau um Mais gegen Weizen geht es in dieser Woche."
+ },
+ {
+  "lektion": "tag68",
+  "pfad": "sections.4.hint",
+  "vorher": "and the bread is on the desk in front of the Professora.",
+  "nachher": "and the bread is on the Professora’s desk.",
+  "art": "treue",
+  "schwere": 1,
+  "grund": "Deutsch: „das Brot liegt auf dem Tisch der Professora“. „on the desk in front of the Professora“ fügt eine Position hinzu, die nicht im Original steht. (Die Prüfskript-Warnung „professora fehlt“ in tag68 sections[4].hint ist ein Fehlalarm: das Skript zählt „Professora’s“ nicht als „professora“.)"
+ },
+ {
+  "lektion": "tag68",
+  "pfad": "sections.8.items.2.a",
+  "vorher": "she was nervous and asks:",
+  "nachher": "she got nervous and asked:",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Zeitensprung mitten im Satz (was … asks). „got nervous“ trifft außerdem Maries „Fiquei nervosa“ genauer."
+ },
+ {
+  "lektion": "tag69",
+  "pfad": "sections.5.hint",
+  "vorher": "o friozinho = the little bit of cold (said in a friendly way)",
+  "nachher": "o friozinho = a slight chill (said in a friendly way)",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„the little bit of cold“ ist kein natürliches Englisch; „a slight chill“ ist die übliche Wendung (und passt zu „It’s a bit chilly“ in der Dica)."
+ },
+ {
+  "lektion": "tag69",
+  "pfad": "sections.12.gloss",
+  "vorher": "apanhar o elétrico = to take the tram",
+  "nachher": "apanhar o elétrico = to take the streetcar (UK: tram)",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Vereinbarung: o elétrico = streetcar (UK: tram) beim ersten Vorkommen in der Lektion; hier ist es das erste."
+ },
+ {
+  "lektion": "tag70",
+  "pfad": "sections.8.questions.1.a",
+  "vorher": "so on Sunday afternoon the sun is out.",
+  "nachher": "so it’ll be sunny on Sunday afternoon.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "Es geht um eine Vorhersage für morgen; „the sun is out“ beschreibt im Englischen nur den Moment jetzt. Das deutsche Präsens („scheint die Sonne“) braucht im Englischen das Futur."
+ },
+ {
+  "lektion": "tag70",
+  "pfad": "sections.10.html",
+  "vorher": "Part B → Day 64",
+  "nachher": "part B → Day 64",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Alle anderen Tests (Tag 49, 56, 63, 77, 84) schreiben die Testteile klein („part B → Day …“); großes „Part“ steht im Kurs für Part 1, 2, 3."
+ },
+ {
+  "lektion": "tag70",
+  "pfad": "sections.10.html",
+  "vorher": "Part C → Day 65",
+  "nachher": "part C → Day 65",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Wie oben: Testteile klein, wie in den anderen Wochentests."
+ },
+ {
+  "lektion": "tag70",
+  "pfad": "sections.10.html",
+  "vorher": "Part D → Day 66",
+  "nachher": "part D → Day 66",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Wie oben: Testteile klein, wie in den anderen Wochentests."
+ },
+ {
+  "lektion": "tag70",
+  "pfad": "sections.10.html",
+  "vorher": "Part E → Day 67",
+  "nachher": "part E → Day 67",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Wie oben: Testteile klein, wie in den anderen Wochentests."
+ },
+ {
+  "lektion": "tag70",
+  "pfad": "sections.10.html",
+  "vorher": "Part F → Day 69",
+  "nachher": "part F → Day 69",
+  "art": "konsistenz",
+  "schwere": 1,
+  "grund": "Wie oben: Testteile klein, wie in den anderen Wochentests."
+ },
+ {
+  "lektion": "tag70",
+  "pfad": "sections.11.questions.2.a",
+  "vorher": "without looking at the left.",
+  "nachher": "without looking at the left-hand column.",
+  "art": "natuerlich",
+  "schwere": 1,
+  "grund": "„looking at the left“ ohne Bezugswort ist unklar; gemeint ist die linke Spalte der Liste (Frage: „a coluna da esquerda“)."
+ }
+]

@@ -43,7 +43,7 @@ ERLAUBT = ERLAUBT | _lade_erlaubt()
 UK_SCHREIBUNG = re.compile(r'\b(colour|favourite|honour|neighbour|behaviour|centre|theatre|programme|practise|travelling|travelled|'
                            r'organise|realise|recognise|specialise|grey|metre|litre|licence|catalogue|dialogue-?box|whilst|learnt|spelt)\b', re.I)
 BANNED = re.compile(r'\b(real (voices|people|speakers)|native (speakers?|recordings?)|recorded by)\b', re.I)
-DE_GLEICH = {'sei'}   # deutsche Wörter, die wie portugiesische aussehen („Sei nicht …“, „es sei“): fehlen sie im Englischen, nur Warnung
+DE_GLEICH = {'sei', 'esse'}   # deutsche Wörter, die wie portugiesische aussehen („Sei nicht …“, „es sei“, „esse ich“): fehlen sie im Englischen, nur Warnung
 
 
 IDENTISCH = '--identisch' in sys.argv

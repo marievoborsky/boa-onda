@@ -1,0 +1,411 @@
+{
+ "id": "tag73",
+ "title": "A última aula do ano",
+ "subtitle": "Part 3 · Week 11 · Day 73 · Last day of class · gostaria que, era bom que · about 35 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 72)",
+   "items": [
+    {
+     "q": "A Ana disse: «Estou cansada.» → A Ana disse que ___ cansada.",
+     "a": "estava"
+    },
+    {
+     "q": "A mãe perguntou: «Vens no Natal?» → A mãe perguntou ___ eu vinha no Natal.",
+     "opts": [
+      "se",
+      "que"
+     ],
+     "a": "se – a yes/no question → perguntou se; the tense moves back too: vens → vinha"
+    },
+    {
+     "q": "O Vasco pediu: «Liga-me.» → O Vasco pediu que eu lhe ___. (ligar)",
+     "a": "ligasse"
+    },
+    {
+     "q": "A Ana disse: «Já acabei os exames.» → A Ana disse que já ___ os exames. (acabar)",
+     "a": "tinha acabado"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Prendas e desejos (16)",
+   "items": [
+    {
+     "pt": "a prenda",
+     "de": "present, gift",
+     "ipa": "[ˈpɾẽdɐ]",
+     "audio": "v7301"
+    },
+    {
+     "pt": "oferecer",
+     "de": "to give (as a present); to offer",
+     "ipa": "[ofɨɾɨˈseɾ]",
+     "audio": "v7302"
+    },
+    {
+     "pt": "o cachecol",
+     "de": "scarf",
+     "ipa": "[kaʃɨˈkɔɫ]",
+     "audio": "v7303"
+    },
+    {
+     "pt": "a lã",
+     "de": "wool",
+     "ipa": "[ˈlɐ̃]",
+     "audio": "v7304"
+    },
+    {
+     "pt": "amarelo / amarela",
+     "de": "yellow",
+     "ipa": "[ɐmɐˈɾɛlu]",
+     "audio": "v7305"
+    },
+    {
+     "pt": "ficar bem (a alguém)",
+     "de": "to suit (someone), to look good (on someone)",
+     "ipa": "[fiˈkaɾ ˈbɐ̃j̃]",
+     "audio": "v7306"
+    },
+    {
+     "pt": "a frase",
+     "de": "sentence",
+     "ipa": "[ˈfɾazɨ]",
+     "audio": "v7307"
+    },
+    {
+     "pt": "o desejo",
+     "de": "wish",
+     "ipa": "[dɨˈzɐjʒu]",
+     "audio": "v7308"
+    },
+    {
+     "pt": "o ano novo",
+     "de": "new year",
+     "ipa": "[u ˈɐnu ˈnovu]",
+     "audio": "v7309"
+    },
+    {
+     "pt": "a resolução",
+     "de": "(New Year’s) resolution; solution",
+     "ipa": "[ʁɨzuluˈsɐ̃w̃]",
+     "audio": "v7310"
+    },
+    {
+     "pt": "o prazo",
+     "de": "deadline, time limit",
+     "ipa": "[ˈpɾazu]",
+     "audio": "v7311"
+    },
+    {
+     "pt": "prolongar",
+     "de": "to extend",
+     "ipa": "[pɾulõˈɡaɾ]",
+     "audio": "v7312"
+    },
+    {
+     "pt": "recomendar",
+     "de": "to recommend",
+     "ipa": "[ʁɨkumẽˈdaɾ]",
+     "audio": "v7313"
+    },
+    {
+     "pt": "agradecer",
+     "de": "to thank",
+     "ipa": "[ɐɡɾɐdɨˈseɾ]",
+     "audio": "v7314"
+    },
+    {
+     "pt": "o corredor",
+     "de": "hallway, corridor",
+     "ipa": "[kuʁɨˈdoɾ]",
+     "audio": "v7315"
+    },
+    {
+     "pt": "pedir um favor",
+     "de": "to ask a favor",
+     "ipa": "[pɨˈdiɾ ũ fɐˈvoɾ]",
+     "audio": "v7316"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica da Professora Teresa: wishing and asking politely",
+   "html": "<i>(Professora Teresa, Wednesday, December 18, the last class of the year; on the desk, a stack of sheets with the assignment for the break)</i> On Monday you built the imperfect subjunctive (imperfeito do conjuntivo), and yesterday you used it in reported speech. Today comes the case where you’ll hear it most often in Lisbon: when someone <b>wishes</b> for something or <b>asks politely</b>. And that is exactly your assignment for the break.<br><br><b>1 · Wishing: soft main clause, imperfect subjunctive in the que clause.</b> After these openings comes the imperfect subjunctive:<br><i><b>Gostaria que</b> a Noor <b>ficasse</b> até janeiro.</i> – I’d like Noor to stay until January.<br><i><b>Gostava que</b> o sofá <b>fosse</b> melhor.</i> – the same thing, spoken; that’s how all of Lisbon says it.<br><i><b>Queria que</b> vocês <b>escrevessem</b> dez frases nas férias.</i> – I’d like you all to write ten sentences over the break.<br><i><b>Era bom que</b> <b>houvesse</b> aquecimento nesta sala.</i> – It would be good if there were heating in this room.<br><i><b>Preferia que</b> não <b>deixassem</b> o trabalho para o último dia.</i> – I’d rather you didn’t leave the work until the last day.<br><i><b>Seria melhor que</b> a Marie <b>apanhasse</b> o comboio da tarde.</i> – It would be better if Marie took the afternoon train.<br>The rule behind it: the main clause is in the <b>conditional</b> (<i>gostaria, seria</i>) or, in speech, in the <b>imperfect</b> (<i>gostava, queria, era, preferia</i>). Both are “soft,” and both push the que clause into the imperfect subjunctive. Main clause in the present, que clause in the present subjunctive; main clause in the imperfect or conditional, que clause in the imperfect subjunctive. That’s all there is to it.<br><br><b>2 · Direct or softened: present versus imperfect.</b> You’ve known <i>quero que</i> + present subjunctive since Day 60. Same verbs, one notch softer:<br><i><b>Quero que</b> <b>entregue</b> o trabalho até janeiro.</i> – An instruction. I’m the professora; you hand it in.<br><i><b>Queria que</b> <b>entregasse</b> o trabalho até janeiro.</i> – the same thing, but said as a wish, with the door left open.<br><i><b>É bom que</b> a Noor <b>vá</b> a Roterdão.</i> – She’s going, and I think that’s good (a judgment, Day 64).<br><i><b>Era bom que</b> a Noor <b>voltasse</b> em janeiro.</i> – Not certain yet; it’s what I’m wishing for.<br>Note: <i>quero que</i> is present and means business; <i>queria que</i> is a past form that means the present, only friendlier. English does the same thing with its past tense: <i>I wanted to ask if …</i> is about right now, just softer.<br><br><b>3 · Asking politely without que.</b> Same principle, no second clause:<br>conditional, written, a letter to the university: <i><b>Gostaria de</b> falar consigo. · <b>Poderia</b> repetir? · <b>Seria possível</b> prolongar o prazo?</i><br>imperfect, spoken, at the counter and in the hallway: <i><b>Gostava de</b> falar consigo. · <b>Podia</b> repetir? · <b>Era possível</b> prolongar o prazo?</i><br>Both are correct. But in Lisbon <i>poderia</i> sounds like a letter being read aloud; at the counter people say <i>podia</i>. And you’ve known this since your first week in Sagres: <i>Queria um café</i> is exactly this imperfect, polite instead of <i>quero</i>.<br><br><b>The form</b> (once more, from Monday): 3rd person plural of the simple past, drop <i>-ram</i>, add <i>-sse</i>. <i>ficaram → ficasse, ficasses, ficasse, ficássemos, ficassem</i>. <i>fizeram → fizesse · tiveram → tivesse · foram → fosse · puderam → pudesse · disseram → dissesse · houveram → houvesse</i>. The nós form always has the accent mark: <i>tivéssemos, fôssemos, escrevêssemos</i>.<br><br><b>Typical mistake:</b> <i>Gostava que a Noor fique.</i> No. <i>Fique</i> is present subjunctive; after <i>gostava</i> or <i>gostaria</i> comes the imperfect subjunctive: <i>Gostava que a Noor <b>ficasse</b>.</i> Second mistake, straight from English: <i>Gostava <b>se</b> …</i> (“I’d like it if …”). In Portuguese it’s always <i>gostava <b>que</b></i>. For the break: ten sentences, ten wishes, ten times the imperfect subjunctive. And you now know that <i>Era bom que houvesse elevador</i> is a complete, correct sentence."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<i>(Message from Coimbra, Wednesday, 1:05 p.m.)</i> Primeiro dia sem exames! I slept until eleven, for the first time since October. Now I just have to pack, and on the 22nd I’m in Porto. Avó already has your room ready. My tip for Teresa’s grammar: in everyday life you can almost forget <b>gostaria</b>. That’s for emails to professors. On the street, in the café, at our table, everyone says <b>gostava que</b> and <b>gostava de</b>: <i>Gostava que viesses mais cedo. Gostava de um galão.</i> And if you want to do your Vasco impression, use <b>era bom que</b>. It’s his favorite way to start a sentence, always with his eyes on the sea: <i>Era bom que houvesse ondas.</i> Pronunciation: <i>cachecol</i> = “kah-sh(uh)-KAWL” (rounded lips on the aw), with a real l at the end, not a “w.”"
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Depois da última aula",
+   "hint": "Work it out: variar = to vary, to mix it up · a lista de compras = the shopping list · quanto a = as for, as far as … goes · a secretária = the desk (here not the secretary!) · desistir = to give up · mo = me + o (it to me) · da minha parte = from me, on my behalf. Wednesday, December 18, just before three, Faculdade de Letras. The others have left, and Noor is on her way to the airport. Marie has a yellow scarf around her neck. The professora addresses Marie formally, with “a Marie” and the 3rd person.",
+   "lines": [
+    {
+     "who": "Professora",
+     "pt": "Marie, antes de se ir embora. Quero só confirmar que percebeu o trabalho de casa para as férias: dez frases com o imperfeito do conjuntivo sobre o que gostaria que acontecesse no ano novo. O prazo é o dia seis de janeiro, a primeira aula.",
+     "audio": "d7301"
+    },
+    {
+     "who": "Marie",
+     "pt": "Percebi, professora. Dez desejos. Mas gostava que a professora me dissesse uma coisa: as frases têm de ser todas com «gostaria que»?",
+     "audio": "d7302"
+    },
+    {
+     "who": "Professora",
+     "pt": "Não. Preferia que a Marie variasse: gostaria que, era bom que, queria que, preferia que. Se forem dez vezes a mesma coisa, é uma lista de compras, não é um trabalho.",
+     "audio": "d7303"
+    },
+    {
+     "who": "Marie",
+     "pt": "Está bem. E… seria possível prolongar o prazo uns dias? Vou trabalhar na padaria até perto do Natal, ainda não sei até que dia, e depois vou para o Porto.",
+     "audio": "d7304"
+    },
+    {
+     "who": "Professora",
+     "pt": "Para o Porto? A Marie vai passar o Natal no Porto?",
+     "audio": "d7305"
+    },
+    {
+     "who": "Marie",
+     "pt": "Vou, professora. Em casa da família da Ana, a minha amiga. A avó dela faz o bacalhau e toda a gente diz que no Porto é melhor.",
+     "audio": "d7306"
+    },
+    {
+     "who": "Professora",
+     "pt": "No Porto dizem sempre isso. Quanto ao prazo: não. Dez frases escrevem-se numa tarde. Mas a Marie podia fazer uma coisa por mim.",
+     "audio": "d7307"
+    },
+    {
+     "who": "Marie",
+     "pt": "Com certeza, professora. Diga.",
+     "audio": "d7308"
+    },
+    {
+     "who": "Professora",
+     "pt": "Gostava que escrevesse uma das frases no comboio, a olhar pela janela. As melhores frases do conjuntivo aparecem quando a pessoa não está à secretária.",
+     "audio": "d7309"
+    },
+    {
+     "who": "Marie",
+     "pt": "Vou tentar. Posso pedir-lhe um favor, professora? Era bom que me recomendasse um livro para ler nas férias. Em português, mas não muito difícil.",
+     "audio": "d7310"
+    },
+    {
+     "who": "Professora",
+     "pt": "Um livro curto, com frases curtas, e que a Marie não desista à página dez. Vou pensar e mando-lhe o título por e-mail. Esse cachecol é novo?",
+     "audio": "d7311"
+    },
+    {
+     "who": "Marie",
+     "pt": "É, professora. Foi a Noor que mo ofereceu hoje, antes de ir para o aeroporto. Diz que é para o sofá do João, que é muito frio.",
+     "audio": "d7312"
+    },
+    {
+     "who": "Professora",
+     "pt": "Amarelo como o casaco dela. Fica-lhe bem. Agradeça-lhe da minha parte: foi a aluna que mais erros fez e que mais aprendeu. Boas férias, Marie. E bom ano.",
+     "audio": "d7313"
+    },
+    {
+     "who": "Marie",
+     "pt": "Obrigada, professora. Gostava que o ano novo fosse tão bom como este. Ou um bocadinho melhor, com elevador.",
+     "audio": "d7314"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Wishes: a forma certa",
+   "items": [
+    {
+     "q": "Gostaria que a Noor ___ mais devagar. (falar)",
+     "a": "falasse"
+    },
+    {
+     "q": "Era bom que o sofá ___ melhor. (ser)",
+     "a": "fosse"
+    },
+    {
+     "q": "Queria que vocês ___ dez frases nas férias. (escrever)",
+     "a": "escrevessem"
+    },
+    {
+     "q": "Preferia que tu me ___ a verdade. (dizer)",
+     "a": "dissesses"
+    },
+    {
+     "q": "Era bom que (nós) ___ aquecimento em casa. (ter)",
+     "a": "tivéssemos"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Presente ou imperfeito do conjuntivo? (tap)",
+   "items": [
+    {
+     "q": "Quero que a Marie ___ o trabalho até janeiro.",
+     "opts": [
+      "entregue",
+      "entregasse"
+     ],
+     "a": "entregue – quero que: present, direct → present subjunctive"
+    },
+    {
+     "q": "Queria que a Marie ___ o trabalho até janeiro.",
+     "opts": [
+      "entregue",
+      "entregasse"
+     ],
+     "a": "entregasse – queria que: imperfect, softened → imperfect subjunctive"
+    },
+    {
+     "q": "É bom que a Noor ___ a Roterdão.",
+     "opts": [
+      "vá",
+      "fosse"
+     ],
+     "a": "vá – é bom que: a judgment in the present → present subjunctive"
+    },
+    {
+     "q": "Era bom que a Noor ___ em janeiro.",
+     "opts": [
+      "volte",
+      "voltasse"
+     ],
+     "a": "voltasse – era bom que: a wish, main clause in the imperfect → imperfect subjunctive"
+    },
+    {
+     "q": "Gostaria que o ano novo ___ melhor.",
+     "opts": [
+      "seja",
+      "fosse"
+     ],
+     "a": "fosse – gostaria que: conditional in the main clause → imperfect subjunctive"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "I’d like you to recommend a book to me. (informal)",
+     "satz": "Gostava que me recomendasses um livro.",
+     "a": "Gostava que me recomendasses um livro."
+    },
+    {
+     "q": "It would be good if the sofa were warmer.",
+     "satz": "Era bom que o sofá fosse mais quente.",
+     "a": "Era bom que o sofá fosse mais quente."
+    },
+    {
+     "q": "I’d like the break to be longer.",
+     "satz": "Queria que as férias fossem mais longas.",
+     "a": "Queria que as férias fossem mais longas."
+    },
+    {
+     "q": "Could you extend the deadline, please? (formal)",
+     "satz": "Podia prolongar o prazo, por favor?",
+     "a": "Podia prolongar o prazo, por favor?"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "O prazo do trabalho de casa é o dia seis de janeiro.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – “O prazo é o dia seis de janeiro, a primeira aula.”"
+    },
+    {
+     "q": "A professora prolonga o prazo porque a Marie vai para o Porto.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – “Quanto ao prazo: não. Dez frases escrevem-se numa tarde.” Instead, Marie is supposed to write one of the sentences on the train."
+    },
+    {
+     "q": "A professora vai mandar o título de um livro por e-mail.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – a short book with short sentences, one Marie won’t give up on at page ten."
+    },
+    {
+     "q": "O cachecol da Noor é azul, como o sofá do João.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – it’s yellow, like Noor’s coat: “Amarelo como o casaco dela. Fica-lhe bem.”"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "Could you repeat that, please? (formal, spoken, with the imperfect) → ___",
+     "a": "Podia repetir, por favor? / Podia repetir, se faz favor?"
+    },
+    {
+     "q": "I’d like you to come back in January. (informal) → ___",
+     "a": "Gostava que voltasses em janeiro. / Gostaria que voltasses em janeiro."
+    },
+    {
+     "q": "Would it be possible to extend the deadline? → ___",
+     "a": "Seria possível prolongar o prazo? / Era possível prolongar o prazo?"
+    },
+    {
+     "q": "It would be good if there were an elevator (UK: lift) in the new year. → ___",
+     "a": "Era bom que houvesse elevador no ano novo. / Era bom que no ano novo houvesse elevador."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Dez desejos, mas só seis",
+   "html": "The assignment from the professora, only out loud and shorter: say six wishes for the new year, each with its own opening. Three times <i>gostava que</i>, three times <i>era bom que</i>, and after each opening a verb in the imperfect subjunctive. Record yourself and check that every verb really has the <i>-sse</i>.<br><br>Starters: <i>Gostava que o ano novo fosse … · Gostava que os meus amigos … · Gostava que (eu) tivesse mais tempo para … · Era bom que houvesse … · Era bom que a minha casa … · Era bom que (nós) pudéssemos …</i><br><br>Then two requests, once in written style and once spoken, so you can feel the difference in your mouth: <i>Seria possível prolongar o prazo?</i> – <i>Era possível prolongar o prazo?</i> · <i>Poderia repetir?</i> – <i>Podia repetir?</i><br><br>And to finish, Marie’s line from the dialogue, once seriously and once with a smile: <i>Gostava que o ano novo fosse tão bom como este. Ou um bocadinho melhor, com elevador.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A prenda da Noor",
+   "audio": "s73",
+   "text": "Na quarta-feira, dezoito de dezembro, a última aula do ano acabou às três menos um quarto. A professora Teresa fechou o computador e pediu que todos fizessem uma roda com as cadeiras.<br>— Cada um diz uma frase — disse ela. — Uma coisa que gostaria que acontecesse em janeiro. Com o conjuntivo, se faz favor.<br>Foram à volta. Um rapaz do Brasil disse que gostaria que houvesse menos chuva. Uma rapariga de Itália queria que as rendas baixassem. A Marie disse que era bom que o sofá do João fosse menos mau.<br>A Noor foi a última. Tinha a mala ao lado da cadeira: o avião para Roterdão era às sete. Não disse uma frase. Levantou-se, tirou da mala um embrulho amarelo e pô-lo nas mãos da Marie.<br>— Isto é para a sofá do João — disse. — Queria que ele fosse menos mau e que tu não tivesses frio em a casa cor-de-rosa. A minha avó fez, com lã de Roterdão.<br>Dois erros em três frases: «a sofá», «em a casa». Mas os dois conjuntivos estavam no sítio certo. A professora Teresa abriu a boca, olhou para a Noor e fechou-a outra vez. Não corrigiu nada. Foi a primeira vez em três meses.<br>Dentro do papel estava um cachecol de lã, amarelo como o casaco da Noor e comprido como as escadas da Graça.<br>— Obrigada — disse a Marie.<br>— Não chores, as holandesas não gostam — disse a Noor. — Até janeiro. Escreve as dez frases. Eu vou fazer vinte, com trinta erros.<br>Abraçaram-se à porta. A Noor foi para o aeroporto com a mala a fazer barulho pelo corredor.<br>Lá fora chovia. A Marie não tinha guarda-chuva, mas tinha o cachecol. Deu-lhe três voltas ao pescoço e foi a pé até à Graça, pelo meio da cidade, como no dia da greve. Quando chegou aos degraus do quarto andar, o cabelo estava molhado e o cachecol também, mas o pescoço não.<br>O João estava no sofá, de casaco, a dormir. A Marie tirou o cachecol, pô-lo em cima dele e foi fazer chá. O João disse, sem abrir os olhos:<br>— Isto é da Noor?<br>— É.<br>— Diz-lhe que gostava que ela fizesse um para mim.",
+   "gloss": "Work it out: a roda = the circle · ir à volta = to go around (one after another) · baixar = to go down, to lower · a mala = the suitcase · o embrulho = the package, the wrapped present (embrulhar = to wrap) · pô-lo = pôs + o (put it) · no sítio certo = in the right place · comprido = long · chorar = to cry · o pescoço = the neck (dar uma volta ao pescoço = to wrap once around your neck) · o degrau = the step · molhado = wet",
+   "questions": [
+    {
+     "q": "A Noor disse uma frase com dois erros e dois conjuntivos certos.",
+     "a": "True – “a sofá” and “em a casa” are wrong, but “fosse” and “tivesses” are exactly right."
+    },
+    {
+     "q": "A professora Teresa corrigiu os erros da Noor.",
+     "a": "False – she opened her mouth, closed it again and corrected nothing. For the first time in three months."
+    },
+    {
+     "q": "A Marie foi de metro para a Graça porque estava a chover.",
+     "a": "False – she walked, without an umbrella, with the scarf wrapped three times around her neck, like on the day of the strike."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "Can I …?<br>· … express a wish with <i>gostava que, gostaria que, queria que, era bom que, preferia que</i> + imperfect subjunctive: <i>Era bom que houvesse elevador</i>?<br>· … hear the difference between <i>quero que entregue</i> (direct, present subjunctive) and <i>queria que entregasse</i> (softened, imperfect subjunctive)?<br>· … ask politely, in writing and in speech: <i>seria possível / era possível, poderia / podia, gostaria de / gostava de</i>?<br>· … build the imperfect subjunctive without thinking: <i>ficaram → ficasse, tiveram → tivesse, foram → fosse, fizeram → fizesse</i>?<br>· … say thank you and ask for a recommendation: <i>agradecer, recomendar, pedir um favor, prolongar o prazo</i>?<br><br>Classes are over for the year, the scarf is yellow, and João wants one too. The day after tomorrow, on Friday, Marie has to broker a deal between Tio Tó’s bolo-rei and the train to Porto: <b>Bilhete para o Porto.</b>"
+  }
+ ]
+}
