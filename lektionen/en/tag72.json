@@ -1,0 +1,411 @@
+{
+ "id": "tag72",
+ "title": "O que é que ela disse?",
+ "subtitle": "Part 3 · Week 11 · Day 72 · Passing it on · Reported speech · about 35 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 71)",
+   "items": [
+    {
+     "q": "Se (nós) ___ aquecimento, não passávamos frio. (ter)",
+     "a": "tivéssemos"
+    },
+    {
+     "q": "Se (eu) ___ comprar um aquecedor, comprava hoje. (poder)",
+     "opts": [
+      "pudesse",
+      "possa"
+     ],
+     "a": "pudesse – se + something impossible or imagined → imperfect subjunctive (eles puderam → pudesse)"
+    },
+    {
+     "q": "Se o João ___ mais cedo, via o sol. (acordar)",
+     "a": "acordasse"
+    },
+    {
+     "q": "The form: eles foram → se eu ___ (3rd person plural of the simple past, drop -ram, add -sse)",
+     "a": "fosse"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Ao telefone (16)",
+   "items": [
+    {
+     "pt": "a chamada",
+     "de": "(phone) call",
+     "ipa": "[ʃɐˈmadɐ]",
+     "audio": "v7201"
+    },
+    {
+     "pt": "telefonar (a alguém)",
+     "de": "to phone, to call (someone)",
+     "ipa": "[tɨlɨfuˈnaɾ]",
+     "audio": "v7202"
+    },
+    {
+     "pt": "a mensagem de voz",
+     "de": "voice message",
+     "ipa": "[mẽˈsaʒɐ̃j̃ dɨ ˈvɔʃ]",
+     "audio": "v7203"
+    },
+    {
+     "pt": "deixar (uma mensagem)",
+     "de": "to let; to leave (a message)",
+     "ipa": "[dɐjˈʃaɾ]",
+     "audio": "v7204"
+    },
+    {
+     "pt": "responder",
+     "de": "to answer, to reply",
+     "ipa": "[ʁɨʃpõˈdeɾ]",
+     "audio": "v7205"
+    },
+    {
+     "pt": "o assunto",
+     "de": "topic, matter, issue",
+     "ipa": "[ɐˈsũtu]",
+     "audio": "v7206"
+    },
+    {
+     "pt": "dar notícias",
+     "de": "to keep in touch, to let people know how you are",
+     "ipa": "[ˈdaɾ nuˈtisjɐʃ]",
+     "audio": "v7207"
+    },
+    {
+     "pt": "a véspera",
+     "de": "the day before, eve (a véspera de Natal = Christmas Eve)",
+     "ipa": "[ˈvɛʃpɨɾɐ]",
+     "audio": "v7208"
+    },
+    {
+     "pt": "passar o Natal",
+     "de": "to spend Christmas",
+     "ipa": "[pɐˈsaɾ u nɐˈtaɫ]",
+     "audio": "v7209"
+    },
+    {
+     "pt": "ficar em casa",
+     "de": "to stay at home",
+     "ipa": "[fiˈkaɾ ɐ̃j̃ ˈkazɐ]",
+     "audio": "v7210"
+    },
+    {
+     "pt": "o exame",
+     "de": "exam",
+     "ipa": "[iˈzɐmɨ]",
+     "audio": "v7211"
+    },
+    {
+     "pt": "as férias",
+     "de": "vacation (UK: holidays), break (always plural in Portuguese)",
+     "ipa": "[ˈfɛɾjɐʃ]",
+     "audio": "v7212"
+    },
+    {
+     "pt": "vazio / vazia",
+     "de": "empty",
+     "ipa": "[vɐˈziu]",
+     "audio": "v7213"
+    },
+    {
+     "pt": "afinal",
+     "de": "after all, in the end",
+     "ipa": "[ɐfiˈnaɫ]",
+     "audio": "v7214"
+    },
+    {
+     "pt": "ainda bem",
+     "de": "good thing, luckily",
+     "ipa": "[ɐˈĩdɐ ˈbɐ̃j̃]",
+     "audio": "v7215"
+    },
+    {
+     "pt": "pelo menos",
+     "de": "at least",
+     "ipa": "[pɨlu ˈmenuʃ]",
+     "audio": "v7216"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica da Professora Teresa: what she said",
+   "html": "<i>(Professora Teresa, Tuesday, wearing a scarf in the classroom, because the Faculdade is freezing too)</i> Yesterday you learned to wish for the impossible: <i>se tivéssemos aquecimento …</i> Today you learn something you need every day: <b>passing on what someone said</b>. In Portuguese it’s called <i>discurso indireto</i>, reported speech, and it has three parts: a reporting verb, a shift in tense and a few words that move along with it.<br><br><b>1 · The reporting verb.</b> Every report starts with a verb of saying plus <i>que</i> (never leave it out, even where English drops the “that”!):<br><i>A Ana <b>disse que</b> …</i> – Ana said (that) …<br><i>A Ana <b>contou que</b> …</i> – Ana told us (that) …<br><i>A mãe <b>explicou que</b> …</i> – Her mother explained (that) …<br><i>O Vasco <b>respondeu que</b> …</i> – Vasco answered (that) …<br>For questions: <i><b>perguntou se</b></i> (if, whether) for yes/no questions, otherwise the question word: <i><b>perguntou quando</b> …, <b>perguntou onde</b> …, <b>perguntou porque</b> …</i> For requests and orders: <i><b>pediu que</b></i> (asked someone to).<br><br><b>2 · The tense shift.</b> When the reporting verb is in the past (<i>disse, perguntou, pediu</i>), the tense in the second clause moves <b>one step back</b>, just as in English (“I’m tired” → she said she was tired):<br>· present → <b>imperfect</b>: <i>«Estou cansada.» → Disse que <b>estava</b> cansada.</i> – She said she was tired.<br>· simple past → <b>past perfect</b> (mais-que-perfeito composto: tinha + participle): <i>«Acabei o exame.» → Disse que <b>tinha acabado</b> o exame.</i> – She said she had finished the exam.<br>· ir + infinitive → <b>ia + infinitive</b>: <i>«Vou para o Porto.» → Disse que <b>ia</b> para o Porto.</i><br>· future → <b>conditional</b>: <i>«Virei no dia 22.» → Disse que <b>viria</b> no dia 22.</i> (In speech, almost everyone uses <i>ia vir</i> or simply <i>vinha</i>.)<br>· the imperfect stays imperfect: <i>«Estava a estudar.» → Disse que <b>estava</b> a estudar.</i><br>· a question: <i>«Vens mesmo?» → Perguntou <b>se</b> eu <b>vinha</b> mesmo.</i> – She asked if I was really coming.<br>· imperative → <b>pediu que + imperfect subjunctive</b> (from yesterday!): <i>«Liga-me.» → Pediu que lhe <b>ligasse</b>.</i> – She asked me to call her. <i>«Dá notícias.» → Pediu que <b>desse</b> notícias.</i><br><br><b>3 · What moves along.</b> The speaker is now someone else, and “now” isn’t now anymore:<br>· <i>eu → ela/ele</i>, <i>tu → eu</i> (if you were the one being spoken to), <i>o meu → o dela/dele</i>: <i>«A minha avó perguntou.» → Disse que a avó <b>dela</b> tinha perguntado.</i><br>· <i>hoje → <b>naquele dia</b></i> · <i>amanhã → <b>no dia seguinte</b></i> · <i>ontem → <b>no dia anterior</b></i> · <i>agora → <b>naquele momento</b></i> · <i>aqui → <b>ali</b></i> · <i>este → <b>aquele</b></i>:<br><i>«Amanhã vou surfar aqui.» → Disse que <b>no dia seguinte</b> ia surfar <b>ali</b>.</i><br><br><b>4 · When nothing shifts.</b> If the reporting verb is in the present, everything stays as it was: <i>A Ana <b>diz que vai</b> para o Porto no dia 22. A mãe <b>pergunta se</b> eu <b>fico</b> em Lisboa.</i> And in conversation, people in Portugal often skip the shift when what was said is still true: you hear <i>A Ana disse que vai para o Porto no dia 22</i> on every corner. In an exam or a letter: shift. On the phone with João: as you like.<br><br><b>Typical mistake:</b> <i>Ela disse que ela está cansada.</i> The second <i>ela</i> is too much (English needs the second “she,” Portuguese doesn’t), and there’s no shift. Better: <i>Ela disse que estava cansada.</i> If you take only one sentence home today: <i>Disse que estava.</i> One step back, and everything fits."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<i>(Text message from Coimbra, from the library, so no voice message)</i> Last day of exams, and on the 22nd I’ll be in Porto. My grandmother is already counting the plates. My trick for reported speech: imagine you’re telling it <b>a day later</b> to someone who wasn’t there. Then the tense slides back on its own: <i>está → estava, vou → ia, fiz → tinha feito</i>. And the <i>que</i> is like the period (UK: full stop) at the end of a sentence: without <i>que</i>, nobody in Portugal understands you; with <i>que</i>, they forgive you everything else. Pronunciation: <i>véspera</i> = “VESH-pruh” (the e in the middle almost disappears), <i>exame</i> = “ee-ZUM” (the x sounds like z)."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Três vezes a mesma pergunta",
+   "hint": "Work it out: estou livre = I’m free (I have time off) · a folha = the sheet (of paper) · não me faças ficar mal = don’t make me look bad · voltar atrás = to back out, to take something back · na mesma = anyway · a prenda = the present · o segredo = the secret · a bibliotecária = the librarian. Tuesday, December 17, just after seven in the evening. Marie is sitting on the sofa in Graça under two blankets when her phone rings: Ana, from Coimbra.",
+   "lines": [
+    {
+     "who": "Ana",
+     "pt": "Marie? Estou a ligar-te da biblioteca, por isso falo baixinho. Acabei o último exame há uma hora. Estou livre até janeiro!",
+     "audio": "d7201"
+    },
+    {
+     "who": "Marie",
+     "pt": "Parabéns! E correu bem? Eu amanhã tenho a última aula do ano, mas hoje já ninguém estudou a sério.",
+     "audio": "d7202"
+    },
+    {
+     "who": "Ana",
+     "pt": "Correu. Acho eu. Pelo menos escrevi em todas as folhas. Ouve, o assunto é outro: no dia 22 vou para o Porto. E tu? Quando é que chegas?",
+     "audio": "d7203"
+    },
+    {
+     "who": "Marie",
+     "pt": "Ainda não sei. O tio Tó precisa de mim no dia 23, ou na véspera, não percebi bem. Ele disse só «o bolo-rei não se faz sozinho».",
+     "audio": "d7204"
+    },
+    {
+     "who": "Ana",
+     "pt": "Típico. Então telefona-lhe e pergunta. A sério, Marie. A minha avó já perguntou três vezes se tu vinhas mesmo.",
+     "audio": "d7205"
+    },
+    {
+     "who": "Marie",
+     "pt": "E o que é que tu lhe disseste?",
+     "audio": "d7206"
+    },
+    {
+     "who": "Ana",
+     "pt": "Disse-lhe que sim, que vinhas de certeza, e que trazias pão de Lisboa. Não me faças ficar mal.",
+     "audio": "d7207"
+    },
+    {
+     "who": "Marie",
+     "pt": "Ana! Eu nunca disse que trazia pão!",
+     "audio": "d7208"
+    },
+    {
+     "who": "Ana",
+     "pt": "Eu sei, mas ela ficou tão contente que já não posso voltar atrás. E disse mais: que ia fazer bacalhau para dez pessoas e que, se tu não viesses, fazia na mesma. Depois pediu que lhe ligasses.",
+     "audio": "d7209"
+    },
+    {
+     "who": "Marie",
+     "pt": "Vou ligar-lhe esta semana, prometo. E a Inês? Também vai?",
+     "audio": "d7210"
+    },
+    {
+     "who": "Ana",
+     "pt": "Vai, mas só chega na véspera, à noite, depois do trabalho. O hospital não fecha no Natal. E o Tomás disse que, se a Marie não viesse, ele ficava com a prenda dela.",
+     "audio": "d7211"
+    },
+    {
+     "who": "Marie",
+     "pt": "Que prenda?",
+     "audio": "d7212"
+    },
+    {
+     "who": "Ana",
+     "pt": "Não sei. Perguntei-lhe e ele respondeu que era segredo. Pronto, a bibliotecária está a olhar para mim. Dá notícias, sim? E liga à minha avó.",
+     "audio": "d7213"
+    },
+    {
+     "who": "Marie",
+     "pt": "Dou. Boas férias, Ana. E diz à tua avó que eu vou. Sem pão.",
+     "audio": "d7214"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Direto → indireto: one step back",
+   "items": [
+    {
+     "q": "A Ana disse: «Estou livre até janeiro.» → A Ana disse que ___ livre até janeiro.",
+     "a": "estava"
+    },
+    {
+     "q": "A mãe disse: «Já comprei a prenda.» → A mãe disse que já ___ a prenda.",
+     "a": "tinha comprado"
+    },
+    {
+     "q": "O Vasco disse: «Amanhã vou surfar.» → O Vasco disse que no dia seguinte ___ surfar.",
+     "a": "ia"
+    },
+    {
+     "q": "A avó pediu: «Liga-me.» → A avó pediu que lhe ___.",
+     "a": "ligasse"
+    },
+    {
+     "q": "A mãe perguntou: «Vens mesmo?» → A mãe perguntou se eu ___ mesmo.",
+     "a": "vinha"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Qual é o tempo certo? (tap)",
+   "items": [
+    {
+     "q": "Ontem ao telefone: «Vou para o Porto no dia 22.» → A Ana disse que ___ para o Porto no dia 22.",
+     "opts": [
+      "vai",
+      "ia"
+     ],
+     "a": "ia – the reporting verb is in the past (disse): ir + infinitive → ia + infinitive"
+    },
+    {
+     "q": "«Ficas mesmo em Lisboa no Natal?» → A mãe perguntou se eu ___ mesmo em Lisboa no Natal.",
+     "opts": [
+      "fico",
+      "ficava"
+     ],
+     "a": "ficava – present → imperfect, and the question is introduced by se"
+    },
+    {
+     "q": "«Já encomendei a farinha.» → O tio Tó disse que já ___ a farinha.",
+     "opts": [
+      "encomendava",
+      "tinha encomendado"
+     ],
+     "a": "tinha encomendado – simple past → past perfect (tinha + participle)"
+    },
+    {
+     "q": "«Liga-me esta semana.» → A avó pediu que a Marie lhe ___ naquela semana.",
+     "opts": [
+      "liga",
+      "ligasse"
+     ],
+     "a": "ligasse – an imperative becomes pediu que + imperfect subjunctive"
+    },
+    {
+     "q": "Now, today: A Ana diz que ___ para o Porto no dia 22.",
+     "opts": [
+      "vai",
+      "ia"
+     ],
+     "a": "vai – the reporting verb is in the present (diz): nothing shifts"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "Ana said she was going to Porto on the 22nd.",
+     "satz": "A Ana disse que ia para o Porto no dia 22.",
+     "a": "A Ana disse que ia para o Porto no dia 22."
+    },
+    {
+     "q": "My mother asked if I really wasn’t coming.",
+     "satz": "A minha mãe perguntou se eu não vinha mesmo.",
+     "a": "A minha mãe perguntou se eu não vinha mesmo."
+    },
+    {
+     "q": "Vasco said the waves were empty.",
+     "satz": "O Vasco disse que as ondas estavam vazias.",
+     "a": "O Vasco disse que as ondas estavam vazias."
+    },
+    {
+     "q": "Avó asked me to call her.",
+     "satz": "A avó pediu que lhe ligasse.",
+     "a": "A avó pediu que lhe ligasse."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "A Ana ligou da biblioteca porque ainda tinha um exame para estudar.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – she finished her last exam an hour ago: “Estou livre até janeiro!”"
+    },
+    {
+     "q": "A Marie ainda não sabe quando vai ao Porto por causa do tio Tó.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – Tio Tó needs her on the 23rd or the day before: “o bolo-rei não se faz sozinho.”"
+    },
+    {
+     "q": "A Ana disse à avó que a Marie trazia pão de Lisboa.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – even though Marie never said so. Ana can’t take it back, because Avó was so happy about it."
+    },
+    {
+     "q": "A Inês chega ao Porto no dia 22, com a Ana.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – not until the evening of Christmas Eve, after work: “O hospital não fecha no Natal.”"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "She said she was tired. → ___",
+     "a": "Ela disse que estava cansada. / Disse que estava cansada."
+    },
+    {
+     "q": "He asked when I was arriving. → ___",
+     "a": "Ele perguntou quando é que eu chegava. / Ele perguntou quando eu chegava. / Perguntou quando é que eu chegava."
+    },
+    {
+     "q": "At least keep in touch! (informal) → ___",
+     "a": "Pelo menos dá notícias! / Dá notícias, pelo menos!"
+    },
+    {
+     "q": "My mother said she had already bought the present. → ___",
+     "a": "A minha mãe disse que já tinha comprado a prenda. / A minha mãe disse que já tinha comprado o presente."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: A última chamada",
+   "html": "Your turn. Think of the last phone call you had (or the last voice message you got) and retell it out loud in six sentences, as if you were telling João about it in the evening. Work in: one sentence with <i>disse que</i> + imperfect, one with <i>contou que</i> + <i>tinha</i> + participle, one with <i>perguntou se</i> or <i>perguntou quando</i>, one with <i>pediu que</i> + imperfect subjunctive, and one time expression that has shifted (<i>no dia seguinte, naquele dia</i>). Record yourself and check that the tense really has moved one step back.<br><br>Starters: <i>Ontem falei com … · Ele/Ela disse que estava … · Contou que tinha … · Perguntou se eu … · Perguntou quando é que … · Pediu que lhe … · Disse que no dia seguinte ia … · No fim, respondi que …</i><br><br>Then Marie’s line from the dialogue, with a sigh: <i>Eu nunca disse que trazia pão!</i> And to finish, the sentence of the day three times: <i>Disse que estava.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: Três chamadas",
+   "audio": "s72",
+   "text": "Na terça-feira, 17 de dezembro, o telemóvel da Marie tocou três vezes numa noite. Ela estava no sofá, debaixo de duas mantas. O aquecedor novo, comprado nessa tarde, estava ligado desde as sete: duas horas por dia, nem um minuto mais.<br>A primeira chamada foi da Ana. Falou baixinho, da biblioteca de Coimbra, e contou que tinha acabado o último exame. Disse que ia para o Porto no dia 22 e perguntou quando é que a Marie chegava. A Marie respondeu que ainda não sabia, por causa do tio Tó. A Ana contou que a avó Carolina já tinha perguntado três vezes se a Marie vinha mesmo, e que ela lhe tinha dito que sim e que a Marie levava pão de Lisboa. Depois pediu que ligasse à avó e desligou.<br>A segunda chamada veio de Hamburgo. A mãe perguntou se a Marie não vinha mesmo passar o Natal a casa. A Marie explicou que tinha trabalho na padaria até perto do Natal e que depois ia para o Porto. A mãe ficou calada um momento. Depois disse que percebia e que já tinha comprado a prenda na mesma. Perguntou se a casa tinha aquecimento. A Marie disse que sim. Não era bem verdade: era um aquecedor, duas horas por dia. Mas era dezembro e a mãe estava longe.<br>A terceira não foi uma chamada, foi uma mensagem de voz do Vasco, com vento atrás. Disse que Sagres no inverno era outra terra: a Mareta vazia, as ondas todas para ele. Disse que, se a Marie quisesse, no verão tinha lá uma prancha com o nome dela. No fim disse «boa onda».<br>Às nove e meia, o João saiu do quarto para fazer um chá e a Marie contou-lhe tudo: que a Ana ia para o Porto no dia 22, que a avó tinha perguntado três vezes, que a mãe tinha comprado a prenda na mesma, que o Vasco tinha as ondas todas para ele.<br>O João ouviu, de casaco, com a chávena nas mãos.<br>— Então: a tua mãe acha que temos aquecimento, a avó da Ana acha que levas pão, e o Vasco acha que vais em junho. E tu disseste que sim a toda a gente.<br>— Mais ou menos.<br>— Pronto — disse o João. — Pelo menos foste simpática. Agora só precisas de um pão e de um bilhete. O aquecedor, pelo menos, já temos.",
+   "gloss": "Work it out: o telemóvel = the phone (cell phone / mobile) · tocar = to ring · baixinho = very quietly · desligar = to hang up · ficar calado / calada = to go quiet, to say nothing · a prenda = the present · outra terra = another place, another world · a chávena = the cup · toda a gente = everyone, everybody",
+   "questions": [
+    {
+     "q": "A Ana pediu à Marie que ligasse à avó Carolina.",
+     "a": "True – “Depois pediu que ligasse à avó.” Avó had already asked three times whether Marie was really coming."
+    },
+    {
+     "q": "A Marie disse à mãe que a casa na Graça tinha aquecimento.",
+     "a": "True – but it’s only half true: a heater, two hours a day. “Mas era dezembro e a mãe estava longe.”"
+    },
+    {
+     "q": "O Vasco ligou e contou que Sagres no inverno estava cheio de surfistas.",
+     "a": "False – it was a voice message, not a chamada, and the Mareta was empty: “as ondas todas para ele.”"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "Can I …?<br>· … pass on what someone said: <i>disse que, contou que, explicou que, respondeu que</i> + a clause?<br>· … move the tense one step back: <i>está → estava, acabei → tinha acabado, vou → ia, virei → viria</i>?<br>· … report a question with <i>perguntou se</i> / <i>perguntou quando</i>, and a request with <i>pediu que</i> + imperfect subjunctive (<i>pediu que lhe ligasse</i>)?<br>· … let pronouns and time words move along: <i>eu → ela, hoje → naquele dia, amanhã → no dia seguinte, aqui → ali</i>?<br>· … get to the point on the phone: <i>o assunto é outro, dá notícias, pelo menos, afinal, ainda bem</i>?<br><br>Three calls, three promises, and Marie said “yes” to every one of them. Tomorrow is the last day of class before the break: Professora Teresa hands out the homework for the holidays, Noor has a present for the sofa, and everyone wishes for something, politely, in the imperfect subjunctive: <b>A última aula do ano.</b>"
+  }
+ ]
+}

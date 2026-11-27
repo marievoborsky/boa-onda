@@ -752,7 +752,7 @@
    Texte nur für die englische Fassung haben Schlüssel mit @ (zum Beispiel '@teil23.titel'). */
 const SPRACHE = window.SPRACHE === 'en' ? 'en' : 'de';
 const TEIL1_FREI = SPRACHE === 'en';       // Englisch: Part 1 (Tag 1–28 und Bonus) ist gratis, ab Part 2 gilt Premium (Spiele bleiben frei)
-const EN_WOCHEN = 8;                       // Englisch übersetzt: Woche 1–8 (Part 1 und 2). Mit Part 3 auf 12 stellen.
+const EN_WOCHEN = 12;                      // Englisch übersetzt: alle zwölf Wochen (Part 1 bis 3, seit Part 3 kein Hinweis „Part 3 is not in English yet“ mehr)
 const KONTO_EN = false;                    // Konto/Login im englischen Pilot aus, solange die Anmelde-Mail nur deutsch ist (siehe 07_SUPABASE)
 const OHNE_KONTO = SPRACHE === 'en' && !KONTO_EN;   // Paywall ohne Konto-Hinweise und Code-Feld (Kauf auf dem iPhone geht ohne Konto)
 function preisText(p) { return SPRACHE === 'en' ? '€' + p.replace(/\s*€$/, '').replace(',', '.') : p; }   // Ersatzpreis (Browser, bevor Apple antwortet): auf Englisch €6.99 statt 6,99 €
@@ -848,7 +848,7 @@ function zeigeSprache() {
       <h2 id="sprach-titel" style="font-size:1.5rem; font-weight:600; margin:.2rem 0 .7rem">${T('Sprache')}</h2>
       <div style="font-size:.9rem; line-height:1.55; margin-bottom:1rem">${T('Dein Lernstand bleibt erhalten. Die App lädt neu, wenn du die Sprache wechselst.')}</div>
       ${knopf('de', 'Deutsch', 'Kurs für Deutschsprachige · A1 bis B1')}
-      ${knopf('en', 'English', 'English course · A1 and A2 · Part 1 free')}
+      ${knopf('en', 'English', 'English course · A1 to B1 · Part 1 free')}
       <button onclick="dialogSchliessen(document.getElementById('sprach-sheet'))" class="kicker" style="display:block; margin:1rem auto 0; border:none; background:none; cursor:pointer; min-height:44px; padding:0 1rem">${T('Schließen')}</button>
     </div>`;
   dialogOeffnen(el, 'sprach-titel');
@@ -1420,7 +1420,7 @@ const LESSONS = [
   { id: 'tag68', label: T('Tag 68 · A apresentação'), sub: T('duvido que · Hörverstehen'), w: 9 },
   { id: 'tag69', label: T('Tag 69 · Conversas de balcão'), sub: T('Diminutive · pois, pronto, então'), w: 9 },
   { id: 'tag70', label: T('Tag 70 · Revisão VIII'), sub: T('Wochentest · 50 Punkte'), w: 9 },
-  { id: 'tag71', label: T('Tag 71 · Frio em Lisboa'), sub: 'se tivesse · imperfeito do conjuntivo', w: 10 },
+  { id: 'tag71', label: T('Tag 71 · Frio em Lisboa'), sub: T('se tivesse · imperfeito do conjuntivo'), w: 10 },
   { id: 'tag72', label: T('Tag 72 · O que é que ela disse?'), sub: T('Indirekte Rede · disse que, perguntou se'), w: 10 },
   { id: 'tag73', label: T('Tag 73 · A última aula do ano'), sub: 'gostaria que · era bom que', w: 10 },
   { id: 'tag74', label: T('Tag 74 · Bilhete para o Porto'), sub: 'como se · quem me dera', w: 10 },

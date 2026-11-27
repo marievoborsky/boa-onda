@@ -1,0 +1,416 @@
+{
+ "id": "tag80",
+ "title": "Exmo. Senhor",
+ "subtitle": "Part 3 · Week 12 · Day 80 · The job application · Formal letters · about 35 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 79)",
+   "items": [
+    {
+     "q": "A escola procura alguém que ___ alemão e inglês. (falar)",
+     "a": "fale"
+    },
+    {
+     "q": "Conheço uma pessoa que ___ surf muito bem: o Vasco.",
+     "opts": [
+      "faz",
+      "faça"
+     ],
+     "a": "faz – the person is known and exists → indicative; you only use the subjunctive for someone you’re looking for or don’t know (procuro alguém que faça)"
+    },
+    {
+     "q": "rápido → adverb in -mente: ___",
+     "a": "rapidamente"
+    },
+    {
+     "q": "Não há ninguém na turma que ___ de Sagres. (ser)",
+     "a": "seja"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: A carta de apresentação (16)",
+   "items": [
+    {
+     "pt": "o remetente",
+     "de": "sender",
+     "ipa": "[ʁɨmɨˈtẽtɨ]",
+     "audio": "v8001"
+    },
+    {
+     "pt": "o destinatário",
+     "de": "recipient, addressee",
+     "ipa": "[dɨʃtinɐˈtaɾju]",
+     "audio": "v8002"
+    },
+    {
+     "pt": "o anexo",
+     "de": "attachment (em anexo = attached)",
+     "ipa": "[ɐˈnɛksu]",
+     "audio": "v8003"
+    },
+    {
+     "pt": "anexar",
+     "de": "to attach, to enclose",
+     "ipa": "[ɐnɛkˈsaɾ]",
+     "audio": "v8004"
+    },
+    {
+     "pt": "enviar",
+     "de": "to send (more formal than mandar)",
+     "ipa": "[ẽviˈaɾ]",
+     "audio": "v8005"
+    },
+    {
+     "pt": "o cumprimento",
+     "de": "greeting, regards (com os melhores cumprimentos = best regards)",
+     "ipa": "[kũpɾiˈmẽtu]",
+     "audio": "v8006"
+    },
+    {
+     "pt": "as competências",
+     "de": "skills, competencies",
+     "ipa": "[kõpɨˈtẽsjɐʃ]",
+     "audio": "v8007"
+    },
+    {
+     "pt": "a disponibilidade",
+     "de": "availability (ter disponibilidade = to have time, to be available)",
+     "ipa": "[dɨʃpunibiliˈdadɨ]",
+     "audio": "v8008"
+    },
+    {
+     "pt": "o cargo",
+     "de": "position, post, job",
+     "ipa": "[ˈkaɾɡu]",
+     "audio": "v8009"
+    },
+    {
+     "pt": "o parágrafo",
+     "de": "paragraph",
+     "ipa": "[pɐˈɾaɡɾɐfu]",
+     "audio": "v8010"
+    },
+    {
+     "pt": "atenciosamente",
+     "de": "sincerely, respectfully (a very formal sign-off)",
+     "ipa": "[ɐtẽsjɔzɐˈmẽtɨ]",
+     "audio": "v8011"
+    },
+    {
+     "pt": "dispensar",
+     "de": "to give, to grant (a atenção dispensada); to do without; to excuse (from a duty)",
+     "ipa": "[dɨʃpẽˈsaɾ]",
+     "audio": "v8012"
+    },
+    {
+     "pt": "o registo",
+     "de": "register, tone (formal / informal); record, list",
+     "ipa": "[ʁɨˈʒiʃtu]",
+     "audio": "v8013"
+    },
+    {
+     "pt": "o rascunho",
+     "de": "draft",
+     "ipa": "[ʁɐʃˈkuɲu]",
+     "audio": "v8014"
+    },
+    {
+     "pt": "apagar",
+     "de": "to delete; to switch off (a light)",
+     "ipa": "[ɐpɐˈɡaɾ]",
+     "audio": "v8015"
+    },
+    {
+     "pt": "a fórmula",
+     "de": "formula, set phrase",
+     "ipa": "[ˈfɔɾmulɐ]",
+     "audio": "v8016"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica da Professora Teresa: Venho por este meio",
+   "html": "<i>(Professora Teresa, Tuesday, April 29, holding a printed page that reached her by email last night at half past eleven)</i> Since October you’ve been able to give opinions, express wishes and talk about the past. Today you’ll learn something that never comes up in conversation and that you’ll still need the moment you want a job, an apartment (UK: flat) or a bolsa (a scholarship) in Portugal: the <b>formal letter</b>. It has its own tone, its own set phrases and its own <b>registo</b>. Write it like a conversation, and you sound like a child. Talk the way a letter is written, and you sound like a notary. Both are wrong.<br><br><b>1 · The structure</b> (today it’s an email with an attachment; a paper letter is the same, just with the place and date at the top right: <i>Lisboa, 29 de abril</i>):<br>· <b>Assunto:</b> <i>Candidatura ao cargo de instrutora de surf (junho a setembro)</i>: the subject line, short, no verb, all nouns, like a headline (Day 66).<br>· <b>Greeting:</b> <i><b>Exmo. Senhor</b> Duarte,</i> / <i><b>Exma. Senhora</b> Dra. Teresa Almeida,</i> / to several people or people you don’t know: <i><b>Exmos. Senhores,</b></i>. <i>Exmo.</i> is short for <i>Excelentíssimo</i> (“most excellent”), and nobody reads it out in full. One step softer, for people you know but address formally: <i><b>Caro</b> Senhor Duarte, / <b>Cara</b> Professora,</i>. Among friends: <i><b>Olá</b> Vasco,</i> or <i><b>Caro</b> Vasco,</i>. Nobody in Portugal writes the Brazilian <i>Prezado</i>.<br>· <b>Opening:</b> <i><b>Venho por este meio</b> candidatar-me ao cargo de …</i>: “I am writing to apply for …” (literally “I come by this means”); or: <i><b>Na sequência do</b> anúncio publicado …, venho apresentar a minha candidatura.</i> (“Following the ad published …”). One set phrase, one sentence, and the reader knows what it’s about.<br>· <b>Main part:</b> two or three short paragraphs: who you are, what you can do (<i>as competências</i>), when you’re available (<i>a disponibilidade</i>). Sentences, not lists; facts, not feelings.<br>· <b>Attachment:</b> <i><b>Junto envio</b> o meu currículo.</i> / <i>Envio <b>em anexo</b> o meu currículo.</i> (“Please find my résumé (UK: CV) attached.”)<br>· <b>Closing:</b> <i><b>Agradeço desde já</b> a atenção dispensada.</i> – “Thank you in advance for your attention.” Before or after it: <i>Fico ao dispor para uma entrevista.</i> – “I am available for an interview.”<br>· <b>Sign-off:</b> <i><b>Com os melhores cumprimentos,</b></i> (the standard) or <i><b>Atenciosamente,</b></i> (one step stiffer, for government offices). Between people who know each other: <i>Cumprimentos,</i> or <i>Um abraço,</i>.<br>· <b>Signature:</b> your full name, with your phone number and email underneath.<br><br><b>2 · The register: who’s tu, who’s o senhor, who’s Exmo.?</b><br>· <b>tu</b>: friends, family, people your age, Vasco: <i>Sabes que dou aulas desde agosto.</i> Spoken and in messages.<br>· <b>você</b>: on paper, the neutral way to say “you,” but in Portugal people rarely say the word out loud, because to many ears it sounds condescending. What people say instead you’ve known since October: the <b>third person with a name or title</b>: <i>A professora tem um minuto? O Vasco pode ligar-me?</i> Or <i>o senhor / a senhora</i>: <i>O senhor desculpe.</i><br>· <b>o senhor / a senhora</b>: strangers, older people, bosses, customers at the counter: <i>O senhor deseja mais alguma coisa?</i> Polite, spoken, everyday.<br>· <b>Exmo. Senhor / Exma. Senhora</b>: written only, formal only: job applications, government offices, the university, landlords, lawyers. In the body of the letter, it’s back to the third person, or <i>V. Exa.</i> (Vossa Excelência, “Your Excellency”), which you should be able to read but never have to write.<br>The rule: <b>write to a person the way you would speak to them, one step up.</b> To Senhor Duarte you would say <i>o senhor</i>, so you write <i>Exmo. Senhor</i>.<br><br><b>3 · Condicional de cortesia.</b> You know the condicional from Days 71 and 73 as the written form. In a letter, it is politeness itself:<br><i><b>Gostaria de</b> integrar a equipa da escola no verão.</i> – I would like to join the school’s team this summer.<br><i><b>Teria todo o gosto em</b> dar aulas em alemão e em inglês.</i> – It would be my pleasure to … (the loveliest phrase of all)<br><i><b>Poderia</b> começar no dia um de junho.</i> – I could start on June 1.<br><i><b>Seria possível</b> combinar uma entrevista por telefone?</i> – Would it be possible to …?<br>In speech, that would be <i>gostava, podia, era possível</i> (Day 73). In writing, to a stranger: always the condicional.<br><br><b>4 · The noun-heavy style.</b> In conversation you say “I want, I can, I did.” A letter says it with nouns: not <i>quero trabalhar</i> but <i><b>a minha candidatura</b></i>; not <i>posso de junho a setembro</i> but <i><b>a minha disponibilidade</b> de junho a setembro</i>; not <i>gostava de ter uma entrevista</i> but <i><b>a possibilidade de</b> uma entrevista</i>; not <i>dei aulas</i> but <i><b>a minha experiência</b> como instrutora</i>. The verb stays in the background, and the noun carries the sentence. You know this from the newspaper (Day 66); the letter is its polite brother.<br><br><b>Typical mistake:</b> the <b>tu</b> that sneaks in because, as you write, you’re thinking of someone you know. <i>Como <b>sabes</b>, dou aulas desde o verão passado.</i> – Senhor Duarte knows nothing about you, and you don’t call him tu. Correct: <i>Como <b>poderá ver</b> no currículo em anexo, dou aulas desde o verão passado.</i> A single <i>sabes</i> in an application wrecks every <i>Exmo.</i> before it. Second mistake: <i>Querido Senhor Duarte</i>. <i>Querido</i> is for your grandmother (Day 56); <i>Exmo.</i> is for the boss. English starts every letter with “Dear,” even to a stranger, but the Portuguese one is only for people you love. And: two set phrases at the end, always two, <i>agradeço desde já</i> and <i>com os melhores cumprimentos</i>. One on its own is a half-closed door."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<i>(Message from Coimbra, Tuesday, 10:40 p.m.)</i> Uma carta ao senhor Duarte? Então somos duas: last week I applied for an <i>estágio</i> (internship) at the Câmara de Coimbra, the city council, three pages, two nights, and Inês crossed out a <i>beijinhos</i> in my last line, with a red pen, like a doctor. My tip: the ending always has <b>two</b> set phrases, never one: first <i>Agradeço desde já a atenção dispensada</i>, then on the next line <i>Com os melhores cumprimentos</i>, and only under that, your name. And write the greeting last, once the rest is done, so no <i>Querido</i> can slip in. Pronunciation: <i>Exmo.</i> is read as “Excelentíssimo” [ɐjʃsɨlẽˈtisimu], but nobody actually says that out loud; <i>cumprimentos</i> = “koom-pree-MEN-toosh,” with a sh at the end. No Porto é melhor, mas as cartas são iguais em todo o lado."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Três fórmulas e um tu",
+   "hint": "Work it out: o currículo = the résumé · a carta de apresentação = the cover letter · o dono = the owner · em voz alta = out loud (reading) · impessoal = impersonal · ficar ao dispor = to be available · pois não? = right? (after a negative sentence). Tuesday, April 29, ten past two, Faculdade de Letras; the professora has printed out Marie’s draft, and Noor is sitting in the front row. The professora addresses Marie formally, with “a Marie” and the third person.",
+   "lines": [
+    {
+     "who": "Professora",
+     "pt": "Marie, a sua carta chegou-me ontem à noite, às onze e meia. Vou lê-la em voz alta, porque é um bom exemplo para toda a turma. Primeira linha: «Querido Senhor Duarte». Querido?",
+     "audio": "d8001"
+    },
+    {
+     "who": "Marie",
+     "pt": "Eu sei, professora. Escrevi «Exmo. Senhor» primeiro, mas pareceu-me frio, e apaguei. A Noor leu o rascunho e disse que estava perfeito.",
+     "audio": "d8002"
+    },
+    {
+     "who": "Professora",
+     "pt": "A Noor escreve «a sofá». Não é a pessoa certa para avaliar cartas formais. Numa candidatura escreve-se «Exmo. Senhor Duarte» e ponto. Frio é bom: o frio é respeito. Segunda linha: «Eu escrevo esta carta porque quero o trabalho.»",
+     "audio": "d8003"
+    },
+    {
+     "who": "Marie",
+     "pt": "É verdade que quero.",
+     "audio": "d8004"
+    },
+    {
+     "who": "Professora",
+     "pt": "Claro que quer, senão não escrevia. Mas a frase diz-se de outra maneira: «Venho por este meio candidatar-me ao cargo de instrutora de surf.» Nominal, impessoal, português. Repita.",
+     "audio": "d8005"
+    },
+    {
+     "who": "Marie",
+     "pt": "Venho por este meio candidatar-me ao cargo de instrutora de surf. Mas, professora, ninguém fala assim.",
+     "audio": "d8006"
+    },
+    {
+     "who": "Professora",
+     "pt": "Ninguém fala assim; escreve-se assim. É outro registo. Agora o parágrafo do meio, que está muito bem: a experiência em Sagres, o alemão, o inglês, a disponibilidade de junho a setembro. Aqui a Marie pensou como uma portuguesa. Até chegar a esta frase: «Como sabes, dou aulas desde o verão passado.»",
+     "audio": "d8007"
+    },
+    {
+     "who": "Marie",
+     "pt": "Ai. Esse «sabes» é para o Vasco. Enquanto escrevia, estava a pensar nele, não no dono da escola.",
+     "audio": "d8008"
+    },
+    {
+     "who": "Professora",
+     "pt": "Pois, mas o Vasco não assina contratos. A carta é para o senhor Duarte, e ao senhor Duarte não se trata por tu: «Como poderá ver no currículo em anexo, dou aulas desde o verão passado.» Terceira pessoa. E o fim: «Obrigada e até breve. Beijinhos, Marie.»",
+     "audio": "d8009"
+    },
+    {
+     "who": "Marie",
+     "pt": "Beijinhos não, pois não?",
+     "audio": "d8010"
+    },
+    {
+     "who": "Professora",
+     "pt": "Beijinhos não. «Agradeço desde já a atenção dispensada. Fico ao dispor para uma entrevista. Com os melhores cumprimentos», e por baixo o nome completo, o telefone e o e-mail. Duas fórmulas no fim, sempre duas.",
+     "audio": "d8011"
+    },
+    {
+     "who": "Marie",
+     "pt": "Três fórmulas e um tu. Pensava que estava pior.",
+     "audio": "d8012"
+    },
+    {
+     "who": "Professora",
+     "pt": "A estrutura está certa: assunto, apresentação, competências, disponibilidade, anexo. Isso não se aprende numa tarde. Só uma pergunta, e não é de gramática: a Marie quer mesmo ir? O exame é no dia vinte e seis de maio.",
+     "audio": "d8013"
+    },
+    {
+     "who": "Marie",
+     "pt": "Quero, professora. Faço o exame, e no dia trinta e um apanho o comboio. Se o senhor Duarte responder.",
+     "audio": "d8014"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · A fórmula certa",
+   "items": [
+    {
+     "q": "___ Senhor Duarte, (formal greeting, abbreviated)",
+     "a": "Exmo."
+    },
+    {
+     "q": "___ por este meio candidatar-me ao cargo de instrutora de surf.",
+     "a": "Venho"
+    },
+    {
+     "q": "Junto ___ o meu currículo.",
+     "a": "envio"
+    },
+    {
+     "q": "Agradeço desde já a atenção ___.",
+     "a": "dispensada"
+    },
+    {
+     "q": "Com os melhores ___,",
+     "a": "cumprimentos"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Formal ou informal? (tap)",
+   "items": [
+    {
+     "q": "Carta ao dono da escola de surf, que a Marie nunca viu. Greeting:",
+     "opts": [
+      "Exmo. Senhor Duarte,",
+      "Olá Duarte,",
+      "Querido Senhor Duarte,"
+     ],
+     "a": "Exmo. Senhor Duarte, – an application to a stranger who makes the decision → formal, in writing; querido is for your grandmother, olá for friends"
+    },
+    {
+     "q": "Mensagem ao Vasco, amigo e chefe-instrutor. Greeting:",
+     "opts": [
+      "Exmo. Senhor Vasco,",
+      "Olá Vasco,",
+      "Exmos. Senhores,"
+     ],
+     "a": "Olá Vasco, – a friend, tu register; an Exmo. to Vasco would be a joke or an insult"
+    },
+    {
+     "q": "E-mail à professora Teresa a pedir mais tempo para o trabalho. Greeting:",
+     "opts": [
+      "Cara Professora,",
+      "Olá Teresa,",
+      "Querida Teresa,"
+     ],
+     "a": "Cara Professora, – someone you know but address formally → caro/cara + title; Exma. Senhora Professora would also be correct, just stiffer"
+    },
+    {
+     "q": "Fim da carta de candidatura:",
+     "opts": [
+      "Beijinhos,",
+      "Com os melhores cumprimentos,",
+      "Até já,"
+     ],
+     "a": "Com os melhores cumprimentos, – the sign-off of a formal letter; atenciosamente would work too, beijinhos never"
+    },
+    {
+     "q": "Como se fala do senhor Duarte dentro da carta?",
+     "opts": [
+      "tu: se quiseres",
+      "você: se você quiser",
+      "3rd person / o senhor: se o senhor desejar"
+     ],
+     "a": "3rd person / o senhor: se o senhor desejar – in Portugal you don’t write out você, and you certainly don’t say tu to the boss; third person, o senhor or the noun-heavy style (caso haja interesse)"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "I am writing to apply for the position of surf instructor.",
+     "satz": "Venho por este meio candidatar-me ao cargo de instrutora de surf.",
+     "a": "Venho por este meio candidatar-me ao cargo de instrutora de surf."
+    },
+    {
+     "q": "I enclose my résumé.",
+     "satz": "Junto envio o meu currículo.",
+     "a": "Junto envio o meu currículo."
+    },
+    {
+     "q": "Thank you in advance for your attention.",
+     "satz": "Agradeço desde já a atenção dispensada.",
+     "a": "Agradeço desde já a atenção dispensada."
+    },
+    {
+     "q": "I am available for an interview.",
+     "satz": "Fico ao dispor para uma entrevista.",
+     "a": "Fico ao dispor para uma entrevista."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "A professora leu a carta da Marie em voz alta para toda a turma.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – “Vou lê-la em voz alta, porque é um bom exemplo para toda a turma.” Noor is sitting in the front row."
+    },
+    {
+     "q": "A Marie escreveu «sabes» porque estava a pensar no Vasco.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – “Esse «sabes» é para o Vasco. Enquanto escrevia, estava a pensar nele, não no dono da escola.” But Vasco doesn’t sign contracts."
+    },
+    {
+     "q": "A professora diz que o parágrafo do meio está mal escrito.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – that’s exactly the part she praises: experience, German, English, availability, “aqui a Marie pensou como uma portuguesa.”"
+    },
+    {
+     "q": "O exame B1 é no dia trinta e um de maio.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – the exam is on May 26; on the 31st Marie takes the train. If Senhor Duarte answers."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "I am writing to apply for the position of surf instructor. → ___",
+     "a": "Venho por este meio candidatar-me ao cargo de instrutora de surf. / Venho por este meio apresentar a minha candidatura ao cargo de instrutora de surf."
+    },
+    {
+     "q": "Thank you in advance for your attention. → ___",
+     "a": "Agradeço desde já a atenção dispensada."
+    },
+    {
+     "q": "It would be my pleasure to be part of your team. (formal) → ___",
+     "a": "Teria todo o gosto em trabalhar na sua equipa. / Teria todo o gosto em fazer parte da sua equipa."
+    },
+    {
+     "q": "I’m available from June to September. → ___",
+     "a": "Estou disponível de junho a setembro. / Tenho disponibilidade de junho a setembro."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Uma candidatura em seis frases",
+   "html": "Your turn, at the edge of the kitchen table, laptop closed. Compose a short formal application out loud, six sentences, in this order: greeting, opening, two strengths, two closing phrases. You choose the job: a surf school, a bakery, a library, a hotel. Record yourself and listen back: has a <i>tu</i> or a <i>querido</i> slipped in after all? Are there two set phrases at the end, not just one?<br><br>1 · Greeting: <i>Exmo. Senhor … / Exma. Senhora … / Exmos. Senhores,</i><br>2 · Opening: <i>Venho por este meio candidatar-me ao cargo de … · Na sequência do anúncio …, venho apresentar a minha candidatura.</i><br>3 · First strength, in the noun-heavy style: <i>Tenho experiência como … · A minha experiência em … · Falo … e …</i><br>4 · Second strength, with the condicional: <i>Teria todo o gosto em … · Gostaria de … · Poderia começar …</i><br>5 · First closing phrase: <i>Junto envio o meu currículo. Agradeço desde já a atenção dispensada.</i><br>6 · Second closing phrase and name: <i>Com os melhores cumprimentos, …</i><br><br>Then the same content once more as a message to a friend, in the tu register, three sentences: <i>Olá …, candidatei-me à escola. Sabes que … Depois conto-te.</i> Listen to both versions one after the other: that’s the difference between the registers, and both are right, each in its place.<br><br>To finish, Marie’s sentence three times, with the professora’s stress on <i>meio</i>: <i>Venho por este meio candidatar-me ao cargo de instrutora de surf.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A carta",
+   "audio": "s80",
+   "text": "Segunda-feira à noite, vinte e oito de abril, onze horas. O João dormia no sofá com o portátil em cima do peito, e a Marie estava à mesa da cozinha com o computador e a fotografia do anúncio ao lado. «Procura-se instrutor/a para junho–setembro.» Prazo: cinco de maio.<br>Escreveu: «Olá Vasco». Apagou. A carta não era para o Vasco, era para o senhor Duarte, que ela nunca tinha visto. Escreveu: «Exmo. Senhor Duarte». Olhou para a linha cinco minutos e apagou outra vez, porque parecia uma carta das Finanças. À terceira escreveu «Querido Senhor Duarte» e deixou ficar. Depois veio o resto, de uma vez: «Eu escrevo esta carta porque quero o trabalho de instrutora de surf. Como sabes, dou aulas desde o verão passado.» Às onze e meia enviou o rascunho à professora Teresa e foi dormir no chão, porque o sofá estava ocupado.<br>Às três e quarenta tocou o despertador. Na padaria, entre o segundo e o terceiro tabuleiro, pensou em ler a carta ao Tio Tó. Tinha-a no telemóvel. Abriu-a duas vezes. O Tio Tó estava a pesar farinha e a assobiar um fado, e ela guardou o telemóvel no bolso. Não lhe disse nada. Ainda não.<br>Às duas da tarde, na faculdade, a professora Teresa leu a carta em voz alta. Toda a turma ouviu o «Querido», o «quero o trabalho», o «sabes» e os «beijinhos». A Noor riu-se nos «beijinhos». A Marie quis desaparecer debaixo da mesa, mas apontou tudo: Exmo. Senhor, venho por este meio, como poderá ver, agradeço desde já, com os melhores cumprimentos. Três fórmulas e um tu.<br>À noite, na cozinha, escreveu-a outra vez do princípio. Desta vez não apagou nada. «Venho por este meio candidatar-me ao cargo de instrutora de surf para os meses de junho a setembro. Como poderá ver no currículo em anexo, dou aulas desde o verão passado, em alemão e em inglês.» Anexou o currículo, uma página, com a fotografia que a Ana lhe tinha tirado em Sagres. Releu três vezes. O João acordou, leu por cima do ombro dela e disse só: «Envia.»<br>Às vinte e três e cinquenta e oito carregou em enviar. Depois ficou a olhar para o ecrã, à espera de uma resposta que não ia chegar naquela noite.",
+   "gloss": "Work it out: o portátil = the laptop · as Finanças = the tax office · à terceira = on the third try · de uma vez = all in one go · pesar = to weigh · assobiar = to whistle · o bolso = the pocket · apontar = to note down, to write down · reler = to reread · por cima do ombro = over the shoulder · carregar em = to press, to hit (a button) · o ecrã = the screen",
+   "questions": [
+    {
+     "q": "A Marie apagou a primeira linha da carta três vezes.",
+     "a": "False – twice: «Olá Vasco» and «Exmo. Senhor Duarte» (too cold, it sounded like the tax office). On the third try, «Querido Senhor Duarte» stayed, and that was the mistake."
+    },
+    {
+     "q": "De manhã, na padaria, a Marie leu a carta ao Tio Tó.",
+     "a": "False – she opened it twice on her phone, Tio Tó was weighing flour and whistling a fado, and she put the phone back in her pocket. Not yet."
+    },
+    {
+     "q": "A carta foi enviada dois minutos antes da meia-noite.",
+     "a": "True – at 11:58 p.m., after João had read over her shoulder and said one word: «Envia.» The answer won’t come that night."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "Can I …?<br>· … put together a formal letter or a formal email: <i>assunto, Exmo. Senhor, venho por este meio, main part, junto envio, agradeço desde já, com os melhores cumprimentos</i>, name?<br>· … hit the right register: <i>tu</i> for Vasco, the third person or <i>o senhor / a senhora</i> when talking to strangers, <i>Exmo. Senhor / Exma. Senhora</i> only in writing and only when it’s formal, and <i>você</i> ideally never out loud?<br>· … write politely in the condicional: <i>gostaria de, teria todo o gosto em, poderia, seria possível</i>?<br>· … phrase things in the noun-heavy style: <i>a minha candidatura, a minha disponibilidade, a possibilidade de uma entrevista</i> instead of <i>quero, posso, gostava</i>?<br>· … talk about an application: <i>candidatar-se a, o cargo, as competências, o anexo, anexar, enviar, o rascunho, apagar, a disponibilidade</i>?<br><br>The letter went out at 11:58 p.m., with three set phrases corrected and not a single <i>tu</i>. Tomorrow, Wednesday, April 30, the phone rings: Vasco reads out the ten questions from Senhor Duarte, off a slip of paper, half serious, and laughs at the fifth. <b>A entrevista.</b>"
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "id": "tag79",
+ "title": "Procura-se",
+ "subtitle": "Part 3 · Week 12 · Day 79 · The job ad · Subjunctive in relative clauses · about 35 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 78)",
+   "items": [
+    {
+     "q": "No dia 25 de Abril, a Marie ___ o desfile na Avenida com o Martim. (ver, pretérito perfeito)",
+     "a": "viu"
+    },
+    {
+     "q": "Quando a Marie chegou à Avenida, o desfile já ___ . (começar, mais-que-perfeito composto)",
+     "a": "tinha começado"
+    },
+    {
+     "q": "___ chegar à Avenida, a Marie viu os cravos. (ao + infinitivo: on arriving)",
+     "a": "Ao"
+    },
+    {
+     "q": "A Marie vive em Lisboa ___ sete meses.",
+     "opts": [
+      "há",
+      "desde"
+     ],
+     "a": "há – há goes before a length of time (sete meses); desde goes before a point in time (desde setembro)"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: Uma oferta de emprego (16)",
+   "items": [
+    {
+     "pt": "procura-se",
+     "de": "wanted: … (the language of ads)",
+     "ipa": "[pɾuˈkuɾɐsɨ]",
+     "audio": "v7901"
+    },
+    {
+     "pt": "a oferta de emprego",
+     "de": "job opening, job ad",
+     "ipa": "[ɔˈfɛɾtɐ dɨ ẽˈpɾeɡu]",
+     "audio": "v7902"
+    },
+    {
+     "pt": "candidatar-se (a)",
+     "de": "to apply (for)",
+     "ipa": "[kɐ̃didɐˈtaɾsɨ]",
+     "audio": "v7903"
+    },
+    {
+     "pt": "o requisito",
+     "de": "requirement",
+     "ipa": "[ʁɨkɨˈzitu]",
+     "audio": "v7904"
+    },
+    {
+     "pt": "exigir",
+     "de": "to require, to demand",
+     "ipa": "[izɨˈʒiɾ]",
+     "audio": "v7905"
+    },
+    {
+     "pt": "fluente",
+     "de": "fluent (in a language)",
+     "ipa": "[fluˈẽtɨ]",
+     "audio": "v7906"
+    },
+    {
+     "pt": "o alojamento",
+     "de": "accommodation, a place to stay",
+     "ipa": "[ɐluʒɐˈmẽtu]",
+     "audio": "v7907"
+    },
+    {
+     "pt": "as condições",
+     "de": "conditions, terms (a condição)",
+     "ipa": "[kõdiˈsõjʃ]",
+     "audio": "v7908"
+    },
+    {
+     "pt": "a temporada",
+     "de": "season",
+     "ipa": "[tẽpuˈɾadɐ]",
+     "audio": "v7909"
+    },
+    {
+     "pt": "o currículo",
+     "de": "résumé (UK: CV)",
+     "ipa": "[kuˈʁikulu]",
+     "audio": "v7910"
+    },
+    {
+     "pt": "a data limite",
+     "de": "deadline",
+     "ipa": "[ˈdatɐ liˈmitɨ]",
+     "audio": "v7911"
+    },
+    {
+     "pt": "o dono / a dona",
+     "de": "owner (m / f)",
+     "ipa": "[ˈdonu]",
+     "audio": "v7912"
+    },
+    {
+     "pt": "a oportunidade",
+     "de": "opportunity, chance",
+     "ipa": "[ɔpuɾtuniˈdadɨ]",
+     "audio": "v7913"
+    },
+    {
+     "pt": "hesitar",
+     "de": "to hesitate",
+     "ipa": "[izɨˈtaɾ]",
+     "audio": "v7914"
+    },
+    {
+     "pt": "infelizmente",
+     "de": "unfortunately",
+     "ipa": "[ĩfɨliʒˈmẽtɨ]",
+     "audio": "v7915"
+    },
+    {
+     "pt": "felizmente",
+     "de": "luckily, fortunately",
+     "ipa": "[fɨliʒˈmẽtɨ]",
+     "audio": "v7916"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica da Professora Teresa: Alguém que fale alemão",
+   "html": "<i>(Professora Teresa, Monday, April 28, the first class after the holiday, with a red carnation in a glass of water on her desk)</i> In October you learned relative clauses: <i>que, quem, onde, cujo</i> (Day 65). Back then the verb in them was always in the indicative, because you were talking about things that exist: <i>a casa cujo elevador nunca existiu</i>. Today you’ll learn the case where a relative clause needs a verb in the <b>conjuntivo</b>. And you need it today of all days, because someone in Sagres has put an ad up in a window. By the way: the <i>procura-se</i> in the ad is an impersonal <i>se</i>, “wanted,” literally “is being looked for,” like <i>vende-se, aluga-se</i> (“for sale,” “for rent”).<br><br><b>1 · Known or wanted?</b> What decides it is the word the relative clause refers to. If the person exists, if you know them, if you could point at them: <b>indicative</b>. If you’re still looking for them and can only describe what they should be like: <b>conjuntivo</b>.<br><i>Conheço alguém que <b>fala</b> alemão.</i> – I know someone who speaks German. (The person exists; I could call them.)<br><i>Procuro alguém que <b>fale</b> alemão.</i> – I’m looking for someone who speaks German. (Who? I don’t know yet.)<br><i>Queremos uma pessoa que <b>tenha</b> experiência.</i> – We want a person who has experience.<br><i>Precisam de um instrutor que <b>saiba</b> surfar e <b>fale</b> inglês.</i> – They need an instructor who can surf and speaks English.<br>Same sentence, two worlds: <i>Tenho um amigo que <b>mora</b> em Sagres</i> (Vasco, he exists) versus <i>Quero um amigo que <b>more</b> em Sagres</i> (a wish). You’ve known the forms since Day 58: <i>fale, tenha, saiba, seja, possa, faça, venha, more, trabalhe</i>.<br><br><b>2 · After a negative and in questions.</b> When you say that someone like that does <b>not</b> exist, or when you <b>ask</b> whether they exist, you also use the conjuntivo:<br><i>Não há ninguém em Sagres que <b>fale</b> alemão e <b>saiba</b> surfar.</i> – There’s nobody in Sagres who speaks German and can surf.<br><i>Não conheço nenhum instrutor que <b>faça</b> pão.</i> – I don’t know any instructor who makes bread.<br><i>Não há nada que <b>possas</b> fazer hoje.</i> – There’s nothing you can do today.<br><i>Há alguém aqui que <b>perceba</b> de contratos?</i> – Is there anyone here who knows about contracts? (A question: I don’t know.)<br>Memory aid: <i>alguém que, ninguém que, nada que, nenhum … que, uma pessoa que</i> after <i>procurar, querer, precisar de, haver</i> → conjuntivo. <i>Conhecer, ter, ser</i> + a specific person → indicative. And when the search points to the future, an old friend from Day 61 shows up: <i>Ela corrige tudo o que <b>estiver</b> mal.</i> (futuro do conjuntivo)<br><br><b>3 · Adverbs in -mente.</b> The English “-ly” is <b>-mente</b> in Portuguese, and the rule is short: take the <b>feminine</b> form of the adjective and add <i>-mente</i>.<br><i>rápida → rapida<b>mente</b> · clara → clara<b>mente</b> · feliz → feliz<b>mente</b> · infeliz → infeliz<b>mente</b> · simples → simples<b>mente</b> · fácil → facil<b>mente</b> · provável → provavel<b>mente</b> · fluente → fluente<b>mente</b></i><br>Watch the accent: the adjective loses its accent mark, because the stress moves to <i>-mente</i>: <i>rápida</i>, but <i>rapidamente</i>; <i>fácil</i>, but <i>facilmente</i>; <i>provável</i>, but <i>provavelmente</i>. When <b>two</b> adverbs stand side by side, only the <b>last</b> one gets the ending, and the first stays a feminine adjective: <i>Explicou tudo <b>clara e simplesmente</b>.</i> – She explained everything clearly and simply. <i>Respondeu <b>rápida e educadamente</b>.</i> – He answered quickly and politely. The three you’ll need every day from now on: <i><b>provavelmente</b></i> (probably), <i><b>infelizmente</b></i> (unfortunately), <i><b>felizmente</b></i> (luckily). They like to sit at the start of the sentence, with a comma: <i>Infelizmente, a data limite é cinco de maio.</i><br><br><b>Typical mistake:</b> <i>Procuro alguém que <b>fala</b> alemão.</i> It looks grammatically fine, but it says something else: that you’re looking for one particular person you know, say, somewhere in the hallways of the Faculdade. Senhor Duarte doesn’t know anyone, so he writes <i>que fale</i>. And with the adverbs: <i>rápidamente</i> with an accent doesn’t exist, and neither does <i>provávelmente</i>. The accent goes, the <i>-mente</i> comes. If you take just one sentence home today, make it this one from the window in Sagres: <i>Procura-se alguém que fale alemão e inglês.</i> Someone they don’t know yet. And someone you know, unless I’m mistaken."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<i>(Message from Coimbra, Monday, just before midnight)</i> O Vasco mandou-me a mesma fotografia, com uma pergunta só: «ela já respondeu?» I told him that I know you and that you’ll write tomorrow, so please don’t make a liar out of me. My tip for <i>alguém que</i>: ask the question <b>“Who?”</b> If you can give a name (<i>o Vasco, a Noor, o tio Tó</i>) → indicative, <i>que fala</i>. If the answer is “no idea, anybody” → conjuntivo, <i>que fale</i>. Senhor Duarte can’t name anyone, so <i>fale</i>; Tiago knows eleven people in the república who can’t sing, so <i>que não sabem cantar</i>. Pronunciation: <i>exigir</i> = “ee-zee-ZHEE-r” (the x sounds like the z in “zoo”), and <i>hesitar</i> = “ee-zee-TAR,” with a silent h. No Porto é melhor, but Sagres in June isn’t bad either, and I’m coming in August, like always."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Uma folha na janela",
+   "hint": "Work it out: não brinques = don’t joke, you’re kidding (brincar = to joke, to play) · o principiante = the beginner · a combinar = to be agreed, negotiable · a metade = the half · inventar = to make up, to invent · daqui a uma semana = a week from now · a estrutura = the structure, the layout. Monday, April 28, just after nine in the evening; Graça, fourth floor, the window facing the Tejo, open for the first time this year. Marie on the sofa with her phone, João in the doorway.",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "João, ouve isto. O Vasco mandou-me hoje uma fotografia da janela da escola. «Procura-se instrutor ou instrutora de surf para a temporada de junho a setembro.»",
+     "audio": "d7901"
+    },
+    {
+     "who": "João",
+     "pt": "Para a temporada toda? Continua.",
+     "audio": "d7902"
+    },
+    {
+     "who": "Marie",
+     "pt": "«Requisitos: inglês e alemão fluentes, experiência com principiantes. Condições: alojamento incluído, salário a combinar. Candidaturas com currículo até cinco de maio.» É do senhor Duarte, o dono. O Vasco diz que ele quer uma candidatura a sério, como toda a gente.",
+     "audio": "d7903"
+    },
+    {
+     "who": "João",
+     "pt": "Então procuram alguém que fale alemão, que saiba surfar e que tenha paciência com alemães. Conheces alguém assim?",
+     "audio": "d7904"
+    },
+    {
+     "who": "Marie",
+     "pt": "Não brinques. Eu só fui ajudante um verão. Eles querem uma pessoa que tenha experiência, não uma pessoa que tenha caído muito.",
+     "audio": "d7905"
+    },
+    {
+     "who": "João",
+     "pt": "Cair também é experiência. E em Sagres não há ninguém que fale alemão e saiba surfar ao mesmo tempo. Tu és a única.",
+     "audio": "d7906"
+    },
+    {
+     "who": "Marie",
+     "pt": "Provavelmente. Mas o exame é a vinte e seis de maio, a Teresa conta comigo até ao fim, e o tio Tó ainda não sabe de nada. E tu? Quem é que paga a minha metade da renda?",
+     "audio": "d7907"
+    },
+    {
+     "who": "João",
+     "pt": "O exame é dia vinte e seis e o trabalho começa a um de junho. Ao tio Tó dizes amanhã. E a renda… o sofá vai ter saudades, mas eu em agosto vou para Sagres na mesma. Não inventes problemas.",
+     "audio": "d7908"
+    },
+    {
+     "who": "Marie",
+     "pt": "Não invento. Infelizmente, há a data limite: cinco de maio é daqui a uma semana. E eu nunca escrevi um currículo em português.",
+     "audio": "d7909"
+    },
+    {
+     "who": "João",
+     "pt": "Felizmente conheces alguém que escreve currículos para a faculdade de design todos os semestres. Copias simplesmente a estrutura e mudas o nome.",
+     "audio": "d7910"
+    },
+    {
+     "who": "Marie",
+     "pt": "E se o senhor Duarte quiser alguém que tenha vinte e cinco anos e dez anos de surf?",
+     "audio": "d7911"
+    },
+    {
+     "who": "João",
+     "pt": "Então punha isso no anúncio. Marie, uma oportunidade destas não aparece duas vezes. Vais candidatar-te ou não? Se fosse eu, já tinha respondido. Hoje.",
+     "audio": "d7912"
+    },
+    {
+     "who": "Marie",
+     "pt": "Já sei o que vais dizer a seguir. «Não hesites.»",
+     "audio": "d7913"
+    },
+    {
+     "who": "João",
+     "pt": "Não ia dizer isso. Ia dizer: escreve rapidamente, mas escreve bem. Amanhã mostras à Teresa. Ela corrige tudo o que estiver mal e, se calhar, também o que estiver bem.",
+     "audio": "d7914"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Indicativo ou conjuntivo? A forma certa",
+   "items": [
+    {
+     "q": "Procura-se alguém que ___ alemão e inglês. (falar)",
+     "a": "fale"
+    },
+    {
+     "q": "Conheço uma pessoa que ___ pão às quatro da manhã. (fazer)",
+     "a": "faz"
+    },
+    {
+     "q": "Não há ninguém em Sagres que ___ surfar e falar alemão. (saber)",
+     "a": "saiba"
+    },
+    {
+     "q": "Queremos um instrutor que ___ experiência com principiantes. (ter)",
+     "a": "tenha"
+    },
+    {
+     "q": "A escola tem um dono que ___ uma candidatura a sério. (querer)",
+     "a": "quer"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Qual é a forma certa? (tap)",
+   "items": [
+    {
+     "q": "Há alguém aqui que ___ alemão?",
+     "opts": [
+      "fala",
+      "fale"
+     ],
+     "a": "fale – a question about whether such a person even exists; the speaker doesn’t know → conjuntivo"
+    },
+    {
+     "q": "Tenho um amigo que ___ em Sagres.",
+     "opts": [
+      "mora",
+      "more"
+     ],
+     "a": "mora – the friend exists and is known (Vasco) → indicative"
+    },
+    {
+     "q": "Não conheço ninguém que ___ às quatro da manhã.",
+     "opts": [
+      "acorda",
+      "acorde"
+     ],
+     "a": "acorde – after a negative (ninguém que), you use the conjuntivo"
+    },
+    {
+     "q": "Ela escreveu a carta ___ .",
+     "opts": [
+      "rápidamente",
+      "rapidamente"
+     ],
+     "a": "rapidamente – rápida loses its accent mark, because the stress moves to -mente"
+    },
+    {
+     "q": "O João explicou tudo clara e ___ .",
+     "opts": [
+      "simplesmente",
+      "simplemente"
+     ],
+     "a": "simplesmente – with two adverbs, only the last one gets -mente, and the adjective is simples, never simple"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "Wanted: someone who speaks German.",
+     "satz": "Procura-se alguém que fale alemão.",
+     "a": "Procura-se alguém que fale alemão."
+    },
+    {
+     "q": "They want a person who has experience.",
+     "satz": "Querem uma pessoa que tenha experiência.",
+     "a": "Querem uma pessoa que tenha experiência."
+    },
+    {
+     "q": "I know someone who makes bread and surfs.",
+     "satz": "Conheço alguém que faz pão e surfa.",
+     "a": "Conheço alguém que faz pão e surfa."
+    },
+    {
+     "q": "There’s nobody who doesn’t hesitate.",
+     "satz": "Não há ninguém que não hesite.",
+     "a": "Não há ninguém que não hesite."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "A escola procura alguém só para julho e agosto.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – for the whole season, “de junho a setembro.” João even checks: “Para a temporada toda?”"
+    },
+    {
+     "q": "O João acha que a Marie é a única pessoa em Sagres que fala alemão e sabe surfar.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – “não há ninguém que fale alemão e saiba surfar ao mesmo tempo. Tu és a única.” And to him, falling counts as experience."
+    },
+    {
+     "q": "O exame B1 é depois de o trabalho começar.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – the exam is on May 26, and the job starts on June 1. That’s exactly why João says: “Não inventes problemas.”"
+    },
+    {
+     "q": "O João diz que, se fosse ele, já tinha respondido.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – “Se fosse eu, já tinha respondido. Hoje.” The imperfeito do conjuntivo from Day 71, this time as advice."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "Wanted: someone who speaks German fluently. → ___",
+     "a": "Procura-se alguém que fale alemão fluentemente. / Procura-se alguém que fale fluentemente alemão. / Procura-se alguém que fale alemão fluente."
+    },
+    {
+     "q": "Unfortunately, the deadline is May 5. → ___",
+     "a": "Infelizmente, a data limite é cinco de maio. / Infelizmente, a data limite é o dia cinco de maio. / Infelizmente a data limite é dia cinco de maio."
+    },
+    {
+     "q": "I don’t know anyone who has ten years of surfing experience. → ___",
+     "a": "Não conheço ninguém que tenha dez anos de experiência de surf. / Não conheço ninguém que tenha dez anos de surf."
+    },
+    {
+     "q": "Don’t hesitate, apply! (informal) → ___",
+     "a": "Não hesites, candidata-te! / Não hesites, candidata-te."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: Procura-se…",
+   "html": "Your turn. Write your own dream job ad, six sentences, and read it out loud as if it were hanging in a window in Sagres. It can be a job that doesn’t exist: someone who reads to cats, a bread critic, a wave counter. The only thing that matters: in every sentence you’re looking for someone you don’t know yet, so the verb in the relative clause is in the <b>conjuntivo</b>. Record yourself and listen back: after <i>alguém que</i> and <i>uma pessoa que</i>, do you really get <i>-e</i> (for -ar verbs) or <i>-a</i> (for -er/-ir verbs)?<br><br>Structures: <i>Procura-se alguém que … · Queremos uma pessoa que … · Precisamos de um/uma … que … · Não há ninguém que …, por isso … · Condições: … · Candidaturas até …</i><br><br>Verbs you’ll need: <i>fale, saiba, tenha, goste de, possa, seja, more, trabalhe, faça, venha</i>. And three adverbs belong in every good ad: <i>provavelmente, felizmente, rapidamente</i>, for example: <i>Felizmente, o alojamento está incluído.</i><br><br>Then the sentence of the day, three times, once slowly: <i>Procura-se alguém que fale alemão e inglês.</i> And to finish, João’s line at his speed, with the emphasis on <i>já</i>: <i>Se fosse eu, já tinha respondido.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: O anúncio",
+   "audio": "s79",
+   "text": "Segunda-feira, vinte e oito de abril, oito e meia da manhã. Na padaria do Tio Tó, a pausa são cinco minutos e um café ao balcão. Foi nesses cinco minutos que o telemóvel da Marie vibrou duas vezes. Primeiro uma mensagem de voz do Vasco, com vento atrás: «Olha para a janela da escola. O senhor Duarte colou isto hoje de manhã. Quer uma candidatura a sério, com currículo e carta. Não digo mais nada. Boa onda.» Depois a fotografia: uma folha branca colada ao vidro da porta, com letras grandes. PROCURA-SE.<br>A Marie leu a folha três vezes. Temporada de junho a setembro. Inglês e alemão fluentes. Experiência com principiantes. Alojamento incluído, salário a combinar. Candidaturas até cinco de maio. O Tio Tó passou atrás dela, olhou para o telemóvel e não disse nada.<br>No elétrico 28, a Marie abriu o caderno e fez uma lista. Um: o exame é a vinte e seis de maio e a Teresa conta com ela até ao fim. Dois: o Tio Tó ainda não sabe de nada. Três: o João e a metade da renda. Quatro: «experiência», um verão como ajudante, muitas quedas. Cinco: o senhor Duarte não a conhece.<br>Na faculdade, a Noor viu a lista por cima do ombro dela e disse: «Isto não é uma lista de dúvidas. É uma lista de desculpas.» Nessa tarde, a Teresa explicou a diferença entre «conheço alguém que fala alemão» e «procuro alguém que fale alemão». O senhor Duarte, pensou a Marie, usava o conjuntivo sem saber: procurava alguém que não conhecia. Ela, pelo menos, conhecia-se a si mesma.<br>À noite, na Graça, leu ao João o anúncio e a lista, ponto por ponto. O João ouviu tudo de pé, encostado à ombreira da porta, sem casaco. No fim disse só uma frase: «Se fosse eu, já tinha respondido.» Depois foi buscar o computador e abriu o seu próprio currículo. «Copias a estrutura. O resto é teu.»<br>A Marie riscou o ponto cinco. Riscou o ponto quatro. Os outros três ficaram, mas eram problemas de maio, não de hoje. Ainda nessa noite, à mesa da cozinha, escreveu o primeiro rascunho da carta e mandou-o à Teresa. Amanhã mostra-a à Teresa, na aula. Dormiu com o anúncio aberto no telemóvel, ao lado da almofada, e com a janela aberta para o rio.",
+   "gloss": "Work it out: vibrar = to vibrate, to buzz · colado / colar = stuck on / to stick · o vidro = the pane of glass · a letra = the letter (of the alphabet) · a combinar = to be agreed · a queda = the fall · a metade = the half · por cima do ombro = over the shoulder · a desculpa = the excuse · conhecer-se a si mesma = to know herself · a ombreira da porta = the doorframe · riscar = to cross out",
+   "questions": [
+    {
+     "q": "O Vasco escreveu uma mensagem de texto, sem fotografia.",
+     "a": "False – a voice message with wind in the background, plus the photo of the ad in the school’s window. “Não digo mais nada. Boa onda.”"
+    },
+    {
+     "q": "A Noor acha que a lista da Marie é uma lista de desculpas.",
+     "a": "True – “Isto não é uma lista de dúvidas. É uma lista de desculpas.” Noor read the list over Marie’s shoulder."
+    },
+    {
+     "q": "À noite, a Marie risca todos os pontos da lista.",
+     "a": "False – only points five and four. The other three stay, but they’re “problemas de maio.” That same night she writes the first draft of the letter and sends it to Teresa; tomorrow she’ll show it in class."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "Can I …?<br>· … decide whether a relative clause needs the indicative or the conjuntivo: <i>conheço alguém que fala</i> (known) versus <i>procuro alguém que fale</i> (wanted, still unknown)?<br>· … use the conjuntivo after a negative and in questions: <i>não há ninguém que saiba, não há nada que possas fazer, há alguém que perceba …?</i><br>· … form adverbs in <i>-mente</i>, from the feminine form and without the accent: <i>rápida → rapidamente, provável → provavelmente</i>, and with two of them, only on the last one: <i>clara e simplesmente</i>?<br>· … read and understand a job ad: <i>procura-se, os requisitos, as condições, o alojamento incluído, a data limite, candidatar-se</i>?<br>· … name doubts and answer them: <i>infelizmente, felizmente, provavelmente, não hesites, uma oportunidade destas não aparece duas vezes</i>?<br><br>The ad is up in the window, the list is two points shorter, and João has opened his résumé. Tomorrow Marie writes her application: greeting, set phrases, résumé, everything in the formal register. And Professora Teresa corrects three set phrases and one “tu” in front of the whole class: <b>Exmo. Senhor.</b>"
+  }
+ ]
+}

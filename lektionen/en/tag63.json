@@ -1,0 +1,311 @@
+{
+ "id": "tag63",
+ "title": "Revisão VII – weekly test",
+ "subtitle": "Part 3 · Week 9 · Day 63 · Mini test · 50 points · about 40 min",
+ "sections": [
+  {
+   "type": "note",
+   "title": "How it works",
+   "html": "Solve each task yourself first, then check and count your points. No peeking. Week 9 was all about arriving: a bad sofa and the <i>perfeito composto</i> (what’s been happening lately), a government office full of subjunctives, the bakery at four with the <i>infinitivo pessoal</i>, the first day of class (<i>quero que, não acho que</i>), a strike day with the <i>futuro do conjuntivo</i> and a rainy Sunday with <i>embora</i> and <i>mesmo que</i>. Write down your points for each part!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<i>(Message from Coimbra)</i> Before you start: tell yourself the story of Marie’s first week in Lisbon, out loud, in two minutes: sofa, office, bakery, class, strike, rain. If <i>tenho dormido mal</i>, <i>é preciso que traga</i>, <i>antes de saíres</i>, <i>se houver greve</i> and <i>embora esteja cansada</i> come up along the way, you’re already halfway to passing. I’d love to tell you it would be easier in Porto. <i>No Porto é melhor</i>, but the test is the same. <i>Que corra bem!</i>"
+  },
+  {
+   "type": "exercise",
+   "title": "A · Vocabulary from Week 9 (10 pts)",
+   "items": [
+    {
+     "q": "the stairs",
+     "a": "as escadas"
+    },
+    {
+     "q": "the numbered ticket (for waiting your turn)",
+     "a": "a senha"
+    },
+    {
+     "q": "to fill out (UK: fill in) a form",
+     "a": "preencher"
+    },
+    {
+     "q": "the dough",
+     "a": "a massa"
+    },
+    {
+     "q": "crispy (masculine form)",
+     "a": "estaladiço"
+    },
+    {
+     "q": "the accent (when speaking)",
+     "a": "o sotaque"
+    },
+    {
+     "q": "the strike",
+     "a": "a greve"
+    },
+    {
+     "q": "the shortcut",
+     "a": "o atalho"
+    },
+    {
+     "q": "to give up",
+     "a": "desistir (de)"
+    },
+    {
+     "q": "the umbrella",
+     "a": "o guarda-chuva"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "B · Tenho feito: perfeito composto (6 pts)",
+   "items": [
+    {
+     "q": "Marie hasn’t been sleeping much lately: Ultimamente a Marie ___ pouco. (dormir)",
+     "a": "tem dormido"
+    },
+    {
+     "q": "What have you been up to lately (informal)? O que é que ___? (tu, fazer)",
+     "a": "tens feito"
+    },
+    {
+     "q": "Since we got here, we’ve been eating bread every day: Desde que chegámos, ___ pão todos os dias. (nós, comer)",
+     "a": "temos comido"
+    },
+    {
+     "q": "Dona Lurdes keeps complaining: A Dona Lurdes ___ queixado do barulho. (ter + se)",
+     "a": "tem-se"
+    },
+    {
+     "q": "No sábado o tio Tó ___ o primeiro ordenado à Marie.",
+     "opts": [
+      "deu",
+      "tem dado"
+     ],
+     "a": "deu – no sábado: once, finished → simples"
+    },
+    {
+     "q": "Desde que trabalha na padaria, a Marie ___ às três e quarenta.",
+     "opts": [
+      "acordou",
+      "tem acordado"
+     ],
+     "a": "tem acordado – again and again since then, up to now → composto"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "C · É preciso que … + subjunctive (7 pts)",
+   "items": [
+    {
+     "q": "É necessário que a Marie ___ duas testemunhas. (levar)",
+     "a": "leve"
+    },
+    {
+     "q": "Convém que (tu) ___ cedo à Loja do Cidadão. (ir)",
+     "a": "vás"
+    },
+    {
+     "q": "É preciso que (nós) ___ o passaporte. (trazer)",
+     "a": "tragamos"
+    },
+    {
+     "q": "A professora quer que a Noor ___ mais devagar. (falar)",
+     "a": "fale"
+    },
+    {
+     "q": "Peço-lhe que ___ a frase. (a senhora, repetir)",
+     "a": "repita"
+    },
+    {
+     "q": "Acho que a turma ___ simpática.",
+     "opts": [
+      "seja",
+      "é"
+     ],
+     "a": "é – a positive acho que → indicative"
+    },
+    {
+     "q": "Não acho que o sofá do João ___ bom.",
+     "opts": [
+      "é",
+      "seja"
+     ],
+     "a": "seja – an opinion with não → subjunctive"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "D · Infinitivo pessoal (6 pts)",
+   "items": [
+    {
+     "q": "Lava as mãos antes de ___ na massa. (tocar, tu)",
+     "a": "tocares"
+    },
+    {
+     "q": "O tio Tó acende o forno cedo para ___ pão quente às seis. (ter, nós)",
+     "a": "termos"
+    },
+    {
+     "q": "Depois de os fregueses ___, a Marie tira o avental. (sair)",
+     "a": "saírem"
+    },
+    {
+     "q": "É melhor ___ o guarda-chuva, Marie. (levar, tu)",
+     "a": "levares"
+    },
+    {
+     "q": "É preciso ___ às quatro. (tu)",
+     "opts": [
+      "chegues",
+      "chegares"
+     ],
+     "a": "chegares – without que → infinitivo pessoal; with que: é preciso que chegues"
+    },
+    {
+     "q": "A Marie veste-se às escuras antes de ___ de casa. (she’s the one leaving)",
+     "opts": [
+      "sair",
+      "saírem"
+     ],
+     "a": "sair – same subject (a Marie), 3rd person singular: no ending"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "E · Se houver, quando chegares: futuro do conjuntivo (6 pts)",
+   "items": [
+    {
+     "q": "Se ___ greve amanhã, vou a pé. (haver)",
+     "a": "houver"
+    },
+    {
+     "q": "Quando (tu) ___ ao Rossio, liga-me. (chegar)",
+     "a": "chegares"
+    },
+    {
+     "q": "Assim que (eu) ___, carrego o passe. (poder)",
+     "a": "puder"
+    },
+    {
+     "q": "Enquanto ___ a chover, ficamos no café. (estar)",
+     "a": "estiver"
+    },
+    {
+     "q": "Quando ___ greve, a Marie vai sempre a pé. (a habit)",
+     "opts": [
+      "houver",
+      "há"
+     ],
+     "a": "há – a habit, not the future → indicative"
+    },
+    {
+     "q": "If you want, I’ll show you the city. (informal)",
+     "satz": "Se quiseres, mostro-te a cidade.",
+     "a": "Se quiseres, mostro-te a cidade."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "F · Embora, para que, mesmo que (5 pts)",
+   "items": [
+    {
+     "q": "Embora a Marie ___ cansada, vai à aula. (estar)",
+     "a": "esteja"
+    },
+    {
+     "q": "Mesmo que ___ a semana toda, a senhora sobe a rua. (chover)",
+     "a": "chova"
+    },
+    {
+     "q": "O João esvaziou metade do armário para que a Marie ___ espaço. (ter)",
+     "a": "tenha"
+    },
+    {
+     "q": "Tenho dúvidas, ___ fico em Lisboa.",
+     "opts": [
+      "embora",
+      "mas"
+     ],
+     "a": "mas – fico is indicative; with embora it would be: Embora tenha dúvidas, fico."
+    },
+    {
+     "q": "Although it’s hard, I won’t give up.",
+     "satz": "Embora seja difícil, não desisto.",
+     "a": "Embora seja difícil, não desisto."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "G · Reading: Mensagem da Noor (6 pts)",
+   "audio": "r63",
+   "text": "Olá, Marie! Aviso já: estou a escrever com o corretor automático ligado, por isso hoje não vais encontrar erros. Aproveita, porque na segunda-feira volto a falar sem ele.<br>Ultimamente tenho pensado muito no nosso negócio. Tu tens corrigido os meus erros todos os dias, mas eu ainda não te empurrei para a rua. Por isso tenho uma proposta: amanhã, às quatro da tarde, há um grupo de conversa num café do Príncipe Real. São quase só portugueses, falam depressa e ninguém espera por ninguém. Quero que venhas comigo. Não acho que seja fácil, mas acho que é exatamente aquilo de que precisas.<br>É preciso que leves o caderno, para apontares as palavras novas, e convém que durmas a sesta antes de saíres de casa: eu sei a que horas te levantas. Se houver greve outra vez, vamos a pé, tu já conheces o caminho. Quando chegares ao Rossio, liga-me, para que eu te vá buscar à estação.<br>Embora a professora Teresa diga que eu devo olhar para os dois lados, amanhã nenhuma de nós olha. E mesmo que faças vinte erros, não faz mal. Eu faço trinta por dia e ainda cá estou.<br>Responde assim que puderes. E traz pão, se sobrar algum!<br>Beijinhos, Noor",
+   "gloss": "Read first, then listen. Work it out: o corretor automático = autocorrect · aproveitar = to make the most of it, to enjoy · a proposta = the proposal · o grupo de conversa = the conversation group · apontar = here: to write down · dormir a sesta = to take an afternoon nap · ir buscar = to pick up · sobrar = to be left over. True or false:",
+   "questions": [
+    {
+     "q": "A Noor escreveu esta mensagem sem corretor automático.",
+     "a": "False – with it. That’s why there are no mistakes today. On Monday she’ll be talking without it again."
+    },
+    {
+     "q": "A Noor quer que a Marie vá com ela a um grupo de conversa.",
+     "a": "True – tomorrow at four, in a café in Príncipe Real. “Quero que venhas comigo.”"
+    },
+    {
+     "q": "A Noor acha que vai ser fácil para a Marie.",
+     "a": "False – “Não acho que seja fácil,” but it’s exactly what Marie needs."
+    },
+    {
+     "q": "Convém que a Marie durma a sesta antes de sair de casa.",
+     "a": "True – Noor knows what time Marie gets up."
+    },
+    {
+     "q": "Se houver greve outra vez, as duas ficam em casa.",
+     "a": "False – then they’ll walk. Marie already knows the way."
+    },
+    {
+     "q": "Quando chegar ao Rossio, a Marie deve ligar à Noor.",
+     "a": "True – “para que eu te vá buscar à estação.”"
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "H · Writing: A minha semana (4 pts)",
+   "html": "Write five sentences about your own week, no cheat sheet, each sentence with a different structure from Week 9. 1 point per correct sentence, 4 at most: you get one mistake for free.<br><br>1. What you’ve been doing again and again lately (<i>Ultimamente tenho…</i>) · 2. What’s necessary (<i>É preciso que eu…</i> / <i>Convém que…</i>) · 3. An infinitivo pessoal with its own subject (<i>Antes de os meus colegas chegarem, …</i> / <i>É melhor tu…</i>) · 4. A plan for the future (<i>Se tiver tempo, …</i> / <i>Quando chegar a casa, …</i>) · 5. An “anyway” (<i>Embora esteja…</i> / <i>Mesmo que…</i>)<br><br>Model: <i>Ultimamente tenho trabalhado muito. É preciso que eu descanse mais. Ligo à minha mãe antes de ela se deitar. Se tiver tempo no sábado, vou ao mercado. Embora esteja cansada, não desisto.</i>"
+  },
+  {
+   "type": "note",
+   "title": "Scoring (50 points)",
+   "html": "<b>43–50:</b> Fantástico! You’ve arrived in Lisbon, with the government office, the bakery, the strike and the rain. Four new subjunctive triggers, two new verb forms: that’s solid B1.<br><b>33–42:</b> Muito bem! Look at where you lost points: part B → Day 57 (the signal words <i>ultimamente</i> ↔ <i>ontem</i>) · part C → the Dicas on Day 58 and Day 60 (<i>acho que é</i> ↔ <i>não acho que seja</i>) · part D → Day 59 · part E → the list of irregular forms on Day 61 (<i>houver, puder, estiver, quiser</i>) · part F → Day 62. For your weakest part, say ten sentences of your own out loud.<br><b>below 33:</b> Week 9 had a lot of grammar all at once. Go back to Day 58 first (how to build the subjunctive: Days 60 and 62 build on it), then Day 59 and Day 61 side by side, because the forms look so alike. Then take the test again. <i>Cansada é bom.</i><br><br>Next week: <b>O curso</b>. Marie has to take a stand in class: opinions and discussion, feelings with the subjunctive, relative clauses, newspaper language and a presentation in front of Professora Teresa."
+  },
+  {
+   "type": "story",
+   "title": "Bonus · Short story: O primeiro ordenado",
+   "audio": "s63",
+   "text": "No sábado, às dez, a Marie tirou o avental. Tinha sido a primeira semana inteira na padaria: seis manhãs, seis vezes o despertador às três e quarenta, seis vezes «Dia» na carrinha branca. Ainda lhe doíam os braços, mas agora já conhecia todos os sítios que doíam.<br>O primeiro pão dela tinha ficado torto. O de sexta-feira, menos torto. Dos outros, o tio Tó nunca disse nada. Mudava-lhe a posição dos dedos, voltava ao fado e punha os pães da Marie no canto do tabuleiro, longe dos fregueses.<br>Depois de a última freguesa sair, ele foi à gaveta do balcão e tirou de lá um envelope branco. Na frente estava escrito «Marie», a lápis, na letra de quem escreve pouco.<br>— O teu ordenado.<br>A Marie pegou no envelope com as duas mãos, como quem pega num pão quente. Nunca ninguém lhe tinha pago por amassar pão às quatro da manhã.<br>— Obrigada, tio Tó.<br>Ele não respondeu. Foi lá dentro e voltou com um saco de papel. A Marie conhecia aquele saco: no primeiro dia tinha levado nele um pão com cara de quem caiu pelas escadas.<br>Abriu-o. Lá dentro estava um pão dourado, estaladiço, alto dos dois lados, igual aos outros. Ela procurou o defeito e não o encontrou.<br>— Este é meu?<br>— É o primeiro que não ficou torto.<br>A Marie quis dizer qualquer coisa importante, sobre o esforço, o cansaço e um domingo de chuva. Em vez disso perguntou:<br>— Então este já se pode pôr à venda?<br>— O primeiro leva-se para casa.<br>No elétrico vinte e oito, ela não adormeceu. Levava o envelope no bolso e o pão ao colo, como quem leva um bebé.<br>O João apareceu na cozinha às onze e um quarto e olhou para o pão durante muito tempo.<br>— Não está torto.<br>— Eu sei.<br>— Compraste-o?<br>— Fui eu que o fiz.<br>Ele cortou uma fatia, pôs-lhe manteiga e provou.<br>— Está direito — disse, de boca cheia. — Mas tenho saudades do outro. Tinha mais personalidade.<br>Só então a Marie abriu o envelope. Lá dentro estavam as notas, contadas, e um papel pequeno, também a lápis: «Segunda, às quatro.» Para o tio Tó, aquilo era um contrato.<br>Ela foi buscar o caderno, abriu-o na lista de domingo e escreveu à direita: «Um pão direito.» Seis a cinco.",
+   "gloss": "A reward, no points. Work it out: o ordenado = the pay, the wages · a gaveta = the drawer · o envelope = the envelope · a lápis = in pencil · a letra = the handwriting · o defeito = the flaw · pôr à venda = to put up for sale · ao colo = on her lap · direito = straight (the opposite of torto) · a personalidade = the personality · as notas = here: the bills (UK: notes) · o contrato = the contract",
+   "questions": [
+    {
+     "q": "O tio Tó deu o ordenado à Marie num envelope com o nome dela escrito a lápis.",
+     "a": "True – “na letra de quem escreve pouco.” And exactly three words to go with it: “O teu ordenado.”"
+    },
+    {
+     "q": "O pão que a Marie levou para casa no sábado estava torto como o primeiro.",
+     "a": "False – “É o primeiro que não ficou torto.” João misses the crooked one anyway: it had more personality."
+    },
+    {
+     "q": "No envelope havia também um papel: «Segunda, às quatro.»",
+     "a": "True – for Tio Tó, that’s a contract. And on Marie’s list it’s now six to five for staying."
+    }
+   ]
+  }
+ ]
+}

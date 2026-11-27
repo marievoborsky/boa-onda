@@ -1,0 +1,416 @@
+{
+ "id": "tag65",
+ "title": "A casa cujo elevador não existe",
+ "subtitle": "Part 3 · Week 10 · Day 65 · Home in Graça and the neighbors · Relative clauses · about 35 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 64)",
+   "items": [
+    {
+     "q": "I’m sorry that you’re tired (informal): Tenho pena que ___ cansada. (estar)",
+     "a": "estejas"
+    },
+    {
+     "q": "I’m glad that you’re all here: Fico contente que ___ aqui. (estar, vocês)",
+     "a": "estejam"
+    },
+    {
+     "q": "É estranho que a Noor ___ razão.",
+     "opts": [
+      "tem",
+      "tenha"
+     ],
+     "a": "tenha – a judgment (é estranho que) → subjunctive"
+    },
+    {
+     "q": "That’s true, I’ll give you that: Lá isso é ___.",
+     "a": "verdade"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: O prédio e os vizinhos (16)",
+   "items": [
+    {
+     "pt": "o prédio",
+     "de": "apartment building (UK: block of flats)",
+     "ipa": "[ˈpɾɛdju]",
+     "audio": "v6501"
+    },
+    {
+     "pt": "o marido",
+     "de": "husband",
+     "ipa": "[mɐˈɾidu]",
+     "audio": "v6502"
+    },
+    {
+     "pt": "o inquilino / a inquilina",
+     "de": "tenant (m / f)",
+     "ipa": "[ĩkiˈlinu / ĩkiˈlinɐ]",
+     "audio": "v6503"
+    },
+    {
+     "pt": "a entrada",
+     "de": "entrance, entrance hall",
+     "ipa": "[ẽˈtɾadɐ]",
+     "audio": "v6504"
+    },
+    {
+     "pt": "o patamar",
+     "de": "landing (on a staircase)",
+     "ipa": "[pɐtɐˈmaɾ]",
+     "audio": "v6505"
+    },
+    {
+     "pt": "a campainha",
+     "de": "doorbell",
+     "ipa": "[kɐ̃pɐˈiɲɐ]",
+     "audio": "v6506"
+    },
+    {
+     "pt": "a caixa do correio",
+     "de": "mailbox (UK: letterbox)",
+     "ipa": "[ˈkajʃɐ du kuˈʁɐju]",
+     "audio": "v6507"
+    },
+    {
+     "pt": "a varanda",
+     "de": "balcony",
+     "ipa": "[vɐˈɾɐ̃dɐ]",
+     "audio": "v6508"
+    },
+    {
+     "pt": "o sótão",
+     "de": "attic",
+     "ipa": "[ˈsɔtɐ̃w̃]",
+     "audio": "v6509"
+    },
+    {
+     "pt": "a cave",
+     "de": "basement, cellar",
+     "ipa": "[ˈkavɨ]",
+     "audio": "v6510"
+    },
+    {
+     "pt": "o azulejo",
+     "de": "(painted) wall tile, azulejo",
+     "ipa": "[ɐzuˈlɐʒu]",
+     "audio": "v6511"
+    },
+    {
+     "pt": "a bata",
+     "de": "housecoat, smock; (a doctor’s) white coat",
+     "ipa": "[ˈbatɐ]",
+     "audio": "v6512"
+    },
+    {
+     "pt": "o casal",
+     "de": "couple, married couple",
+     "ipa": "[kɐˈzaɫ]",
+     "audio": "v6513"
+    },
+    {
+     "pt": "a viúva / o viúvo",
+     "de": "widow / widower",
+     "ipa": "[viˈuvɐ / viˈuvu]",
+     "audio": "v6514"
+    },
+    {
+     "pt": "reformado / reformada",
+     "de": "retired; retiree (UK: pensioner)",
+     "ipa": "[ʁɨfuɾˈmadu / ʁɨfuɾˈmadɐ]",
+     "audio": "v6515"
+    },
+    {
+     "pt": "sozinho / sozinha",
+     "de": "alone, on your own",
+     "ipa": "[sɔˈziɲu / sɔˈziɲɐ]",
+     "audio": "v6516"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica da Professora Teresa: Que, quem, onde, cujo",
+   "html": "<i>(Professora Teresa, Tuesday, chalk on her fingers)</i> Today we join sentences together. English does this with “who, which, that, whose, where.” Portuguese needs five words, and they don’t match the English ones one to one. Four are easy. The fifth, <i>cujo</i>, is one many Portuguese people get wrong themselves. You will get it right.<br><br><b>1 · que</b>: the all-purpose word, for English “who,” “which” and “that.” For people and things, as subject or object, without a preposition:<br><i>A vizinha <b>que</b> mora no terceiro ouve tudo.</i> – The neighbor who lives on the third floor hears everything.<br><i>O pão <b>que</b> faço de manhã vende-se às seis.</i> – The bread I make in the morning …<br>After short prepositions, for things: <i>em que, de que, com que</i>. <i>A casa <b>em que</b> moro não tem elevador.</i> The preposition always goes in front, never at the end the way English puts it (“the house I live in”). And the relative word is never left out, even where English drops it (“the bread I make”).<br><br><b>2 · quem</b>: people only, and only after a preposition, like English “whom”: <i>com quem, de quem, a quem, para quem</i>.<br><i>O senhor <b>com quem</b> falei conduziu o elétrico 28.</i> – The man I talked to (literally: with whom I talked) …<br><i>A rapariga <b>de quem</b> te falei é a Noor.</i> – The girl I told you about …<br>Without a preposition it’s <i>que</i>, never <i>quem</i>, even where English says “who” or “whom”: <i>a rapariga <b>que</b> conheci</i> (not: <i>quem conheci</i>). Only on its own, meaning “whoever, the one who,” does <i>quem</i> work without a preposition: <i><b>Quem</b> cozinha não lava a loiça.</i><br><br><b>3 · onde</b>: for places, same as <i>em que</i>:<br><i>O bairro <b>onde</b> moro fica numa colina.</i> – The neighborhood where I live …<br>With direction: <i>a cidade <b>de onde</b> vim</i> (the city I came from), <i>o sítio <b>para onde</b> vou</i> (the place I’m going to).<br><br><b>4 · cujo / cuja / cujos / cujas</b>: “whose.” Like “whose,” it goes <b>between</b> the owner and what’s owned. Unlike “whose,” it changes: it agrees in gender and number with the <b>thing owned</b>, meaning the word <b>after</b> it. And it takes <b>no article</b> (you wouldn’t say “whose the elevator” either):<br><i>a casa <b>cujo</b> elevador não existe</i> – <i>elevador</i> is masculine, so <i>cujo</i>, even though <i>casa</i> is feminine<br><i>o senhorio <b>cuja</b> mãe nasceu aqui</i> – the landlord whose mother …<br><i>a vizinha <b>cujos</b> filhos vivem em França</i> – the neighbor whose children …<br><i>o prédio <b>cujas</b> janelas dão para o Tejo</i> – the building whose windows …<br>Wrong: <i>cujo o elevador</i> (article!), <i>a casa que o elevador</i>. In conversation, many people avoid it: <i>a casa que não tem elevador</i>. In class, in writing and in the exam: <i>cujo</i>.<br><br><b>5 · o qual / a qual / os quais / as quais</b>: formal, after prepositions, especially long ones (<i>sobre, segundo, durante, através de</i>) and after <i>pelo / pela</i>:<br><i>a razão <b>pela qual</b> fico</i> – the reason I’m staying (formal English: the reason for which)<br><i>o prédio <b>no qual</b> moro</i> = <i>o prédio em que moro</i> = <i>o prédio onde moro</i><br>You’ll read it in the newspaper tomorrow. Hardly anyone says it out loud.<br><br><b>Commas.</b> A defining relative clause narrows things down and takes no comma: <i>Os vizinhos <b>que fazem barulho</b> moram no primeiro.</i> (Only the ones who make noise.) A non-defining one just adds extra information and sits between commas: <i>Os vizinhos<b>, que fazem barulho,</b> moram no primeiro.</i> (All the neighbors, and they make noise.) Good news: English works exactly the same way (“the neighbors who make noise” vs. “the neighbors, who make noise,”), so here you can trust your instinct.<br><br><b>Typical mistakes:</b> “the woman whose son …” → not <i>que o filho</i>, but <i><b>cujo</b> filho</i>. “the house I live in” → <i>onde</i> or <i>em que</i>, never <i>que</i> alone, and never with the preposition at the end. “the man I talk to” → <i>com <b>quem</b></i>, not <i>com que</i>. And every week I hear <i>quem</i> without a preposition, because English says “who”: <i>a professora quem corrige</i>. No. <i>A professora <b>que</b> corrige.</i> Sou eu."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<i>(Message from Coimbra)</i> In the república nobody says <i>cujo</i>, except Tiago when he sings fado. Then it shows up in every other verse. And there are seven of us living in a house <i>cuja</i> kitchen has a stove with one working burner. My trick for you: <b>cujo is a glue word.</b> It glues the owner to the thing owned and eats the article on the way: <i>a vizinha + o cão → a vizinha <b>cujo</b> cão</i>. Look only to the right, never to the left. And if you’re standing in the stairwell and <i>cujo</i> won’t come to you, <i>que tem…</i> is never wrong, just less elegant. Pronunciation: <i>cujo</i> = “KOO-zhoo,” <i>prédio</i> = “PRED-yoo,” <i>azulejo</i> = “uh-zoo-LUH-zhoo”: in Lisbon, a stressed e before j sounds like the u in “cup.”"
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Quem mora onde",
+   "hint": "Work it out: cruzar-se com = to run into someone · na mesma = anyway, all the same · o bebé = the baby · chorar = to cry · tocar acordeão = to play the accordion · ser mais dona disto = to be more in charge here (literally: more the owner of this) · fala baixo = keep your voice down. Tuesday, October 15, a quarter past eleven at night. Marie and João on the bad sofa.",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "Sabes quem é que conheci hoje nas escadas? A Dona Lurdes. A senhora do terceiro, de bata às flores, que ouve tudo.",
+     "audio": "d6501"
+    },
+    {
+     "who": "João",
+     "pt": "A sério? Falou contigo? Comigo só fala quando faço barulho.",
+     "audio": "d6502"
+    },
+    {
+     "who": "Marie",
+     "pt": "Falou meia hora, no patamar. Explicou-me o prédio inteiro: quem mora onde, desde quando, e porque é que o elevador nunca existiu.",
+     "audio": "d6503"
+    },
+    {
+     "who": "João",
+     "pt": "Então já sabes mais do que eu. Eu só conheço os vizinhos com quem me cruzo nas escadas.",
+     "audio": "d6504"
+    },
+    {
+     "who": "Marie",
+     "pt": "Conta na mesma. Quem é a senhora do rés-do-chão, cujo gato dorme na entrada?",
+     "audio": "d6505"
+    },
+    {
+     "who": "João",
+     "pt": "É a dona Fernanda. É viúva, reformada, e vive sozinha com o gato, que se chama Bolacha e é o único vizinho de quem a Dona Lurdes gosta.",
+     "audio": "d6506"
+    },
+    {
+     "who": "Marie",
+     "pt": "E o primeiro andar? Hoje ouvi um bebé a chorar.",
+     "audio": "d6507"
+    },
+    {
+     "who": "João",
+     "pt": "É um casal jovem que se mudou para cá em julho. O bebé chora à noite, mas a Dona Lurdes queixa-se de mim, não deles.",
+     "audio": "d6508"
+    },
+    {
+     "who": "Marie",
+     "pt": "E no segundo mora o senhor que toca acordeão ao domingo?",
+     "audio": "d6509"
+    },
+    {
+     "who": "João",
+     "pt": "O senhor Alfredo, que conduziu o elétrico 28 durante trinta anos. É a pessoa com quem mais gosto de falar neste prédio. Sabe histórias de toda a gente.",
+     "audio": "d6510"
+    },
+    {
+     "who": "Marie",
+     "pt": "E o sótão? A Dona Lurdes disse que o sótão, onde ninguém mora, tem uma chave que só ela tem.",
+     "audio": "d6511"
+    },
+    {
+     "who": "João",
+     "pt": "Pois. O senhorio, cuja mãe nasceu nesta casa, vive no Algarve e deu-lhe a chave há vinte anos. Ela é mais dona disto do que ele.",
+     "audio": "d6512"
+    },
+    {
+     "who": "Marie",
+     "pt": "Então moramos numa casa cujo elevador não existe, cujo senhorio não aparece e cuja vizinha sabe tudo.",
+     "audio": "d6513"
+    },
+    {
+     "who": "João",
+     "pt": "Bem-vinda à Graça. Agora fala baixo, que são onze e um quarto e a Dona Lurdes está a ouvir.",
+     "audio": "d6514"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · Que, quem, onde ou cujo?",
+   "items": [
+    {
+     "q": "A senhora ___ mora no terceiro ouve tudo.",
+     "a": "que"
+    },
+    {
+     "q": "O senhor Alfredo é a pessoa com ___ mais gosto de falar.",
+     "a": "quem"
+    },
+    {
+     "q": "A Graça é o bairro ___ a Marie mora.",
+     "a": "onde"
+    },
+    {
+     "q": "A casa ___ elevador nunca existiu é cor-de-rosa.",
+     "a": "cujo"
+    },
+    {
+     "q": "O senhorio, ___ mãe nasceu nesta casa, vive no Algarve.",
+     "a": "cuja"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · A forma certa (tap)",
+   "items": [
+    {
+     "q": "A casa ___ telhado é vermelho fica na esquina.",
+     "opts": [
+      "cujo",
+      "cuja",
+      "que"
+     ],
+     "a": "cujo – it agrees with telhado (masculine), not with casa"
+    },
+    {
+     "q": "O prédio ___ janelas dão para o Tejo tem cem anos.",
+     "opts": [
+      "cujas",
+      "cujos",
+      "cujo"
+     ],
+     "a": "cujas – janelas: feminine plural. The word after it decides."
+    },
+    {
+     "q": "A rapariga de ___ te falei é de Roterdão.",
+     "opts": [
+      "quem",
+      "que",
+      "cuja"
+     ],
+     "a": "quem – a person after a preposition: de quem"
+    },
+    {
+     "q": "O bairro ___ moro fica numa colina.",
+     "opts": [
+      "onde",
+      "que",
+      "cujo"
+     ],
+     "a": "onde – a place; em que also works"
+    },
+    {
+     "q": "A razão pela ___ fico em Lisboa é simples.",
+     "opts": [
+      "qual",
+      "que",
+      "quem"
+     ],
+     "a": "qual – after pela comes a qual (formal). Pela que doesn’t work."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "That’s the neighbor who hears everything.",
+     "satz": "É a vizinha que ouve tudo.",
+     "a": "É a vizinha que ouve tudo."
+    },
+    {
+     "q": "The house whose elevator (UK: lift) doesn’t exist is pink.",
+     "satz": "A casa cujo elevador não existe é cor-de-rosa.",
+     "a": "A casa cujo elevador não existe é cor-de-rosa."
+    },
+    {
+     "q": "The man I’m talking to is retired.",
+     "satz": "O senhor com quem falo é reformado.",
+     "a": "O senhor com quem falo é reformado."
+    },
+    {
+     "q": "The neighborhood where I live has lots of stairs.",
+     "satz": "O bairro onde moro tem muitas escadas.",
+     "a": "O bairro onde moro tem muitas escadas."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "A Dona Lurdes fala muitas vezes com o João.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – “Comigo só fala quando faço barulho.”"
+    },
+    {
+     "q": "O gato da dona Fernanda dorme na entrada do prédio.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – his name is Bolacha, and he’s the only neighbor Dona Lurdes likes."
+    },
+    {
+     "q": "O senhor Alfredo conduziu o autocarro 28 durante trinta anos.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – o elétrico 28, the streetcar (UK: tram), for thirty years."
+    },
+    {
+     "q": "O senhorio vive no Algarve e a Dona Lurdes tem a chave do sótão.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – for twenty years. “Ela é mais dona disto do que ele.”"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "the mailbox and the doorbell → ___",
+     "a": "a caixa do correio e a campainha"
+    },
+    {
+     "q": "The woman whose son lives in Hamburg is a widow. → ___",
+     "a": "A senhora cujo filho mora em Hamburgo é viúva. / A mulher cujo filho vive em Hamburgo é viúva."
+    },
+    {
+     "q": "That’s the neighbor I told you about. (informal) → ___",
+     "a": "É o vizinho de quem te falei. / Este é o vizinho de quem te falei."
+    },
+    {
+     "q": "I live alone in a building that has no elevator. → ___",
+     "a": "Moro sozinha numa casa que não tem elevador. / Moro sozinho numa casa que não tem elevador. / Moro sozinha num prédio que não tem elevador. / Moro sozinho num prédio que não tem elevador. / Vivo sozinha numa casa que não tem elevador."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: O prédio onde moro",
+   "html": "Dona Lurdes explained the whole building to Marie. Now it’s your turn: describe your own home and your neighbors out loud in six sentences, with a relative clause in every one. Record yourself and count: one <i>que</i>, one <i>quem</i> with a preposition, one <i>onde</i>, two <i>cujo/cuja</i> and, if you like, one <i>o qual</i> in newspaper style.<br><br>Openings: <i>Moro num prédio que… · O bairro onde moro… · A vizinha com quem mais falo… · O vizinho de cima, cujo cão… · A casa cujas janelas… · A razão pela qual gosto (ou não gosto) de morar aqui é…</i><br><br>To finish, Marie’s line, in one breath: <i>Moramos numa casa cujo elevador não existe, cujo senhorio não aparece e cuja vizinha sabe tudo.</i>"
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A senhora do terceiro",
+   "audio": "s65",
+   "text": "Terça-feira, quinze de outubro, quatro da tarde. A Marie subia as escadas com a mochila do curso às costas e, debaixo do braço, um pão que sobrou da padaria. No patamar do terceiro, a porta estava aberta. A Dona Lurdes estava à espera, de bata às flores e braços cruzados, como quem espera há quinze dias.<br>— A menina é a alemã que faz pão.<br>— Sou. Como é que a senhora sabe?<br>— Ouço tudo. Sente-se aqui um bocadinho, que lhe explico a casa.<br>Havia uma cadeira no patamar. Havia sempre.<br>— Este prédio tem cento e doze anos. É a casa cujo elevador nunca existiu, porque o senhorio, cuja mãe nasceu no quarto andar onde a menina mora agora, vive no Algarve e só aparece para receber a renda. No rés-do-chão mora a dona Fernanda, que é viúva e deixa o gato dormir na entrada. O gato chama-se Bolacha. É o único vizinho de quem gosto.<br>— E o primeiro?<br>— Um casal novo que chegou em julho, com um bebé que chora das duas às quatro. Não me queixo. Um bebé chora porque precisa. O seu João faz barulho porque quer.<br>— Ele não é o meu João.<br>— Pois. No segundo mora o senhor Alfredo, com quem a menina devia falar: conduziu o elétrico 28 durante trinta anos e sabe o nome de toda a gente desta rua, vivos e mortos. Ao domingo toca acordeão. Eu vivo aqui desde 1968. Vim de Trás-os-Montes com o meu marido, que morreu há doze anos. E o sótão, onde ninguém mora, tem uma chave que só eu tenho.<br>A Marie olhou para a cadeira, que não era para visitas.<br>— A senhora ouve mesmo tudo?<br>— Tudo. Sei que a menina sai às três e cinquenta numa carrinha que precisa de óleo. Sei que o pão de sexta-feira ficou menos torto, porque o João disse à mãe ao telefone. E sei que dorme no sofá, de lado, por causa de uma mola.<br>A Marie ficou calada um momento.<br>— E o que é que ouve de bom?<br>A Dona Lurdes pensou.<br>— Ao domingo, a menina canta na casa de banho. Canta mal, mas canta. — Levantou-se e pegou na cadeira. — Agora vá, que o pão arrefece. E diga ao João que às onze é às onze.",
+   "gloss": "Work it out: sobrar = to be left over · debaixo do braço = under your arm · de braços cruzados = with arms crossed · a menina = a polite way to address a young woman (respectful, not condescending) · vivos e mortos = the living and the dead · o óleo = the oil · ficar calada = to stay quiet · pegar em = to pick up, to take hold of · arrefecer = to get cold · às onze é às onze = eleven means eleven",
+   "questions": [
+    {
+     "q": "A Dona Lurdes vive no prédio desde 1968.",
+     "a": "True – she came from Trás-os-Montes with her husband, who died twelve years ago."
+    },
+    {
+     "q": "A Dona Lurdes queixa-se do bebé do primeiro andar.",
+     "a": "False – “Um bebé chora porque precisa. O seu João faz barulho porque quer.”"
+    },
+    {
+     "q": "A Dona Lurdes sabe que a Marie dorme no sofá.",
+     "a": "True – she even knows it’s because of a spring. And that Marie sings in the bathroom on Sundays: badly, but at least she sings."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "You can now link sentences: <i>que</i> for almost everything, <i>com quem / de quem</i> for people after a preposition, <i>onde</i> for places, <i>cujo / cuja</i> with no article and agreeing with the word after it, <i>pela qual</i> for newspaper style. You know that in Portuguese, just like in English, a comma before a relative clause changes the meaning. You can describe a building and the people who live in it. And Marie finally knows who lives in the pink house, and that Dona Lurdes really does hear everything. Tomorrow Martim brings a copy of Público to the university cafeteria: <b>O jornal do Martim.</b>"
+  }
+ ]
+}

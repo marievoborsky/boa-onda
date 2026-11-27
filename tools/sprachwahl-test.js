@@ -5,7 +5,7 @@
 const puppeteer = require('../../03_STORE/tools/node_modules/puppeteer-core');
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const BASE = process.env.BASE || 'http://localhost:8130/';
-const EN_LEKTIONEN = 57;   // englisch: Part 1 (28 + Bonus Sagres) und Part 2 (28); mit Part 3: 85
+const EN_LEKTIONEN = 85;   // englisch: Part 1 (28 + Bonus Sagres), Part 2 und Part 3 (je 28)
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let fehler = 0;
 const ok = (b, text) => { console.log((b ? 'ok      ' : 'FEHLER  ') + text); if (!b) fehler++; };

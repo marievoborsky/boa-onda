@@ -1,0 +1,330 @@
+{
+ "id": "tag77",
+ "title": "Revisão IX – weekly test",
+ "subtitle": "Part 3 · Week 11 · Day 77 · Mini test · 50 points · about 40 min",
+ "sections": [
+  {
+   "type": "note",
+   "title": "How it works",
+   "html": "Solve each task yourself first, then check and count your points. No peeking. Week 11 was the week of the imperfect subjunctive: the cold in Graça and <i>se tivéssemos aquecimento</i>, three calls in one evening and <i>disse que estava</i>, the last class with Noor’s yellow scarf and <i>gostava que</i>, Tio Tó’s compromise with <i>como se</i> and <i>quem me dera</i>, December 23 with <i>embora estivesse cansada</i>, and the Consoada in Porto with <i>oxalá</i>. Write down your points for each part!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<i>(Message from Porto, in the kitchen with Avó)</i> Before you start: tell yourself the story of the week out loud, in two minutes. Thermometer, three calls, scarf, bilhete, the line (UK: queue) to the corner, bacalhau. If <i>se tivéssemos</i>, <i>disse que ia</i>, <i>era bom que houvesse</i>, <i>como se fosses</i> and <i>oxalá estivesse</i> come up along the way, you’re already halfway to passing. And my trick for everything: take the <i>eles</i> form of the simple past, chop off the <i>-ram</i>, add <i>-sse</i>. One rule, six days. Avó says that whoever rushes the subjunctive eats salt. <i>Que corra bem!</i>"
+  },
+  {
+   "type": "exercise",
+   "title": "A · Vocabulary from Week 11 (10 pts)",
+   "items": [
+    {
+     "q": "the heating",
+     "a": "o aquecimento"
+    },
+    {
+     "q": "to save (money)",
+     "a": "poupar"
+    },
+    {
+     "q": "the voice message",
+     "a": "a mensagem de voz"
+    },
+    {
+     "q": "to keep in touch",
+     "a": "dar notícias"
+    },
+    {
+     "q": "the scarf",
+     "a": "o cachecol"
+    },
+    {
+     "q": "the deadline",
+     "a": "o prazo"
+    },
+    {
+     "q": "the day off",
+     "a": "a folga"
+    },
+    {
+     "q": "the ticket office",
+     "a": "a bilheteira"
+    },
+    {
+     "q": "sold out (masculine)",
+     "a": "esgotado"
+    },
+    {
+     "q": "the slice, the piece (of cake, bread)",
+     "a": "a fatia"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "B · Se tivéssemos … – the imperfect subjunctive with se (7 pts)",
+   "items": [
+    {
+     "q": "Se ___ uma lareira nesta casa, o João não dormia de casaco. (haver)",
+     "a": "houvesse"
+    },
+    {
+     "q": "Se eu ___ tu, comprava o aquecedor amanhã. (ser)",
+     "a": "fosse"
+    },
+    {
+     "q": "Se (tu) te ___, não tremias de frio. (agasalhar)",
+     "a": "agasalhasses"
+    },
+    {
+     "q": "Se ___ dinheiro no fim do mês, compro um cobertor.",
+     "opts": [
+      "tiver",
+      "tivesse"
+     ],
+     "a": "tiver – possible and open, main clause in the present → future subjunctive (Day 61)"
+    },
+    {
+     "q": "Se a casa ___ aquecimento, a renda era o dobro.",
+     "opts": [
+      "tiver",
+      "tivesse"
+     ],
+     "a": "tivesse – the apartment (UK: flat) has no heating, so it’s purely hypothetical → imperfect subjunctive"
+    },
+    {
+     "q": "Se eu tivesse dinheiro, ___ uma casa com lareira.",
+     "opts": [
+      "comprava",
+      "compro",
+      "compre"
+     ],
+     "a": "comprava – spoken main clause in the imperfect (written: compraria); after a se clause with the imperfect subjunctive, never the present"
+    },
+    {
+     "q": "If we could save twenty euros, we’d buy a blanket.",
+     "satz": "Se pudéssemos poupar vinte euros, comprávamos um cobertor.",
+     "a": "Se pudéssemos poupar vinte euros, comprávamos um cobertor."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "C · Disse que … – reported speech (7 pts)",
+   "items": [
+    {
+     "q": "A Ana disse: «Estou livre até janeiro.» → A Ana disse que ___ livre até janeiro.",
+     "a": "estava"
+    },
+    {
+     "q": "O Vasco disse: «As ondas estão vazias.» → O Vasco disse que as ondas ___ vazias.",
+     "a": "estavam"
+    },
+    {
+     "q": "A mãe disse: «Já comprei a prenda.» → A mãe disse que já ___ a prenda.",
+     "a": "tinha comprado"
+    },
+    {
+     "q": "A avó pediu: «Liga-me.» → A avó pediu que lhe ___.",
+     "a": "ligasse"
+    },
+    {
+     "q": "«Vais mesmo para o Porto?» → O João perguntou ___ eu ia mesmo para o Porto.",
+     "opts": [
+      "se",
+      "que",
+      "quando"
+     ],
+     "a": "se – a yes/no question → perguntou se; que would be a statement, quando a question about time"
+    },
+    {
+     "q": "«Amanhã vou surfar aqui.» → O Vasco disse que ___ ia surfar ali.",
+     "opts": [
+      "no dia seguinte",
+      "amanhã",
+      "naquele dia"
+     ],
+     "a": "no dia seguinte – amanhã moves along, just as aqui becomes ali; naquele dia would be hoje"
+    },
+    {
+     "q": "My mother asked if I really wasn’t coming.",
+     "satz": "A minha mãe perguntou se eu não vinha mesmo.",
+     "a": "A minha mãe perguntou se eu não vinha mesmo."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "D · Gostaria que, era bom que – wishes and polite requests (5 pts)",
+   "items": [
+    {
+     "q": "Gostaria que a Noor ___ até janeiro. (ficar)",
+     "a": "ficasse"
+    },
+    {
+     "q": "Era bom que ___ aquecimento nesta sala. (haver)",
+     "a": "houvesse"
+    },
+    {
+     "q": "Queria que a Marie ___ o trabalho até janeiro.",
+     "opts": [
+      "entregue",
+      "entregasse"
+     ],
+     "a": "entregasse – queria que: imperfect, softened → imperfect subjunctive; entregue only after quero que"
+    },
+    {
+     "q": "At the counter, spoken: ___ repetir, por favor?",
+     "opts": [
+      "Podia",
+      "Poderia",
+      "Possa"
+     ],
+     "a": "Podia – imperfect, spoken; poderia is correct, but in Lisbon it sounds like a letter being read aloud"
+    },
+    {
+     "q": "It would be good if the sofa were warmer.",
+     "satz": "Era bom que o sofá fosse mais quente.",
+     "a": "Era bom que o sofá fosse mais quente."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "E · Como se, quem me dera, oxalá (5 pts)",
+   "items": [
+    {
+     "q": "Falas como se ___ de Lisboa. (ser)",
+     "a": "fosses"
+    },
+    {
+     "q": "Quem me dera que o comboio ___ mais cedo. (partir)",
+     "a": "partisse"
+    },
+    {
+     "q": "Oxalá a minha mãe ___ aqui. (She’s in Hamburg.)",
+     "opts": [
+      "esteja",
+      "estivesse"
+     ],
+     "a": "estivesse – can’t come true, she’s far away → imperfect subjunctive"
+    },
+    {
+     "q": "Oxalá o comboio ___ a horas.",
+     "opts": [
+      "chegue",
+      "chegasse"
+     ],
+     "a": "chegue – open, it can still work out → present subjunctive"
+    },
+    {
+     "q": "If only I had three days off.",
+     "satz": "Quem me dera ter três folgas.",
+     "a": "Quem me dera ter três folgas."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "F · Embora estivesse – the subjunctive in the past (6 pts)",
+   "items": [
+    {
+     "q": "Embora ___ cansada, a Marie ficou até às duas. (estar)",
+     "a": "estivesse"
+    },
+    {
+     "q": "O tio Tó fez tudo para que ninguém ___ na fila por nada. (esperar)",
+     "a": "esperasse"
+    },
+    {
+     "q": "Saiu da padaria sem que o tio Tó ___ mais nada. (dizer)",
+     "a": "dissesse"
+    },
+    {
+     "q": "Embora ___ frio, vou à padaria.",
+     "opts": [
+      "esteja",
+      "estivesse"
+     ],
+     "a": "esteja – main clause in the present (vou) → present subjunctive"
+    },
+    {
+     "q": "Mesmo que ___ tarde, ela ia apanhar o comboio.",
+     "opts": [
+      "seja",
+      "fosse"
+     ],
+     "a": "fosse – main clause in the past (ia) → imperfect subjunctive"
+    },
+    {
+     "q": "She wrapped the cake before the train left.",
+     "satz": "Embrulhou o bolo antes que o comboio partisse.",
+     "a": "Embrulhou o bolo antes que o comboio partisse."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "G · Reading: Mensagem do Vasco (6 pts)",
+   "audio": "r77",
+   "text": "Olá, Marie, feliz Natal! Desculpa o vento, estou na Mareta, acabei de sair da água. Sagres no inverno é assim: a praia vazia, a água a quinze graus e as ondas todas para mim. Hoje de manhã entrei sozinho, embora fizesse frio, e fiquei duas horas. Ninguém à espera, ninguém a cair. Quem me dera que fosse sempre assim. Mas também não: sem alunos não há dinheiro, e a carrinha precisa de pneus novos.<br>Então, e o Porto? O Tomás mandou-me uma mensagem à uma da manhã. Disse-me que tinha desembrulhado a prancha em trinta segundos e que depois não tinha conseguido dizer nada. Disse também que tu tinhas levado um bolo-rei de Lisboa e que o pai dele tinha dito que o do Porto era melhor. Pergunta: a avó comeu? Quantas fatias? Uma fatia é educação, duas são uma opinião.<br>Agora o assunto sério. Em junho preciso de alguém na escola: manhãs na praia, tardes na loja, julho e agosto a sério. Não é uma pergunta para hoje. Mas se tivesses tempo nas férias, pensava nisso. Fala com a tua professora, fala com o tio Tó, e depois diz-me. Oxalá digas que sim.<br>Pronto, a bateria está a acabar e a água estava boa. Boas Festas, Marie. Dá notícias. Boa onda.",
+   "gloss": "Read first, then listen. Wednesday, December 25, late afternoon, a voice message with wind in the background. Work it out: acabar de (sair) = to have just (come out) · o pneu = the tire (UK: tyre) · conseguir = to manage, to be able to · a educação = good manners, politeness (here not “education”) · a escola (de surf) = the (surf) school · a loja = the store (UK: shop) · a sério = seriously, for real · a bateria = the battery. True or false:",
+   "questions": [
+    {
+     "q": "O Vasco gravou a mensagem na praia, depois de surfar.",
+     "a": "True – “estou na Mareta, acabei de sair da água,” hence the wind."
+    },
+    {
+     "q": "Em dezembro, a praia da Mareta está cheia de alunos.",
+     "a": "False – “a praia vazia … as ondas todas para mim.” But with no students, there’s no money for new tires either."
+    },
+    {
+     "q": "O Tomás contou ao Vasco que o pai tinha gostado do bolo-rei de Lisboa.",
+     "a": "False – his father said “o do Porto era melhor.” That’s why Vasco asks about Avó and the slices."
+    },
+    {
+     "q": "O Vasco quer saber quantas fatias a avó comeu.",
+     "a": "True – “Uma fatia é educação, duas são uma opinião.” If you read Day 76, you know the answer."
+    },
+    {
+     "q": "O Vasco precisa de alguém na escola em junho.",
+     "a": "True – mornings on the beach, afternoons in the store, and full-time in July and August. “Oxalá digas que sim.”"
+    },
+    {
+     "q": "A Marie tem de responder ainda hoje.",
+     "a": "False – “Não é uma pergunta para hoje.” First talk to the professora and Tio Tó, then answer."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "H · Writing: Desejos para o ano novo (4 pts)",
+   "html": "Write five sentences about your own new year or your own week, no cheat sheet, each sentence with a different structure from Week 11. 1 point per correct sentence, 4 at most: you get one mistake for free.<br><br>1. A dream with <i>se</i> + imperfect subjunctive and the main clause in the imperfect (<i>Se eu tivesse…, comprava… / Se fosse…, ia…</i>) · 2. A sentence in reported speech, one step back (<i>Ele disse que estava… / Ela perguntou se eu…</i>) · 3. A wish with <i>gostava que</i> or <i>era bom que</i> (<i>Gostava que o ano novo fosse… / Era bom que houvesse…</i>) · 4. A comparison with <i>como se</i> or a sigh with <i>quem me dera</i> (<i>Falo como se… / Quem me dera que…</i>) · 5. A hope with <i>oxalá</i> (<i>Oxalá… chegue / Oxalá… estivesse…</i>)<br><br>Model: <i>Se eu tivesse mais tempo, ia a Sagres em janeiro. A minha mãe perguntou se eu voltava no verão. Gostava que o ano novo fosse mais quente. Quem me dera que o sofá do João fosse melhor. Oxalá a Noor volte em janeiro com os mesmos erros.</i>"
+  },
+  {
+   "type": "note",
+   "title": "Scoring (50 points)",
+   "html": "<b>43–50:</b> Fantástico! You can now say what would happen if …, using <i>se tivesse</i>, <i>disse que estava</i>, <i>gostava que</i>, <i>como se</i>, <i>quem me dera</i>, <i>embora estivesse</i> and <i>oxalá</i>. That’s the subjunctive in all its tenses, and that’s B1 with a scarf on.<br><b>33–42:</b> Muito bem! Look at where the points went missing: part B → Day 71 (<i>eles tiveram → tivesse</i>, accent mark in the nós form; <i>tiver</i> if it can still happen, <i>tivesse</i> if it can’t; never a “would” in the <i>se</i> clause) · part C → Day 72 (one step back: <i>está → estava, acabei → tinha acabado, vou → ia</i>; <i>perguntou se</i>, <i>pediu que</i> + imperfect subjunctive; <i>amanhã → no dia seguinte</i>) · part D → Day 73 (<i>gostava / gostaria / queria / era bom que</i> + imperfect subjunctive; <i>quero que</i> + present subjunctive; spoken <i>podia</i>, written <i>poderia</i>) · part E → Days 74 and 76 (<i>como se</i> always takes the imperfect subjunctive; <i>quem me dera</i> the imperfect subjunctive or the infinitive; <i>oxalá</i> + present subjunctive if it can come true, + imperfect subjunctive if it can’t, no <i>que</i>) · part F → Day 75 (main clause in the past → imperfect subjunctive after <i>embora, mesmo que, para que, antes que, sem que</i>). For your weakest part, say ten sentences of your own out loud.<br><b>below 33:</b> Week 11 had a single building block, the imperfect subjunctive, and five doors leading to it. Go back to Day 71 first (the form and the <i>se</i> clause: everything builds on it), then Days 73 and 74 side by side (wishes, <i>como se</i>, <i>quem me dera</i>: the same form, different openings), then Day 72 (reported speech) and Day 75 (looking back), and finally Day 76 for <i>oxalá</i>. Then take the test again. <i>O bacalhau não foge.</i><br><br>Next week: <b>Primavera</b>. The 25 de Abril, a job application for Sagres, and at the end the Exame final B1."
+  },
+  {
+   "type": "story",
+   "title": "Bonus · Short story: A primeira noite do ano",
+   "audio": "s77",
+   "text": "Terça-feira, trinta e um de dezembro, onze e meia da noite. A Ribeira estava cheia de gente e de copos de plástico. Não chovia, mas o Douro respirava frio. A Marie tinha voltado ao Porto nessa tarde, depois do último turno do ano na padaria; o tio Tó fecha sempre no dia um, «para o forno descansar».<br>A Ana trazia um saco de papel com passas. Doze para cada um: Ana, Marie, Tomás e a Inês, que afinal tinha trocado o turno.<br>— Doze passas, doze badaladas, doze desejos — explicou a Ana. — Uma por cada mês. Em Espanha são uvas; aqui são passas, que são mais pequenas e ninguém se engasga.<br>— E se eu não tiver doze desejos? — perguntou a Marie.<br>— Inventas. Ou repetes. O Tomás pede a mesma coisa desde os oito anos.<br>— Este ano não — disse o Tomás. — Este ano já tenho a prancha.<br>À meia-noite, o relógio da torre começou a tocar e a Ribeira contou em voz alta. A Marie comeu a primeira passa e desejou que o sofá fosse melhor. A segunda: que a bolsa chegasse a horas. A terceira: que a Noor voltasse em janeiro com os mesmos erros. A quarta: que o pão continuasse direito. Na quinta desejou qualquer coisa sobre Sagres que não disse a ninguém. Depois perdeu a conta, mas comeu tudo. Oxalá contassem na mesma.<br>— Bom ano! — gritou a Ana, e deu-lhe dois beijos molhados. — Boas entradas!<br>— Igualmente — respondeu a Marie, com a boca ainda cheia.<br>Às zero horas e três minutos, o telemóvel vibrou no bolso. Vasco. Atendeu com o dedo gelado.<br>— Então? Comeste as doze?<br>— Comi. Perdi a conta na sexta.<br>— Não faz mal. Em Sagres contamos ondas, não passas. Bom ano, Marie.<br>— Bom ano, Vasco.<br>— E a pergunta de junho?<br>— Ainda não.<br>— Eu sei. Só queria ser a primeira chamada do ano.<br>Desligou. A Ana olhava para ela como se já soubesse tudo. A Marie guardou o telemóvel, pegou na passa que tinha ficado no fundo do saco e comeu-a a olhar para o rio. A décima terceira. Essa não contava para ninguém, só para ela.",
+   "gloss": "A reward, no points. Work it out: o copo de plástico = the plastic cup · respirar = to breathe · a badalada = the stroke (of a bell) · as uvas = the grapes (in Spain; in Portugal: passas) · engasgar-se = to choke · inventar = to make up, to invent · a torre = the tower · em voz alta = out loud · perder a conta = to lose count · Boas entradas! = a New Year’s wish for a good start to the year (literally: good entrances) · o bolso = the pocket · atender = to answer (the phone) · o fundo = the bottom (of the bag)",
+   "questions": [
+    {
+     "q": "Em Portugal, à meia-noite, comem-se doze uvas, como em Espanha.",
+     "a": "False – in Portugal it’s passas: “aqui são passas, que são mais pequenas e ninguém se engasga.”"
+    },
+    {
+     "q": "A Marie perde a conta dos desejos, mas come as doze passas.",
+     "a": "True – from the sixth one on she stops counting, but she eats them all: “Oxalá contassem na mesma.” And after that, a thirteenth, just for herself."
+    },
+    {
+     "q": "O Vasco liga à meia-noite e três para saber a resposta sobre junho.",
+     "a": "False – “Ainda não.” – “Eu sei.” He only wanted to be the first call of the year."
+    }
+   ]
+  }
+ ]
+}

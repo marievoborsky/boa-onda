@@ -1,0 +1,411 @@
+{
+ "id": "tag74",
+ "title": "Bilhete para o Porto",
+ "subtitle": "Part 3 · Week 11 · Day 74 · Train to Porto · como se, quem me dera · about 35 min",
+ "sections": [
+  {
+   "type": "exercise",
+   "title": "1 · Warm-up (from Day 73)",
+   "items": [
+    {
+     "q": "Gostaria que (tu) ___ ao Porto no Natal. (vir)",
+     "a": "viesses"
+    },
+    {
+     "q": "Era bom que a Noor ___ connosco até sábado.",
+     "opts": [
+      "ficasse",
+      "fique"
+     ],
+     "a": "ficasse – era bom que: imperfect subjunctive (eles ficaram → ficasse)"
+    },
+    {
+     "q": "Polite request, spoken (imperfect): Could you extend the deadline? (formal) → ___ prolongar o prazo?",
+     "a": "Podia"
+    },
+    {
+     "q": "Queria que o senhor me ___ uma coisa. (dizer)",
+     "a": "dissesse"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "2 · New words: De comboio para o Porto (16)",
+   "items": [
+    {
+     "pt": "a ida",
+     "de": "outward trip, the way there",
+     "ipa": "[ˈidɐ]",
+     "audio": "v7401"
+    },
+    {
+     "pt": "a volta",
+     "de": "return trip (ida e volta = round trip, UK: return)",
+     "ipa": "[ˈvɔɫtɐ]",
+     "audio": "v7402"
+    },
+    {
+     "pt": "a partida",
+     "de": "departure",
+     "ipa": "[pɐɾˈtidɐ]",
+     "audio": "v7403"
+    },
+    {
+     "pt": "a carruagem",
+     "de": "train car (UK: carriage)",
+     "ipa": "[kɐˈʁwaʒɐ̃j̃]",
+     "audio": "v7404"
+    },
+    {
+     "pt": "o lugar marcado",
+     "de": "reserved seat",
+     "ipa": "[luˈɡaɾ mɐɾˈkadu]",
+     "audio": "v7405"
+    },
+    {
+     "pt": "a plataforma",
+     "de": "platform",
+     "ipa": "[plɐtɐˈfɔɾmɐ]",
+     "audio": "v7406"
+    },
+    {
+     "pt": "a bilheteira",
+     "de": "ticket office",
+     "ipa": "[biʎɨˈtɐjɾɐ]",
+     "audio": "v7407"
+    },
+    {
+     "pt": "o atraso",
+     "de": "delay",
+     "ipa": "[ɐˈtɾazu]",
+     "audio": "v7408"
+    },
+    {
+     "pt": "atrasar-se",
+     "de": "to be late, to be delayed",
+     "ipa": "[ɐtɾɐˈzaɾsɨ]",
+     "audio": "v7409"
+    },
+    {
+     "pt": "mudar de comboio",
+     "de": "to change trains",
+     "ipa": "[muˈdaɾ dɨ kõˈbɔju]",
+     "audio": "v7410"
+    },
+    {
+     "pt": "cerca de",
+     "de": "about, around (cerca de três horas)",
+     "ipa": "[ˈseɾkɐ dɨ]",
+     "audio": "v7411"
+    },
+    {
+     "pt": "a folga",
+     "de": "day off",
+     "ipa": "[ˈfɔɫɡɐ]",
+     "audio": "v7412"
+    },
+    {
+     "pt": "trocar",
+     "de": "to swap, to exchange, to change",
+     "ipa": "[tɾuˈkaɾ]",
+     "audio": "v7413"
+    },
+    {
+     "pt": "o compromisso",
+     "de": "compromise; commitment",
+     "ipa": "[kõpɾuˈmisu]",
+     "audio": "v7414"
+    },
+    {
+     "pt": "dar boleia (a)",
+     "de": "to give (someone) a ride (UK: a lift)",
+     "ipa": "[ˈdaɾ buˈlɐjɐ]",
+     "audio": "v7415"
+    },
+    {
+     "pt": "estacionar",
+     "de": "to park",
+     "ipa": "[ɨʃtɐsjuˈnaɾ]",
+     "audio": "v7416"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "3 · Dica da Professora Teresa: as if, I wish, and when you arrive",
+   "html": "<i>(Professora Teresa, Friday, by email to the whole class, subject line: «Férias, sim. De conjuntivo, não.»)</i> Classes ended on Wednesday, but you’re all traveling somewhere, and travel is full of subjunctives. Three things for the train.<br><br><b>1 · como se + imperfect subjunctive.</b> In Portuguese, “as if” <b>always</b> takes the imperfect subjunctive (imperfeito do conjuntivo), whatever the tense of the main clause. Never the present subjunctive, never the indicative.<br><i>Falas <b>como se fosses</b> de Lisboa.</i> – You talk as if you were from Lisbon.<br><i>O tio Tó assobia <b>como se não tivesse</b> ouvido nada.</i> – … as if he hadn’t heard a thing.<br><i>A Noor escreve <b>como se</b> o corretor automático <b>fosse</b> professor.</i> – … as if autocorrect were a teacher.<br><i>Ele falou <b>como se soubesse</b> tudo.</i> – He talked as if he knew everything. (Main clause in the past, same form.)<br>You’ve known the form since Monday: 3rd person plural of the simple past, drop <i>-ram</i>, add <i>-sse</i>: <i>foram → fosse, fosses, fosse, fôssemos, fossem</i> · <i>tiveram → tivesse</i> · <i>souberam → soubesse</i> · <i>chegaram → chegasse</i>.<br><br><b>2 · quem me dera + imperfect subjunctive.</b> Literally “who would give me,” meaning “I wish” or “if only,” and it’s a sigh, not a textbook sentence. Two ways to build it:<br>With <i>que</i> and the imperfect subjunctive, when someone or something else is the subject: <i><b>Quem me dera que fosse</b> já sábado.</i> – If only it were Saturday already. · <i><b>Quem me dera que</b> o comboio <b>partisse</b> mais cedo.</i> – I wish the train left earlier.<br>With the <b>infinitive</b>, when you yourself are the subject: <i><b>Quem me dera ter</b> três folgas.</i> – If only I had three days off. · <i><b>Quem me dera ir</b> contigo.</i> – I wish I could go with you.<br>And all on its own, as an answer: <i>– Vais ao Porto? – <b>Quem me dera!</b></i> – I wish! With <i>te, nos, lhe</i> the person changes: <i>quem te dera, quem nos dera</i>.<br><br><b>3 · Review: the future subjunctive in travel plans.</b> For anything that is really supposed to happen, or can happen, in the future, after <i>quando, se, assim que, enquanto, logo que</i>:<br><i><b>Quando chegares</b> ao Porto, liga-me.</i> – When you get to Porto …<br><i><b>Se o comboio se atrasar</b>, apanho o próximo.</i> – If the train is late …<br><i><b>Assim que tiveres</b> o bilhete, manda-me uma foto.</i> – As soon as you have the ticket …<br><i><b>Enquanto estiveres</b> no Porto, não penses na padaria.</i> – While you’re in Porto …<br>The form: 3rd person plural of the simple past, drop <i>-am</i>: <i>tiveram → tiver, tiveres, tiver, tivermos, tiverem</i>; with regular verbs it looks like the infinitive with endings: <i>chegar, chegares, chegar, chegarmos, chegarem</i>.<br><br><b>4 · The three subjunctives side by side.</b> The same verb, three reasons:<br><b>present</b> – a wish or a judgment, now or soon: <i>Quero que <b>venhas</b> ao Porto.</i><br><b>imperfect</b> – unreal, polite, “as if,” or after a main clause in the past: <i>Queria que <b>viesses</b> ao Porto. · Falas como se <b>viesses</b> do Porto.</i><br><b>future</b> – a real future after quando / se / assim que: <i>Quando <b>vieres</b> ao Porto, ligo-te.</i><br>Rule of thumb: <i>quero que</i> → present · <i>queria que, como se, quem me dera que</i> → imperfect · <i>quando, se, assim que</i> (future) → future.<br><br><b>Typical mistake:</b> <i>Falas como se és de Lisboa.</i> No. <i>Como se <b>fosses</b>.</i> English makes this one tempting, because casual English happily says “as if you are.” And <i>quem me dera que seja sábado</i> doesn’t exist: the wish is unfulfilled, so it’s <b>fosse</b>. Boas férias. If you hear someone on the train say “como se,” listen for whether an imperfect subjunctive follows. It always does."
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<i>(Message from Coimbra)</i> Eu vou no dia vinte e dois, de Regional, que para em todas as estações e demora cerca de duas horas, mas custa metade. My tip for <b>quem me dera</b>: it isn’t a grammar chapter, it’s a sound the Portuguese make all day long, on its own and with a sigh: <i>Quem me dera!</i> (I wish!) · <i>Quem me dera estar na praia.</i> · <i>Quem me dera que o Tiago cantasse menos.</i> Say it three times a day, and right away you sound less like a course book. Pronunciation: <i>dera</i> with an open e, “DEH-ruh” (the e of “bed,” and a quick tapped r), and <i>dar boleia</i> = “dar boo-LAY-uh”: the o turns into “oo,” and the ei sounds like “ay,” as in <i>meia</i>. And when you get off at Campanhã on the 23rd, I’ll be there. No Porto é melhor, even the train station."
+  },
+  {
+   "type": "reading",
+   "title": "4 · Reading: Três folgas",
+   "hint": "Work it out: convidar = to invite · a Consoada = Christmas Eve dinner · a esquina = the street corner · arranjar-se = to manage, to get by · nem um minuto = not one minute · o turno da manhã = the morning shift · ao volante = at the wheel. Friday, December 20, just before ten; the bakery is empty for the moment. As always: Tio Tó uses tu with Marie; she says “tio Tó” and “o senhor,” with the 3rd person.",
+   "lines": [
+    {
+     "who": "Marie",
+     "pt": "Tio Tó, posso falar com o senhor um bocadinho? É sobre o Natal.",
+     "audio": "d7401"
+    },
+    {
+     "who": "Tio Tó",
+     "pt": "Fala.",
+     "audio": "d7402"
+    },
+    {
+     "who": "Marie",
+     "pt": "A avó da Ana convidou-me para a Consoada no Porto. Queria ir no dia vinte e dois, de comboio, e voltar no dia vinte e seis. Eram três folgas.",
+     "audio": "d7403"
+    },
+    {
+     "who": "Tio Tó",
+     "pt": "Três.",
+     "audio": "d7404"
+    },
+    {
+     "who": "Marie",
+     "pt": "Eu sei que é muito. Mas trabalhava mais horas nos dias antes, e trocava o turno com quem o senhor quisesse.",
+     "audio": "d7405"
+    },
+    {
+     "who": "Tio Tó",
+     "pt": "O dia vinte e três é o dia mais importante do ano. Bolo-rei, bolo-rainha, filhós. A fila chega à esquina. Não posso ficar sem ninguém.",
+     "audio": "d7406"
+    },
+    {
+     "who": "Marie",
+     "pt": "Quem me dera que o Natal fosse uma semana mais tarde. Mas não é. O senhor não tem mais ninguém?",
+     "audio": "d7407"
+    },
+    {
+     "who": "Tio Tó",
+     "pt": "À tarde arranjo-me sozinho. De manhã, não.",
+     "audio": "d7408"
+    },
+    {
+     "who": "Marie",
+     "pt": "Então… e se eu fizesse o turno da manhã no dia vinte e três, até às duas, e apanhasse o comboio à tarde? Há um Intercidades às cinco e nove.",
+     "audio": "d7409"
+    },
+    {
+     "who": "Tio Tó",
+     "pt": "Falas como se já tivesses o bilhete.",
+     "audio": "d7410"
+    },
+    {
+     "who": "Marie",
+     "pt": "Ainda não. Só vi o horário. Parte de Santa Apolónia e chega a Campanhã cerca de três horas depois. Compro hoje à noite, se o senhor disser que sim.",
+     "audio": "d7411"
+    },
+    {
+     "who": "Tio Tó",
+     "pt": "Até às duas. Nem um minuto mais cedo. Depois vais.",
+     "audio": "d7412"
+    },
+    {
+     "who": "Marie",
+     "pt": "Obrigada, tio Tó. O João dá-me boleia até à estação, já prometeu.",
+     "audio": "d7413"
+    },
+    {
+     "who": "Tio Tó",
+     "pt": "O João ao volante, acordado, antes das cinco da tarde? Quem me dera ver isso.",
+     "audio": "d7414"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5a · como se / quem me dera: a forma certa",
+   "items": [
+    {
+     "q": "O tio Tó fala como se o Natal ___ um dia normal. (ser)",
+     "a": "fosse"
+    },
+    {
+     "q": "Quem me dera que o comboio ___ mais cedo. (partir)",
+     "a": "partisse"
+    },
+    {
+     "q": "A Noor fala português como se ___ cá há dez anos. (viver)",
+     "a": "vivesse"
+    },
+    {
+     "q": "Quem me dera que o João ___ antes das onze. (acordar)",
+     "a": "acordasse"
+    },
+    {
+     "q": "A Marie planeia a viagem como se já ___ o bilhete. (ter)",
+     "a": "tivesse"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5b · Futuro ou imperfeito do conjuntivo? (tap)",
+   "items": [
+    {
+     "q": "Quando ___ ao Porto, liga-me.",
+     "opts": [
+      "chegares",
+      "chegasses"
+     ],
+     "a": "chegares – quando + a real future → future subjunctive"
+    },
+    {
+     "q": "Quem me dera que ___ já sábado.",
+     "opts": [
+      "for",
+      "fosse"
+     ],
+     "a": "fosse – quem me dera: an unfulfilled wish → imperfect subjunctive"
+    },
+    {
+     "q": "Se o comboio se ___, apanho o próximo.",
+     "opts": [
+      "atrasar",
+      "atrasasse"
+     ],
+     "a": "atrasar – se + a possible future → future subjunctive (here it looks like the infinitive)"
+    },
+    {
+     "q": "Falas como se ___ de Lisboa.",
+     "opts": [
+      "fores",
+      "fosses"
+     ],
+     "a": "fosses – como se always takes the imperfect subjunctive, never the future subjunctive"
+    },
+    {
+     "q": "Assim que ___ o bilhete, manda-me uma foto.",
+     "opts": [
+      "tiveres",
+      "tivesses"
+     ],
+     "a": "tiveres – assim que + future → future subjunctive"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5c · Build the sentence",
+   "items": [
+    {
+     "q": "If only it were Saturday already.",
+     "satz": "Quem me dera que fosse já sábado.",
+     "a": "Quem me dera que fosse já sábado."
+    },
+    {
+     "q": "You talk as if you were from Lisbon. (informal)",
+     "satz": "Falas como se fosses de Lisboa.",
+     "a": "Falas como se fosses de Lisboa."
+    },
+    {
+     "q": "If the train is late, I’ll take the next one.",
+     "satz": "Se o comboio se atrasar, apanho o próximo.",
+     "a": "Se o comboio se atrasar, apanho o próximo."
+    },
+    {
+     "q": "I’d like a round-trip ticket to Porto.",
+     "satz": "Queria um bilhete de ida e volta para o Porto.",
+     "a": "Queria um bilhete de ida e volta para o Porto."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5d · True or false? (about the dialogue)",
+   "items": [
+    {
+     "q": "A Marie queria ir para o Porto no dia vinte e dois e voltar no dia vinte e seis.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – “Queria ir no dia vinte e dois … e voltar no dia vinte e seis. Eram três folgas.” Tio Tó’s answer: “Três.”"
+    },
+    {
+     "q": "O tio Tó diz que o dia vinte e quatro é o dia mais importante do ano.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – it’s the 23rd: bolo-rei, bolo-rainha, filhós, and a line (UK: queue) that reaches the corner."
+    },
+    {
+     "q": "No dia vinte e três, a Marie vai trabalhar até às duas da tarde.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "True – “Até às duas. Nem um minuto mais cedo. Depois vais.” After that, the Intercidades at 17:09."
+    },
+    {
+     "q": "O tio Tó vai levar a Marie à estação na carrinha.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "a": "False – João is giving her a ride (“dá-me boleia”), and Tio Tó will believe it when he sees it."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "5e · Translate",
+   "items": [
+    {
+     "q": "The train leaves Santa Apolónia at 17:09. → ___",
+     "a": "O comboio parte às dezassete e nove de Santa Apolónia. / O comboio sai de Santa Apolónia às dezassete e nove."
+    },
+    {
+     "q": "A round trip costs about fifty euros. → ___",
+     "a": "Ida e volta custa cerca de cinquenta euros. / A ida e volta custa cerca de cinquenta euros."
+    },
+    {
+     "q": "If only I had three days off. → ___",
+     "a": "Quem me dera ter três folgas. / Quem me dera ter três dias de folga."
+    },
+    {
+     "q": "He talks as if the bread could wait. → ___",
+     "a": "Ele fala como se o pão pudesse esperar. / Fala como se o pão pudesse esperar."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "6 · Speaking: A minha viagem",
+   "html": "Plan a trip of your own over Christmas, real or made up, and talk it through out loud in six sentences, as if you were telling someone at the counter about it. Record yourself.<br><br>1 · <b>When:</b> <i>Vou no dia … de dezembro e volto no dia …</i><br>2 · <b>How:</b> <i>Vou de comboio / de autocarro / de avião. A partida é às … e a viagem demora cerca de …</i><br>3 · <b>What you’ve booked:</b> <i>Já comprei o bilhete de ida e volta. / Tenho lugar marcado na carruagem …</i><br>4 · <b>If … then</b> (future subjunctive): <i>Quando chegar, … · Se o comboio se atrasar, … · Assim que tiver o bilhete, …</i><br>5 · <b>As if</b> (imperfect subjunctive): <i>Vou fazer as malas como se …</i><br>6 · <b>A sigh</b>: <i>Quem me dera que … fosse / tivesse … · Quem me dera ter …</i><br><br>Then the two sentences of the day once more, calmly and without stumbling: <i>Falas como se já tivesses o bilhete.</i> and <i>Quem me dera que fosse já sábado.</i> Listen back: after <i>como se</i> and <i>quem me dera que</i> you should hear an <i>-sse</i>; after <i>quando</i> and <i>se</i> in your plans, you shouldn’t."
+  },
+  {
+   "type": "story",
+   "title": "7 · Short story: A carrinha às cinco",
+   "audio": "s74",
+   "text": "Sexta-feira, vinte de dezembro, três e cinquenta. A carrinha do tio Tó parou à porta do prédio cor-de-rosa. A Marie entrou e pôs as mãos à frente do aquecimento, que só funcionava quando queria.<br>Durante cinco minutos ninguém falou. Depois ela respirou fundo.<br>— Tio Tó, a avó da Ana convidou-me para o Natal no Porto. Queria ir no dia vinte e dois.<br>O tio Tó não respondeu. Continuou calado. Era só silêncio, como se a pergunta ainda estivesse no ar, à espera.<br>— O dia vinte e três — disse ele quando estacionou. — É o dia do bolo-rei.<br>— Eu sei.<br>— Então sabes tudo.<br>Às cinco e meia saiu a primeira fornada, às sete entrou o senhor Abílio. A Marie trabalhou como se não tivesse perguntado nada. O tio Tó assobiou como se não tivesse ouvido nada.<br>Só às dez, com a padaria vazia, é que falaram a sério: três folgas, a fila até à esquina, o Intercidades das cinco e nove. No fim, quando ela tirou o avental, ele disse:<br>— Até às duas. No dia vinte e três trabalhas até às duas e depois vais. Nem um minuto mais cedo.<br>— Obrigada, tio Tó.<br>— Não agradeças a mim. Agradece ao bolo-rei, que se vende todo de manhã.<br>À noite, na Graça, a Marie abriu o site da CP no telemóvel. Intercidades, Santa Apolónia, dezassete e nove, chegada a Campanhã cerca de três horas depois. Escolheu um lugar marcado à janela e pagou com o cartão.<br>— Já está — disse ela ao João, que estava no sofá com o casaco vestido. — Quem me dera que fosse já segunda.<br>— Eu levo-te à estação. Já pedi a carrinha ao tio. Disse que sim, com uma palavra.<br>— Tu? Acordado? Antes das cinco da tarde?<br>— Carrinha às cinco. Como se fosse um táxi.<br>— O comboio é às cinco e nove, João. A carrinha tem de ser às quatro.<br>— Pronto. Carrinha às quatro, comboio às cinco. Eu sei contar. — E escreveu no telemóvel: «Dia 23. Carrinha às cinco.»<br>A Marie não o corrigiu. Se o João se atrasasse, ia a pé: Santa Apolónia ficava a quinze minutos. Mas quem me dera que não se atrasasse, pensou, porque um táxi chamado carrinha, com o João ao volante, era uma coisa que ela queria mesmo ver.",
+   "gloss": "Work it out: calado = silent, quiet · tirar o avental = to take off the apron · vender-se todo = to sell out completely · o site = the website · com o casaco vestido = with his coat on · contar = to count · ao volante = at the wheel",
+   "questions": [
+    {
+     "q": "O tio Tó responde logo à pergunta da Marie, ainda na carrinha.",
+     "a": "False – he says nothing. When he parks, all he says is “É o dia do bolo-rei,” and he only names the compromise at ten, when Marie takes off her apron."
+    },
+    {
+     "q": "A Marie compra o bilhete na bilheteira de Santa Apolónia.",
+     "a": "False – in the evening in Graça, online on her telemóvel, paid by card. She never even sees the bilheteira."
+    },
+    {
+     "q": "O João escreve no telemóvel «Carrinha às cinco», embora a carrinha tenha de ser às quatro.",
+     "a": "True – “Eu sei contar.” Marie doesn’t correct him anymore and is already planning to walk if she has to."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Self-check",
+   "html": "Can I …?<br>· … say “as if,” always with the imperfect subjunctive: <i>falas como se fosses, assobia como se não tivesse ouvido</i>?<br>· … sigh out a wish: <i>quem me dera que fosse já sábado</i> and <i>quem me dera ter três folgas</i>, and on its own as an answer, <i>Quem me dera!</i>?<br>· … make travel plans with the future subjunctive: <i>quando chegares, se o comboio se atrasar, assim que tiveres o bilhete</i>?<br>· … keep the three subjunctives apart: <i>quero que venhas · queria que viesses · quando vieres</i>?<br>· … describe a train trip: <i>ida e volta, partida, carruagem, lugar marcado, plataforma, cerca de três horas</i>?<br><br>The bilhete is bought and the compromise stands: until two, not a minute earlier. On Monday comes the hardest day of the year at the bakery, with a line to the corner and Tio Tó’s four sentences: <b>Bolo-rei.</b>"
+  }
+ ]
+}

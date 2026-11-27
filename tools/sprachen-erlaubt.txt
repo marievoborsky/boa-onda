@@ -45,3 +45,9 @@ fizer
 composto
 infinitivo
 pessoal
+conjuntivo
+imperfeito
+mais-que-perfeito
+palavra-passe
+navegante
+laptop

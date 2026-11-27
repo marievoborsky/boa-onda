@@ -1,0 +1,330 @@
+{
+ "id": "tag70",
+ "title": "Revisão VIII – weekly test",
+ "subtitle": "Part 3 · Week 10 · Day 70 · Mini test · 50 points · about 40 min",
+ "sections": [
+  {
+   "type": "note",
+   "title": "How it works",
+   "html": "Solve each task yourself first, then check and count your points. No peeking. Week 10 was the week of taking a stand: a debate with <i>discordo</i> and the subjunctive after feelings, Dona Lurdes and the relative clauses (<i>a casa cujo elevador não existe</i>), Martim’s newspaper with the passive and headlines, João’s linking-word trick, the presentation with its Q&A, and a Saturday at the counter with <i>cafezinho</i> and <i>pois</i>. Write down your points for each part!"
+  },
+  {
+   "type": "note",
+   "title": "Dica da Ana",
+   "html": "<i>(Message from Coimbra)</i> Before you start: tell yourself the story of Marie’s second week of class, out loud, in two minutes: the debate, the stairwell, the newspaper, the card with nine words, the bread in front of the class, Senhor Abílio. If <i>é pena que não haja</i>, <i>cujo elevador</i>, <i>foram adiadas</i>, <i>por um lado, por outro lado</i> and <i>um bocadinho</i> come up along the way, you’re already halfway to passing. And if you hesitate over a diminutive: <i>pouquinho</i> with <i>qu</i>, or it sounds like a fish. <i>Que corra bem!</i>"
+  },
+  {
+   "type": "exercise",
+   "title": "A · Vocabulary from Week 10 (10 pts)",
+   "items": [
+    {
+     "q": "the advantage",
+     "a": "a vantagem"
+    },
+    {
+     "q": "peace and quiet, calm",
+     "a": "o sossego"
+    },
+    {
+     "q": "the doorbell",
+     "a": "a campainha"
+    },
+    {
+     "q": "the attic",
+     "a": "o sótão"
+    },
+    {
+     "q": "the headline",
+     "a": "a manchete"
+    },
+    {
+     "q": "to postpone, to put off",
+     "a": "adiar"
+    },
+    {
+     "q": "the introduction",
+     "a": "a introdução"
+    },
+    {
+     "q": "to rehearse, to practice",
+     "a": "ensaiar"
+    },
+    {
+     "q": "to interrupt",
+     "a": "interromper"
+    },
+    {
+     "q": "the coin",
+     "a": "a moeda"
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "B · É pena que …: the subjunctive after feelings and judgments (6 pts)",
+   "items": [
+    {
+     "q": "É pena que não ___ sossego na cidade. (haver)",
+     "a": "haja"
+    },
+    {
+     "q": "Fico contente que (tu) ___ em Lisboa. (ficar)",
+     "a": "fiques"
+    },
+    {
+     "q": "Admira-me que a Noor ___ com a Marie. (concordar)",
+     "a": "concorde"
+    },
+    {
+     "q": "Acho que a cidade ___ agitada.",
+     "opts": [
+      "é",
+      "seja"
+     ],
+     "a": "é – acho que: I’m stating it as a fact → indicative"
+    },
+    {
+     "q": "É normal que a Marie ___ saudades de Sagres.",
+     "opts": [
+      "tem",
+      "tenha"
+     ],
+     "a": "tenha – é normal que: a judgment → subjunctive, even though it’s perfectly normal"
+    },
+    {
+     "q": "It’s strange that João sleeps until eleven.",
+     "satz": "É estranho que o João durma até às onze.",
+     "a": "É estranho que o João durma até às onze."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "C · Que, quem, onde, cujo: relative clauses (7 pts)",
+   "items": [
+    {
+     "q": "A vizinha ___ mora no terceiro ouve tudo.",
+     "a": "que"
+    },
+    {
+     "q": "O senhor Alfredo é o vizinho com ___ o João mais gosta de falar.",
+     "a": "quem"
+    },
+    {
+     "q": "Campo de Ourique é o bairro ___ fica a padaria do tio Tó.",
+     "a": "onde"
+    },
+    {
+     "q": "A casa ___ elevador nunca existiu é cor-de-rosa.",
+     "opts": [
+      "cujo",
+      "cuja",
+      "cujo o"
+     ],
+     "a": "cujo – it agrees with elevador (masculine), not with casa, and never takes an article"
+    },
+    {
+     "q": "O prédio ___ janelas dão para o Tejo tem cento e doze anos.",
+     "opts": [
+      "cujas",
+      "cujos",
+      "cujo"
+     ],
+     "a": "cujas – janelas: feminine plural. The word after it decides."
+    },
+    {
+     "q": "A razão ___ a Marie fica em Lisboa é o curso.",
+     "opts": [
+      "pela qual",
+      "pela que",
+      "por quem"
+     ],
+     "a": "pela qual – after pela comes a qual (formal, newspaper style). Pela que doesn’t work."
+    },
+    {
+     "q": "The neighbor whose children live in France is a widow.",
+     "satz": "A vizinha cujos filhos vivem em França é viúva.",
+     "a": "A vizinha cujos filhos vivem em França é viúva."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "D · Foi aprovado: the passive and newspaper language (6 pts)",
+   "items": [
+    {
+     "q": "A Câmara adiou as obras. → As obras ___ pela Câmara.",
+     "a": "foram adiadas"
+    },
+    {
+     "q": "O Governo aprovou o aumento. → O aumento ___ pelo Governo.",
+     "a": "foi aprovado"
+    },
+    {
+     "q": "A professora escreveu a nota. → A nota ___ pela professora. (careful, irregular)",
+     "a": "foi escrita"
+    },
+    {
+     "q": "As portas da padaria foram ___ às seis.",
+     "opts": [
+      "abertas",
+      "abridas",
+      "aberto"
+     ],
+     "a": "abertas – abrir → aberto; as portas → abertas, two endings"
+    },
+    {
+     "q": "Manchete: «Greve no metro anunciada para sexta-feira.» The full form is:",
+     "opts": [
+      "Foi anunciada uma greve no metro para sexta-feira.",
+      "O metro anuncia uma greve na sexta-feira."
+     ],
+     "a": "Foi anunciada uma greve no metro para sexta-feira. – put the article and ser back in; who did it only comes in the article below"
+    },
+    {
+     "q": "According to the paper, the construction work was postponed until 2027.",
+     "satz": "Segundo o jornal, as obras foram adiadas para 2027.",
+     "a": "Segundo o jornal, as obras foram adiadas para 2027."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "E · Por um lado, por outro lado: linking words (6 pts)",
+   "items": [
+    {
+     "q": "___, o pão em Portugal não é só comida, é um hábito. (first of all, firstly)",
+     "a": "Em primeiro lugar"
+    },
+    {
+     "q": "Por um lado, a cidade é agitada; ___, há trabalho para toda a gente. (on the other hand)",
+     "a": "por outro lado"
+    },
+    {
+     "q": "Em Hamburgo há mais tipos de pão. ___, em Portugal o pão é levado mais a sério. (however)",
+     "a": "No entanto"
+    },
+    {
+     "q": "A carcaça é barata. ___, há carcaças em todo o lado.",
+     "opts": [
+      "Além disso",
+      "Ou seja"
+     ],
+     "a": "Além disso – an addition; ou seja would explain what “barata” means"
+    },
+    {
+     "q": "Falo devagar ___ a plateia perceba.",
+     "opts": [
+      "para que",
+      "para"
+     ],
+     "a": "para que – a different subject and a subjunctive (perceba) → para que; with the same subject: para + infinitive"
+    },
+    {
+     "q": "In short, the topic is important.",
+     "satz": "Em suma, o tema é importante.",
+     "a": "Em suma, o tema é importante."
+    }
+   ]
+  },
+  {
+   "type": "exercise",
+   "title": "F · Um cafezinho: everyday speech and diminutives (5 pts)",
+   "items": [
+    {
+     "q": "café → um ___ (a nice little coffee)",
+     "a": "cafezinho"
+    },
+    {
+     "q": "pouco → um ___ (a tiny bit; watch the spelling!)",
+     "a": "pouquinho"
+    },
+    {
+     "q": "– Está um friozinho hoje. – ___, em outubro é sempre assim.",
+     "opts": [
+      "Pois",
+      "Olhe"
+     ],
+     "a": "Pois – agreement: “yeah, right”; olhe gets attention before a suggestion"
+    },
+    {
+     "q": "Se calhar hoje ___. (chover)",
+     "opts": [
+      "chove",
+      "chova"
+     ],
+     "a": "chove – se calhar + indicative, only in speech; in an essay: talvez chova"
+    },
+    {
+     "q": "Wait a little, Senhor Abílio. (formal)",
+     "satz": "Espere um bocadinho, senhor Abílio.",
+     "a": "Espere um bocadinho, senhor Abílio."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "title": "G · Reading: Mensagem do Martim (6 pts)",
+   "audio": "r70",
+   "text": "Olá, Marie! Então, sobreviveste à apresentação? O João disse-me que levaste um pão e que a Noor perguntou se era do supermercado. Fico contente que tenhas respondido com o conjuntivo e não com o pão.<br>Tenho uma proposta para domingo. Segundo o jornal de hoje, a chuva foi adiada para segunda-feira, ou seja, amanhã à tarde há sol. Por um lado, sei que trabalhaste o sábado inteiro na padaria e é normal que estejas cansada. Por outro lado, há um sítio que ainda não conheces: um miradouro pequenino atrás da Graça, de onde se vê o rio todo. Fica a dez minutos da casa cujo elevador não existe, por isso não tens desculpa.<br>Levo o jornal e tu levas um pãozinho, se sobrar algum da padaria. Lemos as manchetes devagarinho, uma por uma, e tu voltas a pôr os verbos que o jornal tirou. No entanto, aviso já: a primeira página de hoje é sobre política, e as frases foram escritas por alguém que não gosta de verbos.<br>É pena que a Noor não possa vir, tem um trabalho para entregar. Mas duvido que ela aguente uma tarde inteira sem falar.<br>Em suma: às três, à porta do prédio. Se eu me atrasar, toca à campainha da Dona Lurdes. Ela sabe sempre onde eu estou.<br>Até amanhã, Martim",
+   "gloss": "Read first, then listen. Saturday evening, October 19. Work it out: sobreviver = to survive · a proposta = the suggestion, the proposal · pequenino = tiny (diminutive of pequeno) · a desculpa = the excuse · sobrar = to be left over · entregar = to hand in · aguentar = to put up with, to last · atrasar-se = to be late. True or false:",
+   "questions": [
+    {
+     "q": "O Martim propõe um passeio para domingo à tarde.",
+     "a": "True – at three, at the front door, to a little miradouro behind Graça."
+    },
+    {
+     "q": "Segundo o jornal, amanhã à tarde chove.",
+     "a": "False – “a chuva foi adiada para segunda-feira,” so it’ll be sunny on Sunday afternoon."
+    },
+    {
+     "q": "O miradouro fica longe da casa da Marie.",
+     "a": "False – ten minutes from “a casa cujo elevador não existe.” So Marie has no excuse."
+    },
+    {
+     "q": "O Martim quer que a Marie ponha os verbos nas manchetes.",
+     "a": "True – “tu voltas a pôr os verbos que o jornal tirou,” slowly, one headline at a time."
+    },
+    {
+     "q": "A Noor também vai ao miradouro.",
+     "a": "False – “É pena que a Noor não possa vir.” She has an assignment to hand in."
+    },
+    {
+     "q": "Se o Martim se atrasar, a Marie deve tocar à campainha da Dona Lurdes.",
+     "a": "True – “Ela sabe sempre onde eu estou.” Of course she does."
+    }
+   ]
+  },
+  {
+   "type": "speak",
+   "title": "H · Writing: A minha opinião (4 pts)",
+   "html": "Write five sentences about your own week or your own town, no cheat sheet, each sentence with a different structure from Week 10. 1 point per correct sentence, 4 at most: you get one mistake for free.<br><br>1. A feeling or a judgment with the subjunctive (<i>É pena que… / Fico contente que… / É normal que…</i>) · 2. A relative clause with <i>cujo / cuja</i> (<i>A vizinha cujo cão… / O prédio cujas janelas…</i>) · 3. A passive with <i>ser</i> + participle (<i>… foi aprovado / foram adiadas…</i>) · 4. A pair of linking words (<i>Por um lado… Por outro lado…</i>) · 5. A diminutive at the counter (<i>um cafezinho, um bocadinho, quentinho</i>)<br><br>Model: <i>É pena que não haja sol. Moro num prédio cujo elevador está sempre avariado. As obras na minha rua foram adiadas outra vez. Por um lado, a cidade é agitada; por outro lado, tem tudo. Agora vou tomar um cafezinho.</i>"
+  },
+  {
+   "type": "note",
+   "title": "Scoring (50 points)",
+   "html": "<b>43–50:</b> Fantástico! You can now take a stand in Portuguese: with feelings and the subjunctive, with <i>cujo</i>, with the newspaper, a presentation and the bakery counter. That’s not just grammar anymore, that’s style.<br><b>33–42:</b> Muito bem! Look at where you lost points: part B → Day 64 (feelings and judgments → subjunctive, <i>acho que</i> → indicative) · part C → Day 65 (<i>cujo</i> agrees with the word after it and never takes an article; <i>quem</i> only after a preposition) · part D → Day 66 (the participle works like an adjective: <i>foram adiadas</i>; <i>feito, dito, aberto, posto, escrito</i>) · part E → Day 67 (one linking word per sentence, <i>por um lado</i> never without <i>por outro lado</i>) · part F → Day 69 (<i>-inho</i> after an unstressed vowel, <i>-zinho</i> after a stressed vowel or a nasal; <i>se calhar</i> + indicative) · Checking and doubting (<i>duvido que seja, tenho a certeza de que é</i>) → Day 68. For your weakest part, say ten sentences of your own out loud.<br><b>below 33:</b> Week 10 had three big building blocks. First review Day 64 (the subjunctive after feelings, which Day 68 builds on), then Day 65 (relative clauses) and Day 66 (the passive) side by side, because both show up in the newspaper. Days 67 and 69 come after that: they’re vocabulary, not a system. Then take the test again. <i>O pão não foge.</i><br><br>Next week: <b>Inverno</b>. The days get shorter, Tomás comes for the holidays, and Marie learns to say what would happen if: <i>se eu tivesse…</i>"
+  },
+  {
+   "type": "story",
+   "title": "Bonus · Short story: A nota",
+   "audio": "s70",
+   "text": "Domingo, vinte de outubro, sete e meia da tarde. A Marie tinha passado a manhã com o teste e a tarde no miradouro com o Martim, a pôr verbos nas manchetes. Estava no sofá mau, com os pés em cima da mochila, quando o telemóvel vibrou. Um mail. Remetente: Professora Teresa. Assunto: «Apresentação – nota».<br>Não abriu logo. O João, do quarto, perguntou se o mundo tinha acabado.<br>— Chegou a nota.<br>— E?<br>— Ainda não abri.<br>— Então abre, que eu tenho de dormir.<br>Abriu. Três linhas. «Marie: 16 valores. Estrutura clara, bom argumento, pão excelente. Nasais: continuamos na segunda. T.»<br>Dezasseis. Em Portugal as notas vão de zero a vinte, a partir de dez está-se aprovado, um dezasseis é bom, um dezoito é raro e um vinte não existe. Isto a Marie sabia. Olhou para o número e não soube o que sentir.<br>— Dezasseis — disse ao João.<br>— De vinte?<br>— De vinte.<br>— Isso é bom. A tua professora não dá nada abaixo de quinze, mas também nunca dá mais de dezassete. Dezasseis é um «muito bem» escrito com algarismos.<br>Dez minutos depois chegou uma mensagem da Noor: «15. Por causa do mais grande. E do bonito. Tu?» A Marie respondeu «16» e recebeu de volta três pontos de exclamação e uma palavra em holandês que não percebeu.<br>Depois escreveu ao Vasco. Queria uma frase simples: sem conjuntivo, sem manchete. «Tive 16 na apresentação do pão.»<br>A resposta demorou quarenta minutos. Em Sagres, ao domingo, o telemóvel fica na carrinha.<br>«16? Em Sagres isso é um dez.»<br>A Marie riu-se sozinha no sofá. Em Sagres, o Vasco dava as notas de zero a dez, como as ondas: um dez era um dia perfeito, e só tinha acontecido duas vezes no verão.<br>«Em Lisboa é um dezasseis», escreveu ela.<br>«Em Lisboa és uma aluna. Em Sagres eras uma pessoa que caía vinte vezes e voltava para a água. Dezasseis é pouco. Para a semana quero um dezassete.»<br>«A professora não dá dezassete.»<br>«Então dá-o tu.»<br>A Marie foi buscar o caderno, abriu-o na lista de domingo e escreveu à direita: «16 valores.» Sete a cinco. Depois fechou o caderno sem olhar para a coluna da esquerda. Pela primeira vez, não precisou de contar.",
+   "gloss": "A reward, no points. Work it out: vibrar = to vibrate · o remetente = the sender · o assunto = the subject (of an email) · acabar = to end · os valores = the points (grading scale 0–20: 10 = pass, 14–15 = good, 16–17 = very good, 18+ = rare) · aprovado = passed · o algarismo = the digit · o ponto de exclamação = the exclamation point (UK: exclamation mark) · holandês = Dutch · demorar = to take (time) · a coluna = the column",
+   "questions": [
+    {
+     "q": "A Marie teve 16 valores na apresentação.",
+     "a": "True – three lines from Professora Teresa: clear structure, a good argument, excellent bread. The nasal vowels continue on Monday."
+    },
+    {
+     "q": "O Vasco acha que 16 é uma nota muito alta.",
+     "a": "False – “Em Sagres isso é um dez” sounds like praise, but then: “Dezasseis é pouco. Para a semana quero um dezassete.”"
+    },
+    {
+     "q": "No fim, a Marie conta outra vez a coluna da esquerda da lista de domingo.",
+     "a": "False – she writes “16 valores” on the right, seven to five, and closes the notebook without looking at the left-hand column. For the first time, she doesn’t need to count."
+    }
+   ]
+  }
+ ]
+}
